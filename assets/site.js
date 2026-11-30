@@ -38,6 +38,18 @@
     }
     root.querySelector('.prev').addEventListener('click', function () { show(i - 1); restart(); });
     root.querySelector('.next').addEventListener('click', function () { show(i + 1); restart(); });
+    // スマホ：左右のスワイプで切り替え
+    var x0 = null, y0 = null;
+    root.addEventListener('touchstart', function (e) {
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; clearInterval(timer);
+    }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1));
+      x0 = null;
+      restart();
+    }, { passive: true });
     root.addEventListener('mouseenter', function () { clearInterval(timer); });
     root.addEventListener('mouseleave', restart);
     root.classList.add('is-ready');
@@ -81,6 +93,57 @@
     }
     rows.forEach(function (r) { r.addEventListener('mouseenter', function () { fill(r); }); });
     fill(rows[0]);
+  });
+
+  // ---- 一覧：タグで絞り込み（3作品以上ある一覧だけ）。選んだタグをすべて持つ作品を残す ----
+  document.querySelectorAll('.list-preview').forEach(function (wrap) {
+    var rows = Array.prototype.slice.call(wrap.querySelectorAll('.game-row'));
+    if (rows.length < 3) return;
+    var en = document.documentElement.lang === 'en';
+    var count = {};
+    var rowTags = rows.map(function (r) {
+      var tags = Array.prototype.map.call(r.querySelectorAll('.tag-chip'), function (t) { return t.textContent.trim(); });
+      tags.forEach(function (t) { count[t] = (count[t] || 0) + 1; });
+      return tags;
+    });
+    // 1作品にしか付いていない・全作品に付いているタグは絞り込みに使えないので出さない
+    var tags = Object.keys(count).filter(function (t) { return count[t] > 1 && count[t] < rows.length; })
+      .sort(function (a, b) { return count[b] - count[a]; });
+    if (!tags.length) return;
+    var bar = document.createElement('div');
+    bar.className = 'tag-filter';
+    var label = document.createElement('span');
+    label.className = 'tag-filter-label';
+    label.textContent = en ? 'Narrow by tag' : 'タグで絞り込む';
+    bar.appendChild(label);
+    var result = document.createElement('span');
+    result.className = 'tag-filter-result';
+    result.setAttribute('aria-live', 'polite');
+    var picked = {};
+    tags.forEach(function (t) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', 'false');
+      b.textContent = t + ' (' + count[t] + ')';
+      b.addEventListener('click', function () {
+        picked[t] = !picked[t];
+        b.setAttribute('aria-pressed', picked[t] ? 'true' : 'false');
+        apply();
+      });
+      bar.appendChild(b);
+    });
+    bar.appendChild(result);
+    wrap.parentNode.insertBefore(bar, wrap);
+    function apply() {
+      var need = Object.keys(picked).filter(function (t) { return picked[t]; });
+      var shown = 0;
+      rows.forEach(function (r, k) {
+        var ok = need.every(function (t) { return rowTags[k].indexOf(t) !== -1; });
+        r.hidden = !ok;
+        if (ok) shown++;
+      });
+      result.textContent = need.length ? (en ? shown + ' of ' + rows.length + ' games' : rows.length + '作品中 ' + shown + '作品') : '';
+    }
   });
 
   // ---- サイト内検索（候補表示）。JSが無いときはGoogleのサイト内検索へ送る ----
