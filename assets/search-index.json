@@ -1,0 +1,176 @@
+{
+ "ja": [
+  {
+   "t": "呪物ストレージ",
+   "u": "/games/cursed-storage",
+   "i": "/assets/capsules/cursed-storage.jpg",
+   "k": "ホラー パズル ジャンプスケアなし スマホ対応"
+  },
+  {
+   "t": "心霊写真仕分けバイト",
+   "u": "/games/ghost-photo-sorting",
+   "i": "/assets/capsules/ghost-photo-sorting.jpg",
+   "k": "ホラー 異変探し 仕分け"
+  },
+  {
+   "t": "幽霊エレベーターからの脱出",
+   "u": "/games/ghost-elevator-escape",
+   "i": "/assets/capsules/ghost-elevator-escape.jpg",
+   "k": "脱出 謎解き ホラー"
+  },
+  {
+   "t": "last seen online",
+   "u": "/games/last-seen-online",
+   "i": "/assets/capsules/last-seen-online.jpg",
+   "k": "心理ホラー 脱出 日本語対応"
+  },
+  {
+   "t": "ふたりぼっちの海",
+   "u": "/games/futaribocchi-no-umi",
+   "i": "/assets/capsules/futaribocchi-no-umi.jpg",
+   "k": "ホラー ノベル 短編 スマホ対応"
+  },
+  {
+   "t": "『幽霊エレベーターからの脱出』攻略｜紫の手帳と3桁ダイヤルの考え方",
+   "u": "/articles/ghost-elevator-walkthrough",
+   "k": ""
+  },
+  {
+   "t": "脱出ゲーム初心者の選び方｜所要時間・難易度・ヒントの見方",
+   "u": "/articles/escape-games-for-beginners",
+   "k": ""
+  },
+  {
+   "t": "自作ゲームを遊んでもらう方法と、掲載・週間ランキングの仕組み",
+   "u": "/articles/promote-your-indie-game",
+   "k": ""
+  },
+  {
+   "t": "じっくり遊べる30分〜1時間のホラー・謎解きゲーム集",
+   "u": "/articles/horror-games-30-to-60-minutes",
+   "k": ""
+  },
+  {
+   "t": "ジャンプスケアなしのホラーゲーム集",
+   "u": "/articles/no-jump-scare-horror-games",
+   "k": ""
+  },
+  {
+   "t": "5分・10分で終わる短編ホラーゲーム集",
+   "u": "/articles/short-horror-games",
+   "k": ""
+  },
+  {
+   "t": "スマホで遊べるホラーゲーム集",
+   "u": "/articles/horror-games-on-smartphone",
+   "k": ""
+  },
+  {
+   "t": "実況OKのホラーゲームまとめ＋権利確認のしかた",
+   "u": "/articles/horror-games-streaming-ok",
+   "k": ""
+  },
+  {
+   "t": "ホラー",
+   "u": "/horror/",
+   "k": "和風・異変探し・心理ホラー"
+  },
+  {
+   "t": "脱出・謎解き",
+   "u": "/escape/",
+   "k": "一室脱出からWeb謎解きまで"
+  }
+ ],
+ "en": [
+  {
+   "t": "Cursed Storage",
+   "u": "/en/games/cursed-storage",
+   "i": "/assets/capsules/cursed-storage.jpg",
+   "k": "Horror Puzzle No jump scares Mobile OK"
+  },
+  {
+   "t": "Ghost Photo Sorting Job",
+   "u": "/en/games/ghost-photo-sorting",
+   "i": "/assets/capsules/ghost-photo-sorting.jpg",
+   "k": "Horror Anomaly hunt Sorting"
+  },
+  {
+   "t": "Escape from the Ghost Elevator",
+   "u": "/en/games/ghost-elevator-escape",
+   "i": "/assets/capsules/ghost-elevator-escape.jpg",
+   "k": "Escape Mystery Horror"
+  },
+  {
+   "t": "last seen online",
+   "u": "/en/games/last-seen-online",
+   "i": "/assets/capsules/last-seen-online.jpg",
+   "k": "Psychological horror Escape Japanese available"
+  },
+  {
+   "t": "Futaribocchi no Umi",
+   "u": "/en/games/futaribocchi-no-umi",
+   "i": "/assets/capsules/futaribocchi-no-umi.jpg",
+   "k": "Horror Visual novel Short Mobile OK"
+  },
+  {
+   "t": "Escape from the Ghost Elevator: How to Think About the Notebook Dial",
+   "u": "/en/articles/ghost-elevator-walkthrough",
+   "k": ""
+  },
+  {
+   "t": "How to Choose Your First Browser Escape Game",
+   "u": "/en/articles/escape-games-for-beginners",
+   "k": ""
+  },
+  {
+   "t": "How to Get Your Indie Game Played: Listing and the Weekly Ranking",
+   "u": "/en/articles/promote-your-indie-game",
+   "k": ""
+  },
+  {
+   "t": "Best itch.io Horror Games That Run in Your Browser",
+   "u": "/en/articles/best-itch-horror-games-browser",
+   "k": ""
+  },
+  {
+   "t": "Horror & Mystery Games That Take 30–60 Minutes",
+   "u": "/en/articles/horror-games-30-to-60-minutes",
+   "k": ""
+  },
+  {
+   "t": "Japanese Horror Games You Can Play Free in Your Browser",
+   "u": "/en/articles/japanese-horror-games-browser",
+   "k": ""
+  },
+  {
+   "t": "Horror Games with No Jump Scares",
+   "u": "/en/articles/no-jump-scare-horror-games",
+   "k": ""
+  },
+  {
+   "t": "Short Horror Games That End in 5–10 Minutes",
+   "u": "/en/articles/short-horror-games",
+   "k": ""
+  },
+  {
+   "t": "Horror Games You Can Play on Your Smartphone",
+   "u": "/en/articles/horror-games-on-smartphone",
+   "k": ""
+  },
+  {
+   "t": "Horror Games That Allow Streaming, Plus a Rights Checklist",
+   "u": "/en/articles/horror-games-streaming-ok",
+   "k": ""
+  },
+  {
+   "t": "Horror",
+   "u": "/en/horror/",
+   "k": "Japanese, anomaly and psychological horror"
+  },
+  {
+   "t": "Escape & Mystery",
+   "u": "/en/escape/",
+   "k": "From one-room escapes to web puzzles"
+  }
+ ]
+}

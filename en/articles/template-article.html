@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Article template (English).
 How to use: copy this file to en/articles/<slug>.html and replace the placeholders.
@@ -16,9 +18,9 @@ See the operations doc ~/workspace/indie-kakurega/ARTICLES.md for the full proce
   If there is no Japanese version, remove the ja and x-default lines and keep only en. -->
 <title>Article title | Indie Games Kakurega</title>
 <meta name="description" content="(One or two sentences summarizing the article)">
-<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/SLUG.html">
-<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/SLUG.html">
-<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/SLUG.html">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/SLUG">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/SLUG">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/SLUG">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 <!-- Google tag (gtag.js) -->
@@ -30,6 +32,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -37,21 +40,25 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
     <p class="site-tagline">A little hideaway for indie games</p>
-    <p class="lang-switch"><a href="/articles/SLUG.html">日本語</a> / <a href="/en/articles/SLUG.html">English</a></p>
+    <p class="lang-switch"><a href="/articles/SLUG">日本語</a> / <a href="/en/articles/SLUG">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/en/#ranking">Weekly ranking</a>
-      <a href="/en/#genres">Genres</a>
-      <a href="/en/horror/">Horror</a>
-      <a href="/en/escape/">Escape</a>
-      <a href="/en/#new">New &amp; picks</a>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
-      <a href="/en/articles/">Articles</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Articles</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap">
@@ -81,7 +88,7 @@ gtag('config', 'G-L5C8PQZV7T');
     <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
     <div class="article-cta">
       <p><a href="/en/">Find a game (top page) →</a></p>
-      <p><a href="/en/submit.html">Made a game? Submit it here →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
     </div>
   </article>
 
@@ -91,12 +98,12 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© Okapi Lab</span>
     <nav>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
       <a href="/en/articles/">Articles</a>
       <a href="/en/ranking/">Weekly ranking</a>
-      <a href="/articles/SLUG.html">日本語</a>
+      <a href="/articles/SLUG">日本語</a>
     </nav>
   </div>
 </footer>
