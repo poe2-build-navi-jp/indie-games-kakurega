@@ -29,6 +29,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -36,27 +37,31 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
     <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
-    <p class="lang-switch"><a href="/submit.html" aria-current="page">日本語</a> / <a href="/en/submit.html">English</a></p>
+    <p class="lang-switch"><a href="/submit" aria-current="page">日本語</a> / <a href="/en/submit">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/#ranking">週間ランキング</a>
-      <a href="/#genres">ジャンル</a>
-      <a href="/horror/">ホラー</a>
-      <a href="/escape/">脱出・謎解き</a>
-      <a href="/#new">新着・おすすめ</a>
-      <a href="/about-listing.html">掲載について</a>
-      <a href="/submit.html">掲載申請</a>
-      <a href="/about.html">運営について</a>
-      <a href="/articles/">読みもの</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/">読みもの</a>
+<a href="/submit" aria-current="page">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap prose">
 
   <h1>掲載申請（ゲームを作った方へ）</h1>
-  <p>あなたのゲームを、この隠れ家の棚に並べませんか。掲載の仕組みそのものについては<a href="/about-listing.html">掲載について</a>にまとめています。このページは、申請を考えている作者の方への案内です。</p>
+  <p>あなたのゲームを、この隠れ家の棚に並べませんか。掲載の仕組みそのものについては<a href="/about-listing">掲載について</a>にまとめています。このページは、申請を考えている作者の方への案内です。</p>
   <p>なお、現在サイトに並んでいる作品は「掲載例」です。あなたの申請が、最初の申請掲載になるかもしれません。</p>
 
   <h2>掲載されると、こうなります</h2>
@@ -120,12 +125,12 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© オカピ研究所</span>
     <nav>
-      <a href="/about-listing.html">掲載について</a>
-      <a href="/submit.html">掲載申請</a>
-      <a href="/about.html">運営について</a>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
       <a href="/articles/">読みもの</a>
       <a href="/ranking/">週間ランキング</a>
-      <a href="/en/submit.html">English</a>
+      <a href="/en/submit">English</a>
     </nav>
   </div>
 </footer>

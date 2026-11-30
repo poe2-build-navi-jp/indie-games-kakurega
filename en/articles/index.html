@@ -30,6 +30,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -39,19 +40,23 @@ gtag('config', 'G-L5C8PQZV7T');
     <p class="site-tagline">A little hideaway for indie games</p>
     <p class="lang-switch"><a href="/articles/">日本語</a> / <a href="/en/articles/">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/en/#ranking">Weekly ranking</a>
-      <a href="/en/#genres">Genres</a>
-      <a href="/en/horror/">Horror</a>
-      <a href="/en/escape/">Escape</a>
-      <a href="/en/#new">New &amp; picks</a>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
-      <a href="/en/articles/">Articles</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Articles</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap">
@@ -65,59 +70,59 @@ gtag('config', 'G-L5C8PQZV7T');
        See the operations doc ARTICLES.md for the exact card markup.
        Example:
        <div class="card">
-         <h3><a href="/en/articles/example-slug.html">Article title</a></h3>
+         <h3><a href="/en/articles/example-slug">Article title</a></h3>
          <p class="date">January 1, 2026</p>
          <p>One-line description of the article.</p>
        </div>
   -->
   <div class="cards">
     <div class="card">
-      <h3><a href="/en/articles/ghost-elevator-walkthrough.html">Escape from the Ghost Elevator: How to Think About the Notebook Dial</a></h3>
+      <h3><a href="/en/articles/ghost-elevator-walkthrough">Escape from the Ghost Elevator: How to Think About the Notebook Dial</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Stuck on the purple notebook's 3-digit lock? We explain how to find the reasoning behind the code — not the code itself.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/escape-games-for-beginners.html">How to Choose Your First Browser Escape Game</a></h3>
+      <h3><a href="/en/articles/escape-games-for-beginners">How to Choose Your First Browser Escape Game</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Three checks before you start — playtime, hints, and device support — plus a beginner-friendly order to play in.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/promote-your-indie-game.html">How to Get Your Indie Game Played: Listing and the Weekly Ranking</a></h3>
+      <h3><a href="/en/articles/promote-your-indie-game">How to Get Your Indie Game Played: Listing and the Weekly Ranking</a></h3>
       <p class="date">December 1, 2026</p>
       <p>For developers: free link-based listings in Japanese and English, and a weekly ranking counted from Play-button clicks.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/best-itch-horror-games-browser.html">Best itch.io Horror Games That Run in Your Browser</a></h3>
+      <h3><a href="/en/articles/best-itch-horror-games-browser">Best itch.io Horror Games That Run in Your Browser</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Nine itch.io horror games that run right in your browser — no downloads — with ratings, playtime and language notes.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/horror-games-30-to-60-minutes.html">Horror &amp; Mystery Games That Take 30–60 Minutes</a></h3>
+      <h3><a href="/en/articles/horror-games-30-to-60-minutes">Horror &amp; Mystery Games That Take 30–60 Minutes</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Seven free browser horror and mystery games long enough to sink into on a weekend.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/japanese-horror-games-browser.html">Japanese Horror Games You Can Play Free in Your Browser</a></h3>
+      <h3><a href="/en/articles/japanese-horror-games-browser">Japanese Horror Games You Can Play Free in Your Browser</a></h3>
       <p class="date">December 1, 2026</p>
       <p>A curated door into Japanese indie horror: browser-free, no downloads, with playtime, smartphone and language notes for each game.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/no-jump-scare-horror-games.html">Horror Games with No Jump Scares</a></h3>
+      <h3><a href="/en/articles/no-jump-scare-horror-games">Horror Games with No Jump Scares</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Horror without the sudden scares. Four slow-burn browser games whose fear comes from atmosphere and quiet tension.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/short-horror-games.html">Short Horror Games That End in 5–10 Minutes</a></h3>
+      <h3><a href="/en/articles/short-horror-games">Short Horror Games That End in 5–10 Minutes</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Five short horror games that wrap up in about 5 to 10 minutes — perfect for a quick break.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/horror-games-on-smartphone.html">Horror Games You Can Play on Your Smartphone</a></h3>
+      <h3><a href="/en/articles/horror-games-on-smartphone">Horror Games You Can Play on Your Smartphone</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Seven horror games that run right in your smartphone browser — no install, no account, all with confirmed touch support.</p>
     </div>
     <div class="card">
-      <h3><a href="/en/articles/horror-games-streaming-ok.html">Horror Games That Allow Streaming, Plus a Rights Checklist</a></h3>
+      <h3><a href="/en/articles/horror-games-streaming-ok">Horror Games That Allow Streaming, Plus a Rights Checklist</a></h3>
       <p class="date">December 1, 2026</p>
       <p>Browser horror games whose creators allow streaming and Let's Plays, plus what to verify on a game's page before you go live.</p>
     </div>
@@ -126,7 +131,7 @@ gtag('config', 'G-L5C8PQZV7T');
   <section class="block">
     <h2>Find a game / For developers</h2>
     <p><a href="/en/">Browse games on the top page →</a> (weekly ranking, new &amp; picks)</p>
-    <p><a href="/en/submit.html">Submit your game →</a> (how listing applications work)</p>
+    <p><a href="/en/submit">Submit your game →</a> (how listing applications work)</p>
   </section>
 
 </main>
@@ -135,9 +140,9 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© Okapi Lab</span>
     <nav>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
       <a href="/en/articles/">Articles</a>
       <a href="/en/ranking/">Weekly ranking</a>
       <a href="/articles/">日本語</a>

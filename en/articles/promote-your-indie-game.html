@@ -78,6 +78,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -85,21 +86,25 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
     <p class="site-tagline">A little hideaway for indie games</p>
-    <p class="lang-switch"><a href="/articles/promote-your-indie-game.html">日本語</a> / <a href="/en/articles/promote-your-indie-game.html">English</a></p>
+    <p class="lang-switch"><a href="/articles/promote-your-indie-game">日本語</a> / <a href="/en/articles/promote-your-indie-game">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/en/#ranking">Weekly ranking</a>
-      <a href="/en/#genres">Genres</a>
-      <a href="/en/horror/">Horror</a>
-      <a href="/en/escape/">Escape</a>
-      <a href="/en/#new">New &amp; picks</a>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
-      <a href="/en/articles/">Articles</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Articles</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap">
@@ -120,7 +125,7 @@ gtag('config', 'G-L5C8PQZV7T');
       <li><strong>We never host your game.</strong> Listings are link-based: the game page links to your own play page (itch.io, unityroom, your site), so the traffic lands with you</li>
       <li><strong>Entry into the weekly ranking</strong> (explained next)</li>
     </ul>
-    <p>The listing system in general is also described on <a href="/en/about-listing.html">How listing works</a>.</p>
+    <p>The listing system in general is also described on <a href="/en/about-listing">How listing works</a>.</p>
 
     <h2>How the weekly ranking works</h2>
     <p>Every listed game joins the weekly ranking. The counting is deliberately simple:</p>
@@ -151,12 +156,12 @@ gtag('config', 'G-L5C8PQZV7T');
     <p>We may decline a game that does not fit the site. Because impressions are written from actually playing, we cannot offer pre-approval of the text — we would rather tell you that up front.</p>
 
     <h2>What to prepare</h2>
-    <p>The form asks for the game's title (Japanese/English), your name, a contact, the playable URL, genre, expected playtime, supported languages, smartphone support, and streaming permission. It also requires your consent to use the game's screenshots on its page. Full details are on the <a href="/en/submit.html">submission page</a>.</p>
+    <p>The form asks for the game's title (Japanese/English), your name, a contact, the playable URL, genre, expected playtime, supported languages, smartphone support, and streaming permission. It also requires your consent to use the game's screenshots on its page. Full details are on the <a href="/en/submit">submission page</a>.</p>
 
     <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
     <div class="article-cta">
       <p><a href="/en/">Find a game (top page) →</a></p>
-      <p><a href="/en/submit.html">Made a game? Submit it here →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
     </div>
   </article>
 
@@ -166,12 +171,12 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© Okapi Lab</span>
     <nav>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
       <a href="/en/articles/">Articles</a>
       <a href="/en/ranking/">Weekly ranking</a>
-      <a href="/articles/promote-your-indie-game.html">日本語</a>
+      <a href="/articles/promote-your-indie-game">日本語</a>
     </nav>
   </div>
 </footer>

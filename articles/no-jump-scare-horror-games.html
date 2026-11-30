@@ -73,6 +73,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -80,21 +81,25 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
     <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
-    <p class="lang-switch"><a href="/articles/no-jump-scare-horror-games.html">日本語</a> / <a href="/en/articles/no-jump-scare-horror-games.html">English</a></p>
+    <p class="lang-switch"><a href="/articles/no-jump-scare-horror-games">日本語</a> / <a href="/en/articles/no-jump-scare-horror-games">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/#ranking">週間ランキング</a>
-      <a href="/#genres">ジャンル</a>
-      <a href="/horror/">ホラー</a>
-      <a href="/escape/">脱出・謎解き</a>
-      <a href="/#new">新着・おすすめ</a>
-      <a href="/about-listing.html">掲載について</a>
-      <a href="/submit.html">掲載申請</a>
-      <a href="/about.html">運営について</a>
-      <a href="/articles/">読みもの</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">読みもの</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap">
@@ -111,12 +116,12 @@ gtag('config', 'G-L5C8PQZV7T');
     <h2>呪物ストレージ（Cursed Storage）</h2>
     <p>呪物を箱に詰めて封印する「チルホラー」整理パズル。いびつな形の呪物を3×4マスの箱に収めていき、入りきらなかった呪物はSAN値（正気度）を削ります。当サイトで実際に遊んだところ、DAY1では刀と十字架の呪物が箱に収まらず、SANが100から96に下がりました。</p>
     <p>怖さは能面・古びた鏡・人形といった呪物そのものの不気味さと、封印後に挿入される「その晩、夢を見た。」という不穏なテキストで作るタイプで、驚かし演出はありません（配信ページにも「ジャンプスケアなし」と明記）。プレイ時間は約30分〜1時間。日本語・英語対応、スマホでも遊べます。</p>
-    <p><a href="/games/cursed-storage.html">『呪物ストレージ』の紹介ページ（実プレイ感想つき）→</a></p>
+    <p><a href="/games/cursed-storage">『呪物ストレージ』の紹介ページ（実プレイ感想つき）→</a></p>
 
     <h2>ふたりぼっちの海</h2>
     <p>怪異になった友人に、毎晩会いに行く会話劇の短編ホラーADV。夜の海辺を舞台に、青白い肌と魚の尾を持つ友人「カゲノ」と静かに向き合います。当サイトで遊んだ導入部分では、突然驚かせる演出はなく、夜の海と月の光、不気味なのにどこか寂しげなカゲノの話し方で不安を積み上げる「じわじわ系」でした。怖さと切なさが同居する作風です。</p>
     <p>1周約15分、エンディングは全7種。スマホ対応。実況・配信・収益化もOKと明記されています。</p>
-    <p><a href="/games/futaribocchi-no-umi.html">『ふたりぼっちの海』の紹介ページ（実プレイ感想つき）→</a></p>
+    <p><a href="/games/futaribocchi-no-umi">『ふたりぼっちの海』の紹介ページ（実プレイ感想つき）→</a></p>
 
     <h2>あじさいさん</h2>
     <p>おまじないで呼ばれる怪異「あじさいさん」と、三度のお茶会を生き残る怪談・探索ホラーADV。配信ページに「ジャンプスケアなしで初心者向け」と明記されている、ホラー入門にも向いた短編です。</p>
@@ -133,7 +138,7 @@ gtag('config', 'G-L5C8PQZV7T');
 
     <div class="article-cta">
       <p><a href="/">ゲームを探す（トップページ）→</a></p>
-      <p><a href="/submit.html">ゲームを作った方へ：掲載申請はこちら →</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
     </div>
   </article>
 
@@ -143,12 +148,12 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© オカピ研究所</span>
     <nav>
-      <a href="/about-listing.html">掲載について</a>
-      <a href="/submit.html">掲載申請</a>
-      <a href="/about.html">運営について</a>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
       <a href="/articles/">読みもの</a>
       <a href="/ranking/">週間ランキング</a>
-      <a href="/en/articles/no-jump-scare-horror-games.html">English</a>
+      <a href="/en/articles/no-jump-scare-horror-games">English</a>
     </nav>
   </div>
 </footer>

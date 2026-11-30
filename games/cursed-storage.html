@@ -84,6 +84,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -91,18 +92,23 @@ gtag('config', 'G-L5C8PQZV7T');
 <div class="wrap">
 <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
 <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
-<p class="lang-switch"><a href="/games/cursed-storage.html" aria-current="page">日本語</a> / <a href="/en/games/cursed-storage.html">English</a></p>
+<p class="lang-switch"><a href="/games/cursed-storage" aria-current="page">日本語</a> / <a href="/en/games/cursed-storage">English</a></p>
 </div>
-<nav class="site-nav">
+<nav class="site-nav" aria-label="メイン">
 <div class="wrap">
-<a href="/#ranking">週間ランキング</a>
-<a href="/#genres">ジャンル</a>
+<div class="nav-links">
+<a href="/">ストア</a>
 <a href="/horror/">ホラー</a>
 <a href="/escape/">脱出・謎解き</a>
-<a href="/#new">新着・おすすめ</a>
-<a href="/about-listing.html">掲載について</a> <a href="/submit.html">掲載申請</a>
-<a href="/about.html">運営について</a>
+<a href="/ranking/">ランキング</a>
 <a href="/articles/">読みもの</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
 </div>
 </nav>
 </header>
@@ -111,36 +117,37 @@ gtag('config', 'G-L5C8PQZV7T');
 
 <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/horror/">ホラー</a> ＞ 呪物ストレージ</p>
 
-<div class="game-layout">
-<div class="game-art"><img src="/assets/shots/cursed-storage/main.jpg" alt="呪物ストレージ タイトル画面（配信ページより）" width="1200" height="675">
-<p class="img-credit">画像：作者の配信ページ（itch.io）より</p></div>
-<div class="game-panel">
-<div class="game-head">
+<div class="app-title">
 <h1>呪物ストレージ <span class="example-badge">掲載例</span></h1>
 <p class="author">作者：shintoworks</p>
 </div>
 
-<dl class="info-list">
-<div><dt>ジャンル</dt><dd>ホラーパズル（整理）</dd></div>
-<div><dt>作者</dt><dd>shintoworks</dd></div>
-<div><dt>プレイ時間</dt><dd>約30分〜1時間</dd></div>
-<div><dt>対応言語</dt><dd>日本語・英語</dd></div>
-<div><dt>スマホ対応</dt><dd>対応</dd></div>
-<div><dt>実況・配信</dt><dd>OK（収益化可・事前連絡不要）</dd></div>
-<div><dt>配信</dt><dd>itch.io</dd></div>
-<div><dt>ジャンプスケア</dt><dd>なし</dd></div>
-<div><dt>価格</dt><dd>無料</dd></div>
-</dl>
+<div class="app-top">
+<div class="app-media">
+<div class="media-main"><img class="media-main-img" src="/assets/shots/cursed-storage/main.jpg" alt="呪物ストレージ タイトル画面（配信ページより）" width="1200" height="675"></div>
+<div class="media-strip" aria-label="スクリーンショット">
+<a class="media-thumb is-active" href="/assets/shots/cursed-storage/main.jpg"><img src="/assets/shots/cursed-storage/main.jpg" alt="" width="1200" height="675" loading="lazy"></a>
+<a class="media-thumb" href="/assets/shots/cursed-storage/shot-1.jpg"><img src="/assets/shots/cursed-storage/shot-1.jpg" alt="呪物ストレージ プレイ画面：3×4マスの箱に呪物を詰め、赤い「封印」ボタンを押す" width="1200" height="675" loading="lazy"></a>
+<a class="media-thumb" href="/assets/shots/cursed-storage/shot-2.jpg"><img src="/assets/shots/cursed-storage/shot-2.jpg" alt="呪物ストレージ 会話画面：上司の柘榴が仕事の内容を説明する" width="1200" height="675" loading="lazy"></a>
+<a class="media-thumb" href="/assets/shots/cursed-storage/shot-3.jpg"><img src="/assets/shots/cursed-storage/shot-3.jpg" alt="呪物ストレージ 封印後の演出：額縁の中から女がこちらを見ている" width="1200" height="675" loading="lazy"></a>
+</div>
+<p class="img-credit">画像：作者の配信ページ（itch.io）より</p>
+</div>
+<aside class="app-summary">
+<img class="app-capsule" src="/assets/capsules/cursed-storage.jpg" alt="呪物ストレージ" width="920" height="430">
+<p class="app-desc">いびつな呪物を箱に詰め込み、入りきらない分だけ正気を削られながら20日間を生き延びる、ジャンプスケアなしのチルホラー・パズル。</p>
 
-<a class="play-button" href="https://shintoworks.itch.io/cursed-storage" target="_blank" rel="noopener">▶ 作者のページで遊ぶ</a>
+<p class="app-meta">作者：shintoworks ・ 約30分〜1時間 ・ 日本語／英語対応</p>
+<div class="tag-row"><span class="tag-chip">ホラー</span><span class="tag-chip">パズル</span><span class="tag-chip">ジャンプスケアなし</span><span class="tag-chip">スマホ対応</span></div>
+</aside>
+</div>
+
+<div class="app-body">
+<div class="app-main">
+<div class="play-box">
+<h2>「呪物ストレージ」をプレイ</h2>
+<div class="play-box-action"><span class="price-badge">無料</span><a class="play-button" href="https://shintoworks.itch.io/cursed-storage" target="_blank" rel="noopener">▶ 作者のページで遊ぶ</a></div>
 <p class="play-note">リンク先は作者のサイト（itch.io）です。ダウンロード不要で遊べます。</p>
-</div>
-</div>
-
-<div class="gallery" aria-label="スクリーンショット">
-<img src="/assets/shots/cursed-storage/shot-1.jpg" alt="呪物ストレージ プレイ画面：3×4マスの箱に呪物を詰め、赤い「封印」ボタンを押す" width="1200" height="675" loading="lazy">
-<img src="/assets/shots/cursed-storage/shot-2.jpg" alt="呪物ストレージ 会話画面：上司の柘榴が仕事の内容を説明する" width="1200" height="675" loading="lazy">
-<img src="/assets/shots/cursed-storage/shot-3.jpg" alt="呪物ストレージ 封印後の演出：額縁の中から女がこちらを見ている" width="1200" height="675" loading="lazy">
 </div>
 
 <section class="block">
@@ -165,6 +172,34 @@ gtag('config', 'G-L5C8PQZV7T');
 <p><a class="sub-button" href="https://docs.google.com/forms/d/e/1FAIpQLSerljfHDbx2Dv-uNqtRy6ewaq6Z4puBqDQp55fGiarZdwBrOQ/viewform" target="_blank" rel="noopener">レビューを書く（Googleフォーム）</a></p>
 <p class="play-note">いただいたレビューは、運営が確認してからこのページに掲載します。</p>
 </section>
+</div>
+
+<aside class="app-side">
+<div class="side-box">
+<h2>作品の詳細</h2>
+<dl class="info-list">
+<div><dt>ジャンル</dt><dd>ホラーパズル（整理）</dd></div>
+<div><dt>作者</dt><dd>shintoworks</dd></div>
+<div><dt>プレイ時間</dt><dd>約30分〜1時間</dd></div>
+<div><dt>対応言語</dt><dd>日本語・英語</dd></div>
+<div><dt>スマホ対応</dt><dd>対応</dd></div>
+<div><dt>実況・配信</dt><dd>OK（収益化可・事前連絡不要）</dd></div>
+<div><dt>配信</dt><dd>itch.io</dd></div>
+<div><dt>ジャンプスケア</dt><dd>なし</dd></div>
+<div><dt>価格</dt><dd>無料</dd></div>
+</dl>
+</div>
+<div class="side-box">
+<h2>こちらもおすすめ<span class="sub">タグが近い作品</span></h2>
+<div class="rel-list">
+<a class="rel-item" href="/games/futaribocchi-no-umi"><img src="/assets/capsules/futaribocchi-no-umi.jpg" alt="" width="920" height="430" loading="lazy"><span class="rel-title">ふたりぼっちの海</span><span class="price-badge">無料</span></a>
+<a class="rel-item" href="/games/ghost-photo-sorting"><img src="/assets/capsules/ghost-photo-sorting.jpg" alt="" width="920" height="430" loading="lazy"><span class="rel-title">心霊写真仕分けバイト</span><span class="price-badge">無料</span></a>
+<a class="rel-item" href="/games/ghost-elevator-escape"><img src="/assets/capsules/ghost-elevator-escape.jpg" alt="" width="920" height="430" loading="lazy"><span class="rel-title">幽霊エレベーターからの脱出</span><span class="price-badge">無料</span></a>
+<a class="rel-item" href="/games/last-seen-online"><img src="/assets/capsules/last-seen-online.jpg" alt="" width="920" height="430" loading="lazy"><span class="rel-title">last seen online</span><span class="price-badge">無料</span></a>
+</div>
+</div>
+</aside>
+</div>
 
 </main>
 
@@ -172,11 +207,11 @@ gtag('config', 'G-L5C8PQZV7T');
 <div class="wrap">
 <span>© オカピ研究所</span>
 <nav>
-<a href="/about-listing.html">掲載について</a> <a href="/submit.html">掲載申請</a>
-<a href="/about.html">運営について</a>
+<a href="/about-listing">掲載について</a> <a href="/submit">掲載申請</a>
+<a href="/about">運営について</a>
 <a href="/articles/">読みもの</a>
 <a href="/ranking/">週間ランキング</a>
-<a href="/en/games/cursed-storage.html">English</a>
+<a href="/en/games/cursed-storage">English</a>
 </nav>
 </div>
 </footer>

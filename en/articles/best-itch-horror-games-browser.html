@@ -76,6 +76,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -83,21 +84,25 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
     <p class="site-tagline">A little hideaway for indie games</p>
-    <p class="lang-switch"><a href="/articles/">日本語</a> / <a href="/en/articles/best-itch-horror-games-browser.html">English</a></p>
+    <p class="lang-switch"><a href="/articles/">日本語</a> / <a href="/en/articles/best-itch-horror-games-browser">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/en/#ranking">Weekly ranking</a>
-      <a href="/en/#genres">Genres</a>
-      <a href="/en/horror/">Horror</a>
-      <a href="/en/escape/">Escape</a>
-      <a href="/en/#new">New &amp; picks</a>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
-      <a href="/en/articles/">Articles</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Articles</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap">
@@ -111,11 +116,11 @@ gtag('config', 'G-L5C8PQZV7T');
     <p>itch.io is full of horror games, but many of them are downloads. This list is only for the ones that <strong>run right in your browser</strong> — click, wait a few seconds, play. Ratings and counts below are the values shown on each game's itch.io page as of late November 2026. Two of them are listed on this site with hands-on impressions; the rest we introduce from their pages.</p>
 
     <h2>last seen online — rated 4.8 (4,372 ratings)</h2>
-    <p>The standout of browser horror. You buy an old PC at a garage sale and dig through its files, chats and photos to trace what happened to its owner, Liz. About an hour, psychological rather than jumpy, and playable in many languages including Japanese. We played it ourselves — see our <a href="/en/games/last-seen-online.html">game page for last seen online</a> for impressions.</p>
+    <p>The standout of browser horror. You buy an old PC at a garage sale and dig through its files, chats and photos to trace what happened to its owner, Liz. About an hour, psychological rather than jumpy, and playable in many languages including Japanese. We played it ourselves — see our <a href="/en/games/last-seen-online">game page for last seen online</a> for impressions.</p>
     <p><a href="https://qwook.itch.io/last-seen-online">Play last seen online on itch.io →</a></p>
 
     <h2>Cursed Storage — the no-jump-scare horror puzzle</h2>
-    <p>A Japanese "chill horror" game about packing warped cursed objects into boxes at a storage facility: whatever does not fit drains your sanity. About 30 minutes to an hour, in Japanese and English, works on smartphones, and the developer explicitly allows streaming and monetization. Our hands-on impressions are on the <a href="/en/games/cursed-storage.html">Cursed Storage game page</a>.</p>
+    <p>A Japanese "chill horror" game about packing warped cursed objects into boxes at a storage facility: whatever does not fit drains your sanity. About 30 minutes to an hour, in Japanese and English, works on smartphones, and the developer explicitly allows streaming and monetization. Our hands-on impressions are on the <a href="/en/games/cursed-storage">Cursed Storage game page</a>.</p>
     <p><a href="https://shintoworks.itch.io/cursed-storage">Play Cursed Storage on itch.io →</a></p>
 
     <h2>Please Answer Carefully — rated 4.5 (3,176 ratings)</h2>
@@ -147,12 +152,12 @@ gtag('config', 'G-L5C8PQZV7T');
     <p><a href="https://sk3-productions.itch.io/kagami-chapter-1-demo">Play KAGAMI Chapter 1 Demo on itch.io →</a></p>
 
     <h2>Where to go next</h2>
-    <p>If the Japanese side of this list interests you, our companion piece <a href="/en/articles/japanese-horror-games-browser.html">Japanese Horror Games You Can Play Free in Your Browser</a> goes deeper into Japanese browser horror. And if you have made a browser horror game yourself, <a href="/en/submit.html">submissions are open</a> — listings are free and link-based.</p>
+    <p>If the Japanese side of this list interests you, our companion piece <a href="/en/articles/japanese-horror-games-browser">Japanese Horror Games You Can Play Free in Your Browser</a> goes deeper into Japanese browser horror. And if you have made a browser horror game yourself, <a href="/en/submit">submissions are open</a> — listings are free and link-based.</p>
 
     <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
     <div class="article-cta">
       <p><a href="/en/">Find a game (top page) →</a></p>
-      <p><a href="/en/submit.html">Made a game? Submit it here →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
     </div>
   </article>
 
@@ -162,9 +167,9 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© Okapi Lab</span>
     <nav>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
       <a href="/en/articles/">Articles</a>
       <a href="/en/ranking/">Weekly ranking</a>
       <a href="/articles/">日本語</a>

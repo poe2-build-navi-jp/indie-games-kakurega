@@ -29,6 +29,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -36,27 +37,31 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
     <p class="site-tagline">A little hideaway for indie games</p>
-    <p class="lang-switch"><a href="/submit.html">日本語</a> / <a href="/en/submit.html" aria-current="page">English</a></p>
+    <p class="lang-switch"><a href="/submit">日本語</a> / <a href="/en/submit" aria-current="page">English</a></p>
   </div>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="/en/#ranking">Weekly ranking</a>
-      <a href="/en/#genres">Genres</a>
-      <a href="/en/horror/">Horror</a>
-      <a href="/en/escape/">Escape</a>
-      <a href="/en/#new">New &amp; picks</a>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
-      <a href="/en/articles/">Articles</a>
-    </div>
-  </nav>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/">Articles</a>
+<a href="/en/submit" aria-current="page">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
 </header>
 
 <main class="wrap prose">
 
   <h1>Submit your game</h1>
-  <p>Would you like a place for your game on our shelf? How listing works in general is explained on the <a href="/en/about-listing.html">For developers</a> page — this page is the guide for developers thinking of submitting.</p>
+  <p>Would you like a place for your game on our shelf? How listing works in general is explained on the <a href="/en/about-listing">For developers</a> page — this page is the guide for developers thinking of submitting.</p>
   <p>The games currently on the shelf are listing examples — your submission could be the very first game listed through the submission process.</p>
 
   <h2>What a listing gives you</h2>
@@ -120,12 +125,12 @@ gtag('config', 'G-L5C8PQZV7T');
   <div class="wrap">
     <span>© Okapi Lab</span>
     <nav>
-      <a href="/en/about-listing.html">For developers</a>
-      <a href="/en/submit.html">Submit a game</a>
-      <a href="/en/about.html">About us</a>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
       <a href="/en/articles/">Articles</a>
       <a href="/en/ranking/">Weekly ranking</a>
-      <a href="/submit.html">日本語</a>
+      <a href="/submit">日本語</a>
     </nav>
   </div>
 </footer>

@@ -54,6 +54,7 @@ gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T');
 </script>
 <script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
 </head>
 <body>
 
@@ -63,16 +64,21 @@ gtag('config', 'G-L5C8PQZV7T');
 <p class="site-tagline">A little hideaway for indie games</p>
 <p class="lang-switch"><a href="/escape/">日本語</a> / <a href="/en/escape/" aria-current="page">English</a></p>
 </div>
-<nav class="site-nav">
+<nav class="site-nav" aria-label="Main">
 <div class="wrap">
-<a href="/en/#ranking">Weekly ranking</a>
-<a href="/en/#genres">Genres</a>
+<div class="nav-links">
+<a href="/en/">Store</a>
 <a href="/en/horror/">Horror</a>
-<a href="/en/escape/">Escape</a>
-<a href="/en/#new">New &amp; picks</a>
-<a href="/en/about-listing.html">For developers</a> <a href="/en/submit.html">Submit a game</a>
-<a href="/en/about.html">About us</a>
+<a href="/en/escape/" aria-current="page">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
 <a href="/en/articles/">Articles</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
 </div>
 </nav>
 </header>
@@ -91,9 +97,9 @@ gtag('config', 'G-L5C8PQZV7T');
 <p class="example-note">The games currently on the shelf are editor-selected listing examples, here to show what a listing looks like. As submitted games begin to be listed, the examples will be retired one by one.</p>
 <div class="game-rows">
       <article class="game-row">
-        <a class="game-row-thumb" href="/en/games/ghost-elevator-escape.html"><img class="fit-contain" src="/assets/shots/ghost-elevator-escape/main.jpg" alt="Escape from the Ghost Elevator key visual" width="474" height="472" loading="lazy"></a>
+        <a class="game-row-thumb" href="/en/games/ghost-elevator-escape"><img src="/assets/capsules/ghost-elevator-escape.jpg" alt="Escape from the Ghost Elevator key visual" width="920" height="430" loading="lazy"></a>
         <div class="game-row-body">
-          <h3><a href="/en/games/ghost-elevator-escape.html">Escape from the Ghost Elevator</a> <span class="example-badge">Example</span></h3>
+          <h3><a href="/en/games/ghost-elevator-escape">Escape from the Ghost Elevator</a> <span class="example-badge">Example</span></h3>
           <p class="game-row-meta">By wanconogame · About 30 min · Mouse only</p>
           <div class="tag-row"><span class="tag-chip">Escape</span><span class="tag-chip">Mystery</span><span class="tag-chip">Horror</span></div>
           <p class="game-row-desc">A horror escape game that never leaves a single room — the elevator — driven by click exploration and events between floors.</p>
@@ -101,7 +107,7 @@ gtag('config', 'G-L5C8PQZV7T');
         <div class="game-row-side"><span class="price-badge">Free</span><span class="game-row-stat">Views <strong>209,639</strong></span></div>
       </article>
 </div>
-<p class="lead">If you like escape games where you investigate a device, try <a href="/en/games/last-seen-online.html">last seen online</a> on the horror shelf — a psychological horror escape game about snooping through a stranger's old PC.</p>
+<p class="lead">If you like escape games where you investigate a device, try <a href="/en/games/last-seen-online">last seen online</a> on the horror shelf — a psychological horror escape game about snooping through a stranger's old PC.</p>
 </section>
 
 <section class="block">
@@ -133,19 +139,19 @@ gtag('config', 'G-L5C8PQZV7T');
 <h2>Browse by angle<span class="sub">From our articles</span></h2>
 <div class="cards two">
   <div class="card">
-    <h3><a href="/en/articles/short-horror-games.html">Short horror games (5–10 minutes)</a></h3>
+    <h3><a href="/en/articles/short-horror-games">Short horror games (5–10 minutes)</a></h3>
     <p>A collection of short pieces — handy when you want a quick mystery or horror fix.</p>
   </div>
   <div class="card">
-    <h3><a href="/en/articles/horror-games-on-smartphone.html">Horror games you can play on your phone</a></h3>
+    <h3><a href="/en/articles/horror-games-on-smartphone">Horror games you can play on your phone</a></h3>
     <p>Games that run in your mobile browser, no sign-up needed.</p>
   </div>
   <div class="card">
-    <h3><a href="/en/articles/no-jump-scare-horror-games.html">Horror games without jump scares</a></h3>
+    <h3><a href="/en/articles/no-jump-scare-horror-games">Horror games without jump scares</a></h3>
     <p>For players who dislike sudden shocks — games that scare through atmosphere and story.</p>
   </div>
   <div class="card">
-    <h3><a href="/en/articles/horror-games-streaming-ok.html">Horror games that allow streaming</a></h3>
+    <h3><a href="/en/articles/horror-games-streaming-ok">Horror games that allow streaming</a></h3>
     <p>Games cleared for streaming and videos, plus how to check the rights yourself.</p>
   </div>
 </div>
@@ -159,8 +165,8 @@ gtag('config', 'G-L5C8PQZV7T');
 <section class="block">
 <h2>For developers<span class="sub">Submit your game</span></h2>
 <p class="lead">We accept submissions of escape and mystery games. This shelf is still small, so early listings stand out. Listings are link-based (players play on your own page) and free of charge. Each game is reviewed before listing and introduced with our own hands-on impressions, and we prepare the Japanese page for you.</p>
-<p><a href="/en/submit.html">How to submit your game →</a> (what you can submit, how review works, what the form asks)</p>
-<p><a href="/en/about-listing.html">How listing works →</a> (the listing system in general)</p>
+<p><a href="/en/submit">How to submit your game →</a> (what you can submit, how review works, what the form asks)</p>
+<p><a href="/en/about-listing">How listing works →</a> (the listing system in general)</p>
 </section>
 
 </main>
@@ -169,8 +175,8 @@ gtag('config', 'G-L5C8PQZV7T');
 <div class="wrap">
 <span>© Okapi Lab</span>
 <nav>
-<a href="/en/about-listing.html">For developers</a> <a href="/en/submit.html">Submit a game</a>
-<a href="/en/about.html">About us</a>
+<a href="/en/about-listing">For developers</a> <a href="/en/submit">Submit a game</a>
+<a href="/en/about">About us</a>
 <a href="/en/articles/">Articles</a>
 <a href="/en/ranking/">Weekly ranking</a>
 <a href="/escape/">日本語</a>
