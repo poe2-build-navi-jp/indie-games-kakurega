@@ -23,6 +23,9 @@
 """
 import argparse, json, pathlib, re, shutil, sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from add_game import all_games, fix_carousel_lazy, rebuild_related  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://indie-games-kakurega.pages.dev'
 REVIEW = []  # リンクを外した文章の行（あとで人が読み直す）
@@ -157,6 +160,7 @@ def remove(slug, dry):
         s, counts['文中リンク'] = inline.subn(lambda m: m[1], s)
         if counts['カルーセル']:
             s = fix_carousel_labels(s)
+            s = fix_carousel_lazy(s)
         if fallback:
             s, counts['背景画像'] = re.subn(
                 r'(<a class="cat-tile" href="[^"]*"><img src="/assets/capsules/)%s(\.jpg")' % re.escape(slug),
@@ -174,6 +178,15 @@ def remove(slug, dry):
             report.append('  削除 ' + page)
             if not dry:
                 (ROOT / page).unlink()
+
+    # 「こちらもおすすめ」を残りの作品で作り直す（減った分を補充する）
+    if not dry:
+        for lang in ('ja', 'en'):
+            top = ROOT / ('index.html' if lang == 'ja' else 'en/index.html')
+            files = {}
+            rebuild_related(lang, all_games(lang, top.read_text(encoding='utf-8')), files)
+            for p, body in files.items():
+                (ROOT / p).write_text(body, encoding='utf-8')
 
     sm = ROOT / 'sitemap.xml'
     s0 = sm.read_text(encoding='utf-8')
