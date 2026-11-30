@@ -1,0 +1,685 @@
+/* インディーズゲームの隠れ家 — 共通スタイル
+   方針：フラットな面＋1pxヘアラインで構成する。グラデーション・発光・浮き影は使わない。
+   情報密度と実データで見せる、編集されたストア風デザイン。
+   設計の要点は ~/workspace/indie-kakurega/DESIGN.md を参照。 */
+
+:root {
+  color-scheme: dark;
+  --bg: #1b2838;               /* 本文背景（フラット） */
+  --bg-deep: #171a21;          /* ヘッダー／フッター */
+  --bg-panel: #202c3d;         /* パネル面 */
+  --bg-panel2: #263445;        /* ホバー時などの一段明るい面 */
+  --bg-inset: #141c27;         /* 画像レターボックス等の沈んだ面 */
+  --line: rgba(255, 255, 255, 0.15);
+  --line-strong: rgba(255, 255, 255, 0.26);
+  --text: #f4f8fc;
+  --text-body: #ccd9e4;
+  --text-dim: #a3b8c9;
+  --accent: #82ccf7;
+  --accent-dark: #1a9fff;
+  --green: #a4d007;
+  --green-bg: #45611e;
+  --btn-green: #557a0f;
+  --btn-green-hover: #5a7c0e;
+  --radius: 2px;
+  --max: 1060px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-body);
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+    "Yu Gothic", Meiryo, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+img { max-width: 100%; height: auto; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ヘッダー */
+.site-header {
+  background: var(--bg-deep);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.6);
+}
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 14px;
+  padding-top: 13px;
+  padding-bottom: 11px;
+}
+.site-title {
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+.site-title:hover { text-decoration: none; color: var(--accent); }
+.site-title .mark { color: var(--accent); }
+.site-tagline {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  margin: 0;
+}
+.lang-switch {
+  margin-left: auto;
+  font-size: 0.82rem;
+  color: var(--text-dim);
+}
+.lang-switch a { color: var(--text-dim); }
+.lang-switch a[aria-current] { color: var(--accent); font-weight: 700; }
+
+/* ナビバー（フラットな一段） */
+.site-nav {
+  background: #2a475e;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.45);
+}
+.site-nav .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.site-nav a {
+  color: #cfdfeb;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 7px 12px;
+}
+.site-nav a:hover {
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ヒーロー */
+.hero {
+  padding: 30px 0 2px;
+}
+.hero h1 {
+  font-size: 1.62rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0 0 10px;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+.hero h1 .glow { color: inherit; }
+.hero p {
+  color: var(--text-body);
+  margin: 0 0 8px;
+  max-width: 38em;
+}
+
+/* セクション見出し：小さなラベル＋ヘアライン */
+section.block {
+  padding: 26px 0 4px;
+}
+.block h2 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--line-strong);
+  letter-spacing: 0.12em;
+  color: var(--text);
+}
+.block h2 .sub {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  font-weight: 400;
+  margin-left: 10px;
+  letter-spacing: 0.04em;
+}
+.block .lead { color: var(--text-body); margin: 8px 0 14px; }
+
+/* 注目作品（横スクロール＋scroll-snap、JSなし） */
+.featured-scroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 2px 0 12px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #52769c transparent;
+}
+.featured-scroll::-webkit-scrollbar { height: 8px; }
+.featured-scroll::-webkit-scrollbar-thumb { background: #52769c; }
+.featured-item {
+  flex: 0 0 min(88%, 600px);
+  scroll-snap-align: start;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: var(--text-body);
+}
+.featured-item:hover {
+  text-decoration: none;
+  border-color: rgba(130, 204, 247, 0.6);
+}
+.featured-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--bg-inset);
+}
+.featured-item img.fit-contain { object-fit: contain; }
+.featured-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 10px;
+  padding: 9px 12px 10px;
+  border-top: 1px solid var(--line);
+}
+.featured-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+.featured-meta .price-badge { margin-left: auto; }
+.scroll-hint {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  margin: 0;
+}
+
+/* ゲーム一覧：密なリスト行（Steamの検索結果風） */
+.game-rows {
+  border-top: 1px solid var(--line);
+}
+.game-row {
+  display: flex;
+  gap: 14px;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--line);
+  align-items: flex-start;
+}
+.game-row:hover { background: rgba(255, 255, 255, 0.03); }
+.game-row-thumb {
+  flex: 0 0 184px;
+  display: block;
+}
+.game-row-thumb img {
+  display: block;
+  width: 184px;
+  height: 86px;
+  object-fit: cover;
+  background: var(--bg-inset);
+  border: 1px solid rgba(0, 0, 0, 0.4);
+}
+.game-row-thumb img.fit-contain { object-fit: contain; }
+.game-row-body { flex: 1; min-width: 0; }
+.game-row-body h3 {
+  margin: 0 0 2px;
+  font-size: 1.0rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.game-row-body h3 a { color: #ffffff; }
+.game-row-body h3 a:hover { color: var(--accent); text-decoration: none; }
+.game-row-meta {
+  margin: 0 0 5px;
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+}
+.game-row-desc {
+  margin: 5px 0 0;
+  color: var(--text-body);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+.game-row-side {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  padding-top: 2px;
+}
+.game-row-stat {
+  color: var(--text-dim);
+  font-size: 0.76rem;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.game-row-stat strong {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.86rem;
+}
+@media (max-width: 560px) {
+  .game-row { gap: 10px; padding: 10px 2px; }
+  .game-row-thumb { flex-basis: 118px; }
+  .game-row-thumb img { width: 118px; height: 62px; }
+  .game-row-side { display: none; }
+  .game-row-desc { font-size: 0.84rem; }
+}
+
+/* ジャンル：ヘアラインの行リスト */
+.genre-list { border-top: 1px solid var(--line); }
+.genre-row {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+}
+.genre-row h3 {
+  flex: 0 0 5.5em;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.06em;
+}
+.genre-row p { margin: 0; font-size: 0.88rem; color: var(--text-body); }
+
+/* 汎用カード（about等の本文ページ用はフラットに） */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 640px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .cards.two { grid-template-columns: repeat(2, 1fr); }
+}
+.card {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.card h3 {
+  margin: 0 0 5px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+.card p { margin: 0; color: var(--text-body); font-size: 0.9rem; }
+
+/* 旧カプセルカード（互換のため残置） */
+.capsule-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.capsule-art { display: block; }
+.capsule-art img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.capsule-body {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+.capsule-body h3 { margin: 0; font-size: 1.0rem; font-weight: 700; }
+.capsule-body h3 a { color: #ffffff; }
+.capsule-body h3 a:hover { color: var(--accent); text-decoration: none; }
+.capsule-author { margin: 0; color: var(--text-dim); font-size: 0.8rem; }
+.capsule-desc { margin: 0; color: var(--text-body); font-size: 0.88rem; }
+.capsule-foot {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.capsule-platform { color: var(--text-dim); font-size: 0.76rem; }
+
+/* タグチップ */
+.tag-row { display: flex; flex-wrap: wrap; gap: 4px; }
+.tag-chip {
+  background: rgba(130, 204, 247, 0.16);
+  color: #c6dcee;
+  font-size: 0.7rem;
+  line-height: 1.5;
+  padding: 1px 7px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* 価格バッジ */
+.price-badge {
+  display: inline-block;
+  background: var(--green-bg);
+  color: #ddf5a5;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 2px 9px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* 準備中・空の置き場 */
+.empty-box {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  color: var(--text-dim);
+  background: var(--bg-panel);
+  font-size: 0.9rem;
+}
+.empty-box .big {
+  color: var(--text);
+  font-size: 1.0rem;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ランキング表 */
+.rank-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.rank-table th, .rank-table td {
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.rank-table th { color: var(--text-dim); font-weight: 400; font-size: 0.8rem; }
+.rank-table .num {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 800;
+  width: 2.2em;
+}
+
+/* 作品ページ */
+.breadcrumb { font-size: 0.8rem; color: var(--text-dim); padding-top: 16px; }
+.breadcrumb a { color: var(--text-dim); }
+.breadcrumb a:hover { color: var(--accent); }
+
+.game-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 4px;
+}
+@media (min-width: 880px) {
+  .game-layout { grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+}
+.game-art img {
+  display: block;
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  background: var(--bg-inset);
+}
+.game-art img.fit-contain { object-fit: contain; }
+/* 公式画像が小さい作品は拡大しすぎない */
+.game-art img.art-small { max-width: 448px; }
+.img-credit {
+  margin: 5px 0 0;
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  letter-spacing: 0.03em;
+}
+.game-panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.game-head h1 {
+  font-size: 1.42rem;
+  font-weight: 800;
+  margin: 0 0 3px;
+  line-height: 1.45;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+.game-head .author { color: var(--text-dim); margin: 0 0 12px; font-size: 0.86rem; }
+
+/* 実数ストリップ（配信サイトの表示値） */
+.stat-strip {
+  display: flex;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 4px;
+}
+.stat-strip > div {
+  flex: 1;
+  padding: 8px 4px 7px;
+  text-align: center;
+}
+.stat-strip > div + div { border-left: 1px solid var(--line); }
+.stat-num {
+  display: block;
+  font-size: 1.18rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+.stat-label {
+  display: block;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  color: var(--text-dim);
+}
+.stat-note {
+  margin: 0 0 8px;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-align: right;
+}
+
+.shot-box {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-inset);
+  aspect-ratio: 920 / 430;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  text-align: center;
+  padding: 12px;
+}
+
+/* スクリーンショット・ストリップ */
+.gallery {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 2px 0 10px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #52769c transparent;
+}
+.gallery::-webkit-scrollbar { height: 8px; }
+.gallery::-webkit-scrollbar-thumb { background: #52769c; }
+.gallery img {
+  height: 168px;
+  width: auto;
+  max-width: none;
+  flex: 0 0 auto;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  background: var(--bg-inset);
+}
+@media (max-width: 560px) {
+  .gallery img { height: 118px; }
+}
+
+/* 情報表 */
+.info-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 0 0 4px;
+}
+.info-list div {
+  display: grid;
+  grid-template-columns: 7.4em 1fr;
+  gap: 10px;
+  padding: 5px 2px;
+}
+.info-list div + div { border-top: 1px solid var(--line); }
+.info-list dt { color: var(--text-dim); font-size: 0.8rem; letter-spacing: 0.04em; }
+.info-list dd { margin: 0; color: var(--text); font-size: 0.9rem; }
+
+/* 遊ぶボタン */
+.play-button {
+  display: block;
+  text-align: center;
+  background: var(--btn-green);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.0rem;
+  padding: 11px 20px;
+  border-radius: 2px;
+  margin: 14px 0 8px;
+  letter-spacing: 0.04em;
+}
+.play-button:hover { text-decoration: none; background: var(--btn-green-hover); }
+.play-note { text-align: center; color: var(--text-dim); font-size: 0.8rem; margin: 0 0 4px; }
+section.block .play-button { max-width: 460px; margin-left: auto; margin-right: auto; }
+.game-panel .play-button { max-width: none; }
+
+.review-box {
+  background: rgba(0, 0, 0, 0.25);
+  border-left: 3px solid var(--accent-dark);
+  padding: 14px 16px;
+  margin: 12px 0 18px;
+}
+.review-box p { margin: 0 0 10px; color: var(--text-body); }
+.review-box p:last-child { margin-bottom: 0; }
+.sample-note {
+  font-size: 0.78rem;
+  color: var(--accent);
+  border: 1px solid rgba(130, 204, 247, 0.55);
+  border-radius: 2px;
+  padding: 5px 9px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* 本文ページ */
+.prose h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 24px 0 10px;
+  color: #ffffff;
+}
+.prose h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 26px 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line-strong);
+  letter-spacing: 0.08em;
+  color: #ffffff;
+}
+.prose p, .prose li { color: var(--text-body); }
+.prose .dim { color: var(--text-dim); }
+.prose ul { padding-left: 1.3em; }
+.prose li { margin-bottom: 5px; }
+
+/* フッター */
+.site-footer {
+  margin-top: 48px;
+  background: var(--bg-deep);
+  border-top: 1px solid rgba(0, 0, 0, 0.5);
+  padding: 20px 0 32px;
+  color: var(--text-dim);
+  font-size: 0.82rem;
+}
+.site-footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.site-footer a { color: var(--text-dim); }
+.site-footer a:hover { color: var(--accent); }
+
+/* 掲載例バッジ・注記 */
+.example-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  border: 1px solid rgba(130, 204, 247, 0.6);
+  border-radius: 2px;
+  padding: 0 6px;
+  line-height: 1.7;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.card h3 .example-badge, .capsule-body h3 .example-badge, .game-row-body h3 .example-badge { margin-left: 7px; }
+.game-head h1 .example-badge { margin-left: 9px; }
+.example-note {
+  font-size: 0.86rem;
+  color: var(--text-body);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-dark);
+  padding: 9px 13px;
+  background: rgba(0, 0, 0, 0.2);
+  margin: 0 0 12px;
+}
+
+/* 読みもの（記事エリア /articles/ 専用） */
+.prose h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin: 22px 0 6px;
+  color: #ffffff;
+}
+.article-date {
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  margin: 0 0 16px;
+}
+.card .date {
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  margin: 0 0 4px;
+}
+.article-empty-note {
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  margin: 4px 0 0;
+}
+.article-cta {
+  margin: 32px 0 10px;
+  padding: 14px 16px;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.article-cta p { margin: 0 0 8px; }
+.article-cta p:last-child { margin-bottom: 0; }

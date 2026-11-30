@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 作品個別ページのテンプレート。
+使い方：このファイルを games/<slug>.html にコピーし、内を差し替える。
+感想は実際に遊んでから書くこと。捏造しない。 -->
+<title>｜インディーズゲームの隠れ家</title>
+<meta name="description" content="（作者：）の紹介ページ。運営の実プレイ感想、プレイ時間、対応言語・スマホ対応の情報と、作者のページへのプレイリンク。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+<div class="wrap">
+<a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+<p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+<p class="lang-switch"><a href="/">日本語</a> / <a href="/en/">English</a></p>
+</div>
+<nav class="site-nav">
+<div class="wrap">
+<a href="/#ranking">週間ランキング</a>
+<a href="/#genres">ジャンル</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/#new">新着・おすすめ</a>
+<a href="/about-listing.html">掲載について</a> <a href="/submit.html">掲載申請</a>
+<a href="/about.html">運営について</a>
+<a href="/articles/">読みもの</a>
+</div>
+</nav>
+</header>
+
+<main class="wrap">
+
+<p class="breadcrumb"><a href="/">トップ</a> ＞ ＞ </p>
+
+<div class="game-layout">
+<!-- メイン画像は作者の配信ページで公開されている公式画像（スクリーンショット／キービジュアル）を
+     assets/shots/<slug>/main.jpg に置き、.shot-box を
+     <img src="/assets/shots/<slug>/main.jpg" alt="タイトル ゲーム画面（配信ページより）" width="1200" height="675"> に差し替える。
+     画像の下には <p class="img-credit">画像：作者の配信ページ（itch.io）より</p> を必ず添える。
+     追加のスクショは .gallery ストリップで感想セクションの直前に置く。
+     公式画像が取得できない作品だけ、デザインしたカプセル（assets/capsules/<slug>.jpg）を使う。 -->
+<div class="game-art"><div class="shot-box">メイン画像（配信ページの公式スクショをここに入れる）</div></div>
+<div class="game-panel">
+<div class="game-head">
+<h1></h1>
+<p class="author">作者：</p>
+</div>
+
+<dl class="info-list">
+<div><dt>ジャンル</dt><dd></dd></div>
+<div><dt>作者</dt><dd></dd></div>
+<div><dt>プレイ時間</dt><dd></dd></div>
+<div><dt>対応言語</dt><dd></dd></div>
+<div><dt>スマホ対応</dt><dd></dd></div>
+<div><dt>価格</dt><dd>無料</dd></div>
+</dl>
+
+<a class="play-button" href="" target="_blank" rel="noopener">▶ 作者のページで遊ぶ</a>
+<p class="play-note">リンク先は作者のサイト（itch.io / unityroom 等）です。ダウンロード不要で遊べます。</p>
+</div>
+</div>
+
+<section class="block">
+<h2>運営の実プレイ感想</h2>
+<div class="review-box">
+<span class="sample-note">これはサンプル文です（実際の掲載時は、運営が遊んで書いた感想に差し替えます）</span>
+<p>ここに、実際に遊んだうえでの感想を書きます。どんな雰囲気か、どこが怖かった／面白かったか、どんな人におすすめか。宣伝文のコピーではなく、遊んだ人間の言葉で書くのがこのサイトの方針です。</p>
+</div>
+</section>
+
+<section class="block">
+<h2>遊ぶときのメモ</h2>
+<p class="lead"></p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<span>© オカピ研究所</span>
+<nav>
+<a href="/about-listing.html">掲載について</a> <a href="/submit.html">掲載申請</a>
+<a href="/about.html">運営について</a>
+<a href="/articles/">読みもの</a>
+<a href="/ranking/">週間ランキング</a>
+<a href="/en/">English</a>
+</nav>
+</div>
+</footer>
+
+</body>
+</html>
