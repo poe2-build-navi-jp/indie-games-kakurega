@@ -16,6 +16,14 @@ clicks.csv の作り方（GA4）:
 書き込み先は次の4ページの <!-- ranking:start --> 〜 <!-- ranking:end --> の間です。
   index.html / en/index.html（上位5作品）
   ranking/index.html / en/ranking/index.html（全作品）
+
+あわせて次も行います:
+  - 初回の公開時だけ、「12月8日に公開予定」などの予告の文言を、公開後の言い方に書き換える
+  - 上位3作品を並べたSNS用画像 assets/ranking-og.jpg を作り、ランキングページの共有画像にする
+    （Pillow がある場合。ない場合は共通の画像のまま）
+  - sitemap.xml のトップとランキングページの更新日を今日にする
+
+本番に書き込む前に、--dry-run で順位だけ確認できます。
 """
 import argparse, csv, datetime, html, pathlib, re, sys
 
@@ -128,17 +136,102 @@ def write(rel, block):
     p.write_text(new, encoding='utf-8')
 
 
+# 初回公開時に書き換える予告の文言（見つかったときだけ置き換えるので、2回目以降は何もしない）
+LAUNCH_TEXT = [
+    ('ranking/index.html', '（初回のみ、12月8日に公開します）', ''),
+    ('en/ranking/index.html', ' (the first ranking, covering a partial first week, appears on December 8)', ''),
+    ('articles/promote-your-indie-game.html',
+     'なお、計測は2026年12月1日に始めたばかりで、最初のランキング公開は12月8日の予定です。',
+     '週間ランキングは{ja}から毎週公開しています。'),
+    ('en/articles/promote-your-indie-game.html',
+     'Measurement began on December 1, 2026, and the first ranking is scheduled for December 8.',
+     'The weekly ranking has been published every week since {en}.'),
+]
+
+
+def launch_text(today):
+    changed = []
+    for rel, old, new in LAUNCH_TEXT:
+        p = ROOT / rel
+        s = p.read_text(encoding='utf-8')
+        if old in s:
+            p.write_text(s.replace(old, new.format(ja=fmt_date('ja', today), en=fmt_date('en', today))), encoding='utf-8')
+            changed.append(rel)
+    return changed
+
+
+def ranking_image(rows, a, b):
+    """上位3作品を並べた 1200x630 の共有画像を作る。作れなければ None。"""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return None
+    def font(size):
+        try:
+            return ImageFont.load_default(size=size)
+        except TypeError:  # 古い Pillow
+            return ImageFont.load_default()
+    im = Image.new('RGB', (1200, 630), '#171a21')
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 1200, 8], fill='#82ccf7')
+    da, db = datetime.date.fromisoformat(a), datetime.date.fromisoformat(b)
+    d.text((60, 44), 'WEEKLY RANKING', font=font(64), fill='#ffffff')
+    d.text((64, 124), '%s %d - %s %d, %d' % (MONTHS[da.month - 1][:3], da.day, MONTHS[db.month - 1][:3], db.day, db.year),
+           font=font(30), fill='#a3b8c9')
+    d.text((64, 164), 'indie-games-kakurega.pages.dev', font=font(24), fill='#82ccf7')
+    top = rows[:3]
+    tw, th, gap = 344, 161, 24
+    left = (1200 - (len(top) * tw + (len(top) - 1) * gap)) // 2
+    for k, (rank, slug, n) in enumerate(top):
+        x, y = left + k * (tw + gap), 360
+        cap = ROOT / ('assets/capsules/%s.jpg' % slug)
+        if cap.exists():
+            im.paste(Image.open(cap).convert('RGB').resize((tw, th), Image.LANCZOS), (x, y))
+        d.rectangle([x - 1, y - 1, x + tw, y + th], outline='#3a4a5c')
+        d.rectangle([x, y - 64, x + 64, y], fill='#1a9fff' if rank == 1 else '#2a475e')
+        d.text((x + 32, y - 32), str(rank), font=font(44), fill='#ffffff', anchor='mm')
+        d.text((x + 76, y - 32), '{:,} clicks'.format(n), font=font(26), fill='#ccd9e4', anchor='lm')
+    out = ROOT / 'assets/ranking-og.jpg'
+    im.save(out, quality=85, optimize=True)
+    return out
+
+
+def set_og_image(rel, url, w, h):
+    p = ROOT / rel
+    s = p.read_text(encoding='utf-8')
+    s = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="%s">' % url, s, count=1)
+    s = re.sub(r'<meta property="og:image:width" content="\d+">', '<meta property="og:image:width" content="%d">' % w, s, count=1)
+    s = re.sub(r'<meta property="og:image:height" content="\d+">', '<meta property="og:image:height" content="%d">' % h, s, count=1)
+    p.write_text(s, encoding='utf-8')
+
+
+def touch_sitemap(today):
+    p = ROOT / 'sitemap.xml'
+    s = p.read_text(encoding='utf-8')
+    for path in ('/', '/en/', '/ranking/', '/en/ranking/'):
+        s = re.sub(r'(<loc>https://indie-games-kakurega\.pages\.dev%s</loc>\n\s*<lastmod>)[^<]*' % re.escape(path),
+                   lambda m: m[1] + today, s, count=1)
+    p.write_text(s, encoding='utf-8')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('csv')
     ap.add_argument('--from', dest='start', required=True, help='集計開始日 YYYY-MM-DD')
     ap.add_argument('--to', dest='end', required=True, help='集計終了日 YYYY-MM-DD')
     ap.add_argument('--exclude', default='', help='集計から外す作品スラッグ（カンマ区切り）')
+    ap.add_argument('--dry-run', action='store_true', help='サイトは変えずに、順位だけ表示する')
     args = ap.parse_args()
+    today = datetime.date.today().isoformat()
 
     counts = read_counts(args.csv)
     for s in filter(None, args.exclude.split(',')):
         counts.pop(s.strip(), None)
+    if args.dry_run:
+        print('【確認のみ・何も変更していません】')
+        for rank, slug, n in ranked(counts, games('ja')):
+            print('  %d位 %s（%d）' % (rank, slug, n))
+        return
     for lang in ('ja', 'en'):
         meta = games(lang)
         unknown = sorted(set(counts) - set(meta))
@@ -150,10 +243,22 @@ def main():
         write(pre + 'index.html', render(lang, rows, meta, args.start, args.end, total, TOP_N, False))
         write(pre + 'ranking/index.html', render(lang, rows, meta, args.start, args.end, total, 999, True))
     make_thumbs.apply_all()
+    rows = ranked(counts, games('ja'))
     print('書き込みました:')
-    for rank, slug, n in ranked(counts, games('ja')):
+    for rank, slug, n in rows:
         print('  %d位 %s（%d）' % (rank, slug, n))
-    print('ランキングページの「集計方法」以外の説明文（初回公開予定日など）は、必要に応じて手で直してください。')
+    for rel in launch_text(today):
+        print('  予告の文言を公開後の言い方に変えました: ' + rel)
+    img = ranking_image(rows, args.start, args.end) if rows else None
+    if img:
+        url = 'https://indie-games-kakurega.pages.dev/assets/ranking-og.jpg?v=' + today.replace('-', '')
+        for rel in ('ranking/index.html', 'en/ranking/index.html'):
+            set_og_image(rel, url, 1200, 630)
+        print('  共有画像を作りました: assets/ranking-og.jpg')
+    elif rows:
+        print('  Pillow がないので共有画像は作りませんでした（共通の画像のままです）')
+    touch_sitemap(today)
+    print('ブラウザでトップとランキングページを確認してから、デプロイしてください。')
 
 
 if __name__ == '__main__':
