@@ -1013,3 +1013,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   font-weight: 700;
 }
 .skip-link:focus { top: 8px; }
+
+/* 記事へのカードのサムネイル（tools/article_cards.py が付ける） */
+.card { overflow: hidden; }
+.card-thumb { display: block; margin: -14px -16px 10px; }
+.card-thumb img { display: block; width: 100%; aspect-ratio: 920 / 430; object-fit: cover; }
+.card:has(.card-thumb:hover) h3 a { text-decoration: underline; }

@@ -1,6 +1,10 @@
 // ストア風UIの小さな拡張。すべての内容はHTMLに書かれていて、
 // このスクリプトが無くても読める・リンクをたどれる（クローラー向け）。
 (function () {
+  // GA4 へのイベント送信（GAが読み込まれていなければ何もしない）
+  function track(name, params) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, params);
+  }
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---- 注目カルーセル ----
@@ -78,7 +82,7 @@
   document.querySelectorAll('.list-preview').forEach(function (wrap) {
     var panel = wrap.querySelector('.hover-preview');
     var rows = wrap.querySelectorAll('.game-row[data-shots]');
-    if (!panel || !rows.length) return;
+    if (!panel || rows.length < 2) return;  // 1作品だけの一覧では、プレビュー欄を出さない
     wrap.classList.add('has-preview');
     function fill(row) {
       rows.forEach(function (r) { r.classList.toggle('is-hover', r === row); });
@@ -130,6 +134,7 @@
       b.textContent = t + ' (' + count[t] + ')';
       b.addEventListener('click', function () {
         picked[t] = !picked[t];
+        if (picked[t]) track('select_content', { content_type: 'tag_filter', item_id: t });
         b.setAttribute('aria-pressed', picked[t] ? 'true' : 'false');
         apply();
       });
@@ -177,7 +182,15 @@
       box.hidden = !items.length;
     }
     input.addEventListener('focus', load);
+    var searchTimer = null, lastSent = '';
     input.addEventListener('input', function () {
+      var raw = input.value.trim();
+      clearTimeout(searchTimer);
+      if (raw.length >= 2) {
+        searchTimer = setTimeout(function () {
+          if (raw !== lastSent) { lastSent = raw; track('search', { search_term: raw }); }
+        }, 1500);
+      }
       var q = norm(input.value.trim());
       if (!q) { if (box) box.hidden = true; return; }
       load().then(function (idx) {
@@ -206,4 +219,21 @@
       if (box && !form.contains(e.target)) box.hidden = true;
     });
   }
+
+  // ---- どの入口から作品や記事へ進んだかを記録する（GA4 の select_content） ----
+  var CONTEXTS = [
+    ['.main-cap', 'carousel'], ['.cat-tile', 'category_tile'], ['.game-card', 'article_card'],
+    ['.rel-item', 'related_game'], ['.rank-row', 'ranking'], ['.search-results', 'search_suggestion'],
+    ['.game-row', 'game_list']
+  ];
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    for (var k = 0; k < CONTEXTS.length; k++) {
+      if (a.closest(CONTEXTS[k][0])) {
+        track('select_content', { content_type: CONTEXTS[k][1], item_id: a.getAttribute('href') });
+        return;
+      }
+    }
+  }, true);
 })();

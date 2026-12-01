@@ -9,6 +9,10 @@
 対象は articles/ と en/articles/ の記事です。何度実行しても同じ結果になるので、
 記事を追加・取り込みしたあとに毎回実行して構いません。
 カードの中身（画像・作品名・一言紹介・タグ）は、トップページの一覧から読みます。
+
+あわせて、記事へリンクしている一覧のカード（読みもの一覧や、棚ページの「切り口から探す」）に、
+その記事で最初に紹介している作品の画像をサムネイルとして付けます（掲載作品を紹介していない記事には、
+サイト共通の画像の縮小版を使います）。
 """
 import argparse, pathlib, re, sys
 
@@ -43,6 +47,46 @@ def card(lang, slug, g):
             '</span></a>') % (pre, slug, slug, g['title'], g['desc'], tags, free, more)
 
 
+CARD = re.compile(r'(<div class="card">\s*)(?:<a class="card-thumb"[^>]*>.*?</a>\s*)?(<h3><a href="(/(?:en/)?articles/[a-z0-9-]+)">)', re.S)
+
+
+def first_game(article_href):
+    """記事で最初に紹介している作品のスラッグ（なければ None）。"""
+    p = ROOT / (article_href.lstrip('/') + '.html')
+    if not p.exists():
+        return None
+    body = p.read_text(encoding='utf-8')
+    body = body[body.find('<main'):]
+    m = re.search(r'href="(?:/en)?/games/([a-z0-9-]+)"', re.sub(r'<!--.*?-->', '', body, flags=re.S))
+    return m[1] if m and (ROOT / ('assets/capsules/%s.jpg' % m[1])).exists() else None
+
+
+def refresh_card_thumbs(dry=False):
+    """記事へリンクしているカードのサムネイルを、今の記事の中身に合わせて付け直す。"""
+    changed = 0
+    for p in sorted(ROOT.rglob('*.html')):
+        if '.git' in p.parts:
+            continue
+        s = p.read_text(encoding='utf-8')
+        def rep(m):
+            slug = first_game(m[3])
+            if slug:
+                img = make_thumbs.small_cap(slug)
+            elif (ROOT / 'assets/og-default-small.jpg').exists():
+                img = '/assets/og-default-small.jpg'  # 外部の作品だけを紹介している記事
+            else:
+                img = None
+            thumb = ('<a class="card-thumb" href="%s" tabindex="-1" aria-hidden="true"><img src="%s" alt="" width="920" height="430" loading="lazy"></a>\n'
+                     % (m[3], img)) if img else ''
+            return m[1] + thumb + m[2]
+        s2 = CARD.sub(rep, s)
+        if s2 != s:
+            changed += 1
+            if not dry:
+                p.write_text(s2, encoding='utf-8')
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--dry-run', action='store_true')
@@ -72,6 +116,7 @@ def main():
                     p.write_text(s2, encoding='utf-8')
     if total and not args.dry_run:
         make_thumbs.apply_all()
+    print(('【確認のみ】' if args.dry_run else '') + 'サムネイルを付け直したページ: %d' % refresh_card_thumbs(args.dry_run))
     print(('【確認のみ】' if args.dry_run else '') + '作品カードに置き換えた段落: %d' % total)
 
 
