@@ -17,7 +17,7 @@
   - 画像ファイル（assets/shots/<slug>/ と assets/capsules/<slug>.jpg）
 
 文章の中のリンク:
-  - 「紹介ページへ →」のようなリンクだけの段落は消します
+  - 記事の作品カードと、「紹介ページへ →」のようなリンクだけの段落は消します
   - 文章の途中のリンクは、リンクだけ外して文字は残します。作品ページがなくなると
     文章の意味が変わることがあるので、該当する行を最後に表示します。読み直してください
 """
@@ -149,6 +149,7 @@ def remove(slug, dry):
         s, counts['カルーセル'] = remove_blocks(s, r'<article class="main-cap"', 'article', slug)
         s, counts['おすすめ'] = remove_blocks(s, r'<a class="rel-item"', 'a', slug)
         s, counts['ランキング'] = remove_blocks(s, r'<a class="rank-row"', 'a', slug)
+        s, counts['記事の作品カード'] = remove_blocks(s, r'<a class="game-card"', 'a', slug)
         # 記事などにある「紹介ページへ →」だけの段落（リンクだけで文章を含まないもの）
         s, counts['紹介リンク'] = re.subn(
             r'[ \t]*<p><a href="(?:/en)?/games/%s">[^<]*</a></p>\n' % re.escape(slug), '', s)
