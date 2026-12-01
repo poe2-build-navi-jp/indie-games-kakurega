@@ -26,6 +26,7 @@ import argparse, json, pathlib, re, shutil, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from add_game import all_games, fix_carousel_lazy, rebuild_related  # noqa: E402
 import make_thumbs  # noqa: E402
+from article_cards import refresh_card_thumbs  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://indie-games-kakurega.pages.dev'
@@ -190,6 +191,9 @@ def remove(slug, dry):
             for p, body in files.items():
                 (ROOT / p).write_text(body, encoding='utf-8')
 
+    if not dry:
+        refresh_card_thumbs()
+
     sm = ROOT / 'sitemap.xml'
     s0 = sm.read_text(encoding='utf-8')
     s = re.sub(r'  <url>\n    <loc>[^<]*/games/%s</loc>.*?</url>\n' % re.escape(slug), '', s0, flags=re.S)
@@ -247,6 +251,11 @@ def main():
         print('\n'.join(report) or '  変更なし')
 
     print('■ 共通OGP画像\n  ' + redraw_og(others, args.dry_run))
+    if not args.dry_run:
+        try:
+            make_thumbs.generate()  # 共通画像の縮小版（記事カード用）も描き直す
+        except ImportError:
+            pass
 
     needs_hand = False
     if REVIEW:

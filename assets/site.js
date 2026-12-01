@@ -82,7 +82,7 @@
   document.querySelectorAll('.list-preview').forEach(function (wrap) {
     var panel = wrap.querySelector('.hover-preview');
     var rows = wrap.querySelectorAll('.game-row[data-shots]');
-    if (!panel || !rows.length) return;
+    if (!panel || rows.length < 2) return;  // 1作品だけの一覧では、プレビュー欄を出さない
     wrap.classList.add('has-preview');
     function fill(row) {
       rows.forEach(function (r) { r.classList.toggle('is-hover', r === row); });

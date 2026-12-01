@@ -91,6 +91,9 @@ def generate():
         made += resize(src, src.parent / 'thumb' / src.name, SHOT_W)
     for src in sorted((ROOT / 'assets/capsules').glob('*.jpg')):
         made += resize(src, src.parent / 'small' / src.name, CAP_W)
+    og = ROOT / 'assets/og-default.jpg'
+    if og.exists():  # 作品を紹介していない記事のカード用
+        made += resize(og, ROOT / 'assets/og-default-small.jpg', CAP_W)
     return made
 
 
