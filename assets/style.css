@@ -199,6 +199,19 @@ a:hover { text-decoration: underline; }
   max-width: 38em;
 }
 
+/* トップページ：ヒーローCTA／申請ステップ／最新記事リンク */
+.hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 4px; }
+.hero-cta .play-button,
+.hero-cta .sub-button { display: inline-block; margin: 0; max-width: none; }
+.steps { list-style: none; margin: 12px 0 14px; padding: 0; display: grid; gap: 8px; }
+.steps li { background: var(--bg-panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
+.steps .step-head { display: block; color: var(--text); font-weight: 700; }
+.steps p { margin: 2px 0 0; font-size: 0.88rem; }
+@media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+.article-links { list-style: none; margin: 10px 0 12px; padding: 0; }
+.article-links li { padding: 6px 2px; border-top: 1px solid var(--line); font-size: 0.92rem; }
+.article-links li:last-child { border-bottom: 1px solid var(--line); }
+
 /* セクション見出し：小さなラベル＋ヘアライン */
 section.block {
   padding: 26px 0 4px;
