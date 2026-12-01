@@ -22,6 +22,8 @@ clicks.csv の作り方（GA4）:
   - 上位3作品を並べたSNS用画像 assets/ranking-og.jpg を作り、ランキングページの共有画像にする
     （Pillow がある場合。ない場合は共通の画像のまま）
   - sitemap.xml のトップとランキングページの更新日を今日にする
+  - その週の過去回ページ /ranking/<集計終了日>/（日英）を作り、ランキングページに
+    「過去のランキング」の一覧を出す（sitemap にも追加）
 
 本番に書き込む前に、--dry-run で順位だけ確認できます。
 """
@@ -149,6 +151,115 @@ LAUNCH_TEXT = [
 ]
 
 
+ARCHIVE = {
+    'ja': dict(title='週間ランキング（{a}〜{b}）｜インディーズゲームの隠れ家',
+               desc='インディーズゲームの隠れ家の週間ランキング（{a}〜{b}）。掲載作品の「遊ぶ」ボタンのクリック数で集計した順位です。',
+               h1='週間ランキング（{a}〜{b}）', crumb_top='トップ', crumb_rank='週間ランキング',
+               back='最新の週間ランキングと集計方法 →', list_h='過去のランキング', list_sub='週ごとの順位',
+               item='{a}〜{b}'),
+    'en': dict(title='Weekly ranking ({a} – {b}) — Indie Games Kakurega',
+               desc='Weekly ranking of Indie Games Kakurega for {a} – {b}, based on Play-button clicks on listed games.',
+               h1='Weekly ranking ({a} – {b})', crumb_top='Home', crumb_rank='Weekly ranking',
+               back='Latest weekly ranking and how we count →', list_h='Past rankings', list_sub='Week by week',
+               item='{a} – {b}'),
+}
+BASE = 'https://indie-games-kakurega.pages.dev'
+
+
+def build_archive(lang, rows, meta, a, b, total, has_image):
+    """その週の順位を /ranking/<b>/ に残す。ランキングページを土台にして作る。"""
+    import json
+    t, pre = ARCHIVE[lang], ('' if lang == 'ja' else '/en')
+    fa, fb = fmt_date(lang, a), fmt_date(lang, b)
+    src = (ROOT / (pre.lstrip('/') + ('/' if pre else '') + 'ranking/index.html')).read_text(encoding='utf-8')
+    url = '%s%s/ranking/%s/' % (BASE, pre, b)
+    title, desc = t['title'].format(a=fa, b=fb), t['desc'].format(a=fa, b=fb)
+    e = lambda x: html.escape(x, quote=True)
+    s = re.sub(r'<title>.*?</title>', '<title>%s</title>' % e(title), src, count=1)
+    for prop, val in (('description', desc),):
+        s = re.sub(r'<meta name="%s" content="[^"]*">' % prop, '<meta name="%s" content="%s">' % (prop, e(val)), s, count=1)
+    s = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % e(title), s, count=1)
+    s = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % e(desc), s, count=1)
+    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % url, s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, s, count=1)
+    s = re.sub(r'(hreflang="(?:ja|x-default)" href=")[^"]*', r'\g<1>%s/ranking/%s/' % (BASE, b), s)
+    s = re.sub(r'(hreflang="en" href=")[^"]*', r'\g<1>%s/en/ranking/%s/' % (BASE, b), s)
+    if has_image:
+        img = '%s/assets/ranking/%s.jpg' % (BASE, b)
+        s = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="%s">' % img, s, count=1)
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': t['crumb_top'], 'item': BASE + (pre or '') + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': t['crumb_rank'], 'item': '%s%s/ranking/' % (BASE, pre)},
+            {'@type': 'ListItem', 'position': 3, 'name': t['item'].format(a=fa, b=fb), 'item': url}]},
+        {'@type': 'ItemList', 'itemListOrder': 'https://schema.org/ItemListOrderAscending',
+         'itemListElement': [{'@type': 'ListItem', 'position': n, 'url': '%s%s/games/%s' % (BASE, pre, slug)}
+                             for n, (_, slug, _) in enumerate(rows, 1)]}]}
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>\n', '', s, flags=re.S)
+    s = s.replace('<link rel="icon"', '<script type="application/ld+json">\n%s\n</script>\n<link rel="icon"'
+                  % json.dumps(ld, ensure_ascii=False, indent=1), 1)
+    s = re.sub(r'<p class="lang-switch">.*?</p>',
+               '<p class="lang-switch"><a href="/ranking/%s/"%s>日本語</a> / <a href="/en/ranking/%s/"%s>English</a></p>'
+               % (b, ' aria-current="page"' if lang == 'ja' else '', b, ' aria-current="page"' if lang == 'en' else ''),
+               s, count=1, flags=re.S)
+    body = render(lang, rows, meta, a, b, total, 999, False)
+    main = ('<main id="main" class="wrap">\n\n<p class="breadcrumb"><a href="%s/">%s</a> ＞ <a href="%s/ranking/">%s</a> ＞ %s</p>\n\n'
+            '<h1>%s</h1>\n\n<section class="block">\n%s\n</section>\n\n<p><a href="%s/ranking/">%s</a></p>\n\n</main>'
+            % (pre, t['crumb_top'], pre, t['crumb_rank'], e(t['item'].format(a=fa, b=fb)), e(t['h1'].format(a=fa, b=fb)),
+               body, pre, t['back']))
+    s = re.sub(r'<main id="main" class="wrap">.*?</main>', lambda m: main, s, count=1, flags=re.S)
+    # フッターの言語リンクも対応する過去回ページへ
+    other = '/en/ranking/%s/' % b if lang == 'ja' else '/ranking/%s/' % b
+    s = re.sub(r'(<footer class="site-footer">.*?)<a href="(?:/en)?/ranking/">(English|日本語)</a>',
+               lambda m: m[1] + '<a href="%s">%s</a>' % (other, m[2]), s, count=1, flags=re.S)
+    s = re.sub(r'(<footer class="site-footer">.*?)<a href="(?:/en/|/)">(English|日本語)</a>',
+               lambda m: m[1] + '<a href="%s">%s</a>' % (other, m[2]), s, count=1, flags=re.S)
+    out = ROOT / (pre.lstrip('/') + ('/' if pre else '') + 'ranking/%s/index.html' % b)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(s, encoding='utf-8')
+    return out
+
+
+def archive_list(lang):
+    """ランキングページに「過去のランキング」の一覧を入れる（新しい順）。"""
+    t, pre = ARCHIVE[lang], ('' if lang == 'ja' else 'en/')
+    page = ROOT / (pre + 'ranking/index.html')
+    weeks = sorted((d.name for d in (ROOT / (pre + 'ranking')).iterdir()
+                    if d.is_dir() and re.fullmatch(r'\d{4}-\d{2}-\d{2}', d.name)), reverse=True)
+    items = []
+    for b in weeks:
+        a_page = (ROOT / (pre + 'ranking/%s/index.html' % b)).read_text(encoding='utf-8')
+        h1 = re.search(r'<h1>(.*?)</h1>', a_page)[1]
+        items.append('<li><a href="/%sranking/%s/">%s</a></li>' % (pre, b, h1))
+    block = ('<section class="block" id="archive">\n<h2>%s<span class="sub">%s</span></h2>\n<ul class="article-links">\n%s\n</ul>\n</section>'
+             % (t['list_h'], t['list_sub'], '\n'.join(items)))
+    s = page.read_text(encoding='utf-8')
+    if '<!-- ranking-archive:start -->' in s:
+        s = re.sub(r'<!-- ranking-archive:start -->.*?<!-- ranking-archive:end -->',
+                   lambda m: '<!-- ranking-archive:start -->\n%s\n<!-- ranking-archive:end -->' % block, s, count=1, flags=re.S)
+    else:
+        anchor = '<section class="block">\n<h2>%s' % ('集計方法' if lang == 'ja' else 'How we count')
+        if anchor not in s:
+            print('  ※ %s に過去のランキング一覧を入れる場所が見つかりませんでした' % (pre + 'ranking/index.html'))
+            return
+        s = s.replace(anchor, '<!-- ranking-archive:start -->\n%s\n<!-- ranking-archive:end -->\n\n%s' % (block, anchor), 1)
+    page.write_text(s, encoding='utf-8')
+
+
+def add_archive_to_sitemap(b, today):
+    p = ROOT / 'sitemap.xml'
+    s = p.read_text(encoding='utf-8')
+    for pre in ('', '/en'):
+        loc = '%s%s/ranking/%s/' % (BASE, pre, b)
+        if '<loc>%s</loc>' % loc in s:
+            continue
+        s = s.replace('</urlset>', '  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n'
+                      '    <xhtml:link rel="alternate" hreflang="ja" href="%s/ranking/%s/"/>\n'
+                      '    <xhtml:link rel="alternate" hreflang="en" href="%s/en/ranking/%s/"/>\n  </url>\n</urlset>'
+                      % (loc, today, BASE, b, BASE, b))
+    p.write_text(s, encoding='utf-8')
+
+
 def launch_text(today):
     changed = []
     for rel, old, new in LAUNCH_TEXT:
@@ -193,6 +304,9 @@ def ranking_image(rows, a, b):
         d.text((x + 76, y - 32), '{:,} clicks'.format(n), font=font(26), fill='#ccd9e4', anchor='lm')
     out = ROOT / 'assets/ranking-og.jpg'
     im.save(out, quality=85, optimize=True)
+    week = ROOT / 'assets/ranking' / ('%s.jpg' % b)
+    week.parent.mkdir(parents=True, exist_ok=True)
+    im.save(week, quality=85, optimize=True)
     return out
 
 
@@ -258,6 +372,15 @@ def main():
     elif rows:
         print('  Pillow がないので共有画像は作りませんでした（共通の画像のままです）')
     touch_sitemap(today)
+    if rows:
+        for lang in ('ja', 'en'):
+            meta = games(lang)
+            lrows = ranked(counts, meta)
+            build_archive(lang, lrows, meta, args.start, args.end, sum(n for _, _, n in lrows), bool(img))
+            archive_list(lang)
+        add_archive_to_sitemap(args.end, today)
+        make_thumbs.apply_all()
+        print('  過去回ページを作りました: ranking/%s/（日英）' % args.end)
     print('ブラウザでトップとランキングページを確認してから、デプロイしてください。')
 
 
