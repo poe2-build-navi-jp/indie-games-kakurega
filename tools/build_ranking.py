@@ -19,6 +19,9 @@ clicks.csv の作り方（GA4）:
 """
 import argparse, csv, datetime, html, pathlib, re, sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import make_thumbs  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOP_N = 5
 
@@ -146,6 +149,7 @@ def main():
         pre = '' if lang == 'ja' else 'en/'
         write(pre + 'index.html', render(lang, rows, meta, args.start, args.end, total, TOP_N, False))
         write(pre + 'ranking/index.html', render(lang, rows, meta, args.start, args.end, total, 999, True))
+    make_thumbs.apply_all()
     print('書き込みました:')
     for rank, slug, n in ranked(counts, games('ja')):
         print('  %d位 %s（%d）' % (rank, slug, n))

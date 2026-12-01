@@ -3,31 +3,31 @@
   {
    "t": "呪物ストレージ",
    "u": "/games/cursed-storage",
-   "i": "/assets/capsules/cursed-storage.jpg",
+   "i": "/assets/capsules/small/cursed-storage.jpg",
    "k": "ホラー パズル ジャンプスケアなし スマホ対応"
   },
   {
    "t": "心霊写真仕分けバイト",
    "u": "/games/ghost-photo-sorting",
-   "i": "/assets/capsules/ghost-photo-sorting.jpg",
+   "i": "/assets/capsules/small/ghost-photo-sorting.jpg",
    "k": "ホラー 異変探し 仕分け"
   },
   {
    "t": "幽霊エレベーターからの脱出",
    "u": "/games/ghost-elevator-escape",
-   "i": "/assets/capsules/ghost-elevator-escape.jpg",
+   "i": "/assets/capsules/small/ghost-elevator-escape.jpg",
    "k": "脱出 謎解き ホラー"
   },
   {
    "t": "last seen online",
    "u": "/games/last-seen-online",
-   "i": "/assets/capsules/last-seen-online.jpg",
+   "i": "/assets/capsules/small/last-seen-online.jpg",
    "k": "心理ホラー 脱出 日本語対応"
   },
   {
    "t": "ふたりぼっちの海",
    "u": "/games/futaribocchi-no-umi",
-   "i": "/assets/capsules/futaribocchi-no-umi.jpg",
+   "i": "/assets/capsules/small/futaribocchi-no-umi.jpg",
    "k": "ホラー ノベル 短編 スマホ対応"
   },
   {
@@ -100,31 +100,31 @@
   {
    "t": "Cursed Storage",
    "u": "/en/games/cursed-storage",
-   "i": "/assets/capsules/cursed-storage.jpg",
+   "i": "/assets/capsules/small/cursed-storage.jpg",
    "k": "Horror Puzzle No jump scares Mobile OK"
   },
   {
    "t": "Ghost Photo Sorting Job",
    "u": "/en/games/ghost-photo-sorting",
-   "i": "/assets/capsules/ghost-photo-sorting.jpg",
+   "i": "/assets/capsules/small/ghost-photo-sorting.jpg",
    "k": "Horror Anomaly hunt Sorting"
   },
   {
    "t": "Escape from the Ghost Elevator",
    "u": "/en/games/ghost-elevator-escape",
-   "i": "/assets/capsules/ghost-elevator-escape.jpg",
+   "i": "/assets/capsules/small/ghost-elevator-escape.jpg",
    "k": "Escape Mystery Horror"
   },
   {
    "t": "last seen online",
    "u": "/en/games/last-seen-online",
-   "i": "/assets/capsules/last-seen-online.jpg",
+   "i": "/assets/capsules/small/last-seen-online.jpg",
    "k": "Psychological horror Escape Japanese available"
   },
   {
    "t": "Futaribocchi no Umi",
    "u": "/en/games/futaribocchi-no-umi",
-   "i": "/assets/capsules/futaribocchi-no-umi.jpg",
+   "i": "/assets/capsules/small/futaribocchi-no-umi.jpg",
    "k": "Horror Visual novel Short Mobile OK"
   },
   {

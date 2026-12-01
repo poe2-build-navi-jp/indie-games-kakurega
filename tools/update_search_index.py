@@ -8,7 +8,10 @@
 作品（トップの一覧）、記事（読みもの一覧のカード）、ジャンルの棚を読みます。
 記事や作品を追加・取り込みしたあとに実行してください。何度実行しても構いません。
 """
-import html, json, pathlib, re
+import html, json, pathlib, re, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import make_thumbs  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHELVES = {'ja': [('ホラー', '/horror/', '和風・異変探し・心理ホラー'), ('脱出・謎解き', '/escape/', '一室脱出からWeb謎解きまで')],
@@ -30,7 +33,7 @@ def build(lang):
             continue
         seen.add(href[1])
         items.append({'t': text(re.search(r'<h3><a[^>]*>(.*?)</a>', row, re.S)[1]), 'u': href[1],
-                      'i': '/assets/capsules/%s.jpg' % href[2],
+                      'i': make_thumbs.small_cap(href[2]),
                       'k': ' '.join(text(t) for t in re.findall(r'<span class="tag-chip">(.*?)</span>', row))})
     arts = (ROOT / (pre + 'articles/index.html')).read_text(encoding='utf-8')
     arts = re.sub(r'<!--.*?-->', '', arts, flags=re.S)

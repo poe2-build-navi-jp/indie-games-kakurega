@@ -10,7 +10,10 @@
 記事を追加・取り込みしたあとに毎回実行して構いません。
 カードの中身（画像・作品名・一言紹介・タグ）は、トップページの一覧から読みます。
 """
-import argparse, pathlib, re
+import argparse, pathlib, re, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import make_thumbs  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LABEL = {'ja': ('無料', '紹介ページを見る →'), 'en': ('Free', 'See the game page →')}
@@ -67,6 +70,8 @@ def main():
                 print('  %s（%d か所）' % (p.relative_to(ROOT), n))
                 if not args.dry_run:
                     p.write_text(s2, encoding='utf-8')
+    if total and not args.dry_run:
+        make_thumbs.apply_all()
     print(('【確認のみ】' if args.dry_run else '') + '作品カードに置き換えた段落: %d' % total)
 
 

@@ -25,6 +25,7 @@ import argparse, json, pathlib, re, shutil, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from add_game import all_games, fix_carousel_lazy, rebuild_related  # noqa: E402
+import make_thumbs  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://indie-games-kakurega.pages.dev'
@@ -164,7 +165,7 @@ def remove(slug, dry):
             s = fix_carousel_lazy(s)
         if fallback:
             s, counts['背景画像'] = re.subn(
-                r'(<a class="cat-tile" href="[^"]*"><img src="/assets/capsules/)%s(\.jpg")' % re.escape(slug),
+                r'(<a class="cat-tile" href="[^"]*"><img src="/assets/capsules/(?:small/)?)%s(\.jpg")' % re.escape(slug),
                 lambda m: m[1] + fallback + m[2], s)
         if '"ItemList"' in s:
             s = fix_itemlist(s)
@@ -204,7 +205,7 @@ def remove(slug, dry):
         idx = {k: [it for it in v if not re.search(r'/games/%s$' % re.escape(slug), it['u'])] for k, v in idx.items()}
         for v in idx.values():
             for it in v:
-                if it.get('i') == '/assets/capsules/%s.jpg' % slug:
+                if it.get('i') in ('/assets/capsules/%s.jpg' % slug, '/assets/capsules/small/%s.jpg' % slug):
                     it.pop('i')
         after = sum(len(v) for v in idx.values())
         if before != after:
@@ -216,7 +217,7 @@ def remove(slug, dry):
 
 
 def leftovers(slug):
-    pat = re.compile(r'/games/%s\b|/assets/(?:shots/%s/|capsules/%s\.jpg)' % ((re.escape(slug),) * 3))
+    pat = re.compile(r'/games/%s\b|/assets/(?:shots/%s/|capsules/(?:small/)?%s\.jpg)' % ((re.escape(slug),) * 3))
     hits = []
     for p in html_files() + [ROOT / 'sitemap.xml']:
         for n, line in enumerate(p.read_text(encoding='utf-8').splitlines(), 1):
@@ -261,13 +262,15 @@ def main():
 
     if not args.keep_assets:
         for slug in args.slugs:
-            for path in (ROOT / 'assets/shots' / slug, ROOT / ('assets/capsules/%s.jpg' % slug)):
+            for path in (ROOT / 'assets/shots' / slug, ROOT / ('assets/capsules/%s.jpg' % slug),
+                         ROOT / ('assets/capsules/small/%s.jpg' % slug)):
                 if path.exists():
                     print('  画像を削除 ' + rel(path))
                     if not args.dry_run:
                         shutil.rmtree(path) if path.is_dir() else path.unlink()
 
     if not args.dry_run:
+        make_thumbs.apply_all()
         print('完了しました。' + ('上の残りを直してから' if needs_hand else '') + 'デプロイしてください。')
         if not others:
             print('※ 掲載作品が0になりました。トップのカルーセルなどが空になるので、表示を確認してください。')

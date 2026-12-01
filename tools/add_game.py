@@ -17,10 +17,13 @@
   - ホラー／脱出・謎解きの棚（shelves の指定どおり）と、ランキング対象一覧に追加
   - 全作品ページの「こちらもおすすめ」をタグの近さで作り直す
   - 一覧ページの ItemList、sitemap.xml、検索候補データを更新
-  - 共通OGP画像 assets/og-default.jpg を新しい順に描き直す（Pillow がある場合）
+  - 共通OGP画像 assets/og-default.jpg を新しい順に描き直し、一覧用の縮小画像を作る（Pillow がある場合）
 取り下げは tools/remove_game.py で行えます。
 """
 import argparse, datetime, html, json, pathlib, re, struct, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import make_thumbs  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://indie-games-kakurega.pages.dev'
@@ -223,10 +226,11 @@ def page_html(g, lang, sizes, form_url):
 </script>
 {head_tail(lang)}</head>
 <body>
+<a class="skip-link" href="#main">{'本文へスキップ' if lang == 'ja' else 'Skip to main content'}</a>
 
 {header(lang, slug)}
 
-<main class="wrap">
+<main id="main" class="wrap">
 
 <p class="breadcrumb"><a href="{home}">{t['top']}</a> ＞ <a href="{shelf_url}">{e(shelf_name)}</a> ＞ {e(L['title'])}</p>
 
@@ -485,6 +489,11 @@ def main():
         if not args.dry_run:
             (ROOT / p).write_text(files[p], encoding='utf-8')
     if not args.dry_run:
+        try:
+            print('■ 縮小画像\n  %d 枚作りました' % make_thumbs.generate())
+        except ImportError:
+            print('■ 縮小画像\n  Pillow がないので作りませんでした（元の画像のまま表示されます。あとで tools/make_thumbs.py を実行できます）')
+        make_thumbs.apply_all()
         order = [x[0] for x in all_games('ja', files['index.html'])]
         print('■ 共通OGP画像\n  ' + redraw_og(order))
         print('完了しました。作品ページを開いて表示を確認してから、デプロイしてください。')

@@ -19,13 +19,16 @@
       var art = s.querySelector('.main-cap-art img');
       var original = art.getAttribute('src');
       s.querySelectorAll('.main-cap-shots img').forEach(function (img) {
-        img.addEventListener('mouseenter', function () { art.src = img.src; });
+        // 小さいスクショは縮小版なので、大きく見せるときは元の画像を使う
+        img.addEventListener('mouseenter', function () { art.src = img.src.replace('/thumb/', '/'); });
         img.addEventListener('mouseleave', function () { art.src = original; });
       });
-      s.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
     });
     function show(n) {
       i = (n + slides.length) % slides.length;
+      // 次のスライドの大きな画像だけ先に読み込んでおく（全部を一度に読み込まない）
+      var nextArt = slides[(i + 1) % slides.length].querySelector('.main-cap-art img');
+      if (nextArt) nextArt.loading = 'eager';
       slides.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
       Array.prototype.forEach.call(dots.children, function (d, k) {
         d.setAttribute('aria-current', k === i ? 'true' : 'false');
