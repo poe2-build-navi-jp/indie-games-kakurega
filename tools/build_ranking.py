@@ -18,7 +18,7 @@ clicks.csv の作り方（GA4）:
   ranking/index.html / en/ranking/index.html（全作品）
 
 あわせて次も行います:
-  - 初回の公開時だけ、「12月8日に公開予定」などの予告の文言を、公開後の言い方に書き換える
+  - 初回の公開時だけ、「12月7日に公開予定」などの予告の文言を、公開後の言い方に書き換える
   - 上位3作品を並べたSNS用画像 assets/ranking-og.jpg を作り、ランキングページの共有画像にする
     （Pillow がある場合。ない場合は共通の画像のまま）
   - sitemap.xml のトップとランキングページの更新日を今日にする
@@ -140,13 +140,13 @@ def write(rel, block):
 
 # 初回公開時に書き換える予告の文言（見つかったときだけ置き換えるので、2回目以降は何もしない）
 LAUNCH_TEXT = [
-    ('ranking/index.html', '（初回のみ、12月8日に公開します）', ''),
-    ('en/ranking/index.html', ' (the first ranking, covering a partial first week, appears on December 8)', ''),
+    ('ranking/index.html', '（初回のみ、12月7日に公開します）', ''),
+    ('en/ranking/index.html', ' (the first ranking, covering a partial first week, appears on December 7)', ''),
     ('articles/promote-your-indie-game.html',
-     'なお、計測は2026年12月1日に始めたばかりで、最初のランキング公開は12月8日の予定です。',
+     'なお、計測は2026年12月1日に始めたばかりで、最初のランキング公開は12月7日の予定です。',
      '週間ランキングは{ja}から毎週公開しています。'),
     ('en/articles/promote-your-indie-game.html',
-     'Measurement began on December 1, 2026, and the first ranking is scheduled for December 8.',
+     'Measurement began on December 1, 2026, and the first ranking is scheduled for December 7.',
      'The weekly ranking has been published every week since {en}.'),
 ]
 
