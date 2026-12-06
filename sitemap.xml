@@ -300,6 +300,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/about"/>
   </url>
   <url>
+    <loc>https://indie-games-kakurega.pages.dev/operator-works</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/operator-works"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/operator-works"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/operator-works</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/operator-works"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/operator-works"/>
+  </url>
+  <url>
     <loc>https://indie-games-kakurega.pages.dev/privacy</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/privacy"/>
