@@ -11,9 +11,9 @@
   --bg-inset: #141c27;         /* 画像レターボックス等の沈んだ面 */
   --line: rgba(255, 255, 255, 0.25);
   --line-strong: rgba(255, 255, 255, 0.35);
-  --text: #f4f8fc;
-  --text-body: #ccd9e4;
-  --text-dim: #a3b8c9;
+  --text: #ffffff;
+  --text-body: #f2f7fb;
+  --text-dim: #c4d7e7;
   --accent: #82ccf7;
   --accent-dark: #1a9fff;
   --green: #a4d007;
@@ -34,8 +34,8 @@ body {
   color: var(--text-body);
   font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
     "Yu Gothic", Meiryo, Arial, sans-serif;
-  font-size: 15px;
-  line-height: 1.75;
+  font-size: 16px;
+  line-height: 1.85;
   letter-spacing: 0.01em;
 }
 
@@ -52,6 +52,11 @@ dd a,
 .example-note a {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* スマホでは本文を一段大きくし、行間も広げて読みやすくする */
+@media (max-width: 720px) {
+  body { font-size: 17px; line-height: 1.9; }
 }
 
 .wrap {
@@ -216,7 +221,7 @@ dd a,
 .steps { list-style: none; margin: 12px 0 14px; padding: 0; display: grid; gap: 8px; }
 .steps li { background: var(--bg-panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
 .steps .step-head { display: block; color: var(--text); font-weight: 700; }
-.steps p { margin: 2px 0 0; font-size: 0.88rem; }
+.steps p { margin: 2px 0 0; font-size: 0.93rem; }
 @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
 .article-links { list-style: none; margin: 10px 0 12px; padding: 0; }
 .article-links li { padding: 6px 2px; border-top: 1px solid var(--line); font-size: 0.92rem; }
@@ -342,8 +347,8 @@ section.block {
 .game-row-desc {
   margin: 5px 0 0;
   color: var(--text-body);
-  font-size: 0.88rem;
-  line-height: 1.65;
+  font-size: 0.94rem;
+  line-height: 1.8;
 }
 .game-row-side {
   flex: 0 0 auto;
@@ -389,7 +394,7 @@ section.block {
   color: #ffffff;
   letter-spacing: 0.06em;
 }
-.genre-row p { margin: 0; font-size: 0.88rem; color: var(--text-body); }
+.genre-row p { margin: 0; font-size: 0.94rem; color: var(--text-body); }
 
 /* 汎用カード（about等の本文ページ用はフラットに） */
 .cards {
@@ -414,7 +419,7 @@ section.block {
   letter-spacing: 0.04em;
   color: #ffffff;
 }
-.card p { margin: 0; color: var(--text-body); font-size: 0.9rem; }
+.card p { margin: 0; color: var(--text-body); font-size: 0.95rem; line-height: 1.75; }
 
 /* 旧カプセルカード（互換のため残置） */
 .capsule-card {
@@ -717,6 +722,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
   color: #ffffff;
 }
 .prose p, .prose li { color: var(--text-body); }
+.prose p { margin: 0 0 1.15em; }
 .prose .dim { color: var(--text-dim); }
 .prose ul { padding-left: 1.3em; }
 .prose li { margin-bottom: 5px; }
@@ -728,7 +734,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
   border-top: 1px solid rgba(0, 0, 0, 0.5);
   padding: 20px 0 32px;
   color: var(--text-dim);
-  font-size: 0.82rem;
+  font-size: 0.86rem;
 }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
@@ -752,7 +758,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .card h3 .example-badge, .capsule-body h3 .example-badge, .game-row-body h3 .example-badge { margin-left: 7px; }
 .game-head h1 .example-badge { margin-left: 9px; }
 .example-note {
-  font-size: 0.86rem;
+  font-size: 0.92rem;
   color: var(--text-body);
   border: 1px solid var(--line);
   border-left: 3px solid var(--accent-dark);
@@ -814,7 +820,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
   margin-bottom: 8px;
 }
 .community-banner h2 { font-size: 1.08rem; margin: 0 0 6px; color: var(--text); letter-spacing: 0.03em; }
-.community-banner p { margin: 0 0 12px; color: var(--text-body); font-size: 0.92rem; }
+.community-banner p { margin: 0 0 12px; color: var(--text-body); font-size: 0.97rem; }
 .community-banner p:last-child { margin-bottom: 0; }
 
 /* ===== ストア風レイアウト ===== */
@@ -823,7 +829,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .store-intro { padding: 22px 0 0; }
 .store-intro h1 { font-size: 1.3rem; margin-bottom: 6px; }
 .store-intro h1 br { display: none; }
-.store-intro p { font-size: 0.88rem; color: var(--text-dim); margin-bottom: 4px; max-width: none; }
+.store-intro p { font-size: 0.95rem; color: var(--text-body); line-height: 1.8; margin-bottom: 4px; max-width: none; }
 
 /* 注目カルーセル：大きなカプセル＋右に情報パネル */
 .carousel { position: relative; }
@@ -842,7 +848,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .main-cap-side h3 { margin: 0; font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
 .main-cap-side h3 a { color: #ffffff; }
 .main-cap-shots { display: none; }
-.main-cap-desc { margin: 0; font-size: 0.86rem; color: var(--text-body); line-height: 1.6; }
+.main-cap-desc { margin: 0; font-size: 0.93rem; color: var(--text-body); line-height: 1.75; }
 .main-cap-now { margin: 0; font-size: 0.78rem; color: var(--text); font-weight: 700; }
 .main-cap-side .price-badge { align-self: flex-start; margin-top: auto; }
 .carousel-arrow, .carousel-dots { display: none; }
@@ -928,7 +934,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .media-thumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--bg-inset); }
 .app-summary { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .app-capsule { display: block; width: 100%; aspect-ratio: 920 / 430; object-fit: cover; }
-.app-desc { margin: 0; font-size: 0.88rem; color: var(--text); line-height: 1.65; }
+.app-desc { margin: 0; font-size: 0.95rem; color: var(--text); line-height: 1.85; }
 .app-meta { margin: 0; font-size: 0.78rem; color: var(--text-dim); }
 .app-summary .stat-strip { margin: 0; }
 .app-summary .stat-note { margin: -6px 0 0; }
@@ -1020,7 +1026,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .game-card img { display: block; width: 100%; aspect-ratio: 920 / 430; object-fit: cover; }
 .game-card-body { display: flex; flex-direction: column; gap: 5px; padding: 10px 14px 12px; min-width: 0; }
 .game-card-title { color: #ffffff; font-weight: 700; font-size: 1.02rem; line-height: 1.4; }
-.game-card-desc { font-size: 0.86rem; line-height: 1.6; }
+.game-card-desc { font-size: 0.92rem; line-height: 1.7; }
 .game-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 4px; }
 .game-card-more { color: var(--accent); font-size: 0.84rem; font-weight: 700; }
 @media (min-width: 640px) {
