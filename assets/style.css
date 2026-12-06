@@ -6,11 +6,11 @@
   color-scheme: dark;
   --bg: #1b2838;               /* 本文背景（フラット） */
   --bg-deep: #171a21;          /* ヘッダー／フッター */
-  --bg-panel: #202c3d;         /* パネル面 */
-  --bg-panel2: #263445;        /* ホバー時などの一段明るい面 */
+  --bg-panel: #24344a;         /* パネル面 */
+  --bg-panel2: #2c4059;        /* ホバー時などの一段明るい面 */
   --bg-inset: #141c27;         /* 画像レターボックス等の沈んだ面 */
-  --line: rgba(255, 255, 255, 0.15);
-  --line-strong: rgba(255, 255, 255, 0.26);
+  --line: rgba(255, 255, 255, 0.25);
+  --line-strong: rgba(255, 255, 255, 0.35);
   --text: #f4f8fc;
   --text-body: #ccd9e4;
   --text-dim: #a3b8c9;
@@ -18,8 +18,8 @@
   --accent-dark: #1a9fff;
   --green: #a4d007;
   --green-bg: #45611e;
-  --btn-green: #557a0f;
-  --btn-green-hover: #5a7c0e;
+  --btn-green: #4d6f0d;
+  --btn-green-hover: #587d10;
   --radius: 2px;
   --max: 1060px;
 }
@@ -43,6 +43,16 @@ img { max-width: 100%; height: auto; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+
+/* 本文中のリンクは、リンク色と本文色のコントラスト差だけでは判別しにくいため、
+   色に加えて下線でも判別できるようにする（ボタン類は除く） */
+p a:not(.play-button):not(.link-button):not(.sub-button),
+li a:not(.play-button):not(.link-button):not(.sub-button),
+dd a,
+.example-note a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 .wrap {
   max-width: var(--max);
@@ -137,7 +147,7 @@ a:hover { text-decoration: underline; }
   font-size: 0.84rem;
   padding: 4px 9px;
 }
-.site-search input::placeholder { color: #a9c6dc; }
+.site-search input::placeholder { color: #c9deef; }
 .site-search input:focus { outline: 1px solid var(--accent); background: #3a6f93; }
 .site-search button {
   background: #316282;
@@ -512,7 +522,7 @@ section.block {
 
 .game-layout {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
   margin-top: 4px;
 }
@@ -843,9 +853,9 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .carousel.is-ready .carousel-dots { display: flex; justify-content: center; gap: 6px; padding: 10px 0 0; }
 .carousel-dots button {
   width: 18px; height: 9px; padding: 0; border: 0; border-radius: 2px;
-  background: rgba(255, 255, 255, 0.2); cursor: pointer;
+  background: rgba(255, 255, 255, 0.38); cursor: pointer;
 }
-.carousel-dots button[aria-current="true"] { background: rgba(255, 255, 255, 0.55); }
+.carousel-dots button[aria-current="true"] { background: rgba(255, 255, 255, 0.85); }
 @media (min-width: 900px) {
   .main-cap { grid-template-columns: minmax(0, 1fr) 324px; }
   .main-cap-art { align-self: center; }
@@ -884,7 +894,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 @media (max-width: 560px) { .cat-label { font-size: 0.92rem; padding-top: 8%; } }
 
 /* 一覧＋ホバープレビュー */
-.list-preview { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.list-preview { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .hover-preview { display: none; }
 @media (min-width: 960px) {
   .list-preview.has-preview { grid-template-columns: minmax(0, 1fr) 290px; }
@@ -903,7 +913,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
 .app-title h1 { font-size: 1.7rem; font-weight: 800; color: #ffffff; margin: 0; line-height: 1.35; letter-spacing: 0.02em; }
 .app-title h1 .example-badge { margin-left: 9px; }
 .app-title .author { margin: 2px 0 0; color: var(--text-dim); font-size: 0.86rem; }
-.app-top, .app-body { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.app-top, .app-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .app-body { margin-top: 18px; }
 @media (min-width: 900px) {
   .app-top, .app-body { grid-template-columns: minmax(0, 1fr) 324px; gap: 18px; align-items: start; }
@@ -961,7 +971,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
   border: 1px solid transparent; border-radius: 2px; padding: 2px 9px;
 }
 .tag-filter button:hover { background: rgba(130, 204, 247, 0.3); }
-.tag-filter button[aria-pressed="true"] { background: var(--accent-dark); color: #ffffff; }
+.tag-filter button[aria-pressed="true"] { background: #1473c2; color: #ffffff; }
 .tag-filter-result { margin-left: auto; font-size: 0.76rem; color: var(--text); }
 .game-row[hidden] { display: none; }
 
@@ -993,7 +1003,7 @@ section.block .play-button { max-width: 460px; margin-left: auto; margin-right: 
   border-radius: var(--radius);
   letter-spacing: 0.04em;
 }
-.link-button:hover { text-decoration: none; background: #2280cc; }
+.link-button:hover { text-decoration: none; background: #1f74bd; }
 
 /* 記事の中の作品カード（tools/article_cards.py が書き出す） */
 .game-card {
