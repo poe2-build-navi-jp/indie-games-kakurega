@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発ゲームが売れない原因は、多くの場合「知られていないこと」にあります。Steamの表示の仕組み（Valve公式ドキュメント）を起点に、タグ、ストアページ、ウィッシュリスト、発売後の更新まで、よくある原因と直し方を整理しました。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/why-indie-games-dont-sell">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す｜インディーズゲームの隠れ家">
+<meta property="og:description" content="個人開発ゲームが売れない原因は、多くの場合「知られていないこと」にあります。Steamの表示の仕組み（Valve公式ドキュメント）を起点に、タグ、ストアページ、ウィッシュリスト、発売後の更新まで、よくある原因と直し方を整理しました。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/why-indie-games-dont-sell.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発ゲームが売れない理由と直し方",
+     "item": "https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す",
+   "description": "個人開発ゲームが売れない原因は、多くの場合「知られていないこと」にあります。Steamの表示の仕組み（Valve公式ドキュメント）を起点に、タグ、ストアページ、ウィッシュリスト、発売後の更新まで、よくある原因と直し方を整理しました。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/why-indie-games-dont-sell.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ウィッシュリストが多ければ売れますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ウィッシュリストの数そのものは、Steamの表示を上げる要因ではありません（Valveの公式ドキュメントでは、発売前の「Popular Upcoming」などの例外を除き、ウィッシュリストは表示の要因にならないとされています）。ウィッシュリストの価値は、発売時や割引時に購入希望者へ自動で通知が届くことにあります。集めたウィッシュリストを発売日の購入につなげられるかどうかが大事です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ストアページへのアクセスを増やせば、Steamでの表示は増えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。Valveの公式ドキュメントでは、ストアページへのアクセス数や、アクセスから購入への転換率は、Steamでの表示の要因にはならないと明記されています。アクセスが購入やプレイにつながって初めて、表示に影響します。アクセス集めそのものが目的にならないよう注意してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "売れないのは、ゲームが面白くないからですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "そうとは限りません。そもそも見つけてもらえていない場合が多く、面白さのせいだと決めつけるのは早いです。まず「見つけてもらえているか」「ページで内容が伝わっているか」「遊ぶ入口はあるか」の順に見直し、どこで止まっているかを切り分けるのが先です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/why-indie-games-dont-sell">日本語</a> / <a href="/en/articles/why-indie-games-dont-sell">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発ゲームが売れない理由と直し方</p>
+
+  <article class="prose">
+    <h1>個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>個人開発ゲームが売れない原因は、多くの場合<strong>「面白くないから」ではなく「知られていないから」</strong>です。Steamに置いただけでは、ほとんどの作品は見つけてもらえません。Valveの公式ドキュメントによれば、Steamの表示は「買う人・遊ぶ人が増えるほど、もっと多くの人に表示される」という循環で動いています。つまり最初のきっかけは、Steamの外から買う人・遊ぶ人を連れてくることです。この記事では、売れないときによくある原因を6つに分け、それぞれの直し方を整理します。「どこで止まっているか」を切り分けることが、直すための第一歩です。</p>
+
+    <h2>原因1：そもそも見つけてもらえていない</h2>
+    <p>Steamのストアは、置いたゲームを平等に並べる場所ではありません。Valveの公式ドキュメント「Visibility on Steam」では、表示を決めるいちばん強い信号は<strong>「買う人と遊ぶ人がいるかどうか」</strong>だと書かれています。買われて、遊ばれているゲームほど、Steamは「もっと多くの人に見せてみよう」と判断します。逆に、発売したばかりでまだ誰も買っていないゲームは、Steamの側から大きく表示される理由がありません。</p>
+    <p>ここで注意したいのは、Valveが「表示の要因にならない」とはっきり書いているものです。ストアページへのアクセス数や、アクセスから購入への転換率は、表示の要因にはなりません。レビューの評価も、40%以上の好評価（「賛否両論」以上）であれば表示の要因にはならないとされています。つまり「ページを見に来る人を増やす」だけでは表示は増えず、「買って遊ぶ人」を増やす必要があります。</p>
+    <p><strong>直し方：</strong>発売前から、Steamの外で知ってもらう準備をします。SNSでの開発の発信、実況者や配信者への声かけ、紹介サイトへの掲載など、買う人・遊ぶ人が最初に来る入口をストアの外に作ることです。紹介サイトへの掲載については、<a href="/articles/promote-your-indie-game">自作ゲームを遊んでもらう方法と、掲載・週間ランキングの仕組み</a>で当サイトの仕組みを説明しています。当サイトへの掲載申請は<a href="/submit">掲載申請のページ</a>から受け付けています。</p>
+
+    <h2>原因2：タグがズレていて、探している人に届いていない</h2>
+    <p>Steamでは、タグが「どの棚に置くか」を決めます。Valveの公式ドキュメント「Steam Tags」では、発売前に最低5つのタグが必要で、最大20個まで付けることが推奨されています。表示に使われるのは上位20個のタグで、この上位20個が「どのタグのページや似た作品の一覧に出られるか」を決め、どのゲームと似ていると判断されるかにも影響します。タグの重み付けもあり、重みの大きいタグほど表示への影響が大きくなります。上位5つのタグは、ゲームを説明する言葉としても使われるため、特に正確である必要があります。</p>
+    <p>たとえば「ホラー」とだけ付けたゲームは、膨大なホラー作品の中に埋もれます。「ホラー」「脱出」「謎解き」「一人称」「短編」といった、遊び方や特徴まで表すタグを並べることで、「そういうゲームを探している人」の前に出る確率が上がります。</p>
+    <p><strong>直し方：</strong>タグを20個まで使い切り、上位5つには「ジャンル＋遊び方の特徴」が伝わる言葉を置きます。「面白そう」と思わせる言葉ではなく、「何をするゲームか」が分かる言葉を選ぶことです。タグは発売後も見直せます。Steamworksのタグウィザードで、似た作品と比べながら整えるのが確実です。</p>
+
+    <h2>原因3：ストアページで「何のゲームか」が伝わっていない</h2>
+    <p>見つけてもらえても、ページを開いた人が「何をするゲームか」を数秒で理解できなければ、ウィッシュリストにも購入にもつながりません。カプセル画像（ストア一覧に並ぶ小さな画像）、最初のスクリーンショット、短い説明文が、その判断の材料です。ここはSteamの表示の仕組みではなく、人の判断の話です。だからこそ、作り手の思い込みが入りやすい場所でもあります。</p>
+    <p>よくあるのは、カプセル画像がロゴだけで何のゲームか分からない、スクリーンショットがメニュー画面や文字ばかりで遊んでいる様子が伝わらない、説明文が世界観の話ばかりで「何をするゲームか」が書かれていない、という場合です。</p>
+    <p><strong>直し方：</strong>カプセル画像にはゲームの画面や主人公など「遊ぶ様子が分かる絵」を入れます。スクリーンショットは、実際に遊んでいる場面を先頭に並べます。説明文の最初の一文には「何をするゲームか」を書き、世界観の説明はその後にします。身近な人にページだけ見せて「何のゲームだと思う？」と聞くと、伝わっていない部分がすぐに分かります。</p>
+
+    <h2>原因4：ウィッシュリストが発売前に集まっていない</h2>
+    <p>ウィッシュリストは、発売日の最初の購入につなげるための仕組みです。Valveの公式ドキュメント「Wishlists」では、ゲームが発売されたとき、ウィッシュリストに入れていた人にはメールやプッシュ通知で知らせが届くと書かれています。20%以上の割引のときや、無料デモの公開時にも通知が届く場合があります。ただし、ウィッシュリストの数そのものは、発売前の「Popular Upcoming」などの例外を除き、Steamの表示を上げる要因にはなりません。集めることが目的ではなく、発売日に買ってもらうための連絡先として集める、という位置づけです。</p>
+    <p>発売日になってから「ウィッシュリストが少ない」と気づいても、通知が届く相手が少ないため、最初の購入の波が起きにくくなります。</p>
+    <p><strong>直し方：</strong>「Coming Soon」のストアページは、スクリーンショットと説明が用意できた段階で早めに公開します。開発中の発信やデモ公開のたびに、ウィッシュリストへの登録を呼びかけます。デモの公開時にもウィッシュリスト登録者へ通知が届く仕組みがあるため、デモは発売前の集客にも使えます。</p>
+
+    <h2>原因5：発売後に何もしていない</h2>
+    <p>発売日はスタートであってゴールではありません。発売直後の表示が終わった後、Steamが用意しているのが「アップデート可視性ラウンド（Update Visibility Rounds）」です。Valveの公式ドキュメントによれば、1作品につき最初に5回分が用意され、1回あたり最大30日間、またはトップページでの表示100万回まで、どちらか早い方で終わります。5回分はアーリーアクセスと正式リリースで共通のため、アーリーアクセス中に使い切ると正式リリース後の大型アップデートでは使えなくなります。</p>
+    <p>発売後に更新を出さず、SNSの発信も止まってしまうと、買う人・遊ぶ人の流れが止まり、Steamの表示も細くなります。</p>
+    <p><strong>直し方：</strong>大型アップデートやDLC、新機能の追加といった「伝える価値のある更新」に合わせて、可視性ラウンドを使います。細かい不具合修正だけで使うのはもったいないため、残り回数を確認して計画的に使います。更新のたびに、Steamのコミュニティ告知やSNSでも知らせると、買う人・遊ぶ人の流れが再び動き出します。</p>
+
+    <h2>原因6：遊んでもらう入口が1つしかない</h2>
+    <p>Steamだけが入口だと、Steamで見つけてもらえなければそれで終わりです。itch.ioのような無料で公開できる場所、ブラウザでそのまま遊べる場所、紹介サイト、実況動画など、入口が複数あれば、どこか1つが当たったときに遊ぶ人が流れ込みます。特に無料で遊べるブラウザゲームは、買う前のハードルが低いため、「まず遊んでもらう」ための入口になりやすい形です。</p>
+    <p><strong>直し方：</strong>Steamとは別に、無料で遊べる場所や紹介サイトへの掲載を用意します。当サイト「インディーズゲームの隠れ家」は、個人開発ゲームの紹介ページを無料で作り、掲載作品は週間ランキングにも参加できる仕組みです。掲載の申請は<a href="/submit">掲載申請のページ</a>から、開発者同士の交流や相談は<a href="/community">開発者コミュニティ（Discord）</a>も使えます。宣伝の全体像は<a href="/articles/promote-your-indie-game">自作ゲームを遊んでもらう方法と、掲載・週間ランキングの仕組み</a>にまとめています。</p>
+
+    <h2>どこで止まっているか、見分けるチェックリスト</h2>
+    <p>原因を1つずつ潰す前に、まず「どこで止まっているか」を確かめます。当てはまるものが多い場所から直すのが近道です。</p>
+    <ul>
+      <li>ストアページへのアクセス自体が少ない → 原因1・6。Steamの外で知ってもらう入口を増やす</li>
+      <li>アクセスはあるのにウィッシュリストが増えない → 原因3。カプセル画像・スクリーンショット・説明文の最初の一文を見直す</li>
+      <li>ウィッシュリストはあるのに発売日に売れない → 原因4。発売日の通知が届く相手が少ない、または価格・内容の判断で止まっている場合がある</li>
+      <li>似たゲームのページの「関連作品」に出てこない → 原因2。タグの上位20個と順番を見直す</li>
+      <li>発売直後は売れたのに、その後ぴたりと止まった → 原因5。大型アップデートと可視性ラウンドの計画を立てる</li>
+      <li>どこも当てはまらない → そもそも遊ぶ人の数が少ない場合がある。無料で遊べる場所や紹介サイトで、まず遊んでもらうところから始める</li>
+    </ul>
+    <p>「売れない」には、1つの理由ではなく、いくつかの理由が重なっている場合がほとんどです。原因を切り分け、直せる場所から1つずつ直すのが、確実な進め方です。</p>
+
+    <h2>よくある質問</h2>
+    <h3>ウィッシュリストが多ければ売れますか？</h3>
+    <p>ウィッシュリストの数そのものは、Steamの表示を上げる要因ではありません（Valveの公式ドキュメントでは、発売前の「Popular Upcoming」などの例外を除き、ウィッシュリストは表示の要因にならないとされています）。ウィッシュリストの価値は、発売時や割引時に購入希望者へ自動で通知が届くことにあります。集めたウィッシュリストを発売日の購入につなげられるかどうかが大事です。</p>
+    <h3>ストアページへのアクセスを増やせば、Steamでの表示は増えますか？</h3>
+    <p>いいえ。Valveの公式ドキュメントでは、ストアページへのアクセス数や、アクセスから購入への転換率は、Steamでの表示の要因にはならないと明記されています。アクセスが購入やプレイにつながって初めて、表示に影響します。アクセス集めそのものが目的にならないよう注意してください。</p>
+    <h3>売れないのは、ゲームが面白くないからですか？</h3>
+    <p>そうとは限りません。そもそも見つけてもらえていない場合が多く、面白さのせいだと決めつけるのは早いです。まず「見つけてもらえているか」「ページで内容が伝わっているか」「遊ぶ入口はあるか」の順に見直し、どこで止まっているかを切り分けるのが先です。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworks：Visibility on Steam（買う人・遊ぶ人が強い信号、アクセス数や転換率は表示の要因にならない）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/store/tags">Steamworks：Steam Tags（最低5つのタグ、上位20個が表示に使われる、タグの重み）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/wishlist">Steamworks：Wishlists（発売時・割引時・デモ公開時の通知、ウィッシュリストは表示の要因にならない）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility/update_rounds">Steamworks：Update Visibility Rounds（5回分、最大30日間または100万回表示、アーリーアクセスと正式リリースで共通）</a></li>
+    </ul>
+    <p>仕組みや条件は変更されることがあります。最新の内容は、必ず各サービスの公式ページで確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/why-indie-games-dont-sell">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
