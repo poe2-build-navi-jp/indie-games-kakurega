@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較｜インディーズゲームの隠れ家</title>
+<meta name="description" content="UnityとGodotを個人開発の視点で比較します。料金・ライセンス、2Dと3Dの得意分野、学習コスト、コミュニティとアセット、公開先の5つの軸で違いを整理し、どんな開発者にどちらが向くかを示します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unity-vs-godot-indie-dev">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較｜インディーズゲームの隠れ家">
+<meta property="og:description" content="UnityとGodotを個人開発の視点で比較します。料金・ライセンス、2Dと3Dの得意分野、学習コスト、コミュニティとアセット、公開先の5つの軸で違いを整理し、どんな開発者にどちらが向くかを示します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/unity-vs-godot-indie-dev.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Unity vs Godot 個人開発",
+     "item": "https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較",
+   "description": "UnityとGodotを個人開発の視点で比較します。料金・ライセンス、2Dと3Dの得意分野、学習コスト、コミュニティとアセット、公開先の5つの軸で違いを整理し、どんな開発者にどちらが向くかを示します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/unity-vs-godot-indie-dev.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "個人開発でUnityとGodotはどちらも無料で使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "どちらも無料で始められます。GodotはMITライセンスの無料・オープンソースで、どれだけ売れてもロイヤリティはありません。Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満なら無料で使えます。条件を超えると有料プランが必要になります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "2Dゲームを作るならUnityとGodotのどちらが向いていますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2D中心のゲームならGodotが向いています。Godotは2D専用の機能を備えた軽いエンジンで、公式の入門チュートリアルも2Dから始める作りになっています。Unityも2Dに対応していますが、2Dだけを作るならGodotのほうが軽快に始められます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "3Dゲームを作るならUnityとGodotのどちらが向いていますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "3Dをしっかり作りたいならUnityが向いています。Unityは3Dの機能が豊富で、日本語の解説やQ&Aが多く、有料・無料のアセットを買える公式ストアもあります。Godotも3Dに対応していますが、3Dの機能や情報量ではUnityが上回ります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "UnityとGodotのあいだで、途中でエンジンを乗り換えられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "技術的には可能ですが、現実的には作り直しに近くなります。UnityはC#、GodotはGDScript（C#も可）と使う言語が違い、画面の組み立て方や仕組みの作り方もエンジンごとに違うため、コードも画面もそのまま移せません。乗り換えるなら、作り始める前に決めるのがいちばんです。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/unity-vs-godot-indie-dev">日本語</a> / <a href="/en/articles/unity-vs-godot-indie-dev">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Unity vs Godot 個人開発</p>
+
+  <article class="prose">
+    <h1>Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p><strong>結論から言えば、UnityとGodotに「どちらが勝ち」という答えはありません。お金をかけずに2D中心のゲームを軽く作りたいならGodot、3Dをしっかり作りたい・情報量やアセットの豊富さを重視するならUnity、というのが個人開発での分かれ目です。</strong>この記事では、料金・ライセンス、2Dと3Dの得意分野、学習コスト、コミュニティとアセット、公開先の5つの軸で、UnityとGodotを一対一で比べます。Unreal EngineやRPGツクールMZ、Ren'Pyも含めたエンジン選び全体の話は<a href="/articles/choose-game-engine-beginners">ゲーム開発エンジンの選び方｜初心者が最初に選ぶときの判断軸</a>にまとめています。</p>
+
+    <h2>一目でわかる比較表</h2>
+    <table class="rank-table">
+      <thead>
+        <tr><th>比較の軸</th><th>Unity</th><th>Godot</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>料金・ライセンス</td><td>Personalは条件付きで無料（直近12か月の収益＋資金調達が20万ドル未満）。超えると有料プランへ</td><td>MITライセンスの無料・オープンソース。ロイヤリティなし</td></tr>
+        <tr><td>使う言語</td><td>C#</td><td>GDScript（C#も可）</td></tr>
+        <tr><td>2Dの得意度</td><td>対応しているが、2D専用ではない</td><td>2D専用の機能を備え、軽快に作れる</td></tr>
+        <tr><td>3Dの得意度</td><td>3Dの機能が豊富で、個人開発の3Dでは第一候補</td><td>3Dに対応しているが、機能や情報量ではUnityに及ばない</td></tr>
+        <tr><td>学習コスト・情報量</td><td>日本語の解説やQ&amp;Aが多く、分からないときに答えが見つかりやすい</td><td>公式チュートリアルが整っているが、日本語の情報量はUnityより少ない</td></tr>
+        <tr><td>アセット</td><td>有料・無料のアセットを買える公式ストア（Asset Store）がある</td><td>公式ストアはなく、オープンソースの素材や自作が中心</td></tr>
+        <tr><td>公開先</td><td>ブラウザ・PC・スマホに対応。家庭用ゲーム機は有料プランが必要</td><td>ブラウザ・PC・スマホに対応。家庭用ゲーム機への書き出しは公式にはなく、外部の移植サービスが必要</td></tr>
+      </tbody>
+    </table>
+    <p>表だけでは決めにくい人のために、以下で5つの軸をひとつずつ見ていきます。</p>
+
+    <h2>料金・ライセンス：売れても0円なのはGodotだけ</h2>
+    <p>料金の違いは、UnityとGodotのいちばん大きな分かれ目です。</p>
+    <h3>Godot：無料・オープンソースで、ロイヤリティなし</h3>
+    <p>GodotはMITライセンスの無料・オープンソースのゲームエンジンで、ロイヤリティはありません。どれだけ売れても、エンジンへの支払いは発生しません。始めるお金も、売れたあとのお金も0円です。個人開発で「売れたらどうなるか」を気にせず作りたい人には、この条件がいちばん気楽です。</p>
+    <h3>Unity：Personalは条件付きで無料、超えると有料プランへ</h3>
+    <p>Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満なら無料で使えます。条件を超えると有料プランが必要になります。始める段階ではほとんどの個人開発者が無料の範囲に収まりますが、売上だけでなく、受けた資金（出資や助成金など）も条件に数えられる点には注意が必要です。料金やライセンスの条件は変わることがあるため、公開や販売の前には各公式ページで最新の条件を確認してください。</p>
+
+    <h2>2D・3Dの得意分野：2DならGodot、3DならUnity</h2>
+    <p>作りたい見た目が2Dか3Dかで、向いているエンジンははっきり分かれます。</p>
+    <h3>2D中心ならGodotが軽い</h3>
+    <p>Godotは2Dと3Dの両方に対応していますが、2D専用の機能を備えた軽いエンジンです。公式ドキュメントの入門チュートリアル「Your first 2D game」も2Dから始める作りになっています。2Dの短編やドット絵のゲームを作るなら、Godotのほうが軽快に始められます。エディタ自体も軽く、古いパソコンでも動きやすいのが個人開発では助かります。</p>
+    <h3>3Dをしっかり作るならUnity</h3>
+    <p>3Dをしっかり作りたい場合は、Unityが第一候補です。3Dの機能が豊富で、ライティングや物理演算、アニメーションなど、3Dに必要な仕組みがそろっています。Godotも3Dに対応していますが、3Dの機能の幅や、3Dの作り方を解説した情報の量ではUnityが上回ります。3Dにこだわるなら、Unityから始めるほうが遠回りになりにくいでしょう。</p>
+
+    <h2>学習コストと言語：GDScriptかC#か</h2>
+    <p>覚える言語の違いも、選び方のポイントです。</p>
+    <h3>GodotはGDScript、UnityはC#</h3>
+    <p>GodotではGDScriptという専用の言語を使います。Pythonに似た書き方で、ゲーム開発専用に作られた言語のため、覚えることが比較的少なく、初心者にも取り組みやすい言語です。C#も使えますが、ブラウザ向けの書き出しではGodot 4のC#プロジェクトは今のところ対応していないため、ブラウザ公開を考えている場合はGDScriptで作るのが無難です。</p>
+    <p>UnityではC#を使います。C#はゲーム開発以外でも使われる汎用的な言語で、覚えた知識が他の開発にも流用できます。反面、GDScriptより覚えることの幅は広くなります。プログラミングの経験がある人や、将来ほかの開発にも使いたい人にはC#のほうが向いています。</p>
+    <h3>公式チュートリアルは両方とも整っている</h3>
+    <p>学習のしやすさでは、両方のエンジンとも公式の入門チュートリアルが整っています。Godotには初めての2Dゲームを段階的に作る入門チュートリアルがあり、Unityにも公式の学習コンテンツがあります。チュートリアルに沿って手を動かす始め方は、どちらのエンジンでも同じです。違いが出るのは、チュートリアルを終えたあとです。分からないことが出たときに、日本語の解説やQ&amp;Aの量ではUnityが頼れます。Godotも日本語の情報は増えていますが、Unityほどの量はありません。</p>
+
+    <h2>コミュニティ・情報量とアセット：Unityの厚み、Godotの身軽さ</h2>
+    <p>エンジンを選ぶときは、エンジンそのものだけでなく、まわりの「厚み」も見ておく必要があります。</p>
+    <h3>Unityは情報量とAsset Storeが強み</h3>
+    <p>Unityは個人開発でもっとも使われている商用エンジンのひとつで、日本語の解説記事や動画、Q&amp;Aが豊富です。分からないときに検索すれば答えが見つかりやすいのは、最初の1本を作るときの大きな助けになります。また、有料・無料のアセットを買える公式ストア（Asset Store）があり、キャラクターや背景、効果音などを買って使うことで、作る時間を短くできます。アセットを買うお金はかかりますが、絵や音を自分で用意できない個人開発者には頼れる仕組みです。</p>
+    <h3>Godotはコミュニティ主導で、身軽に使える</h3>
+    <p>Godotはコミュニティ主導で開発されているオープンソースのエンジンで、公式ドキュメントやフォーラムが整っています。公式ストアはないため、アセットはオープンソースの素材や自作が中心になります。反面、エンジン自体が無料で軽いため、「買うものがない」ぶん身軽に始められます。絵や音を自分で用意できる人や、素材にこだわらない短編を作る人には、この身軽さが合います。</p>
+
+    <h2>公開先・収益化：ブラウザとPCは両方、家庭用ゲーム機はUnity</h2>
+    <p>作ったゲームをどこで遊んでもらうかでも、違いが出ます。</p>
+    <h3>ブラウザ・PC・スマホはどちらも対応</h3>
+    <p>ブラウザで遊べる形の公開は、GodotもUnityも対応しています。GodotはHTML5への書き出しに対応し、UnityはWebGLへの書き出しに対応しています。リンクを踏んだ人がそのまま遊び始められるブラウザ公開は、最初の1本の公開先として向いています。PC向けのダウンロード販売やスマホアプリとしての公開も、どちらでも可能です。公開先の選び方そのものは<a href="/articles/where-to-publish-indie-games">個人開発ゲームの公開先の選び方</a>にまとめています。</p>
+    <h3>家庭用ゲーム機はUnityが有利、Godotは外部の移植が必要</h3>
+    <p>家庭用ゲーム機（Nintendo SwitchやPlayStation、Xbox）への公開は、Unityのほうが現実的です。Unityでは有料プラン（Unity Pro）か、プラットフォーム側が提供するライセンスキーがあれば、エンジン内で家庭用ゲーム機向けに書き出せます。Godotは、公式によれば家庭用ゲーム機メーカーのライセンス条件のため、オープンソースの書き出しを提供できず、家庭用ゲーム機への移植は外部の移植サービスに頼る形になります。最初の1本で家庭用ゲーム機を狙う人は少ないですが、将来の選択肢として覚えておく価値があります。</p>
+    <p>収益化の面では、Godotはどれだけ売れてもエンジンへの支払いがないため、売上のすべてが自分のものになります。UnityはPersonalの条件を超えると有料プランの費用がかかりますが、20万ドルという条件は個人開発の最初の1本ではまず超えません。収益化の仕組みそのもの（Steamでの販売や広告など）はエンジンではなく公開先で決まるため、公開先の選び方とあわせて考えるのが大事です。</p>
+
+    <h2>どんな個人開発者にどちらが向くか</h2>
+    <h3>Godotが向いている人</h3>
+    <ul>
+      <li>2D中心の短編やドット絵のゲームを作りたい人</li>
+      <li>お金をかけずに、売れたあとも支払いを気にせず作りたい人</li>
+      <li>軽いエディタで、古いパソコンでも快適に作りたい人</li>
+      <li>GDScriptで、ゲーム専用の言語から少しずつ覚えたい人</li>
+    </ul>
+    <h3>Unityが向いている人</h3>
+    <ul>
+      <li>3Dをしっかり作りたい人</li>
+      <li>日本語の解説やQ&amp;Aの量を重視する人</li>
+      <li>Asset Storeで素材を買って、作る時間を短くしたい人</li>
+      <li>将来、家庭用ゲーム機への公開も視野に入れている人</li>
+      <li>C#の知識を、ゲーム開発以外にも流用したい人</li>
+    </ul>
+    <p>どちらか決めきれないときは、公式の入門チュートリアルを両方とも30分ずつ触ってみてください。画面の見やすさや、チュートリアルの進めやすさで決めるのも、立派な選び方です。決めたあとは、最初の1本が終わるまで乗り換えないこと。乗り換えるたびに、覚え直す時間が増えて完成が遠のきます。作り始める前の準備と最初の1週間の進め方は、<a href="/articles/game-dev-beginner-first-steps">ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方</a>にまとめています。</p>
+
+    <h2>よくある質問</h2>
+    <h3>個人開発でUnityとGodotはどちらも無料で使えますか？</h3>
+    <p>どちらも無料で始められます。GodotはMITライセンスの無料・オープンソースで、どれだけ売れてもロイヤリティはありません。Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満なら無料で使えます。条件を超えると有料プランが必要になります。</p>
+    <h3>2Dゲームを作るならUnityとGodotのどちらが向いていますか？</h3>
+    <p>2D中心のゲームならGodotが向いています。Godotは2D専用の機能を備えた軽いエンジンで、公式の入門チュートリアルも2Dから始める作りになっています。Unityも2Dに対応していますが、2Dだけを作るならGodotのほうが軽快に始められます。</p>
+    <h3>3Dゲームを作るならUnityとGodotのどちらが向いていますか？</h3>
+    <p>3Dをしっかり作りたいならUnityが向いています。Unityは3Dの機能が豊富で、日本語の解説やQ&amp;Aが多く、有料・無料のアセットを買える公式ストアもあります。Godotも3Dに対応していますが、3Dの機能や情報量ではUnityが上回ります。</p>
+    <h3>UnityとGodotのあいだで、途中でエンジンを乗り換えられますか？</h3>
+    <p>技術的には可能ですが、現実的には作り直しに近くなります。UnityはC#、GodotはGDScript（C#も可）と使う言語が違い、画面の組み立て方や仕組みの作り方もエンジンごとに違うため、コードも画面もそのまま移せません。乗り換えるなら、作り始める前に決めるのがいちばんです。</p>
+
+    <h2>参考・出典</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/about/introduction.html">Godot Engine 公式ドキュメント「Introduction」</a>（Godotは無料・オープンソース、MITライセンス、ロイヤリティなし。2Dと3Dの両方に対応）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/about/faq.html">Godot Engine 公式ドキュメント「Frequently asked questions」</a>（MITライセンス、使える言語はGDScript・C#・C++、家庭用ゲーム機への書き出しは公式には提供できない）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot Engine 公式ドキュメント「Your first 2D game」</a>（初めての2Dゲームを段階的に作る入門チュートリアル）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html">Godot Engine 公式ドキュメント「Exporting for the Web」</a>（HTML5への書き出し。Godot 4のC#プロジェクトはブラウザへ書き出せない）</li>
+      <li><a href="https://support.unity.com/hc/en-us/articles/28114350573460-Which-Unity-Editor-license-should-I-use-purchase">Unity サポート「Which Unity Editor license should I use/purchase?」</a>（Unity Personalは直近12か月の収益と資金調達の合計20万ドル未満で無料。家庭用ゲーム機向けにはUnity Proまたはプラットフォーム側のライセンスキーが必要）</li>
+      <li><a href="https://unity.com/products/unity-personal">Unity 公式「Download Unity Personal」</a>（Unity Personalは直近12か月の収益と資金調達が20万ドル未満なら無料）</li>
+      <li><a href="https://docs.unity3d.com/2022.3/Documentation/Manual/webgl-technical-overview.html">Unity マニュアル「WebGL: Technical overview」</a>（UnityのWebGL書き出しでブラウザ向けに公開できる）</li>
+    </ul>
+    <p>料金やライセンスの条件は変わることがあるため、公開や販売の前には各公式ページで最新の条件を確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/unity-vs-godot-indie-dev">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
