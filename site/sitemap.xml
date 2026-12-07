@@ -1317,4 +1317,34 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-survival-recommendations"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-survival-recommendations"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/game-dev-study-methods</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-study-methods"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-study-methods"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/game-dev-study-methods</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-study-methods"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-study-methods"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-games-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-games-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-games-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-games-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-games-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-games-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-farming-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-farming-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-farming-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-farming-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-farming-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-farming-recommendations"/>
+  </url>
 </urlset>
