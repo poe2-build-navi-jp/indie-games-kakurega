@@ -637,4 +637,34 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/finish-your-game"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/finish-your-game"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/steam-store-page-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-store-page-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-store-page-guide"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/steam-store-page-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-store-page-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-store-page-guide"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-game-marketing</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-marketing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-marketing"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-game-marketing</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-marketing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-marketing"/>
+  </url>
 </urlset>
