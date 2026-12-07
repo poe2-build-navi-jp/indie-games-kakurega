@@ -1497,4 +1497,34 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-x-account-operation"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-x-account-operation"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-management-tycoon-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-management-tycoon-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-management-tycoon-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-management-tycoon-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-management-tycoon-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-management-tycoon-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/game-streamer-request-followup</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-streamer-request-followup"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-streamer-request-followup"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/game-streamer-request-followup</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-streamer-request-followup"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-streamer-request-followup"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/x-ads-game-promotion-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/x-ads-game-promotion-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/x-ads-game-promotion-guide"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/x-ads-game-promotion-guide</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/x-ads-game-promotion-guide"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/x-ads-game-promotion-guide"/>
+  </url>
 </urlset>
