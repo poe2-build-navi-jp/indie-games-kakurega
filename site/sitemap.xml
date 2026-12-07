@@ -1257,4 +1257,34 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/free-mystery-puzzle-games"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/free-mystery-puzzle-games"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-action-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-action-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-action-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-action-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-action-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-action-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-metroidvania-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-metroidvania-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-metroidvania-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-metroidvania-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-metroidvania-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-metroidvania-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-games-steam-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-games-steam-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-games-steam-recommendations"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-games-steam-recommendations</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-games-steam-recommendations"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-games-steam-recommendations"/>
+  </url>
 </urlset>
