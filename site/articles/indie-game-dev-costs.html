@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発ゲームにかかる費用を、公式情報だけで整理します。Steam 100ドル、App Store 年額99ドル、Google Play 25ドルなどの公開に必須の費用、Godot・Unity・Unreal Engineなどエンジンの費用、素材や宣伝・外注の任意の費用、そして0円で始められる範囲をまとめました。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-costs">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-costs">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-costs">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-costs">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金｜インディーズゲームの隠れ家">
+<meta property="og:description" content="個人開発ゲームにかかる費用を、公式情報だけで整理します。Steam 100ドル、App Store 年額99ドル、Google Play 25ドルなどの公開に必須の費用、Godot・Unity・Unreal Engineなどエンジンの費用、素材や宣伝・外注の任意の費用、そして0円で始められる範囲をまとめました。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-costs">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-dev-costs.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発ゲームにかかる費用",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-dev-costs"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金",
+   "description": "個人開発ゲームにかかる費用を、公式情報だけで整理します。Steam 100ドル、App Store 年額99ドル、Google Play 25ドルなどの公開に必須の費用、Godot・Unity・Unreal Engineなどエンジンの費用、素材や宣伝・外注の任意の費用、そして0円で始められる範囲をまとめました。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-dev-costs",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-dev-costs.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "個人開発ゲームは0円で公開できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できます。無料のエンジン（GodotやRen'Pyなど）で作り、itch.ioで公開すれば、公開までの必須の費用は0円です。Steamやスマホのストアに出す場合は、それぞれ登録料が別途かかります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Steamでゲームを出すのに最低いくらかかりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Steam Directの登録料として、1作品あたり100ドルがかかります。この100ドルは返金されませんが、作品の調整後総収益が1000ドルに達したあとの支払いで返ってきます。エンジンや素材を無料のものでまかなえば、Steamに出すための必須の費用はこの100ドルだけです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "スマホのストアに出すにはいくらかかりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "App Storeに出すにはApple Developer Programの年額99ドル、Google Playに出すには一度きりの登録料25ドルがかかります。Appleの99ドルは毎年かかる年会費で、Google Playの25ドルは一度払えば更新はありません。金額はドル建てで、地域によって現地通貨での表示になる場合があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ゲームエンジンは無料で使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "多くは無料で始められます。GodotとRen'Pyは完全無料のオープンソースで、収益がいくらになっても料金はかかりません。Unity Personalは直近12か月の収益・資金調達が20万ドル未満なら無料、Unreal Engineは1作品の生涯総収益が100万ドルを超えるまでは無料で、超えた分に5%のロイヤリティがかかります。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-dev-costs">日本語</a> / <a href="/en/articles/indie-game-dev-costs">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発ゲームにかかる費用</p>
+
+  <article class="prose">
+    <h1>個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>個人開発ゲームにかかる費用の答えを先に書くと、<strong>作って公開するだけなら0円から始められます</strong>。無料のエンジンで作り、無料で公開できる場所を選べば、必須の費用はかかりません。お金がかかるのは、Steamやスマホのストアなど「有料の公開先」を選んだときと、素材や宣伝・外注など「任意で足すもの」です。この記事では、費用を「公開に必須の費用」「エンジン・ツールの費用」「素材・アセットの費用」「任意の費用」の4つに分けて、公式情報だけで整理します。金額はすべてドル建てで書いています。円換算はしません。売れたあとの手数料や「いくら稼げるか」の話は、この記事では扱いません。そちらは<a href="/articles/indie-game-revenue">個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理する</a>で整理しています。価格の決め方や売り方は<a href="/articles/indie-game-monetization-strategy">インディーゲームの収益化の設計｜価格設定と無料から有料への導線</a>を参照してください。</p>
+
+    <h2>費用の全体像：4つの分類で考える</h2>
+    <p>個人開発ゲームの費用は、次の4つに分けると見通しがよくなります。「必須」と「任意」を分けるのがポイントです。</p>
+    <ul>
+      <li><strong>公開に必須の費用</strong>：選んだ公開先の登録料。itch.ioなら0円、Steamなら1作品100ドル、App Storeなら年額99ドル、Google Playなら一度きり25ドル</li>
+      <li><strong>エンジン・ツールの費用</strong>：ゲームを作る道具の料金。GodotやRen'Pyは完全無料、UnityやUnreal Engineは収益が一定額を超えるまでは無料</li>
+      <li><strong>素材・アセットの費用</strong>：絵・音楽・効果音などの素材。無料のものも多く、有料のものは価格がさまざま</li>
+      <li><strong>任意の費用</strong>：宣伝・外注・翻訳・自分のサイトなど。なくても公開はできるが、質や届く範囲を広げるために使うお金</li>
+    </ul>
+    <p>この4つのうち、必ずかかるのは最初の「公開に必須の費用」だけで、それも公開先しだいです。あとの3つは、無料の選択肢だけでまかなうこともできます。</p>
+
+    <h2>公開に必須の費用：公開先ごとに違う登録料</h2>
+    <p>ゲームを公開する場所によって、必須の費用は0円から年額99ドルまで変わります。いずれも各サービスの公式ページで確認した数字です（2026年12月7日時点）。</p>
+    <ul>
+      <li><strong>itch.io：0円</strong>。公開自体に登録料はかからず、審査もありません。売れたときに開発者が決めた取り分と決済手数料が引かれる仕組みです</li>
+      <li><strong>Steam：1作品あたり100ドル</strong>。Steam Directの登録料で、返金はされませんが、作品の調整後総収益が1000ドルに達したあとの支払いで返ってきます</li>
+      <li><strong>App Store：年額99ドル</strong>。Apple Developer Programの会員費で、アプリの本数に関係なく毎年かかります。地域によっては現地通貨での表示になります</li>
+      <li><strong>Google Play：一度きり25ドル</strong>。Play Consoleの登録料で、一度払えば更新はありません。アプリの本数にも関係しません</li>
+    </ul>
+    <p>Steamに出す場合、100ドルは1作品ごとの費用です。2作品目を出すときは、もう一度100ドルがかかります。App StoreとGoogle Playはアカウントごとの費用なので、2本目以降のアプリに追加の登録料はかかりません。なお、Epic Games Storeの公開手続きや審査については、この記事では金額を断定しません。販売時の手数料の数字は<a href="/articles/indie-game-revenue">収益化の窓口と手数料の記事</a>で整理しています。</p>
+
+    <h3>「必須の費用」の最小パターン</h3>
+    <p>公開先の選び方で、必須の費用はこう変わります。</p>
+    <ul>
+      <li><strong>itch.ioだけなら0円</strong>。初めての公開や、無料ゲームの公開に向いています</li>
+      <li><strong>Steamだけなら100ドル</strong>。PCゲームのいちばん大きな売り場に出すための費用です</li>
+      <li><strong>スマホ両ストアなら、初年度124ドル（99ドル＋25ドル）</strong>。2年目以降はAppleの99ドルだけが毎年かかります</li>
+    </ul>
+    <p>登録料のほかに、税金の手続き（Steamworksやitch.ioのタックス・インタビューなど）が必要になる場合があります。手続き自体に料金はかかりませんが、書類や口座の準備が必要です。日本在住でも必要な手続きがある点は、<a href="/articles/indie-game-revenue">収益化の窓口と手数料の記事</a>のチェックリストでも触れています。</p>
+
+    <h2>エンジン・ツールの費用：無料で始められるものが多い</h2>
+    <p>ゲームエンジンは、個人開発では無料で始められるものがほとんどです。ただし「無料の条件」がエンジンごとに違うので、収益が増えたときの条件を確認しておくことが大事です。いずれも各エンジンの公式ページで確認した内容です（2026年12月7日時点）。</p>
+    <ul>
+      <li><strong>Godot：完全無料</strong>。MITライセンスのオープンソースで、収益がいくらになっても料金やロイヤリティはかかりません</li>
+      <li><strong>Ren'Py：完全無料</strong>。ビジュアルノベル向けのオープンソースエンジンで、商用利用でも料金はかかりません</li>
+      <li><strong>Unity：Personalは無料（条件あり）</strong>。直近12か月の収益・資金調達が20万ドル未満なら、Unity Personalを無料で使えます。20万ドルを超えるとUnity Proが必要になり、Unity Proは月額210ドルです</li>
+      <li><strong>Unreal Engine：100万ドルまでは無料</strong>。1作品の生涯総収益が100万ドルを超えるまでは無料で、超えた分に5%のロイヤリティがかかります。Epic Games Storeでの売上はロイヤリティの対象外です</li>
+    </ul>
+    <p>個人開発の最初の1作では、Godot・Ren'Py・Unity Personal・Unreal Engineのいずれも、エンジンの料金は0円で始められます。料金が発生するのは、売上が大きく伸びたあとの話です。だからこそ、エンジン選びでは料金よりも「作りたいジャンルに合っているか」「学びやすいか」で選ぶのが現実的です。エンジンの有料アセットや追加サービスは別料金になることがあるため、買う前に各ストアの表示価格を確認してください。</p>
+    <p>ブラウザゲームを作る場合、HTMLやJavaScriptで直接作る方法もあり、その場合はエンジンの料金はかかりません。ただし、作る手間や対応範囲は自分で引き受けることになります。</p>
+
+    <h2>素材・アセットの費用：無料から有料まで幅がある</h2>
+    <p>絵・音楽・効果音・フォントなどの素材は、費用の幅がいちばん大きい分野です。無料で使えるものも多く、有料のものは1点数ドルから数百ドルまで価格がさまざまで、決まった相場はありません。そのため、この記事では素材の具体的な価格は挙げません。代わりに、費用を抑える考え方を整理します。</p>
+    <ul>
+      <li><strong>無料の素材を使う</strong>：無料の素材集や、オープンソースの素材があります。使う前に、商用利用ができるか、クレジット表示が必要か、改変できるかといったライセンス条件を必ず確認してください。無料でも条件が付いている場合があります</li>
+      <li><strong>自分で作る</strong>：ドット絵やBGMを自分で作れば、素材の費用は0円です。代わりに自分の時間がかかります。作る道具にも無料のものが多くあります</li>
+      <li><strong>有料のアセットを買う</strong>：エンジンのアセットストアなどで、完成度の高い素材を買う方法です。買う前に、ライセンスの範囲（商用利用の可否、配布の可否）と、自分のゲームに合うかを確認してください。買い切りかサブスクリプションかも、ストアごとに違います</li>
+    </ul>
+    <p>素材でいちばん注意したいのは、「無料だから何でも使える」と思い込むことです。画像検索で見つけた画像や、生成AIで作った素材にも、それぞれ利用条件があります。公開する前に、使う素材すべての出どころと条件を確認しておくことが、費用以上に大事な準備です。</p>
+
+    <h2>任意の費用：宣伝・外注・翻訳は「なくても公開できる」お金</h2>
+    <p>ここからの費用は、公開に必須ではありません。質を上げたり、より多くの人に届けたりするために、任意で使うお金です。いずれも決まった価格はなく、頼む内容や相手によって大きく変わります。</p>
+    <ul>
+      <li><strong>宣伝</strong>：SNSでの発信や紹介サイトへの掲載は無料でできます。有料広告を出す場合は、出す金額を自分で決める仕組みが一般的です。宣伝の方法については、<a href="/articles/promote-your-indie-game">自作ゲームを遊んでもらう方法と、掲載・週間ランキングの仕組み</a>も参照してください</li>
+      <li><strong>外注</strong>：絵・音楽・プログラミングの一部をほかの人に頼む場合の費用です。頼む範囲と相手によって金額が決まるため、相場として確実な数字はありません。依頼する前に、納品物の範囲と料金、権利の扱いを文章で確認しておくことが大事です</li>
+      <li><strong>翻訳</strong>：ゲームをほかの言語に対応させる場合の費用です。自分で翻訳すれば0円ですが、ほかの言語の買い手に届けるには、その言語での自然な文章が必要です。翻訳を頼む場合も、外注と同じく金額は案件ごとに決まります</li>
+      <li><strong>自分のサイト・ドメイン</strong>：ゲームの紹介ページを自分のサイトで持つ場合、ドメインやサーバーの費用が別途かかることがあります。itch.ioやSteamのストアページだけでも公開はできるため、必須ではありません</li>
+    </ul>
+    <p>任意の費用は、「かけた分だけ売れる」というものではありません。まずは無料の範囲で公開し、遊んでもらえる仕組みができてから、効果の見込めるものにだけお金を使う順序が、個人開発では無理のない形です。</p>
+
+    <h2>0円で始める範囲：無料ルートの具体例</h2>
+    <p>ここまでを組み合わせると、0円で公開まで行けるルートが見えてきます。</p>
+    <ul>
+      <li><strong>エンジン</strong>：Godot（完全無料）やRen'Py（完全無料）を使う</li>
+      <li><strong>素材</strong>：無料の素材を使うか、自分で作る。ライセンス条件は使う前に確認する</li>
+      <li><strong>公開先</strong>：itch.ioで無料公開する。登録料は0円で、審査もありません</li>
+      <li><strong>宣伝</strong>：SNSでの発信や、紹介サイトへの掲載申請など、無料の方法から始める</li>
+    </ul>
+    <p>この組み合わせなら、作るための道具も、公開する場所も、宣伝の入口も、すべて0円でそろいます。かかるのは自分の時間だけです。Steamに出したい場合は、ここに100ドルの登録料が加わります。スマホのストアに出したい場合は、App Storeの年額99ドルか、Google Playの25ドルのどちらか、または両方が加わります。「まず0円で公開して、遊んでもらえることが確かめられたら、有料の公開先へ広げる」という順序なら、最初の出費を抑えたまま始められます。</p>
+
+    <h2>公開前に確認するチェックリスト</h2>
+    <ul>
+      <li>公開先を決め、その登録料を確認したか（itch.io 0円、Steam 100ドル、App Store 年額99ドル、Google Play 25ドル）</li>
+      <li>使うエンジンの無料の条件を確認したか（Unityは20万ドル、Unreal Engineは100万ドルの境目がある）</li>
+      <li>使う素材すべてのライセンス条件（商用利用・クレジット表示・改変）を確認したか</li>
+      <li>税金の手続きなど、登録料以外に必要な準備を確認したか</li>
+      <li>宣伝・外注・翻訳にお金をかける場合は、かけたあとに何が得られるかを決めてあるか</li>
+      <li>売れたあとの手数料や価格の考え方は、<a href="/articles/indie-game-revenue">収益化の窓口と手数料の記事</a>と<a href="/articles/indie-game-monetization-strategy">収益化の設計の記事</a>で確認したか</li>
+      <li>料金や条件は変わることがあるため、公開直前に各サービスの公式ページで最新版を確認する</li>
+    </ul>
+
+    <h2>よくある質問</h2>
+    <h3>個人開発ゲームは0円で公開できますか？</h3>
+    <p>できます。無料のエンジン（GodotやRen'Pyなど）で作り、itch.ioで公開すれば、公開までの必須の費用は0円です。Steamやスマホのストアに出す場合は、それぞれ登録料が別途かかります。</p>
+    <h3>Steamでゲームを出すのに最低いくらかかりますか？</h3>
+    <p>Steam Directの登録料として、1作品あたり100ドルがかかります。この100ドルは返金されませんが、作品の調整後総収益が1000ドルに達したあとの支払いで返ってきます。エンジンや素材を無料のものでまかなえば、Steamに出すための必須の費用はこの100ドルだけです。</p>
+    <h3>スマホのストアに出すにはいくらかかりますか？</h3>
+    <p>App Storeに出すにはApple Developer Programの年額99ドル、Google Playに出すには一度きりの登録料25ドルがかかります。Appleの99ドルは毎年かかる年会費で、Google Playの25ドルは一度払えば更新はありません。金額はドル建てで、地域によって現地通貨での表示になる場合があります。</p>
+    <h3>ゲームエンジンは無料で使えますか？</h3>
+    <p>多くは無料で始められます。GodotとRen'Pyは完全無料のオープンソースで、収益がいくらになっても料金はかかりません。Unity Personalは直近12か月の収益・資金調達が20万ドル未満なら無料、Unreal Engineは1作品の生涯総収益が100万ドルを超えるまでは無料で、超えた分に5%のロイヤリティがかかります。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/gettingstarted/appfee">Steamworks：Steam Direct Fee（1作品100ドル、1000ドル到達後の返還）</a></li>
+      <li><a href="https://developer.apple.com/programs/">Apple：Apple Developer Program（年額99ドル）</a></li>
+      <li><a href="https://support.google.com/googleplay/android-developer/answer/6112435?hl=en">Google Play Consoleヘルプ：Get started with Play Console（25ドルの一度きりの登録料）</a></li>
+      <li><a href="https://itch.io/docs/creators/payments.amp">itch.io：Accepting Payments and Getting Paid（公開の仕組みと取り分）</a></li>
+      <li><a href="https://docs.godotengine.org/en/4.3/about/introduction.html">Godot：Introduction（完全無料・MITライセンスのオープンソース）</a></li>
+      <li><a href="https://www.renpy.org/why.html">Ren'Py：Why Ren'Py?（無料のオープンソース、商用利用でも料金なし）</a></li>
+      <li><a href="https://unity.com/products/unity-personal?currency=USD">Unity：Unity Personal（20万ドル未満は無料、Proは月額210ドル）</a></li>
+      <li><a href="https://www.unrealengine.com/license">Unreal Engine：Licensing options（100万ドルまでは無料、超えた分に5%のロイヤリティ）</a></li>
+    </ul>
+    <p>料金や条件は変更されることがあります。最新の数字は、必ず各サービスの公式ページで確認してください。売れたあとの手数料については<a href="/articles/indie-game-revenue">個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理する</a>、価格の決め方については<a href="/articles/indie-game-monetization-strategy">インディーゲームの収益化の設計｜価格設定と無料から有料への導線</a>を参照してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/indie-game-dev-costs">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

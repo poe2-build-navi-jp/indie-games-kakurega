@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is a Steam Wishlist? How It Works, Notifications &amp; Visibility | Indie Games Kakurega</title>
+<meta name="description" content="A Steam wishlist is a free way to ask Steam to remember a game you are interested in. This guide explains how wishlist notifications work, the two-week cooldown, whether wishlists affect visibility, and what developers can see — using only official Steamworks documentation.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="What Is a Steam Wishlist? How It Works, Notifications &amp; Visibility | Indie Games Kakurega">
+<meta property="og:description" content="A Steam wishlist is a free way to ask Steam to remember a game you are interested in. This guide explains how wishlist notifications work, the two-week cooldown, whether wishlists affect visibility, and what developers can see — using only official Steamworks documentation.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/what-is-steam-wishlist-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Top",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What Is a Steam Wishlist?",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "What Is a Steam Wishlist? How It Works, Notifications & Visibility",
+   "description": "A Steam wishlist is a free way to ask Steam to remember a game you are interested in. This guide explains how wishlist notifications work, the two-week cooldown, whether wishlists affect visibility, and what developers can see — using only official Steamworks documentation.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/what-is-steam-wishlist-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Lab"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does adding a game to my Steam wishlist cost anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Wishlisting is free — it only records that you are interested in a game. You only pay if you later decide to buy the game, at launch or during a sale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why am I not getting notifications for a game on my wishlist?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There are a few possible reasons. Steam only sends notifications to players who have verified their email address, and players can turn off some or all of these emails in their email preferences. There is also a cooldown of about two weeks between notifications about the same game. Sale notifications only go out for discounts of 20% or more, lasting over 8 hours, that apply to the lowest-priced package."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you predict sales from the number of wishlists?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no officially confirmed way to do that. Steamworks documentation states there is no formula to accurately predict sales from wishlists. People wishlist for different reasons — some buy on launch day, others wait for a sale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the wishlist count shown on the store page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Wishlist additions, deletions, and purchases are visible to the developer in the Sales & Activation Reports portal in Steamworks. Ordinary players cannot see the count on the public store page."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/what-is-steam-wishlist">日本語</a> / <a href="/en/articles/what-is-steam-wishlist">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; What Is a Steam Wishlist?</p>
+
+  <article class="prose">
+    <h1>What Is a Steam Wishlist? How It Works, Notifications &amp; Visibility</h1>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+
+    <p>A Steam wishlist is a <strong>free way to ask Steam to remember a game you are interested in</strong>. Once a game is on your wishlist, Steam automatically notifies you when it <strong>launches, goes on sale, or releases a demo</strong>. This guide explains what a wishlist is, when notifications arrive, whether wishlists affect visibility, and what developers can see about the numbers — using only official Steamworks documentation. For concrete steps to grow your wishlist count, see our companion article, <a href="/en/articles/steam-wishlist-grow">How to Grow Your Steam Wishlist</a>.</p>
+
+    <h2>What a wishlist is</h2>
+    <p>A wishlist is a list where players save games they are interested in so Steam can keep track of them. According to Steamworks documentation, once a game's store page is publicly visible, players can start adding it to their wishlist. Adding is done from a button on the store page and <strong>costs nothing</strong>. You decide later whether to buy, and you can remove a game from your list any time you lose interest.</p>
+    <p>For developers, a wishlist means two things. First, it shows <strong>how much interest the game has</strong> — how many people are already interested before release, as a number. Second, it grows <strong>the audience that can be notified at launch or during a sale</strong>, because the number of people who receive the notification is exactly the number of wishlisters. In short, for players a wishlist is a "tell me later" note; for developers it is a list of people to notify.</p>
+    <p>Note that a wishlist is not a pre-order. Adding a game does not buy it automatically — whether to buy on launch day is a decision each wisher makes at the time. Valve's documentation notes that people wishlist for different reasons: some buy on launch day, others wait for a sale, for time to play, or for a friend to play with.</p>
+
+    <h2>What happens when you wishlist a game: the three notification triggers</h2>
+    <p>When something happens with a game on your wishlist, Steam sends an email and/or a mobile push notification. The triggers listed in the official documentation are:</p>
+    <ul>
+      <li><strong>Launch (including Early Access)</strong>: when the game releases, everyone who has it on their wishlist at that time gets a notification. If a game launches in Early Access and later moves to full release, another notification goes out</li>
+      <li><strong>Discounts</strong>: a notification goes out for a discount of 20% or more, lasting over 8 hours, that applies to the lowest-priced package. For example, if a game has a regular and a deluxe edition, discounting only the deluxe edition does not trigger a notification</li>
+      <li><strong>Demo release</strong>: when a free demo is released, the developer can send one notification to wishlisters, within two weeks of the demo going live. The developer chooses the timing and must press a button on the demo's management page to send it</li>
+    </ul>
+    <p>What these three have in common is that notifications only arrive <strong>when something happens with the game</strong>. Nothing happens just because you added a game to your wishlist. A wishlist pays off at the moments there is something to announce: launch, a sale, or a demo.</p>
+
+    <h2>Notification conditions and the cooldown</h2>
+    <p>Being on a wishlist does not guarantee you will receive every notification. The conditions and limits in the official documentation are:</p>
+    <ul>
+      <li><strong>A two-week cooldown</strong>: after you receive a notification about a game, you will not receive another one about the same game for two weeks. The official FAQ describes the gap as one to two weeks, and it can be extended during high-traffic periods such as seasonal sales</li>
+      <li><strong>Verified email required</strong>: players must have verified their email address with Steam to receive notifications. People who have not verified theirs receive nothing</li>
+      <li><strong>Players can opt out</strong>: in Steam's account settings, players can choose which kinds of email they receive. If someone has turned these notifications off, they will not arrive</li>
+      <li><strong>Delivery takes time</strong>: discount emails typically send within a few hours of the release or discount, but can take longer when many users need to be notified. One email can also cover several titles on a customer's wishlist</li>
+    </ul>
+    <p>From the developer's side, notification timing is not fully under their control. Launch notifications are sent automatically by Steam, but they do not reach people inside the cooldown or people who have not verified their email — so the wishlist count is not the same as the number of people a notification reaches.</p>
+
+    <h2>How wishlist counts affect visibility</h2>
+    <p>The most common misunderstanding about wishlists is the idea that "more wishlists push your game up Steam's recommendations." The official explanation says something clearly different:</p>
+    <ul>
+      <li><strong>Mostly not a visibility factor</strong>: Steamworks documentation states that, with a few exceptions like the Popular Upcoming tab, wishlists are not a factor in your game's algorithmic visibility on Steam</li>
+      <li><strong>The exception is upcoming lists</strong>: unreleased games can appear in places that feature upcoming games, based on filters such as release date, popularity, and tags. The official explanation names wishlists as one of the exceptions there</li>
+      <li><strong>Visibility is personalized</strong>: the Steam store is different for every player, based on their tastes, the games they play, where they live, their language, what their friends play, and more. A wishlisted game may appear in that player's recommendation sections with a visual reminder that it is on their wishlist</li>
+    </ul>
+    <p>What Valve says visibility does weigh is <strong>whether people are buying and playing your game, which languages it supports, and whether its tags are accurate</strong>. Store page traffic and store page conversion rate, by contrast, are not factors. The value of wishlists is not climbing the algorithm — it is reaching players with launch and sale notifications.</p>
+    <p>There is also <strong>no minimum number of wishlists</strong> before Steam starts showing a game. Steamworks documentation answers the question "Is there a minimum number of wishlists my game must have before Steam starts showing my game to users?" with a plain "No." There is no official threshold where visibility begins.</p>
+
+    <h2>What developers can see</h2>
+    <p>Where can developers see their own game's wishlist numbers? According to the official documentation:</p>
+    <ul>
+      <li><strong>In Steamworks reports</strong>: wishlist additions, purchases, and deletions are tracked per app, by day, in the Sales &amp; Activation Reports portal</li>
+      <li><strong>With a regional breakdown</strong>: the regional sales report shows wishlist numbers broken down by region or country. Data is updated daily for the previous date</li>
+      <li><strong>Not shown on the store page</strong>: wishlist counts are not displayed on the public store page. Only the developer can see their own game's numbers, in the developer reports</li>
+      <li><strong>Notification results can be tracked too</strong>: after a notification email goes out, visits to the store page show up under "Marketing &amp; Visibility" → "Traffic Breakdown" on the App Landing Page, and email campaigns and conversion rates can be monitored through "View detailed wishlist breakdown" in the financial reporting site</li>
+    </ul>
+    <p>One thing to keep in mind when reading the numbers: <strong>there is no official formula to predict sales from wishlists</strong>. The documentation states this plainly — people wishlist for different reasons, so no accurate prediction is possible. Numbers seen online, like "this many wishlists means you are safe" or "one wishlist is worth this much," usually have no clear source, and using them as targets is risky.</p>
+
+    <h2>How wishlists relate to the Coming Soon page</h2>
+    <p>Wishlists can only start being collected once the store page is public. The store page before release is called a "Coming Soon page," and its relationship to wishlists is:</p>
+    <ul>
+      <li><strong>Collection starts when the page goes public</strong>: once the store page is visible to customers, players can start adding the title to their wishlist. While the page is not public, no wishlists are collected</li>
+      <li><strong>At least two weeks before release</strong>: a new game must have its Coming Soon page up for at least two weeks before it can release. Publishing the page requires Valve's review and approval, and the review request should be submitted at least 7 business days before you want the page live</li>
+      <li><strong>Publishing early has no strong downside</strong>: Valve writes that players who wishlist two years ahead of release can be just as likely to buy as those who wishlist two weeks ahead. The one caution is that if the game changes a lot in the meantime, early wishlisters may be confused</li>
+      <li><strong>The Community Hub opens too</strong>: once the page is visible, the Community Hub is enabled, giving developers a place to post announcements and players a place to discuss the game</li>
+    </ul>
+    <p>In other words, the window for collecting wishlists runs from the day the Coming Soon page goes public until release day. Publish late, and that window gets shorter.</p>
+
+    <h2>How to grow wishlists: see the companion article</h2>
+    <p>This article covered only the definition and mechanics of wishlists. For the actual steps to grow your count, see <a href="/en/articles/steam-wishlist-grow">How to Grow Your Steam Wishlist</a>, which covers publishing your Coming Soon page, polishing your store page, releasing a demo, and joining Steam Next Fest, using only official information.</p>
+
+    <h2>Frequently asked questions</h2>
+    <h3>Does adding a game to my Steam wishlist cost anything?</h3>
+    <p>No. Wishlisting is free — it only records that you are interested in a game. You only pay if you later decide to buy the game, at launch or during a sale.</p>
+    <h3>Why am I not getting notifications for a game on my wishlist?</h3>
+    <p>There are a few possible reasons. Steam only sends notifications to players who have verified their email address, and players can turn off some or all of these emails in their email preferences. There is also a cooldown of about two weeks between notifications about the same game. Sale notifications only go out for discounts of 20% or more, lasting over 8 hours, that apply to the lowest-priced package.</p>
+    <h3>Can you predict sales from the number of wishlists?</h3>
+    <p>There is no officially confirmed way to do that. Steamworks documentation states there is no formula to accurately predict sales from wishlists. People wishlist for different reasons — some buy on launch day, others wait for a sale.</p>
+    <h3>Is the wishlist count shown on the store page?</h3>
+    <p>No. Wishlist additions, deletions, and purchases are visible to the developer in the Sales &amp; Activation Reports portal in Steamworks. Ordinary players cannot see the count on the public store page.</p>
+
+    <h2>Sources (official pages)</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/marketing/wishlist">Steamworks: Wishlists (notification triggers, two-week cooldown, verified-email requirement, no minimum, no sales-prediction formula)</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworks: Visibility on Steam (wishlists not a visibility factor, Popular Upcoming as the exception, purchases, languages and tags matter)</a></li>
+      <li><a href="https://partner.steamgames.com/doc/store/coming_soon">Steamworks: Coming Soon (two-week minimum, review request 7 business days ahead, two-year wishlisters as likely to buy)</a></li>
+    </ul>
+    <p>Conditions and dates can change. Always check the latest version on the official Steamworks pages.</p>
+
+    <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/what-is-steam-wishlist">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

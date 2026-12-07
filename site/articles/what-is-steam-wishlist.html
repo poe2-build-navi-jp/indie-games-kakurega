@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steamウィッシュリストとは｜仕組み・通知・表示への影響を公式情報だけで解説｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Steamウィッシュリストとは、気になるゲームをSteamに覚えさせておく無料の仕組みです。発売・セール・デモのときに届く通知の条件、2週間のクールダウン、表示への影響、開発者側から見える数字まで、Steamworksの公式ドキュメントだけで解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/what-is-steam-wishlist">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steamウィッシュリストとは｜仕組み・通知・表示への影響を公式情報だけで解説｜インディーズゲームの隠れ家">
+<meta property="og:description" content="Steamウィッシュリストとは、気になるゲームをSteamに覚えさせておく無料の仕組みです。発売・セール・デモのときに届く通知の条件、2週間のクールダウン、表示への影響、開発者側から見える数字まで、Steamworksの公式ドキュメントだけで解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/what-is-steam-wishlist.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steamウィッシュリストとは",
+     "item": "https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steamウィッシュリストとは｜仕組み・通知・表示への影響を公式情報だけで解説",
+   "description": "Steamウィッシュリストとは、気になるゲームをSteamに覚えさせておく無料の仕組みです。発売・セール・デモのときに届く通知の条件、2週間のクールダウン、表示への影響、開発者側から見える数字まで、Steamworksの公式ドキュメントだけで解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/what-is-steam-wishlist.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Steamウィッシュリストに入れるのにお金はかかりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "かかりません。ウィッシュリストは無料で、気になるゲームを登録しておくだけの仕組みです。お金がかかるのは、発売後やセール時にそのゲームを実際に購入するときだけです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ウィッシュリストに入れているのに通知が届かないのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いくつかの理由が考えられます。Steamでメールアドレスを確認済みでないと通知は届きません。また、メール受信の設定で通知を切っている場合や、同じ作品の通知から2週間の間隔が空いていない場合も届きません。セールの通知は、20%以上の割引で8時間を超え、最も安いパッケージにも割引が適用される場合に限られます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ウィッシュリストの数から売上を予測できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "公式に確かめられる予測の方法はありません。Steamworksのドキュメントでは、ウィッシュリストから売上を正確に予測する計算式はないと書かれています。発売日に買う人もいれば、セールを待つ人もいて、登録する理由は人それぞれだからです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ストアページにウィッシュリストの数は表示されますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "表示されません。ウィッシュリストの追加数・削除数・購入数は、開発者がSteamworksの売上・アクティベーションのレポートで確認するもので、一般のプレイヤーがストアページで見ることはできません。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/what-is-steam-wishlist">日本語</a> / <a href="/en/articles/what-is-steam-wishlist">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Steamウィッシュリストとは</p>
+
+  <article class="prose">
+    <h1>Steamウィッシュリストとは｜仕組み・通知・表示への影響を公式情報だけで解説</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>Steamウィッシュリストとは、<strong>気になるゲームをSteamに覚えさせておく、無料の仕組み</strong>です。登録しておくと、そのゲームの<strong>発売・セール・デモ公開のときに、Steamから自動で通知が届きます</strong>。この記事では、ウィッシュリストの定義と仕組み、通知が届く条件、表示への影響、開発者側から見える数字までを、Steamworksの公式ドキュメントだけで解説します。ウィッシュリストを増やすための具体的な方法については、別記事の<a href="/articles/steam-wishlist-grow">Steamウィッシュリストを増やす方法</a>をご覧ください。</p>
+
+    <h2>ウィッシュリストとは何か</h2>
+    <p>ウィッシュリストは、プレイヤーが「気になるゲーム」をSteamに覚えさせておくためのリストです。Steamworksの公式説明では、ストアページが公開されたゲームは、プレイヤーがウィッシュリストに追加できるようになると書かれています。追加はストアページのボタンから行い、<strong>お金はかかりません</strong>。買うかどうかは後で決めればよく、興味がなくなればリストから外すこともできます。</p>
+    <p>開発者にとってウィッシュリストは、2つの意味を持ちます。ひとつは<strong>関心の度合いが分かること</strong>で、どれくらいの人が発売前からそのゲームに興味を持っているかが数字で見えます。もうひとつは<strong>発売やセールのときに知らせられる相手が増えること</strong>で、通知が届く人数はそのままウィッシュリストの件数で決まります。つまりウィッシュリストは、プレイヤーにとっては「あとで知らせてほしい」というメモであり、開発者にとっては「知らせたい相手の名簿」です。</p>
+    <p>なお、ウィッシュリストは「予約」ではありません。登録したからといってゲームが自動で購入されることはなく、発売日に買うかどうかは登録した本人がそのときに決めます。セールを待つ人、時間ができたときに買う人、友達と遊ぶきっかけを待つ人など、登録する理由は人それぞれだと公式にも書かれています。</p>
+
+    <h2>ウィッシュリストに入れると何が起きるか：通知の3つのきっかけ</h2>
+    <p>ウィッシュリストに入れたゲームに動きがあると、Steamからメールやモバイルのプッシュ通知が届きます。公式ドキュメントに書かれている通知のきっかけは、次の3つです。</p>
+    <ul>
+      <li><strong>発売時（アーリーアクセス開始時も含む）</strong>：ゲームが発売されると、その時点でウィッシュリストに入れている全員へ通知が届きます。アーリーアクセスで発売したあと、正式版へ移行したときにも、もう一度通知が届きます</li>
+      <li><strong>セール時</strong>：20%以上の割引で、8時間を超え、最も安いパッケージにも割引が適用される場合に通知が届きます。たとえば通常版と豪華版があるゲームで、豪華版だけを割り引いても通知は届きません</li>
+      <li><strong>デモ公開時</strong>：無料デモを公開したとき、ウィッシュリスト登録者へ1回だけ通知を送ることができます。デモ公開から2週間以内に送る仕組みで、送るタイミングは開発者が選びます。通知を送るには、開発者がデモの管理画面でボタンを押す必要があります</li>
+    </ul>
+    <p>この3つに共通するのは、通知が届くのは<strong>ゲームに何か動きがあったときだけ</strong>だということです。何も起きていないゲームについて、ウィッシュリストに入れただけで通知が届くことはありません。ウィッシュリストは、発売・セール・デモという「知らせる場面」で効く仕組みです。</p>
+
+    <h2>通知が届く条件とクールダウン</h2>
+    <p>通知は、ウィッシュリストに入れていれば必ず届くわけではありません。公式ドキュメントに書かれている条件と制限は、次のとおりです。</p>
+    <ul>
+      <li><strong>2週間の間隔（クールダウン）</strong>：同じ作品について通知を受け取ってから2週間以内は、次の通知は届きません。公式のFAQでは1〜2週間の間隔と説明されており、Steamのセール時期など通知が多い時期には、さらに間隔が延びることがあります</li>
+      <li><strong>メールアドレスの確認が必要</strong>：通知を受け取るには、プレイヤーがSteamでメールアドレスを確認済みである必要があります。確認していない人には通知は届きません</li>
+      <li><strong>受信設定で切ることもできる</strong>：プレイヤーはSteamのアカウント設定で、受け取るメールの種類を選べます。通知を受け取らない設定にしている人には届きません</li>
+      <li><strong>送信には時間がかかる</strong>：通知のメールは、発売や割引から数時間以内に送られるのが一般的ですが、送る人数が多いと数時間以上かかることもあります。1通のメールに、ウィッシュリストに入れた複数のゲームがまとめて載ることもあります</li>
+    </ul>
+    <p>開発者側から見ると、通知のタイミングは完全には思いどおりになりません。発売の通知はSteamが自動で送りますが、クールダウン中の人やメール未確認の人には届かないため、「ウィッシュリストの件数＝通知が届く人数」ではない点に注意が必要です。</p>
+
+    <h2>ウィッシュリスト数は表示・露出にどう影響するか</h2>
+    <p>ウィッシュリストについて、最も誤解されやすいのが「数が多いほどSteamのおすすめに載りやすくなる」という考え方です。公式の説明は、はっきりと違います。</p>
+    <ul>
+      <li><strong>基本的には表示の要因にならない</strong>：Steamworksの公式説明では、Popular Upcomingタブのような一部の例外を除き、ウィッシュリストはアルゴリズムによる表示の要因ではないとされています</li>
+      <li><strong>例外は発売予定のリスト</strong>：発売前のゲームは、発売日や人気、タグなどの条件で「発売予定のゲーム」を紹介する場所に載ることがあります。公式の説明では、こうした場所でウィッシュリストが例外のひとつとして挙げられています</li>
+      <li><strong>表示はその人ごとに違う</strong>：Steamのストアは、そのプレイヤーの好みや遊んだゲーム、住んでいる場所、言語、友達が遊んでいるゲームなどに合わせて表示が変わります。ウィッシュリストに入れたゲームは、その人のおすすめ欄などに、ウィッシュリストに入っていることが分かる表示つきで出ることがあります</li>
+    </ul>
+    <p>Steamが表示で重視すると公式に書かれているのは、<strong>買われて遊ばれているかどうか、対応言語、タグの正確さ</strong>です。逆に、ストアページへのアクセス数や、ページを見た人の購入率は、表示の要因ではないとされています。ウィッシュリストの価値は、表示を上げることではなく、発売やセールの通知を届けることにあります。</p>
+    <p>また、<strong>表示が始まるための最低件数はありません</strong>。Steamworksのドキュメントは「Steamがゲームを表示し始めるために必要なウィッシュリストの最低数はありますか」という問いに「ありません」と答えています。何件集めれば表示される、というしきい値は公式にはありません。</p>
+
+    <h2>開発者側から見える数字</h2>
+    <p>自分のゲームのウィッシュリストの数は、どこで見られるのでしょうか。公式ドキュメントによると、次のとおりです。</p>
+    <ul>
+      <li><strong>Steamworksのレポートで確認できる</strong>：ウィッシュリストの追加数・購入数・削除数は、Steamworksの売上・アクティベーションのレポートで、アプリごとに日単位で確認できます</li>
+      <li><strong>地域別の内訳も見られる</strong>：地域別の売上レポートで、ウィッシュリストの数を地域や国ごとに分けて見ることができます。データは前日分までが毎日更新されます</li>
+      <li><strong>ストアページには表示されない</strong>：ウィッシュリストの数は、一般のプレイヤーがストアページで見ることはできません。自分の作品の数は、開発者側のレポートでのみ確認できます</li>
+      <li><strong>通知の効果も追える</strong>：通知メールが送られたあと、ストアページへの訪問は「マーケティングと表示」から「トラフィックの内訳」で確認でき、メールの送信数や購入へのつながりは、レポートの「ウィッシュリストの詳細な内訳を表示」から見ることができます</li>
+    </ul>
+    <p>数字の読み方で注意したいのは、<strong>ウィッシュリストから売上を正確に予測する計算式は公式にはない</strong>ということです。同じく公式の説明では、登録する理由は人それぞれで、発売日に買う人もいれば、セールを待つ人もいるため、予測はできないと書かれています。ネットで見かける「○○件あれば安心」「ウィッシュリスト1件あたり○円」といった数字は、出どころがはっきりしないものが多く、そのまま目標にするのは危険です。</p>
+
+    <h2>Coming Soonページとの関係</h2>
+    <p>ウィッシュリストは、ストアページが公開されて初めて集め始められます。発売前のストアページは「Coming Soonページ」と呼ばれ、ウィッシュリストとの関係は次のとおりです。</p>
+    <ul>
+      <li><strong>ページが公開されると集め始められる</strong>：ストアページが公開されると、プレイヤーはウィッシュリストに追加できるようになります。ページが非公開の間は、ウィッシュリストは集まりません</li>
+      <li><strong>発売の少なくとも2週間前までに公開が必要</strong>：新しい作品は、発売の少なくとも2週間前までにComing Soonページを公開しておかなければなりません。ページの公開にはValveの審査と承認が必要で、審査の依頼は公開したい日の少なくとも7営業日前に出すことになっています</li>
+      <li><strong>早く公開しても強い不利はない</strong>：発売の2年前にウィッシュリストに入れた人も、2週間前に入れた人と同じくらい購入する可能性がある、と公式に書かれています。ただしゲームの内容が公開してから大きく変わると、早く登録した人が混乱する可能性があるため、その点だけ注意が必要です</li>
+      <li><strong>公開するとコミュニティハブも開く</strong>：ページが公開されるとコミュニティハブも使えるようになり、お知らせの投稿やプレイヤー同士の交流の場になります</li>
+    </ul>
+    <p>つまり、ウィッシュリストを集める期間は、Coming Soonページの公開日から発売日までです。ページを公開するのが遅れれば、その分だけ集められる期間も短くなります。</p>
+
+    <h2>ウィッシュリストを増やす方法は別記事で</h2>
+    <p>この記事では、ウィッシュリストの定義と仕組みだけを解説しました。実際にウィッシュリストを増やすための手順については、<a href="/articles/steam-wishlist-grow">Steamウィッシュリストを増やす方法｜Coming SoonからNext Festまでの手順</a>で、Coming Soonページの公開、ストアページの整え方、デモ、Steam Next Festへの参加までを公式情報だけで整理しています。あわせてお読みください。</p>
+
+    <h2>よくある質問</h2>
+    <h3>Steamウィッシュリストに入れるのにお金はかかりますか？</h3>
+    <p>かかりません。ウィッシュリストは無料で、気になるゲームを登録しておくだけの仕組みです。お金がかかるのは、発売後やセール時にそのゲームを実際に購入するときだけです。</p>
+    <h3>ウィッシュリストに入れているのに通知が届かないのはなぜですか？</h3>
+    <p>いくつかの理由が考えられます。Steamでメールアドレスを確認済みでないと通知は届きません。また、メール受信の設定で通知を切っている場合や、同じ作品の通知から2週間の間隔が空いていない場合も届きません。セールの通知は、20%以上の割引で8時間を超え、最も安いパッケージにも割引が適用される場合に限られます。</p>
+    <h3>ウィッシュリストの数から売上を予測できますか？</h3>
+    <p>公式に確かめられる予測の方法はありません。Steamworksのドキュメントでは、ウィッシュリストから売上を正確に予測する計算式はないと書かれています。発売日に買う人もいれば、セールを待つ人もいて、登録する理由は人それぞれだからです。</p>
+    <h3>ストアページにウィッシュリストの数は表示されますか？</h3>
+    <p>表示されません。ウィッシュリストの追加数・削除数・購入数は、開発者がSteamworksの売上・アクティベーションのレポートで確認するもので、一般のプレイヤーがストアページで見ることはできません。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/marketing/wishlist">Steamworks：Wishlists（通知のきっかけ・2週間の間隔・メール確認の条件・最低件数なし・売上予測の計算式なし）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworks：Visibility on Steam（ウィッシュリストは表示の要因ではない・Popular Upcomingが例外・購入と言語とタグが重要）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/store/coming_soon">Steamworks：Coming Soon（2週間前の公開・7営業日前の審査依頼・2年前の登録でも購入の可能性）</a></li>
+    </ul>
+    <p>条件や日程は変更されることがあります。最新の内容は、必ずSteamworksの公式ページで確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/what-is-steam-wishlist">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIでゲームを作る方法｜企画から公開までの実践ワークフロー｜インディーズゲームの隠れ家</title>
+<meta name="description" content="AIでゲームを作るなら、企画→仕様書→コード生成→素材→デバッグ→検証の順に小さく1周回すのが近道です。プロンプトの型、AIの出力を検証する手順、AIに任せる部分と人間がやる部分の分け方をまとめました。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/make-games-with-ai-workflow">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/make-games-with-ai-workflow">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/make-games-with-ai-workflow">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/make-games-with-ai-workflow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="AIでゲームを作る方法｜企画から公開までの実践ワークフロー｜インディーズゲームの隠れ家">
+<meta property="og:description" content="AIでゲームを作るなら、企画→仕様書→コード生成→素材→デバッグ→検証の順に小さく1周回すのが近道です。プロンプトの型、AIの出力を検証する手順、AIに任せる部分と人間がやる部分の分け方をまとめました。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/make-games-with-ai-workflow">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/make-games-with-ai-workflow.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AIでゲームを作る方法",
+     "item": "https://indie-games-kakurega.pages.dev/articles/make-games-with-ai-workflow"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "AIでゲームを作る方法｜企画から公開までの実践ワークフロー",
+   "description": "AIでゲームを作るなら、企画→仕様書→コード生成→素材→デバッグ→検証の順に小さく1周回すのが近道です。プロンプトの型、AIの出力を検証する手順、AIに任せる部分と人間がやる部分の分け方をまとめました。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/make-games-with-ai-workflow",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/make-games-with-ai-workflow.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "AIにゲームを作らせるとき、最初に何を決めればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ジャンル、遊ぶ時間の長さ、操作、勝ち負けの条件を先に決め、1枚の仕様書にまとめます。仕様書があるとAIへの指示がぶれず、作り直しが減ります。仕様書の書き方は本文のステップ2を参考にしてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AIにコードを書かせるときのプロンプトのコツはありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "「何を作るか・条件・制約・確認方法」の4点を入れて、1回の指示は1つの機能に絞ります。大きな機能を丸ごと頼むより、動く小さな単位に分けて頼み、毎回動かして確かめる方が早く仕上がります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AIのコードが動かないときはどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "エラーメッセージ全文と、関係するコード、期待する動きの3点をそろえてAIに渡します。それでも直らないときは、直前の動いていた状態に戻してから、機能をさらに小さく分けて頼み直します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AIだけでゲームを完成させられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "下書きや素材のたたき台、コードの補助には使えますが、面白さの判断や動作確認、権利の確認は人の仕事です。工程ごとの得意・不得意と著作権・AI開示の注意点は、関連記事「AIを使った個人ゲーム開発」で整理しています。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/make-games-with-ai-workflow">日本語</a> / <a href="/en/articles/make-games-with-ai-workflow">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ AIでゲームを作る方法</p>
+
+  <article class="prose">
+    <h1>AIでゲームを作る方法｜企画から公開までの実践ワークフロー</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p><strong>AIでゲームを作る近道は、企画→仕様書→コード生成→画像・音楽→デバッグ→検証の順に、小さく1周回すことです。</strong>最初から完成形を一度に頼むのではなく、動くものを早く作り、確かめながら大きくしていきます。この記事では、その回し方の具体的な手順、プロンプトの型、AIの出力を検証する方法、AIに任せる部分と人間がやる部分の分け方をまとめます。工程ごとのAI活用法の概要や、著作権・AI開示の注意点については、関連記事<a href="/articles/ai-indie-game-dev.html">AIを使った個人ゲーム開発｜工程別の活用法と注意点まとめ</a>で整理しているので、そちらもあわせて読んでください。</p>
+
+    <h2>全体の回し方：小さく1周、仕様書を中心に置く</h2>
+    <p>AIとのゲーム作りで一番つまずきやすいのは、最初に大きなものを頼んで、途中で何が壊れたか分からなくなることです。防ぐための型は3つだけです。</p>
+    <ul>
+      <li><strong>小さく1周回す：</strong>まず「動く最小のゲーム」を作ります。タイトル画面があって、操作ができて、勝ち負けが決まる状態までを1周目とします。そこから機能を1つずつ足します。</li>
+      <li><strong>仕様書を中心に置く：</strong>AIへの指示は毎回その場で考えるのではなく、仕様書という1枚の文書を基準にします。AIに渡す情報がぶれなければ、出力もぶれにくくなります。</li>
+      <li><strong>1回の指示は1つの仕事：</strong>「このゲームを作って」と丸投げせず、「プレイヤーの移動だけ作って」「敵の出現だけ作って」と分けます。1つ動いたら次へ進みます。</li>
+    </ul>
+    <p>使う道具は、目的で分けます。企画の壁打ちや仕様書の下書きには対話型AI、コードの作成や修正にはコーディング支援ツール（GitHub CopilotやClaude Codeのような、エディタと連携するAI）を使います。画像や音楽は、それぞれの生成ツールで作ります。どの道具も、公式ドキュメントで使い方と利用規約を確認してから使うのが基本です。</p>
+
+    <h2>ステップ1：企画を1枚に固める</h2>
+    <p>企画では、AIを壁打ち相手にしてアイデアを広げ、最後は自分で1枚に絞ります。AIに丸ごと企画を決めさせると、どこかで見たような組み合わせになりがちです。決める項目は次の5つです。</p>
+    <ul>
+      <li>ジャンルと、1回のプレイ時間（例：ホラー脱出、10分）</li>
+      <li>プレイヤーがする操作（例：クリックで調べる、キーで移動する）</li>
+      <li>勝ち負けの条件（例：脱出できれば勝ち、捕まれば負け）</li>
+      <li>一番の面白さ（例：謎を解く達成感、追われる緊張感）</li>
+      <li>作らないもの（例：マルチプレイ、3D、ボイスは今回なし）</li>
+    </ul>
+    <p>「作らないもの」を決めるのが、この段階で一番効きます。AIに頼む範囲がはっきりし、途中で機能がふくらむのを防げます。企画が固まったら、次の仕様書にそのまま書き写します。</p>
+
+    <h2>ステップ2：仕様書を書く——AIに書かせる型</h2>
+    <p>仕様書は、AIと人間の共通の設計図です。長く書く必要はありません。次の7項目が入っていれば十分です。</p>
+    <ul>
+      <li><strong>目的：</strong>このゲームでプレイヤーに何を楽しんでもらうか</li>
+      <li><strong>操作：</strong>キーやボタンの割り当て、スマホではタップ操作か</li>
+      <li><strong>画面：</strong>タイトル・ゲーム中・クリア・ゲームオーバーの遷移</li>
+      <li><strong>ルール：</strong>勝敗条件、スコア、敵やアイテムの動き</li>
+      <li><strong>データ：</strong>ステージ数、敵の種類、アイテム一覧</li>
+      <li><strong>素材：</strong>必要な画像・音楽の一覧と、AI生成か手作りか</li>
+      <li><strong>やらないこと：</strong>今回の範囲外と決めた機能</li>
+    </ul>
+    <p>仕様書の下書きはAIに書かせてかまいません。そのときのプロンプトの型はこうです。「ジャンルは○○、プレイ時間は○分、操作は○○、勝敗条件は○○です。上の7項目に沿って仕様書の下書きを書いてください。決まっていない部分は『未定』と書いて、勝手に決めないでください」。「勝手に決めないで」と入れるのがポイントです。AIが気を利かせて補った部分は、あとで自分の意図とずれて手戻りになります。下書きが返ってきたら、人が読んで直し、これを「仕様書 v1」として保存します。コードを頼むときは、この仕様書を毎回AIに渡します。</p>
+
+    <h2>ステップ3：コード生成の回し方——小さく分けて、毎回動かす</h2>
+    <p>コードは、仕様書の順番に、動く単位で少しずつ作ります。おすすめの順番は次のとおりです。</p>
+    <ol>
+      <li>画面の枠組み（タイトル→ゲーム画面→結果画面の遷移だけ）</li>
+      <li>プレイヤーの操作（移動・調べる・選ぶ）</li>
+      <li>ルールの核（勝敗判定、スコア、タイマーなど）</li>
+      <li>敵やアイテムなど、遊びを広げる要素</li>
+      <li>見た目と音（画像・音楽の差し込み）</li>
+    </ol>
+    <p>1つの機能を頼むときのプロンプトの型は、「何を作るか・条件・制約・確認方法」の4点です。例：「プレイヤーの移動を作ってください。条件：矢印キーで上下左右に1マスずつ動く。制約：壁のマスには入れない。仕様書の『操作』の項目に従ってください。確認方法：起動して矢印キーを押したとき、壁にぶつかると止まること」。こう書くと、AIが仕様書と違う動きを作りにくくなります。</p>
+    <h3>コーディング支援ツールの使い分け</h3>
+    <p>エディタでコードを補完してくれるタイプ（GitHub Copilotなど）は、短い関数や定型の処理を書くのに向いています。ターミナルやエディタで複数ファイルにまたがって作業するエージェント型（Claude Codeなど）は、「仕様書を読んで、この機能を追加して」のような、まとまった作業を任せるのに向いています。どちらも、出力は必ず自分で読んでから採用します。UnityやGodotといったエンジンでのAI支援の種類については、関連記事<a href="/articles/ai-indie-game-dev.html">AIを使った個人ゲーム開発</a>の「コード・エンジン」の節で整理しています。</p>
+    <h3>作業前に必ずバックアップを取る</h3>
+    <p>AIにコードを変えさせる前は、必ずバックアップを取ります。Gitなどのバージョン管理を使っているならコミット、使っていないならフォルダごとコピーします。AIの変更がうまくいかなかったとき、動いていた状態にすぐ戻れることが、回し続けるための命綱です。</p>
+
+    <h2>ステップ4：画像・音楽をそろえる——量産の手順</h2>
+    <p>素材は、コードが動いてからそろえるのが効率的です。先に素材を作り込むと、仕様が変わったときに作り直しになります。手順は次のとおりです。</p>
+    <ol>
+      <li>仕様書の「素材」一覧から、必要なものを数えます（背景、キャラクター、アイコン、BGM、効果音など）。</li>
+      <li>まず1点だけ作り、画風の基準を決めます。色づかいや線の太さ、雰囲気をここで固定します。</li>
+      <li>基準が決まったら、残りを同じ条件で量産します。プロンプトには基準になった1点の条件（色・画風・構図の指定）を毎回同じ文言で入れます。</li>
+      <li>ファイル名は「種類_名前_番号」の形で統一し、フォルダも種類別に分けます（例：bg_stage1、chara_hero、se_click）。</li>
+    </ol>
+    <p>画風がぶれたものや、仕様に合わないものは、採用せずに作り直します。量産の途中で基準を変えると、全部作り直しになるので、基準は1点目で決めて動かしません。素材の商用利用や規約の確認については、関連記事<a href="/articles/ai-indie-game-dev.html">AIを使った個人ゲーム開発</a>の著作権・ライセンスの節を参照してください。</p>
+
+    <h2>ステップ5：デバッグ——エラーの渡し方</h2>
+    <p>エラーが出たら、AIに「直して」とだけ言わず、3点をそろえて渡します。</p>
+    <ul>
+      <li><strong>エラーメッセージの全文：</strong>コピーしてそのまま貼ります。行番号やファイル名が手がかりになります。</li>
+      <li><strong>関係するコード：</strong>エラーが出た場所の前後を含めて渡します。プロジェクト全体を渡す必要はありません。</li>
+      <li><strong>期待する動き：</strong>「こう動いてほしい」という正解を書きます。AIは正解を知らないと、エラーを消すだけの修正をしがちです。</li>
+    </ul>
+    <p>それでも直らないときは、直前の動いていた状態に戻してから、機能をさらに小さく分けて頼み直します。3回直して動かない場合は、機能そのものを小さくする（例：複雑な敵の動きを、単純な往復の動きにする）のも有効な手です。無理に元の案にこだわると、そこで開発が止まります。</p>
+
+    <h2>ステップ6：検証——公開前に通すチェックリスト</h2>
+    <p>動くようになったら、AIにテスト項目を挙げさせて、自分で1つずつ確かめます。AIに仕様書とコードを読ませ、「この仕様書のテスト項目を、正常系と異常系に分けて挙げてください」と頼むと、見落としがちな観点が出てきます。チェックリストの例は次のとおりです。</p>
+    <ul>
+      <li>起動する、タイトルからゲームが始まる、クリアとゲームオーバーの両方に到達できる</li>
+      <li>すべての操作が効く、操作できない場面がない</li>
+      <li>勝敗条件が仕様書どおりに働く、スコアやタイマーが正しく動く</li>
+      <li>画面サイズを変えても表示が崩れない、文字が読める</li>
+      <li>音が出る、音量が極端に大きくない</li>
+      <li>セーブや再開がある場合は、閉じて開き直しても状態が保たれる</li>
+    </ul>
+    <p>最後の判断は、人がゲームを最初から最後まで通して遊ぶことです。AIのチェックは「動くこと」の確認が中心で、「面白いかどうか」「分かりにくいところはないか」は人にしか分かりません。遊んでいて引っかかった場所は、そのまま直す項目リストに入れます。</p>
+
+    <h2>AIに任せる部分と、人間がやる部分の分け方</h2>
+    <ul>
+      <li><strong>AIに任せてよい：</strong>アイデアの量産、仕様書や文章の下書き、定型コード、素材のたたき台と量産、エラーの原因調査、テスト項目の洗い出し</li>
+      <li><strong>人間がやる：</strong>何を作るかの決定、仕様書の最終判断、画風や方向性の選択、AIの出力の採用・不採用の判断、動作確認、面白さの判断</li>
+      <li><strong>両方でやる：</strong>デバッグ（AIに原因を挙げさせ、人が直すか決める）、検証（AIに項目を挙げさせ、人が確かめる）</li>
+    </ul>
+    <p>迷ったら、「決めるのは人間、量を出すのはAI」と覚えてください。AIに決めさせると、意図とずれたものが積み上がり、あとで大きく直すことになります。</p>
+
+    <h2>詰まったときの戻り方</h2>
+    <p>進まなくなったら、前に進むのではなく、戻るのが正解です。手順は3段階です。</p>
+    <ol>
+      <li>直前の動いていた状態に戻す（バックアップから復元する）。</li>
+      <li>仕様書を見直し、今回の範囲外の機能が混ざっていないか確かめる。混ざっていたら、仕様書の「やらないこと」に移す。</li>
+      <li>それでも重い場合は、ゲームの規模を小さくする。ステージ数を減らす、敵の種類を減らす、1周のプレイ時間を短くする、のどれかで十分です。</li>
+    </ol>
+    <p>完成させることが最優先です。小さく完成したゲームは、あとから機能を足せます。大きく未完成のままでは、公開できません。</p>
+
+    <h2>よくある質問</h2>
+    <h3>AIにゲームを作らせるとき、最初に何を決めればいいですか？</h3>
+    <p>ジャンル、遊ぶ時間の長さ、操作、勝ち負けの条件を先に決め、1枚の仕様書にまとめます。仕様書があるとAIへの指示がぶれず、作り直しが減ります。仕様書の書き方は本文のステップ2を参考にしてください。</p>
+    <h3>AIにコードを書かせるときのプロンプトのコツはありますか？</h3>
+    <p>「何を作るか・条件・制約・確認方法」の4点を入れて、1回の指示は1つの機能に絞ります。大きな機能を丸ごと頼むより、動く小さな単位に分けて頼み、毎回動かして確かめる方が早く仕上がります。</p>
+    <h3>AIのコードが動かないときはどうすればいいですか？</h3>
+    <p>エラーメッセージ全文と、関係するコード、期待する動きの3点をそろえてAIに渡します。それでも直らないときは、直前の動いていた状態に戻してから、機能をさらに小さく分けて頼み直します。</p>
+    <h3>AIだけでゲームを完成させられますか？</h3>
+    <p>下書きや素材のたたき台、コードの補助には使えますが、面白さの判断や動作確認、権利の確認は人の仕事です。工程ごとの得意・不得意と著作権・AI開示の注意点は、関連記事<a href="/articles/ai-indie-game-dev.html">AIを使った個人ゲーム開発｜工程別の活用法と注意点まとめ</a>で整理しています。</p>
+
+    <h2>参考・出典</h2>
+    <ul>
+      <li><a href="/articles/ai-indie-game-dev.html">AIを使った個人ゲーム開発｜工程別の活用法と注意点まとめ（当サイト）</a></li>
+      <li><a href="https://code.claude.com/docs/en/glossary">Claude Code 公式ドキュメント（用語集・エージェント型コーディングの説明）</a></li>
+      <li><a href="https://docs.github.com/en/copilot">GitHub Copilot 公式ドキュメント</a></li>
+      <li><a href="https://docs.godotengine.org/">Godot 公式ドキュメント</a></li>
+      <li><a href="https://unity.com/features/ai">Unity「Unity's AI Tools for Game Development」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/gettingstarted/contentsurvey">Steamworks「Content Survey」</a></li>
+      <li><a href="https://itch.io/docs/creators/quality-guidelines">itch.io「Content creator quality guidelines」</a></li>
+      <li><a href="https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/workingteam/r06_01/pdf/94080501_10.pdf">文化庁「AIと著作権に関する考え方について」</a></li>
+    </ul>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/make-games-with-ai-workflow">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

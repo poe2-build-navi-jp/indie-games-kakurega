@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godotで個人開発する方法｜無料エンジンで小さく作って公開するまで｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Godotで個人開発を始める方法を解説します。無料・MITライセンスでロイヤリティなし、軽量で2Dに強いGodotの特徴、GDScriptとシーン構成で小さく作る進め方、エクスポートと公開までを公式情報で整理します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/godot-indie-dev">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/godot-indie-dev">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/godot-indie-dev">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/godot-indie-dev">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Godotで個人開発する方法｜無料エンジンで小さく作って公開するまで｜インディーズゲームの隠れ家">
+<meta property="og:description" content="Godotで個人開発を始める方法を解説します。無料・MITライセンスでロイヤリティなし、軽量で2Dに強いGodotの特徴、GDScriptとシーン構成で小さく作る進め方、エクスポートと公開までを公式情報で整理します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/godot-indie-dev">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/godot-indie-dev.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Godotで個人開発する方法",
+     "item": "https://indie-games-kakurega.pages.dev/articles/godot-indie-dev"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Godotで個人開発する方法｜無料エンジンで小さく作って公開するまで",
+   "description": "Godotで個人開発を始める方法を解説します。無料・MITライセンスでロイヤリティなし、軽量で2Dに強いGodotの特徴、GDScriptとシーン構成で小さく作る進め方、エクスポートと公開までを公式情報で整理します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/godot-indie-dev",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/godot-indie-dev.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Godotは本当に無料ですか？商用ゲームを作れますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "無料です。GodotはMITライセンスの無料・オープンソースのゲームエンジンで、ロイヤリティはありません。公式FAQによれば、個人・非営利・商用を問わず、どんな目的でもダウンロードして使うことができます。どれだけ売れても、エンジンへの支払いは発生しません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Godotで作ったゲームはどこで公開できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Windows・macOS・LinuxのPC向け、Android・iOSのスマホ向け、ブラウザで遊べるWeb向けに書き出すことができます。公式ドキュメントによれば、ゲームはワンクリックで複数のプラットフォームへエクスポートできます。家庭用ゲーム機向けの書き出しは、公式の対応とは別に手続きが必要になるため、最初の1本ではブラウザかPCのどちらか1つに絞るのが現実的です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プログラミングが初めてでもGodotを使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "使えます。Godotの専用言語GDScriptは、公式FAQによれば、Godotやゲーム開発を始めたばかりの人にすすめられる言語で、Pythonを書いたことがある人にはなじみやすい作りです。公式ドキュメントには、初めての2Dゲームを段階的に作る入門チュートリアルがあり、動くものを写しながら覚えていくことができます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "GodotとUnityのどちらを選べばいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "お金をかけずに2D中心の短編を作りたいならGodot、情報量や3Dの作り込みを重視するならUnityが向いています。Godotは無料・オープンソースでロイヤリティがなく、Unityは日本語の解説やQ&Aの量が多く、3Dもしっかり作れます。どちらが優れているかではなく、作りたい形と重視する点で決めるのが筋です。詳しい比べ方はUnityとGodotの一対一比較の記事にまとめています。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/godot-indie-dev">日本語</a> / <a href="/en/articles/godot-indie-dev">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Godotで個人開発する方法</p>
+
+  <article class="prose">
+    <h1>Godotで個人開発する方法｜無料エンジンで小さく作って公開するまで</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p><strong>結論から言えば、Godotで個人開発を始めるなら、無料のGodotを入れて、公式の入門チュートリアルで2Dの短編を1本作り、ブラウザかPC向けに書き出して公開する——この流れが最短です。</strong>GodotはMITライセンスの無料・オープンソースのゲームエンジンで、ロイヤリティはありません。どれだけ売れてもエンジンへの支払いは発生しないので、お金の心配をせずに作ることに集中できます。この記事では、なぜGodotが個人開発に向くのか、実際にどう進めれば1本を完成させられるのかを、公式ドキュメントの情報だけで整理します。エンジンそのものの選び方で迷っている場合は、<a href="/articles/choose-game-engine-beginners">ゲーム開発エンジンの選び方｜初心者が最初に選ぶときの判断軸</a>を、Unityとの一対一の比較は<a href="/articles/unity-vs-godot-indie-dev">Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較</a>を先に読むと決めやすくなります。</p>
+
+    <h2>なぜGodotが個人開発に向くのか：5つの理由</h2>
+    <p>個人開発では、作る人と、遊んでもらうまでの手間を減らすことがすべてです。Godotは、その点で個人開発と相性がよい作りになっています。</p>
+    <h3>理由1：無料・オープンソースで、ロイヤリティなし</h3>
+    <p>GodotはMITライセンスの無料・オープンソースのゲームエンジンで、ロイヤリティはありません。公式FAQによれば、個人・非営利・商用を問わず、どんな目的でもダウンロードして使うことができます。始めるお金が0円なのはもちろん、売れたあとに支払いが発生することもありません。収益の条件を気にせず、作ることと売ることに集中できるのが、個人開発におけるGodotのいちばんの強みです。エンジンにお金がかかるかどうかは、<a href="/articles/indie-game-dev-costs">個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金</a>にもまとめています。</p>
+    <h3>理由2：軽く、インストールなしで始められる</h3>
+    <p>Godotのエディタは、Windows・macOS・Linuxで動きます。公式FAQによれば、Godotは実行するためにインストールを必要とせず、実行ファイルはどの場所からでも動かせます。ダウンロードして開くだけでエディタが起動するので、「環境構築で1日が終わる」ことがありません。重いセットアップなしに、思い立ったその日に作り始められるのは、1人で作るうえで大きな利点です。</p>
+    <h3>理由3：2Dの作りが専用で、短編と相性がよい</h3>
+    <p>Godotは2Dと3Dの両方に対応していますが、2Dの開発は専用の作りになっています。公式ドキュメントの入門チュートリアル「Your first 2D game」も、2Dから始める作りです。2Dの短編は、3Dに比べて作るものが少なく、1人でも完成させやすい形です。最初の1本を2Dの短編にすれば、絵・音・仕組みの量を抑えたまま、公開までの流れを一通り経験できます。</p>
+    <h3>理由4：GDScriptは、初心者にすすめられる言語</h3>
+    <p>Godotの公式にサポートされる言語はGDScript・C#・C++の3つです。公式FAQによれば、Godotやゲーム開発を始めたばかりの人には、Godot専用の言語であるGDScriptがすすめられています。GDScriptはPythonを書いたことがある人になじみやすい作りで、少ないコードでGodotの力を引き出せるよう設計されています。C#の経験がある人はC#を使うこともできます。最初から全部を書ける必要はなく、チュートリアルに沿って写しながら覚えていくのが普通の始め方です。</p>
+    <h3>理由5：シーンとノードで、小さく分けて作れる</h3>
+    <p>Godotの基本の考え方は、ノードを組み合わせてシーンを作り、シーンを組み合わせてゲームを作ることです。公式ドキュメントによれば、キャラクター・武器・メニュー・1つの家・ステージ全体など、ゲームの部品はすべてシーンとして作ることができ、シーンは入れ子にもできます。部品ごとに分けて作れるので、1人で作るときに「どこから手をつければいいか」が見えやすくなります。キャラクターのシーンができたら、次はステージのシーン、というふうに、完成した部品を積み上げていく進め方ができます。</p>
+
+    <h2>個人開発での進め方：5つのステップ</h2>
+    <p>Godotを入れたら、次は「何を作るか」と「どう進めるか」です。個人開発で1本を完成させる進め方は、次の5つのステップに絞れます。</p>
+    <h3>ステップ1：小さい完成形を決める</h3>
+    <p>最初に決めるのは、完成形の小ささです。「10分で遊べる2Dの短編」や「1つの仕組みだけのゲーム」のように、終わりが見える形にします。作りたいものを全部入れようとすると、1人では完成しません。最初の1本の選び方は、<a href="/articles/indie-game-dev-for-beginners">個人開発ゲーム初心者の最初の一本の選び方｜ジャンル・規模・ツールの判断軸</a>にまとめています。形が決まったら、作り始める前の準備と最初の1週間の進め方は<a href="/articles/game-dev-beginner-first-steps">ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方</a>を参考にしてください。</p>
+    <h3>ステップ2：公式チュートリアルで手を動かす</h3>
+    <p>Godotの公式ドキュメントには、初めての2Dゲームを段階的に作る入門チュートリアル「Your first 2D game」があります。まずこのチュートリアルを最後まで通し、動くものを作ります。ここで覚えるのは、シーンの作り方、ノードの組み合わせ方、GDScriptの書き方、信号（シグナル）でノード同士をつなぐ方法です。チュートリアルを1本通すだけで、Godotの基本の流れは一通り手に入ります。公式ドキュメントは無料で読めるので、入門書を買う前にまずここから始めるのがおすすめです。</p>
+    <h3>ステップ3：部品（シーン）ごとに分けて作る</h3>
+    <p>自分のゲームを作るときは、キャラクター・ステージ・メニュー・敵といった部品を、それぞれ別のシーンとして作ります。シーンは他のシーンの中に入れ子にできるので、キャラクターのシーンをステージのシーンに置くだけで組み立てられます。1つのシーンが動くようになったら、次へ進む——この繰り返しが、1人で作るときの進め方です。全部を一度に作ろうとせず、動く部品を1つずつ増やしていくのが完成への近道です。</p>
+    <h3>ステップ4：動くものを早く人に見せる</h3>
+    <p>ある程度動くようになったら、完成を待たずに人に見せます。操作が分かりにくい場所や、面白くない部分は、自分だけでは気づきにくいからです。友人や開発者コミュニティに見せて、感想をもらって直す——この繰り返しが、ゲームをよくするいちばんの方法です。ゲームを人に届ける工夫は、<a href="/articles/get-people-to-play-your-game">自作ゲームを遊んでもらう方法｜試してもらうまでの導線づくり</a>にまとめています。作りかけを見せることに抵抗があるかもしれませんが、早い段階の感想ほど、直すコストが小さく済みます。</p>
+    <h3>ステップ5：書き出して公開する</h3>
+    <p>完成したら、Godotのエクスポート機能で遊べる形に書き出します。公式ドキュメントによれば、ゲームはワンクリックで複数のプラットフォームへエクスポートでき、Windows・macOS・LinuxのPC向け、Android・iOSのスマホ向け、ブラウザで遊べるWeb向けに対応しています。最初の1本では、公開先をブラウザかPCのどちらか1つに絞るのが現実的です。ブラウザで遊べる形は、リンクを踏んだ人がそのまま遊び始められるため、最初の公開先として向いています。公開先の選び方は<a href="/articles/where-to-publish-indie-games">個人開発ゲームの公開先の選び方｜ブラウザ公開の3サイトと、掲載の出し方</a>に、itch.ioへの具体的な公開手順は<a href="/articles/publish-game-on-itch-io">itch.ioで自作ゲームを公開する方法｜無料・審査なしの手順と設定</a>にまとめています。</p>
+
+    <h2>つまずきやすい点と、対処の考え方</h2>
+    <p>Godotで個人開発を進めると、だいたい同じ場所でつまずきます。先に知っておくと、止まったときの対処が早くなります。</p>
+    <h3>機能を全部覚えようとしない</h3>
+    <p>Godotにはたくさんの機能がありますが、最初の1本に必要なのはその一部だけです。覚える範囲を、チュートリアルと自分のゲームに必要な機能だけに絞ります。機能を全部覚えてから作り始めるのではなく、作りながら必要なものを覚えるほうが、完成に近づきます。</p>
+    <h3>バージョンは安定版を使い、途中で乗り換えない</h3>
+    <p>Godotは公式サイトから現行の安定版を入手できます。作っている途中で新しいバージョンが出ても、1本が終わるまでは乗り換えないほうが安全です。バージョンを上げると、動いていた部分が変わることがあるからです。新しいバージョンを試すのは、次の1本からにします。</p>
+    <h3>素材はアセットライブラリも活用する</h3>
+    <p>絵や音をすべて自分で作る必要はありません。Godotには公式のアセットライブラリ（AssetLib）があり、ユーザーが投稿したアドオンやスクリプト、素材をエディタの中から直接取り込むことができます。公式ドキュメントによれば、アセットライブラリの素材はすべて無料で、オープンソースのライセンスで配布されています。ただし、ライセンスの条件は素材ごとに違うため、使う前に確認してください。</p>
+    <h3>分からないことは公式ドキュメントとコミュニティで調べる</h3>
+    <p>分からないことが出たら、まず公式ドキュメントの該当ページを探します。公式ドキュメントには、入門チュートリアルだけでなく、機能ごとの解説とクラスリファレンスがそろっています。それでも分からなければ、GodotのDiscordコミュニティやフォーラムで質問するのが公式の案内する道です。1人で作っていても、調べる場所と聞く場所があることを覚えておくと、止まる時間が短くなります。</p>
+
+    <h2>学習リソース：まず開くべき公式の場所</h2>
+    <ul>
+      <li><strong>公式ドキュメントの入門</strong>：初めての2Dゲームを段階的に作る「Your first 2D game」から始めるのが、公式のすすめる道です。</li>
+      <li><strong>公式ドキュメントの「Godotの基本概念」</strong>：ノード・シーン・シーンツリー・信号の4つの考え方を、短いページで確認できます。</li>
+      <li><strong>公式のデモプロジェクト</strong>：公式ドキュメントから案内されているデモプロジェクトで、動く完成形の作りを見ることができます。</li>
+      <li><strong>公式のアセットライブラリ</strong>：エディタの中から素材やツールを探せる、公式の素材置き場です。</li>
+      <li><strong>公式のコミュニティ</strong>：Discordコミュニティとフォーラムが、公式ドキュメントで案内されている相談先です。</li>
+    </ul>
+    <p>学習リソースは、公式のものを軸にするのが確実です。検索で見つかる解説記事は、書かれた時点のバージョンが古いことがあるため、公式ドキュメントと見比べて使うのが安全です。</p>
+
+    <h2>よくある質問</h2>
+    <h3>Godotは本当に無料ですか？商用ゲームを作れますか？</h3>
+    <p>無料です。GodotはMITライセンスの無料・オープンソースのゲームエンジンで、ロイヤリティはありません。公式FAQによれば、個人・非営利・商用を問わず、どんな目的でもダウンロードして使うことができます。どれだけ売れても、エンジンへの支払いは発生しません。</p>
+    <h3>Godotで作ったゲームはどこで公開できますか？</h3>
+    <p>Windows・macOS・LinuxのPC向け、Android・iOSのスマホ向け、ブラウザで遊べるWeb向けに書き出すことができます。公式ドキュメントによれば、ゲームはワンクリックで複数のプラットフォームへエクスポートできます。家庭用ゲーム機向けの書き出しは、公式の対応とは別に手続きが必要になるため、最初の1本ではブラウザかPCのどちらか1つに絞るのが現実的です。</p>
+    <h3>プログラミングが初めてでもGodotを使えますか？</h3>
+    <p>使えます。Godotの専用言語GDScriptは、公式FAQによれば、Godotやゲーム開発を始めたばかりの人にすすめられる言語で、Pythonを書いたことがある人にはなじみやすい作りです。公式ドキュメントには、初めての2Dゲームを段階的に作る入門チュートリアルがあり、動くものを写しながら覚えていくことができます。</p>
+    <h3>GodotとUnityのどちらを選べばいいですか？</h3>
+    <p>お金をかけずに2D中心の短編を作りたいならGodot、情報量や3Dの作り込みを重視するならUnityが向いています。Godotは無料・オープンソースでロイヤリティがなく、Unityは日本語の解説やQ&amp;Aの量が多く、3Dもしっかり作れます。どちらが優れているかではなく、作りたい形と重視する点で決めるのが筋です。詳しい比べ方は<a href="/articles/unity-vs-godot-indie-dev">Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較</a>にまとめています。</p>
+
+    <h2>参考・出典</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/about/introduction.html">Godot Engine 公式ドキュメント「Introduction」</a>（Godotは無料・オープンソース、MITライセンス、ロイヤリティなし。2Dと3Dの両方に対応し、ワンクリックで複数プラットフォームへエクスポート可能）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/about/faq.html">Godot Engine 公式ドキュメント「Frequently asked questions」</a>（MITライセンスで個人・非営利・商用を問わず利用可能。エディタはWindows・macOS・Linux、書き出しはWindows・macOS・Linux・Android・iOS・Web。公式言語はGDScript・C#・C++で、初心者にはGDScriptを推奨。インストール不要）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html">Godot Engine 公式ドキュメント「Overview of Godot's key concepts」</a>（ノードを組み合わせてシーンを作り、シーンを組み合わせてゲームを作る。シーンは入れ子にできる）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot Engine 公式ドキュメント「Your first 2D game」</a>（初めての2Dゲームを段階的に作る入門チュートリアル）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/community/asset_library/what_is_assetlib.html">Godot Engine 公式ドキュメント「About the Asset Library」</a>（アセットライブラリの素材はすべて無料で、オープンソースのライセンスで配布される）</li>
+      <li><a href="https://godotengine.org/download/">Godot Engine 公式「Download」</a>（現行の安定版の入手先）</li>
+    </ul>
+    <p>料金やライセンスの条件は変わることがあるため、公開や販売の前には各公式ページで最新の条件を確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/godot-indie-dev">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
