@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲームのGIFでX宣伝｜短いループ動画で見つけてもらう方法｜インディーズゲームの隠れ家</title>
+<meta name="description" content="ゲームのGIFでX宣伝をする方法を解説。GIFがXで効く理由、XのGIF・動画の仕様（15MB・1280×1080・350フレーム）、キャプチャからループ・最適化までの作り方、投稿文・ハッシュタグ・固定ポストのコツまでまとめました。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-gif-promotion-x">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-gif-promotion-x">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-gif-promotion-x">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/game-gif-promotion-x">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="ゲームのGIFでX宣伝｜短いループ動画で見つけてもらう方法｜インディーズゲームの隠れ家">
+<meta property="og:description" content="ゲームのGIFでX宣伝をする方法を解説。GIFがXで効く理由、XのGIF・動画の仕様（15MB・1280×1080・350フレーム）、キャプチャからループ・最適化までの作り方、投稿文・ハッシュタグ・固定ポストのコツまでまとめました。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/game-gif-promotion-x">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-gif-promotion-x.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ゲームのGIFでX宣伝",
+     "item": "https://indie-games-kakurega.pages.dev/articles/game-gif-promotion-x"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "ゲームのGIFでX宣伝｜短いループ動画で見つけてもらう方法",
+   "description": "ゲームのGIFでX宣伝をする方法を解説。GIFがXで効く理由、XのGIF・動画の仕様（15MB・1280×1080・350フレーム）、キャプチャからループ・最適化までの作り方、投稿文・ハッシュタグ・固定ポストのコツまでまとめました。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/game-gif-promotion-x",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-gif-promotion-x.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Xに投稿できるGIFのサイズ上限は何MBですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Xのヘルプセンターによれば、アニメーションGIFはウェブからの投稿で最大15MB、モバイルアプリからは最大5MBです。1つの投稿に付けられるGIFは1つだけです。Xの開発者ドキュメントでは、さらに1280×1080ピクセル以下、350フレーム以下、幅×高さ×フレーム数の合計が3億ピクセル以下という目安も示されています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ゲームのGIFは何秒くらいがよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "XにGIFの秒数の上限はなく、フレーム数（350フレーム以下）と合計ピクセル数で決まります。宣伝では見どころを3〜6秒に絞るのが目安です。たとえば1280×720ピクセルで15fps・6秒なら90フレームで、合計は約8300万ピクセルになり、3億ピクセルの上限に収まります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ゲームの宣伝はGIFと短い動画（MP4）のどちらがよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "数秒の見どころを繰り返し見せたいときはGIF、数秒を超える場面や音を付けたいときは短いMP4動画が向いています。GIFは古い形式で、同じ内容でもMP4よりファイルが大きくなりやすく画質も落ちやすいため、長い場面はMP4に切り替えるのが目安です。無料アカウントの動画は140秒・512MBまで投稿できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "GIFの投稿はプロフィールに固定できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できます。Xのヘルプセンターによれば、自分のプロフィールで投稿のメニュー（…）から「プロフィールに固定する」を選び、確認で「固定する」を押すと、その投稿がプロフィールのいちばん上に表示されます。固定できる投稿は1つで、新しい投稿を固定すると前の固定は外れます。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/game-gif-promotion-x">日本語</a> / <a href="/en/articles/game-gif-promotion-x">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ ゲームのGIFでX宣伝</p>
+
+  <article class="prose">
+    <h1>ゲームのGIFでX宣伝｜短いループ動画で見つけてもらう方法</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>ゲームのGIFでX宣伝をするコツは、<strong>「いちばん面白い数秒を切り取って、つなぎ目が分からないループにし、15MB・350フレームの上限に収まる軽いGIFにして、遊べる場所が分かる一文を添えて投稿する」ことです</strong>。GIFは、Xのタイムラインで再生ボタンを押さなくても自動で動き出すため、文字だけの投稿や静止画より先に目に入ります。この記事では、GIFがXで効く理由、XのGIF・動画の仕様、キャプチャからループ・最適化までの作り方、投稿文・ハッシュタグ・固定ポストのコツを整理します。X宣伝の全体像や投稿の型、トレーラーそのものの作り方は、サイト内の関連記事へリンクで譲ります。</p>
+    <p>X宣伝の全体像は、<a href="/articles/x-promote-indie-game">Xで自作ゲームを宣伝する方法</a>にまとめています。宣伝全体の優先順位は、<a href="/articles/free-game-promotion-methods">無料でできるゲーム宣伝まとめ</a>を参照してください。1〜2分のトレーラーの作り方は、<a href="/articles/how-to-make-game-trailer">ゲームトレーラーの作り方</a>にまとめています。</p>
+
+    <h2>GIFがXで効く理由</h2>
+    <p>Xは、短い文章と画像・動画が速い流れで通り過ぎていく場所です。見た人は1つの投稿に数秒しか目を止めないため、「何のゲームで、何が面白いのか」が一目で分からない投稿は、そのまま流れていきます。GIFは、その弱点を補うための形です。</p>
+    <ul>
+      <li><strong>押さなくても動き出す</strong>——GIFはタイムラインで自動的に再生されるため、見た人が再生ボタンを押す必要がありません。動く場面が先に目に入り、「何が起きているのか」が文字を読む前に伝わります。</li>
+      <li><strong>繰り返し見せられる</strong>——GIFは終わると最初に戻ってループします。見た人が「今の何だった？」と思ったとき、もう一度同じ場面が流れてきます。1回で分からなくても、2回目・3回目で内容が入ります。</li>
+      <li><strong>文字数を使わない</strong>——Xのヘルプセンターによれば、写真やGIFなどのメディアは投稿の文字数に数えられません。無料アカウントの280文字は、すべて文章に使えます。GIFに説明を足したいときは、文字数を気にせず文章を書けます。</li>
+      <li><strong>作る負担が小さい</strong>——GIFはトレーラーのように構成やナレーションを考える必要がありません。遊んでいる画面から「いちばん面白い数秒」を切り取るだけで、宣伝の材料になります。1日1本のペースでも続けやすい形です。</li>
+    </ul>
+    <p>ただし、GIFは万能ではありません。GIFは古い形式で、同じ内容でもMP4の動画よりファイルが大きくなりやすく、色数も限られるため画質が落ちやすくなります。数秒の見どころを繰り返し見せるときはGIF、数秒を超える場面や音を付けたいときは短いMP4動画、という使い分けが目安です。使い分けの考え方は、後の「GIFと短い動画（MP4）の使い分け」で説明します。</p>
+
+    <h2>XのGIF・動画の仕様（投稿前に確認）</h2>
+    <p>Xの仕様は、ヘルプセンターと開発者ドキュメントに分かれて書かれており、場所やアカウントによって上限が違います。GIFを作る前に、次の数字だけは確認しておきます。</p>
+
+    <h3>GIFの仕様</h3>
+    <p>Xのヘルプセンター「Xで写真やGIFを投稿する方法」によれば、GIFの仕様は次のとおりです。</p>
+    <ul>
+      <li><strong>ファイルサイズ</strong>——ウェブからの投稿で最大15MB、モバイルアプリからは最大5MB。スマホから投稿する場合は、5MBに収まるよう軽くしておきます。</li>
+      <li><strong>1つの投稿に付けられるGIFは1つ</strong>——1つの投稿にGIFは1つだけで、複数の静止画と組み合わせることはできません。</li>
+      <li><strong>対応形式</strong>——GIF・JPEG・PNGが使えます。BMPやTIFFは受け付けられません。</li>
+      <li><strong>ループすること</strong>——GIFはループして再生されることが前提です。1回だけ再生されるGIFは、静止画のように表示されることがあります。</li>
+    </ul>
+    <p>さらに、Xの開発者ドキュメント「メディアのベストプラクティス」では、GIFが投稿時に失敗しないための目安として、次の3つも示されています。</p>
+    <ul>
+      <li><strong>解像度</strong>——1280×1080ピクセル以下</li>
+      <li><strong>フレーム数</strong>——350フレーム以下</li>
+      <li><strong>合計ピクセル数</strong>——幅×高さ×フレーム数の合計が3億ピクセル以下</li>
+    </ul>
+    <p>ファイルサイズが15MB以下でも、この3つのどれかを超えると投稿に失敗することがあります。たとえば1280×720ピクセルで15fps・6秒のGIFは90フレームで、合計は約8300万ピクセルになり、上限に収まります。反対に、同じ解像度で30fps・20秒にすると600フレームになり、フレーム数の上限を超えてしまいます。GIFの長さは「秒数」ではなく「フレーム数と合計ピクセル数」で決まる、と覚えておくと失敗しにくくなります。</p>
+
+    <h3>短い動画（MP4）の仕様</h3>
+    <p>数秒を超える場面は、GIFではなくMP4の動画で投稿するのが目安です。Xのヘルプセンター「Xで動画を共有して視聴する方法」によれば、無料アカウントの動画の仕様は次のとおりです。</p>
+    <ul>
+      <li><strong>長さ</strong>——最大140秒（2分20秒）</li>
+      <li><strong>ファイルサイズ</strong>——最大512MB</li>
+      <li><strong>形式</strong>——MP4またはMOV（映像はH.264、音声はAACが推奨）</li>
+      <li><strong>解像度</strong>——32×32ピクセルから1920×1200ピクセルまで（縦長は1200×1900ピクセルまで）</li>
+      <li><strong>アスペクト比</strong>——1:2.39から2.39:1のあいだ</li>
+      <li><strong>フレームレート</strong>——最大40fps、<strong>ビットレート</strong>——最大25Mbps</li>
+    </ul>
+    <p>X Premiumに加入すると、動画の長さとファイルサイズの上限が上がります。ただし、上限の数字はXのヘルプページによって食い違う部分があるため、長い動画を投稿する場合は、投稿当日にヘルプセンターで最新の数字を確認してください。GIFの宣伝では、無料アカウントの140秒・512MBの範囲で十分に収まることがほとんどです。</p>
+    <p>なお、1つの投稿に付けられるメディアは、写真なら最大4枚、GIFなら1つ、動画なら1つです。投稿の文字数は、無料アカウントで280文字です。メディアは文字数に数えられないため、280文字をすべて文章に使えます。</p>
+
+    <h2>ゲームのGIFの作り方</h2>
+    <p>GIF作りは、大きく4つの手順です。「見どころを決める」「録画する」「ループに切る」「軽くする」。順番に進めます。</p>
+
+    <h3>1. 見どころを1つだけ決める</h3>
+    <p>まず、GIFで見せる場面を1つだけ決めます。GIFは数秒しかないため、「このボスの決め手」「この謎解きの瞬間」「気持ちいいアクションの1回」のように、1つの出来事に絞ります。タイトル画面やメニュー画面から始めるのではなく、動きがいちばん分かる瞬間から始めます。</p>
+    <ul>
+      <li><strong>動きが分かる場面を選ぶ</strong>——キャラクターが走る・跳ぶ・攻撃する・敵が倒れるなど、静止画では伝わらない「動き」がある場面が向いています。</li>
+      <li><strong>結果が分かる場面を選ぶ</strong>——攻撃が当たって敵が倒れる、謎が解けて扉が開くなど、「何が起きたか」の結果まで入っていると、見た人が内容を理解しやすくなります。</li>
+      <li><strong>1つのGIFは1つの見どころにする</strong>——見どころを2つ・3つ詰め込むと、1つひとつが短くなり、何を見せたいのか分からなくなります。見どころが複数あるときは、GIFを分けて何本か作ります。</li>
+    </ul>
+
+    <h3>2. ゲーム画面を録画する</h3>
+    <p>決めた場面を、録画ソフト（OBS Studioなど）で録画します。録画の設定は、GIFへの変換を見越して決めておきます。</p>
+    <ul>
+      <li><strong>解像度は1280×720ピクセルが目安</strong>——XのGIFの目安は1280×1080ピクセル以下です。1280×720ピクセルで録画しておくと、そのままGIFにしやすく、合計ピクセル数も抑えられます。</li>
+      <li><strong>フレームレートは30fpsで録画する</strong>——録画は30fpsで行い、GIFにするときに15fps程度まで落とします。最初から低いフレームレートで録画するより、あとから落とすほうが動きの調整がしやすくなります。</li>
+      <li><strong>見どころの前後を少し長めに録る</strong>——見どころの前後1〜2秒を余分に録っておくと、切り取るときに始まりと終わりを調整できます。ぴったりで録ろうとすると、切り落としてしまうことがあります。</li>
+    </ul>
+    <p>録画そのものの手順や、トレーラー用の録画の考え方は、<a href="/articles/how-to-make-game-trailer">ゲームトレーラーの作り方</a>にまとめています。</p>
+
+    <h3>3. ループになるよう切り取る</h3>
+    <p>GIFのよさは「繰り返し見せられる」ことです。つなぎ目が不自然だと、見た人は「終わった」と感じて離れてしまいます。切り取るときは、次の2つを確認します。</p>
+    <ul>
+      <li><strong>始まりと終わりの画面をそろえる</strong>——終わりの画面が始まりの画面に近いほど、ループが自然に見えます。たとえばキャラクターが同じ場所に戻ってくる瞬間や、攻撃の構えに戻る瞬間で切ると、つなぎ目が目立ちにくくなります。そろえられないときは、終わりを少し暗くしてから始まりに戻す方法もあります。</li>
+      <li><strong>長さは3〜6秒が目安</strong>——見どころを3〜6秒に絞ります。短すぎると何が起きたか分からず、長すぎるとファイルが大きくなり、フレーム数の上限にも近づきます。6秒を超える場面は、GIFではなく短いMP4動画にするのが目安です。</li>
+    </ul>
+    <p>切り取ったあとは、実際にループで再生して、つなぎ目が気にならないか確認します。自分で「もう1回見たい」と思えるかどうかが、見た人の反応の目安になります。</p>
+
+    <h3>4. 軽くする（最適化）</h3>
+    <p>GIFはファイルが大きくなりやすいため、投稿前に軽くします。軽くする方法は、次の順番で試します。1つずつ試して、15MB（スマホから投稿する場合は5MB）に収まった時点で止めます。</p>
+    <ul>
+      <li><strong>解像度を下げる</strong>——1280×720ピクセルから、960×540ピクセルや800×450ピクセルに下げます。Xのタイムラインでは小さく表示されるため、少し下げても見た目の差は小さくなります。</li>
+      <li><strong>フレームレートを下げる</strong>——30fpsから15fps、12fpsへ下げます。フレーム数が減ると、合計ピクセル数も減ります。動きの速い場面は15fps、ゆっくりした場面は12fpsでも十分に見えることがあります。</li>
+      <li><strong>色数を減らす</strong>——GIFの色数を256色から128色へ減らします。ドット絵や色数の少ないゲームでは、色数を減らしても見た目がほとんど変わりません。</li>
+      <li><strong>長さを短くする</strong>——それでも重い場合は、見どころの前後をさらに切り取ります。長さを短くするのが、ファイルサイズを減らすいちばん確実な方法です。</li>
+    </ul>
+    <p>軽くしたあとは、投稿する前にファイルサイズ・解像度・フレーム数を確認します。15MB以下・1280×1080ピクセル以下・350フレーム以下・合計3億ピクセル以下の4つがそろっていれば、投稿で失敗しにくくなります。スマホから投稿する場合は、5MB以下であることも確認します。</p>
+
+    <h2>GIFと短い動画（MP4）の使い分け</h2>
+    <p>GIFと短いMP4動画は、どちらも「動く場面を見せる」ための形ですが、向いている場面が違います。迷ったときは、次の分け方が目安です。</p>
+    <ul>
+      <li><strong>GIFが向いているとき</strong>——数秒の見どころを繰り返し見せたいとき。ボスの決め手、謎解きの瞬間、気持ちいいアクションの1回など、「何度も見てほしい」場面です。音は付きません。</li>
+      <li><strong>MP4動画が向いているとき</strong>——6秒を超える場面、音を付けたいとき、画質を落としたくないとき。BGMや効果音がある場面や、細かい文字・色を見せたい場面は、MP4のほうがきれいに見えます。</li>
+      <li><strong>両方を使うとき</strong>——同じ見どころを、GIFで「気づいてもらう」投稿と、MP4動画で「じっくり見てもらう」投稿に分ける方法もあります。GIFで興味を持った人が、動画の投稿やストアページへ進む流れを作ります。</li>
+    </ul>
+    <p>なお、Xのタイムラインでは、GIFもMP4動画も自動で再生されます。見た人が「押して見る」必要がない点は同じです。違いは、ループするかどうかと、音があるかどうかです。音がある場面を見せたいときは、GIFではなく動画を選びます。</p>
+
+    <h2>投稿のコツ（文章・ハッシュタグ・固定ポスト）</h2>
+    <p>GIFができたら、投稿の文章と投稿のしかたを整えます。GIFそのものが主役ですが、文章がないと「何のゲームで、どこで遊べるのか」が伝わりません。</p>
+
+    <h3>文章は「何のゲームか・何が起きているか・どこで遊べるか」を1〜2行で</h3>
+    <p>投稿の文章は、短く3つのことを書きます。無料アカウントの280文字のうち、GIFの説明に使うのは1〜2行で十分です。</p>
+    <ul>
+      <li><strong>何のゲームか</strong>——ゲームの名前とジャンルを1行で書きます。「ホラー脱出ゲーム『○○』の新シーン」のように、初めて見る人にも分かる形にします。</li>
+      <li><strong>何が起きているか</strong>——GIFの中で起きていることを一言で添えます。「ボスの弱点に当てた瞬間」「謎が解けて扉が開くところ」のように、見どころを言葉でも指し示します。</li>
+      <li><strong>どこで遊べるか</strong>——ストアページや公開ページへのリンクを付けます。リンクは文字数に数えられるため、文章は短めにしておきます。リンク先のページは、固定ポストにも置いておくと、見た人があとから探しやすくなります。</li>
+    </ul>
+    <p>文章でGIFの内容をすべて説明する必要はありません。GIFが絵で伝える部分と、文章が言葉で伝える部分を分けます。文章は「GIFを見た人が、次に何をすればよいか」を伝えるためのものです。</p>
+
+    <h3>ハッシュタグは1〜2個に絞る</h3>
+    <p>ハッシュタグは、ゲームを知らない人が検索で見つけるための手がかりです。ただし、付けすぎると文章が読みにくくなります。</p>
+    <ul>
+      <li><strong>ジャンルとゲーム名を1個ずつ</strong>——「#インディーゲーム」「#ホラーゲーム」のようなジャンルのタグと、ゲーム名のタグを1個ずつ付けるのが目安です。</li>
+      <li><strong>タグは文章のあとに置く</strong>——文章の途中にタグを入れると読みにくくなるため、文章を書いたあとに、改行してタグを並べます。</li>
+      <li><strong>毎回同じタグを使い続ける</strong>——ゲーム名のタグを毎回同じものにしておくと、タグをたどった人が過去のGIFも見つけやすくなります。</li>
+    </ul>
+    <p>ハッシュタグの付け方や、投稿の型全体については、<a href="/articles/x-promote-indie-game">Xで自作ゲームを宣伝する方法</a>にまとめています。この記事では、GIFの投稿に絞って説明しています。</p>
+
+    <h3>タイミングと繰り返し</h3>
+    <p>Xの投稿は、時間がたつとタイムラインから流れていきます。1本のGIFを1回だけ投稿して終わりにするのではなく、次のように繰り返し使います。</p>
+    <ul>
+      <li><strong>新しいGIFは1日1本までを目安にする</strong>——同じ日に何本も投稿すると、1本あたりの反応が分散します。1日1本のペースで、違う見どころのGIFを順番に出すと、見た人が「次は何が出るか」と思いやすくなります。</li>
+      <li><strong>反応のよかったGIFは、あとから引用して再投稿する</strong>——反応のよかったGIFは、数日あけて引用ポストで再投稿します。引用ポストにすると、新しい文章を添えて、初めて見る人にも届けられます。同じ投稿をそのまま繰り返すより、引用で新しい一文を足すほうが、見た人の反応がよくなります。</li>
+      <li><strong>更新の知らせと組み合わせる</strong>——新しいバージョンやイベントの知らせを投稿するときに、その内容に合ったGIFを付けます。「更新しました」という文字だけの投稿より、GIF付きの投稿のほうが、更新の内容が伝わりやすくなります。</li>
+    </ul>
+    <p>なお、「何時に投稿すればいちばん見られるか」という決まった答えはありません。見てくれる人の生活時間はゲームごとに違うため、自分の投稿の反応を見ながら、反応のよい時間帯を探すのが現実的です。Xのアナリティクスで、投稿ごとの反応を確認できます。</p>
+
+    <h3>いちばんよいGIFの投稿を固定ポストにする</h3>
+    <p>固定ポストは、プロフィールを見に来た人がいちばん最初に見る投稿です。Xのヘルプセンター「プロフィールをカスタマイズする方法」によれば、固定の手順は次のとおりです。</p>
+    <ul>
+      <li><strong>固定の手順</strong>——自分のプロフィールで、固定したい投稿のメニュー（…）を開き、「プロフィールに固定する」を選んで、確認で「固定する」を押します。</li>
+      <li><strong>固定できるのは1つだけ</strong>——プロフィールに固定できる投稿は1つです。新しい投稿を固定すると、前の固定は外れます。新しい見どころのGIFができたら、固定を差し替えます。</li>
+      <li><strong>何を固定するか</strong>——ゲームの魅力がいちばん分かるGIFと、遊べる場所へのリンクが付いた投稿を固定します。トレーラーの投稿を固定している場合は、GIFの投稿とどちらが先に反応を集めるかを見比べて、よいほうを固定します。トレーラーの作り方は、<a href="/articles/how-to-make-game-trailer">ゲームトレーラーの作り方</a>を参照してください。</li>
+    </ul>
+    <p>固定ポストは、プロフィールを見に来た人に「このゲームは何か」を最初に伝える場所です。GIFの投稿が増えてきたら、定期的に固定を見直します。</p>
+
+    <h3>画像の説明（代替テキスト）を付ける</h3>
+    <p>GIFを投稿するときは、画像の説明（代替テキスト）を付けておきます。代替テキストは、画像が見られない人や、読み上げソフトを使う人に、GIFの内容を伝えるための文章です。「ボスに攻撃を当てて倒す場面」のように、GIFの中で起きていることを一文で書きます。説明を付けることで、検索で見つけてもらいやすくなることもあります。Xの投稿画面で、GIFを選んだあとに「説明を追加」から入力できます。</p>
+
+    <h2>よくある質問</h2>
+    <h3>Xに投稿できるGIFのサイズ上限は何MBですか？</h3>
+    <p>Xのヘルプセンターによれば、アニメーションGIFはウェブからの投稿で最大15MB、モバイルアプリからは最大5MBです。1つの投稿に付けられるGIFは1つだけです。Xの開発者ドキュメントでは、さらに1280×1080ピクセル以下、350フレーム以下、幅×高さ×フレーム数の合計が3億ピクセル以下という目安も示されています。</p>
+    <h3>ゲームのGIFは何秒くらいがよいですか？</h3>
+    <p>XにGIFの秒数の上限はなく、フレーム数（350フレーム以下）と合計ピクセル数で決まります。宣伝では見どころを3〜6秒に絞るのが目安です。たとえば1280×720ピクセルで15fps・6秒なら90フレームで、合計は約8300万ピクセルになり、3億ピクセルの上限に収まります。</p>
+    <h3>ゲームの宣伝はGIFと短い動画（MP4）のどちらがよいですか？</h3>
+    <p>数秒の見どころを繰り返し見せたいときはGIF、数秒を超える場面や音を付けたいときは短いMP4動画が向いています。GIFは古い形式で、同じ内容でもMP4よりファイルが大きくなりやすく画質も落ちやすいため、長い場面はMP4に切り替えるのが目安です。無料アカウントの動画は140秒・512MBまで投稿できます。</p>
+    <h3>GIFの投稿はプロフィールに固定できますか？</h3>
+    <p>できます。Xのヘルプセンターによれば、自分のプロフィールで投稿のメニュー（…）から「プロフィールに固定する」を選び、確認で「固定する」を押すと、その投稿がプロフィールのいちばん上に表示されます。固定できる投稿は1つで、新しい投稿を固定すると前の固定は外れます。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://help.x.com/en/using-x/how-to-post-photos-or-gifs">X Help Center：How to post photos or GIFs on X（GIFはウェブ15MB・モバイル5MB、1投稿にGIFは1つ、対応形式GIF・JPEG・PNG、ループの前提。複数の情報源で照合）</a></li>
+      <li><a href="https://help.x.com/en/using-x/how-to-share-and-watch-videos">X Help Center：How to share and watch videos on X（無料アカウントの動画は140秒・512MB、MP4・MOV、解像度・フレームレート・ビットレートの上限。複数の情報源で照合）</a></li>
+      <li><a href="https://help.x.com/en/using-x/how-to-post">X Help Center：How to Post（投稿は280文字、メディアは文字数に数えられない。複数の情報源で照合）</a></li>
+      <li><a href="https://help.x.com/en/using-x/customize-your-profile">X Help Center：How to customize your profile（固定ポストの手順、1つだけ固定できる。複数の情報源で照合）</a></li>
+      <li><a href="https://docs.x.com/x-api/media/quickstart/best-practices">X Developer Documentation：Media best practices（GIFは1280×1080ピクセル以下・350フレーム以下・合計3億ピクセル以下、動画はH.264・AAC-LC。複数の情報源で照合）</a></li>
+    </ul>
+    <p>条件や仕様は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。なお、Xのヘルプセンターは自動取得をブロックしているため、本文の数字はヘルプセンターと開発者ドキュメントの内容を引用した複数の独立した情報源で照合したうえで記載しています。GIFの「3〜6秒」や「1日1本まで」は公式の上限ではなく、宣伝の目安として示したものです。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/game-gif-promotion-x">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
