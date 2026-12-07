@@ -1077,4 +1077,34 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/self-taught-game-dev"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-game-dev-motivation</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-motivation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-motivation"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-motivation</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-motivation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-motivation"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/game-idea-generation</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-idea-generation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-idea-generation"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/game-idea-generation</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-idea-generation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-idea-generation"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners"/>
+  </url>
 </urlset>

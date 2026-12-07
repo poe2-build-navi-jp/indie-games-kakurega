@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unityで個人開発を始める方法｜無料で始める手順と最初の1本｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Unityで個人開発を始める手順を解説。Unity Personalの無料条件、Unity Hubのインストール、Unity Learnの無料教材、最初のプロジェクトの作り方、2Dと3Dの選び方、アセットストアの使い方、公開までの流れをまとめます。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Unityで個人開発を始める方法｜無料で始める手順と最初の1本｜インディーズゲームの隠れ家">
+<meta property="og:description" content="Unityで個人開発を始める手順を解説。Unity Personalの無料条件、Unity Hubのインストール、Unity Learnの無料教材、最初のプロジェクトの作り方、2Dと3Dの選び方、アセットストアの使い方、公開までの流れをまとめます。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/unity-indie-dev-beginners.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Unityで個人開発を始める方法",
+     "item": "https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Unityで個人開発を始める方法｜無料で始める手順と最初の1本",
+   "description": "Unityで個人開発を始める手順を解説。Unity Personalの無料条件、Unity Hubのインストール、Unity Learnの無料教材、最初のプロジェクトの作り方、2Dと3Dの選び方、アセットストアの使い方、公開までの流れをまとめます。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/unity-indie-dev-beginners.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Unityは無料で使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満の個人や小規模な組織が使える無料プランです。条件を満たしている間は、商用開発にも使えます。収益や資金調達が条件を超えたら有料プランへの切り替えが必要になるため、最新の条件は必ずUnity公式の料金ページで確認してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Unityでゲームを作るにはプログラミングが必須ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unityのスクリプト言語はC#で、オリジナルのゲームを作るには基本的なC#が必要です。ただしUnity Learnには、コードを書きながら学べる初心者コースや、コードなしで作れるマイクロゲームのテンプレートもあります。最初からC#を全部学ぶのではなく、公式チュートリアルに沿って手を動かし、必要になった文法だけを覚える進め方が効率的です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Unityの最初のプロジェクトは2Dと3Dのどちらがいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "初めて作るなら2Dがおすすめです。2Dは平面上の動きだけを考えればよく、絵・物理・カメラの扱いが3Dより単純です。Unity Hubの新規プロジェクト作成では2Dと3Dのテンプレートが選べます。作りたいゲームが3Dでなければ、まず2Dで1本完成させるのが近道です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Unityで作ったゲームはどこに公開できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unity Personalでも、Web・PC・モバイルなど複数のプラットフォーム向けにビルドできます。家庭用ゲーム機向けのビルドには、有料プランまたはプラットフォームホルダーから提供されるライセンスキーと、各ホルダーの承認が必要です。公開先の選び方や手順は、公開先の選び方を扱った記事に譲ります。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/unity-indie-dev-beginners">日本語</a> / <a href="/en/articles/unity-indie-dev-beginners">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Unityで個人開発を始める方法</p>
+
+  <article class="prose">
+    <h1>Unityで個人開発を始める方法｜無料で始める手順と最初の1本</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>Unityで個人開発を始める手順は、<strong>「Unity Personalの無料条件を確認する → Unity IDを作る → Unity Hubを入れる → エディタ（現行版のLTS）をインストールする → 2Dか3Dのテンプレートで最初のプロジェクトを作る → Unity Learnの無料コースで1本作る」</strong>です。最初の1本に必要なものは、Unity PersonalとUnity Learnの無料教材でそろいます。この記事では、Unityで始める手順だけを扱います。UnityとGodotの比較は<a href="/articles/unity-vs-godot-indie-dev">UnityとGodotの比較</a>、エンジンの選び方全体は<a href="/articles/choose-game-engine-beginners">初心者向けゲームエンジンの選び方</a>、Godotで作る方法は<a href="/articles/godot-indie-dev">Godotでインディーゲームを作る方法</a>、独学の学び方全体は<a href="/articles/self-taught-game-dev">独学でゲーム開発を始める方法</a>に譲ります。</p>
+
+    <h2>Unity Personalの無料条件——まず確認すること</h2>
+    <p>Unityを無料で始めるには、まず自分がUnity Personalの対象かどうかを確認します。Unity公式ページによると、Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満の個人や小規模な組織向けの無料プランです。条件を満たしている間は商用開発にも使え、自分が作ったコンテンツの所有権も自分のものになります。</p>
+    <ul>
+      <li><strong>無料の目安</strong>——直近12か月の収益と資金調達の合計が20万ドル未満であること。収益だけでなく、出資や助成金などの資金調達も合計に含まれます。</li>
+      <li><strong>条件を超えたら</strong>——収益や資金調達が条件を超えた場合は、有料プランへの切り替えが必要です。料金は変動するため、この記事では具体的な金額を断定しません。必ずUnity公式の料金ページで最新の条件と料金を確認してください。</li>
+      <li><strong>家庭用ゲーム機向けは別条件</strong>——Nintendo SwitchやPlayStation、Xboxといった家庭用ゲーム機向けにビルドするには、有料プランまたは各プラットフォームホルダーから提供されるライセンスキーに加え、各ホルダーの承認が必要です。最初の1本では、PCやWeb向けに作るのが現実的です。</li>
+    </ul>
+    <p>なお、料金や条件は変更されることがあります。始める前と、ゲームの収益が出始めたタイミングで、公式ページを改めて確認する習慣をつけておくと安心です。開発にかかる費用全体の考え方は<a href="/articles/indie-game-dev-costs">インディーゲーム開発にかかる費用</a>でも扱っています。</p>
+
+    <h2>Unity Hubとエディタを入れる手順</h2>
+    <p>Unityのインストールは、「Unity Hub」という管理アプリを入れて、そこからエディタを入れる2段階です。エディタを直接ダウンロードするのではなく、Hub経由で管理するのが公式の手順です。</p>
+    <ol>
+      <li><strong>Unity IDを作る</strong>——Unityの公式サイトでUnity ID（Unityのアカウント）を作成します。Hubへのサインインとライセンスの有効化に使います。</li>
+      <li><strong>Unity Hubをダウンロードする</strong>——Unityの公式ダウンロードページから、自分のOS（Windows／macOS）に合ったUnity Hubのインストーラーをダウンロードし、インストールします。ダウンロードページはOSを自動で判別して対応する選択肢を表示します。</li>
+      <li><strong>Hubでエディタをインストールする</strong>——Hubを開いてサインインし、「Installs」タブから「Install Editor」を選び、エディタのバージョンを選びます。始める際は、長期サポート版（LTS）を選ぶのが公式の推奨です。バージョン番号は変わっていくため、この記事では固定せず「現行版のLTS」と記載します。</li>
+      <li><strong>必要なモジュールを追加する</strong>——エディタのインストール時に、作りたいプラットフォーム向けの「ビルドサポート」モジュールを追加します。たとえばWeb向けに公開したい場合は「WebGL Build Support」、Android向けならAndroid向けのモジュールを選びます。モジュールは後から追加することもできます。</li>
+      <li><strong>ライセンスを有効化する</strong>——Hubにサインインした状態でライセンスを有効化すると、エディタが使えるようになります。</li>
+    </ol>
+    <p>インストールには時間がかかることがあります。エディタ本体に加えてモジュールもダウンロードするため、空き容量と通信環境を確認してから始めましょう。古いバージョンが必要になった場合は、Hubのアーカイブや公式のダウンロードアーカイブから入手できます。</p>
+
+    <h2>最初のプロジェクトを作る——2Dと3Dの選び方</h2>
+    <p>Hubでエディタが入ったら、最初のプロジェクトを作ります。Hubの「Projects」タブから「New project」を選び、エディタのバージョンとテンプレートを選び、プロジェクト名と保存場所を決めて「Create project」を押すと、エディタが開きます。</p>
+    <h3>2Dと3D、どちらを選ぶか</h3>
+    <p>テンプレートは、作りたいゲームの形に合わせて選びます。公式のテンプレート一覧では、2Dテンプレートは2Dアプリ向け、3Dテンプレートは3Dアプリ向けに設定が最適化されていると説明されています。選び方の目安は次の通りです。</p>
+    <ul>
+      <li><strong>2D（初めてならこちら）</strong>——平面上の動きだけを考えればよく、絵・物理・カメラの扱いが3Dより単純です。横スクロールアクションやパズル、シューティングなど、最初の1本には2Dが向いています。</li>
+      <li><strong>3D（作りたいものが3Dのとき）</strong>——奥行きやカメラの向きも考える必要があり、扱うことが増えます。作りたいゲームが3Dでなければ、無理に3Dから始める必要はありません。</li>
+      <li><strong>その他のテンプレート</strong>——3Dサンプルシーンや学習用テンプレートなどもありますが、最初のうちは基本の2D・3Dテンプレートから始めるのが分かりやすいでしょう。テンプレートはプロジェクト作成時に選ぶもので、後から切り替えるものではありません。</li>
+    </ul>
+    <h3>エディタの基本的な見方</h3>
+    <p>プロジェクトが開いたら、まずエディタの画面構成を確認します。中央のSceneビューでオブジェクトを配置し、右のInspectorで選んだオブジェクトの設定を変え、上部のPlayボタンでゲームを試しに動かします。下のProjectウィンドウには、プロジェクトのファイルが並びます。最初のうちは、この4か所だけ覚えれば十分です。Unityの操作は、Unity Learnの入門コースで画面を見ながら覚えるのが早いでしょう。</p>
+
+    <h2>Unity Learnとアセットストアで最初の1本を作る</h2>
+    <p>環境ができたら、次は「何を作って学ぶか」を決めます。Unity公式の学習サイト「Unity Learn」には、無料のPathway（順番に学べる学習コース）と、1つのゲームを作りながら学ぶ初心者コースがあります。</p>
+    <h3>Unity Learn——無料のPathwayと初心者コース</h3>
+    <p>Unity Learnのトップページでは、無料のPathwayで順番に学べることが案内されています。初心者向けの主な教材は次の通りです。</p>
+    <ul>
+      <li><strong>Unity Essentials</strong>——Unityが初めての人向けの入門Pathway。エディタの基本、2Dと3Dの基礎、音、スクリプト、公開までを順番に学べます。</li>
+      <li><strong>3D Beginner Game: Roll-a-Ball</strong>——ボールを転がしてアイテムを集める3Dゲームを作るコース。環境の用意、スクリプトの作成、UIの作成、ビルドまでを一通り体験できます。</li>
+      <li><strong>2D Beginner Game: Sprite Flight</strong>——何もない空のプロジェクトから2Dゲームを作るコース。三角形の船を操作して障害物をよけ、スコアを伸ばすゲームを作りながら、2Dの基礎とUI・演出・音・公開までを学べます。</li>
+      <li><strong>Get your first game running</strong>——空のプロジェクトから遊べるゲームまでを扱う、初心者向けのコース集。エディタ、C#スクリプト、物理、ゲームデザインの基礎をまとめて学べます。</li>
+    </ul>
+    <p>コースの進め方のコツは、1本を最後までなぞり切ることです。途中で別のコースに移ると、完成の経験が積めません。1本作り終えたら、次は敵の動きや見た目を変えて自分のゲームにしてみましょう。</p>
+    <h3>アセットストア——無料アセットの使い方</h3>
+    <p>絵や音、3Dモデルなどを自分で全部作る必要はありません。Unity Asset Storeには、Unityやコミュニティが作った無料・有料のアセット（素材やツール）が集まっています。無料のアセットもあり、最初のうちは無料のもので十分です。</p>
+    <ul>
+      <li><strong>探し方</strong>——Asset Storeのサイトでキーワード検索やカテゴリから探し、気になるアセットはレビューや対応バージョンも確認します。</li>
+      <li><strong>入手方法</strong>——無料アセットは「Add to My Assets」で自分のアカウントに追加し、有料アセットは購入します。アセットの取得にはUnity IDが必要です。</li>
+      <li><strong>取り込み方</strong>——プロジェクトを開いた状態で「Window」→「Package Manager」を開き、「My Assets」を選んでアセットをダウンロードし、「Import」でプロジェクトに取り込みます。取り込んだアセットはプロジェクトのAssetsフォルダに入ります。</li>
+      <li><strong>注意点</strong>——アセットにはライセンス条件があります。使う前に、各アセットの利用条件を確認してください。アセットに頼りすぎると自分のゲームの見た目が他の作品と似てしまうため、最初の1本では「動くものを作る」ための道具として使うのがおすすめです。</li>
+    </ul>
+    <p>C#の学習については、Unity Learnの「Create with Code」のような、実際のプロジェクトを作りながらC#を学ぶ公式コースがあります。言語の全体像を先に学ぶのではなく、作りながら必要な文法を覚える進め方が、独学では続きやすいでしょう。</p>
+
+    <h2>公開までの流れとつまずきやすい点</h2>
+    <p>最初の1本が動いたら、公開まで走り切ります。公開までの流れは、次の4段階で考えます。</p>
+    <ol>
+      <li><strong>チュートリアル通りに1本作る</strong>——Unity Learnのコースをなぞって、遊べるゲームを完成させます。完成させる経験そのものが目的です。</li>
+      <li><strong>コースのゲームを改造する</strong>——見た目やルールを少し変えて、自分のアイデアを入れます。ここからが自分の作品です。</li>
+      <li><strong>小さなオリジナルを1本作る</strong>——スコープを絞った小品を、最初から最後まで自分で作ります。公開先の選び方や公開の手順は<a href="/articles/choose-where-to-publish-game">ゲームの公開先の選び方</a>に譲ります。</li>
+      <li><strong>ビルドして公開する</strong>——エディタのビルド設定で公開先のプラットフォームを選び、必要なモジュールが入っていることを確認してビルドします。Web向けならWebGL、PC向けならWindows／macOS向けのビルドが、最初の公開先として現実的です。</li>
+    </ol>
+    <h3>つまずきやすい点</h3>
+    <p>Unityでつまずきやすいのは、技術そのものよりも進め方の側です。エディタのバージョンと教材の対象バージョンが合っていないと、画面や手順が食い違うことがあります。教材を始めるときは、対象バージョンを確認し、できるだけ現行版のLTSに合わせましょう。また、エラーが出たときは、まず公式ドキュメントの該当ページを探し、次にエラーメッセージそのもので検索するのが基本の調べ方です。1つの問題に何時間もかける前に、時間を区切って別の作業に移るのも有効です。作るものが大きすぎると完成しないため、最初の企画は「1週間で作れる大きさ」を目安にすると続けやすくなります。</p>
+
+    <h2>よくある質問</h2>
+    <h3>Unityは無料で使えますか？</h3>
+    <p>Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満の個人や小規模な組織が使える無料プランです。条件を満たしている間は、商用開発にも使えます。収益や資金調達が条件を超えたら有料プランへの切り替えが必要になるため、最新の条件は必ずUnity公式の料金ページで確認してください。</p>
+    <h3>Unityでゲームを作るにはプログラミングが必須ですか？</h3>
+    <p>Unityのスクリプト言語はC#で、オリジナルのゲームを作るには基本的なC#が必要です。ただしUnity Learnには、コードを書きながら学べる初心者コースや、コードなしで作れるマイクロゲームのテンプレートもあります。最初からC#を全部学ぶのではなく、公式チュートリアルに沿って手を動かし、必要になった文法だけを覚える進め方が効率的です。</p>
+    <h3>Unityの最初のプロジェクトは2Dと3Dのどちらがいいですか？</h3>
+    <p>初めて作るなら2Dがおすすめです。2Dは平面上の動きだけを考えればよく、絵・物理・カメラの扱いが3Dより単純です。Unity Hubの新規プロジェクト作成では2Dと3Dのテンプレートが選べます。作りたいゲームが3Dでなければ、まず2Dで1本完成させるのが近道です。</p>
+    <h3>Unityで作ったゲームはどこに公開できますか？</h3>
+    <p>Unity Personalでも、Web・PC・モバイルなど複数のプラットフォーム向けにビルドできます。家庭用ゲーム機向けのビルドには、有料プランまたはプラットフォームホルダーから提供されるライセンスキーと、各ホルダーの承認が必要です。公開先の選び方や手順は<a href="/articles/choose-where-to-publish-game">ゲームの公開先の選び方</a>に譲ります。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://unity.com/products/unity-personal?currency=USD">Unity公式：Unity Personal（無料条件＝直近12か月の収益と資金調達の合計20万ドル未満、商用利用可、家庭用ゲーム機向けの条件。直接確認）</a></li>
+      <li><a href="https://learn.unity.com/">Unity Learn（無料のPathway、Unity Essentials、Roll-a-Ball、Sprite Flight、「Get your first game running」。直接確認）</a></li>
+      <li><a href="https://support.unity.com/hc/en-us/articles/205637449-How-do-I-download-Unity">Unityサポート：How do I download Unity?（Unity IDの作成、Unity Hubのダウンロード、エディタのインストール手順。直接確認）</a></li>
+      <li><a href="https://docs.unity.com/en-us/hub/project-create">Unity公式ドキュメント：Create a new project（Hubでのプロジェクト作成手順、テンプレートの種類。直接確認）</a></li>
+      <li><a href="https://docs.unity3d.com/hub/manual/Templates.html">Unity公式ドキュメント：Manage your templates（2D・3Dテンプレートの説明と対応プラットフォーム。直接確認）</a></li>
+      <li><a href="https://docs.unity3d.com/2023.2/Documentation/Manual/upm-ui-import.html">Unity公式ドキュメント：Download and import an asset package（Package Managerでのアセットのダウンロードと取り込み手順。直接確認）</a></li>
+      <li><a href="https://assetstore.unity.com/">Unity Asset Store（無料・有料アセットの入手先。直接確認）</a></li>
+    </ul>
+    <p>条件や仕様、料金は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/unity-indie-dev-beginners">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
