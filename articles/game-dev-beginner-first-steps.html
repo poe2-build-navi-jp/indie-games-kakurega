@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方｜インディーズゲームの隠れ家</title>
+<meta name="description" content="ゲーム開発初心者が最初にやることを解説します。始める前の遊ぶ・分析する・小さく企画する準備、Godot・Unity・Ren'Pyの無料環境、最初の1本の規模感と1週間の行動計画まで。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-beginner-first-steps">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-beginner-first-steps">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-dev-beginner-first-steps">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/game-dev-beginner-first-steps">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方｜インディーズゲームの隠れ家">
+<meta property="og:description" content="ゲーム開発初心者が最初にやることを解説します。始める前の遊ぶ・分析する・小さく企画する準備、Godot・Unity・Ren'Pyの無料環境、最初の1本の規模感と1週間の行動計画まで。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/game-dev-beginner-first-steps">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-beginner-first-steps.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ゲーム開発初心者が最初にやること",
+     "item": "https://indie-games-kakurega.pages.dev/articles/game-dev-beginner-first-steps"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方",
+   "description": "ゲーム開発初心者が最初にやることを解説します。始める前の遊ぶ・分析する・小さく企画する準備、Godot・Unity・Ren'Pyの無料環境、最初の1本の規模感と1週間の行動計画まで。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/game-dev-beginner-first-steps",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-beginner-first-steps.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ゲーム開発を始めるのに特別なパソコンは必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最初の1本なら、一般的なパソコンで始められます。Godot・Unity・Ren'Pyはいずれも無料で始められ、対応OSは各エンジンの公式ダウンロードページで確認できます。高性能なパソコンや有料ソフトは、最初の1本には必要ありません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プログラミング未経験でもゲーム開発を始められますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "始められます。Godotの公式ドキュメントには、初めての2Dゲームを段階的に作る入門チュートリアル「Your first 2D game」があり、ノベルゲーム中心ならRen'Pyのように文章を書く形で作れる無料エンジンもあります。最初はチュートリアルに沿って手を動かすのが近道です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "最初の1週間でどこまで進めばいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "目標は「エンジンを入れて、チュートリアルで小さなゲームを1つ動かす」ところまでです。1日目は遊んで分析、2日目は企画を1枚にまとめ、3日目に環境を整え、4〜6日目で公式チュートリアルに沿って作り、7日目に振り返って次の1本の形を決めます。完成したゲームを作るのは1週間の先の話でかまいません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "作り始めるまでの5ステップの詳しい進め方はどこにありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "「個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル」に、作るものを小さく決める・ツールを選ぶ・ジャンルを決める・遊べる最小の形を作る・人に遊んでもらって公開する、という5ステップの詳細と最初におすすめのジャンルをまとめています。この記事はその前段階の「始める前の準備と最初の1週間」に絞った内容です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/game-dev-beginner-first-steps">日本語</a> / <a href="/en/articles/game-dev-beginner-first-steps">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ ゲーム開発初心者が最初にやること</p>
+
+  <article class="prose">
+    <h1>ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p><strong>結論から言えば、ゲーム開発初心者が最初にやることは、エンジンを入れることではありません。始める前に「遊ぶ・分析する・小さく企画する」の3つを済ませてから、無料の環境を整え、最初の1週間は「チュートリアルで小さなゲームを1つ動かす」ところまで進めるのが近道です。</strong>いきなり大きなゲームを作り始めると、作る量が見えず、途中で止まりやすくなります。この記事では、作り始める前の準備と、最初の1週間の行動計画に絞って解説します。準備が済んだあとの進め方——作るものを小さく決める・ツールを選ぶ・ジャンルを決める・遊べる最小の形を作る・人に遊んでもらって公開する、という5ステップの詳細は、<a href="/articles/how-to-start-indie-game-dev.html">個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル</a>にまとめています。</p>
+
+    <h2>始める前にやる3つのこと</h2>
+    <p>エンジンをダウンロードする前に、まず3つのことを済ませます。どれもお金はかからず、1〜2日でできるものばかりです。ここを飛ばすと、作りたいものがあいまいなまま道具だけが増えていきます。</p>
+
+    <h3>1. 好きなジャンルのゲームを遊ぶ</h3>
+    <p>まず、自分が作りたいジャンルのゲームを、遊ぶ側としてしっかり遊びます。ブラウザで無料で遊べる短編ゲームが手軽です。当サイトの<a href="/horror/">ホラーの棚</a>や<a href="/escape/">脱出・謎解きの棚</a>にある短編作品も、短時間で遊べる形のものが中心です。遊ぶときは「面白かった」で終わらせず、どこが面白かったのかを言葉にしてみてください。「謎が3つあって、最後に1つだけひねりがあった」「最初の5分で操作が全部わかった」といった具体的な気づきが、そのまま自分のゲームの設計図になります。</p>
+
+    <h3>2. 遊んだゲームを分析する</h3>
+    <p>次に、遊んだゲームを「作る側の目」で分解します。見るのは次の4つです。</p>
+    <ul>
+      <li><strong>プレイ時間</strong>：何分で終わったか。最初の1本の目安になります。</li>
+      <li><strong>画面の数</strong>：タイトル・遊ぶ画面・エンディングなど、画面が何枚あったか。</li>
+      <li><strong>仕組みの数</strong>：調べる・選ぶ・避けるなど、遊びの中心になる操作はいくつあったか。</li>
+      <li><strong>終わり方</strong>：クリアしたら何が表示されたか。エンディングは1つか、複数か。</li>
+    </ul>
+    <p>この4つをメモしておくと、自分のゲームの規模感が数字で見えるようになります。分析は1本で十分です。何本も分析するより、1本を最後まで遊んで分解するほうが、最初の1本には役立ちます。</p>
+
+    <h3>3. 小さな企画を1枚にまとめる</h3>
+    <p>最後に、作りたいゲームを1枚のメモにまとめます。書くのは次の4行だけです。</p>
+    <ul>
+      <li><strong>どんなゲームか</strong>：1行で（例：「1部屋だけの脱出ゲーム」）</li>
+      <li><strong>プレイ時間</strong>：何分で終わるか（例：「10分」）</li>
+      <li><strong>仕組み</strong>：中心になる操作は1〜2個だけ（例：「調べる」「鍵を使う」）</li>
+      <li><strong>終わり方</strong>：どう終わるか（例：「脱出できたらエンディングが1枚出る」）</li>
+    </ul>
+    <p>4行に収まらない企画は、最初の1本には大きすぎます。そのときは、仕組みを1つ減らすか、舞台を1部屋に絞るかして、4行に収まるまで小さくしてください。企画書らしい立派な書類は必要ありません。メモ1枚で十分です。</p>
+
+    <h2>無料で始められる環境準備</h2>
+    <p>企画がまとまったら、ようやく環境を整えます。最初の1本は無料の道具だけで十分に始められます。ここで大事なのは、道具を比べ続けないことです。</p>
+    <h3>ゲームエンジンは1つだけ選ぶ</h3>
+    <p>個人開発でよく使われる無料のエンジンには、次のものがあります。GodotはMITライセンスの無料・オープンソースのエンジンで、ロイヤリティはありません。UnityはPersonalプランなら、直近12か月の収益と資金調達の合計が20万ドル未満のあいだ無料で使えます。文章と選択肢が中心のノベルゲームを作るなら、Ren'Pyも無料・オープンソースで商用利用もできる選択肢です。どれか1つに決めたら、最初の1本が終わるまで乗り換えないこと。エンジンの選び直しに使う時間は、作る時間に回したほうが完成に近づきます。GodotとUnityの特徴の詳しい比べ方は、<a href="/articles/how-to-start-indie-game-dev.html">個人開発でゲームを作る始め方</a>のステップ2にまとめています。</p>
+    <h3>まず入れるのはエンジンと公式チュートリアルだけ</h3>
+    <p>最初に入れるのは、選んだエンジン本体と、公式の入門チュートリアルだけです。素材集や有料アセット、便利なプラグインは、最初の1週間は不要です。絵や音は、仮の四角や文字、無料の素材で十分に代わりがききます。道具をそろえることが目的になって、作り始める日が先延ばしになるのがいちばんの失敗です。環境準備は1日で終わらせて、翌日から手を動かし始めるのが目安です。</p>
+
+    <h2>最初の1本の規模感：小さく完成させる</h2>
+    <p>最初の1本の規模感は、「10分で終わる」「画面は数枚」「仕組みは1〜2個」が目安です。短いからこそ、タイトル画面・遊ぶ部分・エンディングまでを一通り作り切れます。作り切った経験が1回あると、2本目はその経験の上に積めます。反対に、最初から大きなゲームを狙うと、作る量が増えるほど完成が遠のきます。どのジャンルが最初の1本に向いているか、向いていないかの詳しい話は、<a href="/articles/how-to-start-indie-game-dev.html">個人開発でゲームを作る始め方</a>のステップ1とステップ3に譲ります。ここでは「小さく決めた企画を、最後まで作り切る」ことだけを覚えておいてください。</p>
+
+    <h2>最初の1週間の行動計画</h2>
+    <p>準備が済んだら、最初の1週間は次の計画で進めます。1日あたりの作業は1〜2時間でかまいません。大事なのは毎日少しずつ手を動かすことで、1日にまとめて進めることではありません。</p>
+    <ul>
+      <li><strong>1日目：遊ぶ</strong>——作りたいジャンルの短編ゲームを1本、最後まで遊ぶ。面白かった点をメモする。</li>
+      <li><strong>2日目：分析と企画</strong>——遊んだゲームをプレイ時間・画面の数・仕組みの数・終わり方で分解し、自分の企画を4行のメモにまとめる。</li>
+      <li><strong>3日目：環境を整える</strong>——エンジンを1つ選んでインストールし、公式チュートリアルを開く。素材集やプラグインは入れない。</li>
+      <li><strong>4日目：チュートリアルを始める</strong>——公式の入門チュートリアルに沿って、画面に何かを表示させるところまで進める。Godotなら公式ドキュメントの「Your first 2D game」が、初めての2Dゲームを段階的に作る入門チュートリアルです。</li>
+      <li><strong>5日目：チュートリアルを進める</strong>——プレイヤーの動きや敵の動きなど、遊びの中心になる部分をチュートリアルに沿って作る。分からないところは公式ドキュメントで確認する。</li>
+      <li><strong>6日目：チュートリアルを最後までやる</strong>——スコア表示や終わりの画面まで作り、小さなゲームを1つ完成させる。完璧でなくてよい。「動いて、終わる」ことが目標です。</li>
+      <li><strong>7日目：振り返る</strong>——1週間で分かったこと・分からなかったことをメモし、2日目の企画メモと見比べる。チュートリアルで覚えたことを、自分の企画のどこに使えるかを確認する。ここから、自分の最初の1本づくりが始まります。</li>
+    </ul>
+    <p>1週間で自分のゲームが完成しなくても問題ありません。この1週間の目標は「作るための準備と、作る感覚をつかむこと」です。チュートリアルで小さなゲームを1つ動かせれば、最初の1週間は十分に成功です。自分の最初の1本をどう進めるかは、<a href="/articles/how-to-start-indie-game-dev.html">個人開発でゲームを作る始め方</a>の5ステップに沿って進めてください。</p>
+
+    <h2>つまずきやすいポイント</h2>
+    <h3>道具選びで止まってしまう</h3>
+    <p>「どのエンジンがいいか」を調べ続けて、作り始められないのが初心者にいちばん多いつまずきです。GodotでもUnityでも、最初の1本を作り切るには十分です。決められないときは、2Dから始めたいならGodot、ノベル中心ならRen'Py、というふうに「作りたい形」から1つ選んでください。選んだあとは調べ直さず、手を動かします。</p>
+    <h3>最初から大きく作ろうとする</h3>
+    <p>作りたいものが大きいほど、途中で止まりやすくなります。企画メモが4行に収まらないときは、作る量を減らす合図です。大きな企画は捨てるのではなく、2本目・3本目に取っておきます。最初は「10分で終わる1本」を作り切ることが、大きなゲームへのいちばんの近道です。</p>
+    <h3>チュートリアルだけを回してしまう</h3>
+    <p>入門チュートリアルを何本も見るだけで、手を動かさないのもつまずきのひとつです。チュートリアルは「見て覚えるもの」ではなく「手を動かして1つ作るもの」です。1本のチュートリアルを最後までやり切って、小さなゲームを1つ動かすことが、最初の1週間のいちばんの成果になります。</p>
+
+    <h2>よくある質問</h2>
+    <h3>ゲーム開発を始めるのに特別なパソコンは必要ですか？</h3>
+    <p>最初の1本なら、一般的なパソコンで始められます。Godot・Unity・Ren'Pyはいずれも無料で始められ、対応OSは各エンジンの公式ダウンロードページで確認できます。高性能なパソコンや有料ソフトは、最初の1本には必要ありません。</p>
+    <h3>プログラミング未経験でもゲーム開発を始められますか？</h3>
+    <p>始められます。Godotの公式ドキュメントには、初めての2Dゲームを段階的に作る入門チュートリアル「Your first 2D game」があり、ノベルゲーム中心ならRen'Pyのように文章を書く形で作れる無料エンジンもあります。最初はチュートリアルに沿って手を動かすのが近道です。</p>
+    <h3>最初の1週間でどこまで進めばいいですか？</h3>
+    <p>目標は「エンジンを入れて、チュートリアルで小さなゲームを1つ動かす」ところまでです。1日目は遊んで分析、2日目は企画を1枚にまとめ、3日目に環境を整え、4〜6日目で公式チュートリアルに沿って作り、7日目に振り返って次の1本の形を決めます。完成したゲームを作るのは1週間の先の話でかまいません。</p>
+    <h3>作り始めるまでの5ステップの詳しい進め方はどこにありますか？</h3>
+    <p><a href="/articles/how-to-start-indie-game-dev.html">個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル</a>に、作るものを小さく決める・ツールを選ぶ・ジャンルを決める・遊べる最小の形を作る・人に遊んでもらって公開する、という5ステップの詳細と最初におすすめのジャンルをまとめています。この記事はその前段階の「始める前の準備と最初の1週間」に絞った内容です。</p>
+
+    <h2>参考・出典</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot Engine 公式ドキュメント「Your first 2D game」</a>（初めての2Dゲームを段階的に作る入門チュートリアル。2Dから始めることが推奨されている）</li>
+      <li><a href="https://docs.godotengine.org/en/stable/about/introduction.html">Godot Engine 公式ドキュメント「Introduction」</a>（Godotは無料・オープンソース、MITライセンス、ロイヤリティなし）</li>
+      <li><a href="https://support.unity.com/hc/en-us/articles/28114350573460-Which-Unity-Editor-license-should-I-use-purchase">Unity サポート「Which Unity Editor license should I use/purchase?」</a>（Unity Personalは20万ドル未満で無料）</li>
+      <li><a href="https://www.renpy.org/why.html">Ren'Py 公式「Why Ren'Py?」</a>（Ren'Pyは無料・オープンソースで、商用・非商用のゲームに無料で使える）</li>
+    </ul>
+    <p>料金やライセンスの条件は変わることがあるため、公開や販売の前には各公式ページで最新の条件を確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/game-dev-beginner-first-steps">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steamのリリース審査が変更｜最低動作環境の申告が必須に、ビルド審査は最大12営業日｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Valveが2026年11月3日にSteamのリリース前審査プロセスの変更を発表。ビルド審査は通常3〜5営業日のところ最大12営業日に。審査を1回で通すためのチェック項目と、対応プラットフォームごとの最低動作環境の記載について、Steamworksの公式ドキュメントをもとに整理します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-release-review-changes">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steamのリリース審査が変更｜最低動作環境の申告が必須に、ビルド審査は最大12営業日｜インディーズゲームの隠れ家">
+<meta property="og:description" content="Valveが2026年11月3日にSteamのリリース前審査プロセスの変更を発表。ビルド審査は通常3〜5営業日のところ最大12営業日に。審査を1回で通すためのチェック項目と、対応プラットフォームごとの最低動作環境の記載について、Steamworksの公式ドキュメントをもとに整理します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-release-review-changes.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://indie-games-kakurega.pages.dev/"},
+    {"@type": "ListItem", "position": 2, "name": "ゲームメディア", "item": "https://indie-games-kakurega.pages.dev/articles/"},
+    {"@type": "ListItem", "position": 3, "name": "Steamのリリース審査が変更", "item": "https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes"}
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steamのリリース審査が変更｜最低動作環境の申告が必須に、ビルド審査は最大12営業日",
+   "description": "Valveが2026年11月3日にSteamのリリース前審査プロセスの変更を発表。ビルド審査は通常3〜5営業日のところ最大12営業日に。審査を1回で通すためのチェック項目と、対応プラットフォームごとの最低動作環境の記載について、Steamworksの公式ドキュメントをもとに整理します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-release-review-changes.jpg",
+   "inLanguage": "ja",
+   "publisher": {"@type": "Organization", "name": "オカピ研究所"},
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {"@type": "Question", "name": "Steamのビルド審査は今どれくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "Valveは通常3〜5営業日以内にすべてのゲームビルドをテストすることを目指していますが、2026年11月3日の発表では現在最大12営業日かかっているとしています。遅れの原因は審査への提出数の大幅な増加と、再審査の多さです。"}},
+    {"@type": "Question", "name": "審査前に必ずやることは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "Steam経由で5分以上プレイすること、DirectXなどの共通再頒布可能コンポーネントの申告、実績の設定確認、Steam Cloudのセーブ確認、ゲームプレイ画像5枚以上のタグ付け、そして対応プラットフォームごとの最低動作環境の記載です。"}},
+    {"@type": "Question", "name": "最低動作環境はどこに書くのですか？", "acceptedAnswer": {"@type": "Answer", "text": "ストアページのシステム要件の欄に、対応するプラットフォームごとに記載します。Steamworksの審査ドキュメントで「各ゲームには、サポートするプラットフォームごとに最低システム要件を記載する必要があります」と定められています。"}},
+    {"@type": "Question", "name": "なぜ審査が遅れているのですか？", "acceptedAnswer": {"@type": "Answer", "text": "Valveは2026年11月3日の発表で、ストアページとビルドの審査への提出がここ数か月で大幅に増えたこと、そして遅れの多くは再審査によるものだと説明しています。通常の期間に戻る時期は示されていません。"}}
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-release-review-changes">日本語</a> / <a href="/en/articles/steam-release-review-changes">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Steamのリリース審査が変更</p>
+
+  <article class="prose">
+    <h1>Steamのリリース審査が変更｜最低動作環境の申告が必須に、ビルド審査は最大12営業日</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>結論から言うと、Valveは2026年11月3日、Steamのリリース前審査（プレリリース・レビュー）の変更を発表しました。ビルドの審査は通常3〜5営業日を目指しているものの、現在は<strong>最大12営業日</strong>かかっています。審査を1回で通すため、Steam経由での5分以上のプレイや実績・クラウドセーブの確認など、提出前のチェック項目が追加されました。審査ドキュメントでは、対応するプラットフォームごとに<strong>最低動作環境の記載</strong>も求められています。→ <a href="https://partner.steamgames.com/doc/store/review_process?l=japanese">Steamworks公式ドキュメント「レビュープロセス」</a></p>
+
+    <h2>ビルド審査は通常3〜5営業日、現在は最大12営業日</h2>
+    <p>Valveは2026年11月3日、Steamworksの公式グループに「Updates to the Pre-Release Review Process」（リリース前審査プロセスの更新）を公開しました。ここ数か月でストアページとビルドの審査への提出が大幅に増えたことが説明されています。発表内のQ&amp;Aでは、ビルドの審査にかかる時間について「通常は3〜5営業日以内にすべてのゲームビルドをテストすることを目指している。ただし、現在は少し遅れており、最大12営業日かかっている」と回答しています。遅れの多くは、審査に通らなかったゲームをもう一度審査する「再審査」によるものです。通常の期間に戻る時期は示されていません。</p>
+    <p>審査ドキュメントでは、ストアページは公開希望日の最低7営業日前までに提出することが推奨されています。審査が最大12営業日までかかる現状では、さらに余裕を持った提出が必要になります。</p>
+
+    <h2>11月に追加された審査チェック項目</h2>
+    <p>今回の変更で、提出前のリリースチェックリストに追加された主な項目は次の5つです（Valveの11月3日の発表と、審査ドキュメント「レビュープロセス」による）。</p>
+
+    <h3>Steam経由で5分以上ゲームを起動・プレイする</h3>
+    <p>Steamの緑色の「プレイ」ボタンからゲームを起動し、5分以上実行します。実行ファイルを直接起動するだけでは不十分です。プレイ時間はどのユーザーのものでもよく、過去7日以内のものが対象です（最後のビルドが7日より前にアップロードされた場合は、そのアップロード以降のプレイ時間が対象になります）。Steamで一度も起動したことのないビルドが提出されることがあり、起動オプションの設定ミスや必要なデポの不足が見逃される原因になっていた、とValveは説明しています。</p>
+
+    <h3>DirectXなどの共通再頒布可能コンポーネントを申告する</h3>
+    <p>ゲームの実行に必要なDirectX、Visual C++、.NETなどの共通再頒布可能コンポーネントを、Steamがインストールできるよう指定します。必要ない場合は、その旨を示します。レビューチームはクリーンな環境のマシンでビルドをテストするため、申告漏れがあるとゲームが起動しません。</p>
+
+    <h3>Steam実績の設定を確認する</h3>
+    <p>すべての実績には、固有の表示名、説明、アイコンが必要です。名前やアイコンの欠落、重複があると、チェックリストで指摘されるようになりました。実績は提出前に完成させ、ビルド内でも実際に解除できることをテストします。</p>
+
+    <h3>Steam Cloud対応作品は実際にセーブデータを保存する</h3>
+    <p>ストアページでSteam Cloud対応をうたう場合、パートナーグループの誰かが提出用ビルドをプレイして、セーブファイルを実際にSteam Cloudへ保存する必要があります。2台のコンピューター間でのセーブデータの同期が確認されます。クラウド同期が開発者限定モードのままになっていないかも確認します。</p>
+
+    <h3>ゲームプレイ画像を最低5枚登録する</h3>
+    <p>スクリーンショットにカテゴリが導入され、「ゲームプレイ」としてタグ付けされたものが最低5枚必要になりました。メニューやコンセプトアート、シネマティックな画像もアップロードできますが、カテゴリを正しく分ける必要があります。ゲームプレイ以外の画像に「ゲームプレイ」のタグを付けてはいけません。さらに、提出時にはストアページの内容に応じたリマインダー（対応言語の不足や、マルチプレイのテストに必要なアカウント情報など）が表示されるようになりました。</p>
+
+    <h2>最低動作環境の記載が必須——対応プラットフォームごと</h2>
+    <p>審査ドキュメント「システム要件」では、「各ゲームには、サポートするプラットフォームごとに最低システム要件を記載する必要があります」と定められています。より高性能なハードウェアで強化される機能や要素がある場合は、推奨要件を追加することもできます。レビュー担当者はビルドとストアページを比較する際、説明文やスクリーンショット、予告編と並んで、システム要件も実際のゲームと照合して確認します。</p>
+
+    <h2>審査の遅れは2027年2月のNext Fest中止にも影響</h2>
+    <p>審査の遅れは、Steamのイベントにも波及しています。Valveは2026年11月30日の発表で、2027年2月のSteam Next Festを中止すると発表しました。理由の一つとして、ゲーム数の大幅な増加による審査プロセスの大幅な遅れを挙げています。次回は2027年6月の開催を目指すとしています。</p>
+
+    <h2>個人開発者がリリース前に確認すること</h2>
+    <p>Steamでゲームをリリースする個人開発者が、提出前に確認しておきたい項目をまとめると次のとおりです。</p>
+    <ul>
+      <li>審査に最大12営業日かかる前提で、再審査の分も見込んで早めに提出する（ストアページは公開希望日の最低7営業日前までに提出するのが推奨）</li>
+      <li>Steamの「プレイ」ボタンからゲームを起動し、5分以上プレイする</li>
+      <li>DirectXなどの共通再頒布可能コンポーネントを申告する（不要ならその旨を示す）</li>
+      <li>実績をすべて完成させ、ビルド内でも解除できることを確認する</li>
+      <li>Steam Cloud対応なら、実際にセーブが同期されるかテストする</li>
+      <li>「ゲームプレイ」としてタグ付けしたスクリーンショットを5枚以上用意する</li>
+      <li>対応するプラットフォームごとに最低動作環境を記載する</li>
+    </ul>
+
+    <h2>出典</h2>
+    <p><a href="https://partner.steamgames.com/doc/store/review_process?l=japanese">Steamworksドキュメント「レビュープロセス」（日本語）</a><br>
+    <a href="https://partner.steamgames.com/doc/store/review_process">Steamworks Documentation "Review Process" (English)</a><br>
+    <a href="https://steamcommunity.com/groups/steamworks/">Steamworks Development「Updates to the Pre-Release Review Process」（2026年11月3日）</a><br>
+    <a href="https://www.gamedeveloper.com/business/valve-warns-of-slower-steam-approval-process-due-to-flood-of-new-games">Valve warns of slower Steam approvals, possibly because of AI（Game Developer、2026年11月4日）</a><br>
+    <a href="https://steamcommunity.com/groups/steamworks/">Steamworks Development「An update on February 2027 Next Fest」（2026年11月30日）</a></p>
+
+    <h2>よくある質問</h2>
+    <h3>Steamのビルド審査は今どれくらいかかりますか？</h3>
+    <p>Valveは通常3〜5営業日以内にすべてのゲームビルドをテストすることを目指していますが、2026年11月3日の発表では現在最大12営業日かかっているとしています。遅れの原因は審査への提出数の大幅な増加と、再審査の多さです。</p>
+    <h3>審査前に必ずやることは何ですか？</h3>
+    <p>Steam経由で5分以上プレイすること、DirectXなどの共通再頒布可能コンポーネントの申告、実績の設定確認、Steam Cloudのセーブ確認、ゲームプレイ画像5枚以上のタグ付け、そして対応プラットフォームごとの最低動作環境の記載です。</p>
+    <h3>最低動作環境はどこに書くのですか？</h3>
+    <p>ストアページのシステム要件の欄に、対応するプラットフォームごとに記載します。Steamworksの審査ドキュメントで「各ゲームには、サポートするプラットフォームごとに最低システム要件を記載する必要があります」と定められています。</p>
+    <h3>なぜ審査が遅れているのですか？</h3>
+    <p>Valveは2026年11月3日の発表で、ストアページとビルドの審査への提出がここ数か月で大幅に増えたこと、そして遅れの多くは再審査によるものだと説明しています。通常の期間に戻る時期は示されていません。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/steam-release-review-changes">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
