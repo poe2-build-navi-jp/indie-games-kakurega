@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲーム開発のスコープを絞る方法｜完成させるための削り方｜インディーズゲームの隠れ家</title>
+<meta name="description" content="ゲーム開発のスコープを絞る具体的な方法を解説。コアとなる遊びの決め方、MVPとバーティカルスライス、MoSCoW法による優先順位付け、削る判断の基準、後から足せる設計まで。開発の途中で膨らんだ機能の整理にも使えます。完成させるための削り方をまとめます。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="ゲーム開発のスコープを絞る方法｜完成させるための削り方｜インディーズゲームの隠れ家">
+<meta property="og:description" content="ゲーム開発のスコープを絞る具体的な方法を解説。コアとなる遊びの決め方、MVPとバーティカルスライス、MoSCoW法による優先順位付け、削る判断の基準、後から足せる設計まで。開発の途中で膨らんだ機能の整理にも使えます。完成させるための削り方をまとめます。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/game-dev-scope">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-scope.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ゲーム開発のスコープを絞る方法",
+     "item": "https://indie-games-kakurega.pages.dev/articles/game-dev-scope"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "ゲーム開発のスコープを絞る方法｜完成させるための削り方",
+   "description": "ゲーム開発のスコープを絞る具体的な方法を解説。コアとなる遊びの決め方、MVPとバーティカルスライス、MoSCoW法による優先順位付け、削る判断の基準、後から足せる設計まで。開発の途中で膨らんだ機能の整理にも使えます。完成させるための削り方をまとめます。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/game-dev-scope",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-scope.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "MVPとバーティカルスライスの違いは何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "答える問いが違います。MVPは「この遊びは面白いか」を確かめるための、仮素材で作ったいちばん小さく遊べる形です。バーティカルスライスは「この品質で作り切れるか」を確かめるための、完成品に近い品質で作った一部分です。順番としては、まずMVPで面白さを確かめ、次にバーティカルスライスで作り切る力を確かめるのが基本です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "機能を削る基準はどう決めればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "コアとなる遊びに直結するかどうかで決めます。その機能を抜いても、プレイヤーが繰り返す中心の行動とゲームの始まりから終わりまでの流れが成り立つなら、削る候補です。MoSCoW法の4分類（Must have・Should have・Could have・Won't have）に振り分け、Must haveはコアとなる遊びとそれに直接必要なものだけに絞ります。Must haveが3〜4個に収まらない場合は、まだ削り足りません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "削った機能は後から追加できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できます。ただし「後から足す」は、完成を先延ばしにする言い訳にしてはいけません。まずMust haveだけで完成させ、削った機能はアップデートや続編の置き場にします。後から足しやすくするには、敵やアイテムをデータで追加できる形にしておく、システム同士の境界面を分けておくなど、設計の段階で拡張の余地を残しておくのが有効です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "スコープを絞りすぎて物足りないゲームになりませんか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "その心配は、削る場所を間違えなければ起きにくいものです。削るのは「量」や「種類の多さ」であって、コアとなる遊びの「深さ」ではありません。1つの遊びを深く磨き上げた小さなゲームは、どれも中途半端な大きなゲームよりプレイヤーに評価されやすいものです。物足りなさを感じるなら、機能を増やす前に、まずコアとなる遊びの気持ちよさやテンポを磨くことを検討してください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/game-dev-scope">日本語</a> / <a href="/en/articles/game-dev-scope">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ ゲーム開発のスコープを絞る方法</p>
+
+  <article class="prose">
+    <h1>ゲーム開発のスコープを絞る方法｜完成させるための削り方</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>ゲーム開発のスコープを絞るコツは、<strong>「何を削るか」ではなく「何を残すか」を先に決めることです</strong>。まずコアとなる遊びを一文で書き、その遊びを確かめるためのMVP（最小限の遊べる形）を作り、次にバーティカルスライス（完成品の品質で作った一部分）で作り切る力を確かめ、残りの機能はMoSCoW法で優先順位を付けます。この記事では、スコープカットの具体的な手法だけを扱います。完成しない原因と対策の全体像は<a href="/articles/finish-your-game">ゲーム開発で完成しない原因と対策</a>、作ったゲームが売れない理由は<a href="/articles/why-indie-games-dont-sell">個人開発ゲームが売れない理由と直し方</a>、開発期間の目安は<a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間の目安</a>に譲ります。</p>
+
+    <h2>まず「残すもの」を決める——コアとなる遊びを一文で書く</h2>
+    <p>スコープを絞る作業は、機能の一覧から始めてはいけません。機能の一覧から始めると、書いたものが全部「必須」に見えてしまい、削れなくなるからです。代わりに、まず<strong>コアとなる遊び</strong>を決めます。コアとなる遊びとは、プレイヤーが何度も繰り返す中心の行動のことです。「敵を倒して装備を集める」「謎を解いて部屋から脱出する」といった、ゲームの中心にある1つの行動の連なりです。</p>
+    <p>コアとなる遊びは、1文で書ける形にします。「プレイヤーは何をして、何が面白いのか」が1文で言えないうちは、まだスコープが決まっていません。1文が決まったら、すべての機能は「この遊びに直結するか」という1つの物差しで判断できます。直結するものが残すもので、それ以外は削る候補です。</p>
+    <p>「残すもの」と同じくらい大事なのが、「やらないこと」を書き出すことです。追加モード、追加キャラクター、追加の対応プラットフォームなど、魅力的に見えるけれど今回は作らないものを、最初から文書にしておきます。書面に残した「やらない」は、開発の途中でアイデアが浮かんだときに「もう決めたことだ」と言える根拠になります。決めていないと、途中で入ってくるアイデアを1つずつ断ることになり、断り切れずに少しずつ膨らんでいきます。</p>
+
+    <h2>MVP——いちばん小さく「遊べる」形を作る</h2>
+    <p>MVP（Minimum Viable Product、最小限の遊べる形）とは、コアとなる遊びが面白いかどうかを確かめるための、いちばん小さな遊べる形です。見た目は仮素材で構いません。色の付いた四角形がキャラクターで、効果音は単純な音で、ステージは1つだけ——それで十分です。MVPの仕事は「この遊びは面白いか」という1つの問いに答えることだけです。</p>
+    <p>仮素材で作るのには理由があります。絵や音楽を整える前に面白さを確かめられれば、面白くなかったときの作り直しが安く済むからです。Godotの公式ドキュメントも、プロトタイプを「アイデアが機能することを確かめるためのもの」と位置づけ、3DではCSG（基本図形の組み合わせ）でレベルを仮組みすることを推奨しています。見た目を後回しにして、まず操作感と中心の仕組みを確かめる——これがMVPの基本姿勢です。</p>
+    <h3>MVPに含めるもの・含めないもの</h3>
+    <ul>
+      <li><strong>含める</strong>——コアとなる遊びの1周分。始まり、中心の行動、勝ち負け、終わりまで一通り遊べること。</li>
+      <li><strong>含める</strong>——遊びの面白さを判断できるだけの手応え。操作の反応、成功と失敗の手応え、テンポ。</li>
+      <li><strong>含めない</strong>——本番用の絵・音楽・演出。仮素材で十分です。</li>
+      <li><strong>含めない</strong>——コアとなる遊びに直接関係しないシステム。セーブ機能、設定画面、追加モードなどは後回しです。</li>
+    </ul>
+    <p>MVPで「面白くない」と分かったら、それは失敗ではなく節約です。絵を描く前に分かったのだから、作り直しのコストは小さくて済みます。逆に、MVPの段階で「仮素材なのに面白い」と感じられたら、その遊びは絵や音が付いたときにさらに良くなる見込みがあります。</p>
+
+    <h2>バーティカルスライス——完成品の品質で一部分だけ作る</h2>
+    <p>MVPで「面白い」と確かめられたら、次はバーティカルスライスを作ります。バーティカルスライスとは、ゲームの一部分（1つのステージ、1つのエリア、1つのミッションなど）を、完成品に近い品質で作り上げたものです。本番の絵・音・UI・操作感を入れて、完成形がどう見えるかを1区画で示します。</p>
+    <p>MVPとの違いは、答える問いにあります。MVPが「この遊びは面白いか」に答えるのに対し、バーティカルスライスは「この品質で作り切ることができるか」「1区画を作るのに本当はどれだけ時間がかかるか」に答えます。1区画にかかった実測の時間が分かれば、全体の見積もりの土台になります。たとえば1区画に6週間かかったなら、5区画はその5倍前後の作業量になる、という具合です。</p>
+    <p>バーティカルスライスの威力は、実際の開発事例でも語られています。GDC 2011のセッション紹介記事では、『Skulls of the Shogun』の開発チームが作ったバーティカルスライスによって最適なマップサイズの考え方が変わり、そこから小道具やゲーム要素の大きな判断が次々と決まっていったことが紹介されています。小さな区画を完成品の品質で作り切ることで、ゲーム全体の作り方が見えてくるのです。</p>
+    <p>ただし、バーティカルスライスはすべてのプロジェクトに必須ではありません。ごく小さな実験的なゲームや、目指す品質がすでに手の届く範囲にある場合は、MVPからそのまま本制作へ進んでも構いません。バーティカルスライスは「作り切れるか分からない」という不安があるときに使う道具です。</p>
+
+    <h2>MoSCoW法で機能に優先順位を付ける</h2>
+    <p>コアとなる遊びとMVP、バーティカルスライスが決まったら、残りの機能をMoSCoW法で振り分けます。MoSCoW法は、1994年にDai Cleggが考案し、DSDM（動的システム開発手法）で広く使われるようになった優先順位付けの手法です。すべての機能を次の4つに分けます。</p>
+    <ul>
+      <li><strong>Must have（必須）</strong>——これがないとゲームが成り立たないもの。コアとなる遊びと、それに直接必要なものだけです。ほとんどの個人開発ゲームでは3〜4個程度に収まります。30個も「必須」があるなら、まだ絞れていません。</li>
+      <li><strong>Should have（重要）</strong>——あると価値が高いが、なくてもゲームは成立するもの。時間が足りなくなったとき、最初に削る候補です。</li>
+      <li><strong>Could have（あれば嬉しい）</strong>——あったら楽しいが、なくても困らないもの。面白そうなアイデアの多くはここに入ります。ここに入るのはアイデアの敗北ではなく、冷静な判断です。</li>
+      <li><strong>Won't have（今回はやらない）</strong>——今回は作らないと決めたもの。この分類がいちばん大事です。書面で「やらない」と決めておけば、開発の途中で同じアイデアが浮かんでも、もう一度議論し直す必要がありません。</li>
+    </ul>
+    <p>MoSCoW法の考え方では、MVPはMust haveに分類されたものだけで構成されます。つまり、Must haveのリストがそのまま「完成させるゲームの姿」になります。Must haveが決まったら、次にやるべきことは「削る順番を事前に決めておく」ことです。開発の途中で時間が足りなくなったとき、疲れて判断力が落ちた状態で削るものを考えるのは避けたいからです。冷静な今のうちに、Should have・Could haveを上から順に並べた「カット順リスト」を作っておきます。時間が足りなくなったら、リストの下から順に切るだけです。</p>
+
+    <h2>削った機能を「後から足す」ための設計</h2>
+    <p>Won't haveに入れた機能は、「永久にやらない」という意味ではありません。完成した後のアップデートや続編で足すことができます。ただし、「後から足す」は完成を先延ばしにする言い訳にしてはいけません。まずMust haveだけで完成させて公開し、その後で削ったものを足す——この順番を守ることが大事です。</p>
+    <p>後から足しやすくするには、設計の段階で少しだけ余地を残しておきます。</p>
+    <ul>
+      <li><strong>データを分ける</strong>——敵やアイテム、ステージの情報をコードに直書きせず、データ（表や設定ファイル）で追加できる形にしておくと、後から種類を増やすのが楽になります。</li>
+      <li><strong>システムの境界面を分ける</strong>——戦闘、移動、UIなど、システム同士が直接絡み合わないようにしておくと、1つだけ後から差し替えたり追加したりしやすくなります。</li>
+      <li><strong>「今回はやらない」リストを残しておく</strong>——Won't haveのリストは捨てずに保管します。アップデートや続編の企画を考えるとき、そのまま候補の一覧になります。</li>
+    </ul>
+    <p>後から足す設計は、あくまで「完成させた後」の話です。拡張の余地を残すために本制作が重くなるようなら、本末転倒です。まず小さく完成させて、公開したゲームに実際に足す——それが、削った機能を無駄にしないいちばん確実な方法です。</p>
+
+    <h2>よくある質問</h2>
+    <h3>MVPとバーティカルスライスの違いは何ですか？</h3>
+    <p>答える問いが違います。MVPは「この遊びは面白いか」を確かめるための、仮素材で作ったいちばん小さく遊べる形です。バーティカルスライスは「この品質で作り切れるか」を確かめるための、完成品に近い品質で作った一部分です。順番としては、まずMVPで面白さを確かめ、次にバーティカルスライスで作り切る力を確かめるのが基本です。</p>
+    <h3>機能を削る基準はどう決めればいいですか？</h3>
+    <p>コアとなる遊びに直結するかどうかで決めます。その機能を抜いても、プレイヤーが繰り返す中心の行動とゲームの始まりから終わりまでの流れが成り立つなら、削る候補です。MoSCoW法の4分類（Must have・Should have・Could have・Won't have）に振り分け、Must haveはコアとなる遊びとそれに直接必要なものだけに絞ります。Must haveが3〜4個に収まらない場合は、まだ削り足りません。</p>
+    <h3>削った機能は後から追加できますか？</h3>
+    <p>できます。ただし「後から足す」は、完成を先延ばしにする言い訳にしてはいけません。まずMust haveだけで完成させ、削った機能はアップデートや続編の置き場にします。後から足しやすくするには、敵やアイテムをデータで追加できる形にしておく、システム同士の境界面を分けておくなど、設計の段階で拡張の余地を残しておくのが有効です。</p>
+    <h3>スコープを絞りすぎて物足りないゲームになりませんか？</h3>
+    <p>その心配は、削る場所を間違えなければ起きにくいものです。削るのは「量」や「種類の多さ」であって、コアとなる遊びの「深さ」ではありません。1つの遊びを深く磨き上げた小さなゲームは、どれも中途半端な大きなゲームよりプレイヤーに評価されやすいものです。物足りなさを感じるなら、機能を増やす前に、まずコアとなる遊びの気持ちよさやテンポを磨くことを検討してください。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html">Godot公式ドキュメント：CSGでレベルをプロトタイプする（CSGノードは主にプロトタイプ用途であること、基本図形でレベルを仮組みする手順。直接確認）</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/MoSCoW_method">MoSCoW method（Wikipedia）（1994年にDai Cleggが考案、DSDMで普及したこと、4分類の定義、MVPはMust haveで構成されること。直接確認）</a></li>
+      <li><a href="https://generalistprogrammer.com/tutorials/how-to-scope-an-indie-game">How to Scope an Indie Game（Generalist Programmer）（コア・ループから始める考え方、MVPとバーティカルスライスの違い、MoSCoW法、カット順リスト。直接確認）</a></li>
+      <li><a href="https://www.gamedeveloper.com/game-platforms/gdc-2011-indie-revelations-from-experienced-developers">Game Developer：GDC 2011 Indie Revelations From Experienced Developers（『Skulls of the Shogun』のバーティカルスライスがマップサイズやゲーム要素の判断を変えた事例。公式ページを検索経由で確認）</a></li>
+      <li><a href="https://gtstu.com/scope-your-first-indie-game-so-you-actually-ship-it/">Indie Game Scoping Guide: MVP, Vertical Slice &amp; Timeline（MVPとバーティカルスライスの違い、MoSCoW法による振り分け。公式ページを検索経由で確認）</a></li>
+      <li><a href="https://macmyths.com/how-to-scope-an-indie-game-so-a-small-team-can-finish-it/">How to Scope an Indie Game a Small Team Can Finish（最小の完成形の定義、プロトタイプとバーティカルスライスの使い分け。公式ページを検索経由で確認）</a></li>
+    </ul>
+    <p>条件や仕様は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。なお、Game Developer・gtstu・macmythsについては、公式ページを直接取得できなかったため、検索結果の内容で確認したうえで記載しています。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/game-dev-scope">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

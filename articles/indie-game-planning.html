@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発ゲームの企画の考え方｜作る前に決める5つのこと｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発ゲームの企画で作る前に決める5つのことを解説。コア・ループ、遊ぶ人、独自性、作れる規模、検証方法を、企画として決めるべきことに絞ってまとめます。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-planning">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-planning">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-planning">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-planning">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発ゲームの企画の考え方｜作る前に決める5つのこと｜インディーズゲームの隠れ家">
+<meta property="og:description" content="個人開発ゲームの企画で作る前に決める5つのことを解説。コア・ループ、遊ぶ人、独自性、作れる規模、検証方法を、企画として決めるべきことに絞ってまとめます。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-planning">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-planning.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発ゲームの企画の考え方",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-planning"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発ゲームの企画の考え方｜作る前に決める5つのこと",
+   "description": "個人開発ゲームの企画で作る前に決める5つのことを解説。コア・ループ、遊ぶ人、独自性、作れる規模、検証方法を、企画として決めるべきことに絞ってまとめます。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-planning",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-planning.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "個人開発のゲームに企画書は必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "何十ページもの企画書は必要ありません。ただし、コア・ループ、遊ぶ人、独自性、作れる規模、検証方法の5つを1枚にまとめたメモはあったほうがよいです。作る途中で迷ったとき、その1枚に戻って「何を削るか」「何を足すか」を判断できます。決めたことが口頭だけだと、作っているうちに少しずつ変わってしまいます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "企画のアイデアが思い浮かばないときはどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "アイデアの発想法そのものは、この記事の範囲外です。発想法と絞り方を扱った記事を先に読んで、アイデアをいくつか出してからこの記事の5つに当てはめてください。アイデアが1つもない状態で企画の5つを決めようとすると、どれも抽象的になってしまいます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "作っている途中で企画が変わったらどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "企画は作りながら変わってかまいません。ただし、変えるのはプロトタイプや人に見せた結果を受けたときに限ります。「なんとなく」で変えると、作り直しが増えるだけです。変えたら1枚のメモも書き直し、コア・ループと規模が新しい企画でも成り立つかを確認してください。コア・ループが崩れる変更は、別ゲームとして考え直したほうがよい場合もあります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プロトタイプはどのくらい作ればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "コア・ループが試せる最小限で十分です。見た目や音、タイトル画面、セーブ機能はまだ要りません。紙のプロトタイプなら数時間、動くプロトタイプなら数日から1週間程度が目安です。プロトタイプがきれいに作り込まれてきたら、それはもう検証ではなく本制作に入っている合図です。検証の目的は「この遊びは面白いか」を確かめることで、完成品を作ることではありません。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-planning">日本語</a> / <a href="/en/articles/indie-game-planning">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発ゲームの企画の考え方</p>
+
+  <article class="prose">
+    <h1>個人開発ゲームの企画の考え方｜作る前に決める5つのこと</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>個人開発ゲームの企画で、作る前に決めるべきことは<strong>「コア・ループ（遊びの中心）」「誰に遊んでもらうか」「独自性（何が新しいか）」「作れる規模（1人で作り切れる大きさ）」「作る前に検証する方法」</strong>の5つです。この5つが決まっていれば、作り始めてから「何を作っているのか分からなくなった」「大きくしすぎて終わらない」という事態を避けやすくなります。この記事では、企画として決めるべきこの5つだけを扱います。アイデアの出し方そのものは<a href="/articles/game-idea-generation">ゲームのアイデアの出し方</a>、要素の削り方は<a href="/articles/game-dev-scope">ゲーム開発のスコープを絞る方法</a>、開発期間の目安は<a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間</a>に譲ります。</p>
+
+    <h2>1. コア・ループ——遊びの中心を一文で言えるか</h2>
+    <p>コア・ループとは、プレイヤーが繰り返す遊びの中心のことです。たとえばRPGなら「探索する → 戦う → 強くなる → また探索する」、パズルゲームなら「盤面を見る → 動かす → 消える → 次の盤面を見る」という具合です。企画の最初の仕事は、この繰り返しを一文で言える形にすることです。一文にできない企画は、遊びの中心がまだ定まっていません。</p>
+    <p>Game Developerの記事では、コア・ループを「ゲーム全体の土台となる中心的な遊び」と説明し、コア・ループが面白くなければ、物語や演出がよくてもプレイヤーは離れてしまうとしています。新しい仕組みを足すときも、その仕組みがコア・ループのどこをよくするのかを答えられなければ、足さないほうがよいという考え方です。</p>
+    <ul>
+      <li><strong>一文で書く</strong>——「プレイヤーは○○して、○○して、○○する」の形で書きます。3つの動詞で言い表せないなら、中心が2つ以上あるか、まだ曖昧です。</li>
+      <li><strong>繰り返しを確かめる</strong>——その一文が10回、100回と繰り返して面白いかを考えます。1回だけ面白い仕掛けは、コア・ループではなくイベントです。</li>
+      <li><strong>中心以外は後回し</strong>——ストーリー、演出、収集要素、ランキングは、コア・ループを支えるものとして後から考えます。中心が決まる前にこれらを詰めても、遊びはよくなりません。</li>
+    </ul>
+    <p>コア・ループが決まったら、それ以外の要素は「コア・ループをよくするか」で判断します。この判断基準があるだけで、作る途中の取捨選択が速くなります。</p>
+
+    <h2>2. 誰に遊んでもらうか——遊ぶ人を具体的に決める</h2>
+    <p>次に決めるのは、遊ぶ人です。「誰でも楽しめるゲーム」は、企画としては決まっていないのと同じです。遊ぶ人が決まると、難易度、1回のプレイ時間、遊ぶ場所、操作の形が自然に決まっていきます。</p>
+    <ul>
+      <li><strong>遊ぶ場面を決める</strong>——通勤中のスマホで5分遊ぶ人と、夜にPCの前で1時間遊ぶ人では、求められるゲームがまるで違います。「どこで・いつ・どれくらい遊ぶか」を1つに絞ります。</li>
+      <li><strong>経験を決める</strong>——そのジャンルを遊び慣れた人向けか、初めての人向けかで、チュートリアルの量も難易度曲線も変わります。両方を同時に満たそうとすると、どちらにも合わないゲームになります。</li>
+      <li><strong>遊ばない人も決める</strong>——対象外の人を決めるのも企画です。「このゲームは○○な人向けではない」と言える企画は、対象の人には刺さりやすくなります。</li>
+    </ul>
+    <p>遊ぶ人が決まったら、公開先の候補も見えてきます。ブラウザで気軽に遊んでもらうのか、Steamでじっくり遊んでもらうのかで、作るものも変わります。公開先の選び方は<a href="/articles/choose-where-to-publish-game">自作ゲームを公開する場所の選び方</a>に譲ります。作り始める前に遊ぶ人を決める進め方全体は、<a href="/articles/how-to-start-indie-game-dev">個人開発でゲームを作る始め方</a>でも扱っています。</p>
+
+    <h2>3. 独自性——何が新しいかを1つだけ決める</h2>
+    <p>独自性とは、「このゲームでしかできないこと」を1つ決めることです。何もかも新しくする必要はありません。既存のジャンルやルールを土台にして、新しい部分を1つだけ足すのが、個人開発では現実的です。</p>
+    <ul>
+      <li><strong>新しい部分は1つに絞る</strong>——新しい仕組みが2つ、3つと増えると、それぞれの検証と調整が必要になり、作る量が跳ね上がります。1つだけなら、面白くならなかったときに何が悪かったのかも分かります。</li>
+      <li><strong>比べる相手を決める</strong>——「○○というゲームに似ているが、△△が違う」と言えるようにします。比べる相手が決まると、自分のゲームの位置づけがはっきりし、遊ぶ人への説明もしやすくなります。</li>
+      <li><strong>土台は借りてよい</strong>——ジャンルの定番ルールや、よくある操作感は、そのまま使ってかまいません。すべてを新しくしようとすると、遊ぶ人が遊び方を覚える負担が大きくなります。</li>
+    </ul>
+    <p>独自性が決まらない企画は、「よくあるゲームの詰め合わせ」になりがちです。逆に、新しい部分が1つでも言えれば、紹介文もストアページの説明も書きやすくなります。</p>
+
+    <h2>4. 作れる規模——1人で作り切れる大きさに収める</h2>
+    <p>企画の段階でいちばん現実的に決めるべきなのが、規模です。個人開発で多い失敗は、企画が大きすぎて完成しないことです。規模を決めるときは「作りたい量」ではなく「作り切れる量」から考えます。</p>
+    <ul>
+      <li><strong>要素を数える</strong>——ステージ数、キャラクター数、システム数を数えて書き出します。数えてみると、頭の中の「少し」 が実際にはかなりの量だと分かることがよくあります。</li>
+      <li><strong>初めての要素に注意する</strong>——自分が作ったことのない要素（オンライン対戦、複雑なAI、大量のステージなど）は、想定の数倍の時間がかかるものとして見積もります。初めての要素が多い企画は、それだけで規模が膨らみます。</li>
+      <li><strong>削る前提で企画する</strong>——最初から「削っても成り立つ核」と「余裕があれば足すもの」を分けておきます。削り方は<a href="/articles/game-dev-scope">ゲーム開発のスコープを絞る方法</a>、開発期間の目安は<a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間</a>、1人での進め方は<a href="/articles/solo-indie-game-dev">1人でゲームを作る方法</a>に譲ります。</li>
+    </ul>
+    <p>規模が決まったら、開発期間の目安もつけられます。期間の立て方そのものは<a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間</a>に譲りますが、企画の時点で「この量なら作り切れる」と言えることが大切です。完成させられなかった企画の原因と対策は<a href="/articles/finish-your-game">ゲーム開発で完成しない原因と対策</a>でも扱っています。</p>
+
+    <h2>5. 作る前に検証する方法——プロトタイプと人に見せる</h2>
+    <p>最後に決めるのは、作る前に企画を検証する方法です。企画は頭の中では正しく見えても、実際に遊ぶと面白くないことがあります。そのため、作り込む前に「遊びが面白いか」を確かめる手段を企画のうちに入れておきます。</p>
+    <h3>紙のプロトタイプでルールを試す</h3>
+    <p>Game Developerの記事では、プロトタイプの方法として、紙と身の回りのものを使った紙のプロトタイプと、コア・ループだけを動かす簡易版の2つが紹介されています。紙のプロトタイプは作るのが速く、直すのも簡単で、ルールやUIの確認に向いています。ただし、紙では試せない動きや操作感もあるため、万能ではありません。</p>
+    <h3>動くプロトタイプでコア・ループだけを試す</h3>
+    <p>動くプロトタイプは、コア・ループだけを動かせる最小限のものです。見た目や音、タイトル画面はまだ要りません。Godotの公式チュートリアル「Your First Game」では、小さな2Dゲームを最初から最後まで作る流れが示されており、動くものを作る手順の参考になります。Unityで作る場合は、Unity Learnの無料コースで遊べるゲームを1本作る流れが参考になります。</p>
+    <h3>人に見せて、動きを見る</h3>
+    <p>プロトタイプができたら、他の人に遊んでもらいます。このとき大切なのは、感想を聞くことよりも、遊んでいる様子を見ることです。どこで止まるか、どこで笑うか、どこで飽きるかを見れば、企画のどこが弱いのかが分かります。Game Developerの記事でも、まず曖昧な部分を潰してから、身近な人に遊んでもらい、最後に繰り返し直していく進め方が紹介されています。プロトタイプの公開先としては、itch.ioに無料のページを作ってデモを置く方法があります。itch.ioの公式ガイドによると、ページの作成に必要なのは無料アカウントだけで、新しいページは非公開から始めて、整ってから公開に切り替える流れです。公開先の選び方全体は<a href="/articles/choose-where-to-publish-game">自作ゲームを公開する場所の選び方</a>、itch.ioへの公開手順は<a href="/articles/publish-game-on-itch-io">itch.ioで自作ゲームを公開する方法</a>に譲ります。</p>
+
+    <h2>企画を1枚にまとめる——作る前のチェックリスト</h2>
+    <p>5つが決まったら、1枚のメモにまとめます。長い企画書は要りません。次の5行が書けていれば、企画として十分です。</p>
+    <ul>
+      <li><strong>コア・ループ</strong>——プレイヤーは○○して、○○して、○○する。</li>
+      <li><strong>遊ぶ人</strong>——○○な人が、○○で、○○分遊ぶ。</li>
+      <li><strong>独自性</strong>——○○に似ているが、△△が違う。</li>
+      <li><strong>規模</strong>——ステージ○個、システム○個、初めての要素は○個まで。</li>
+      <li><strong>検証方法</strong>——まず紙で試し、次に動くプロトタイプを○人に見せる。</li>
+    </ul>
+    <p>この1枚が書けたら、作り始められます。作る途中で迷ったら、この1枚に戻ります。新しい要素を足したくなったら、「コア・ループをよくするか」「規模に収まるか」「検証できるか」の3つで判断します。3つとも「はい」なら足して、1つでも「いいえ」なら見送ります。</p>
+
+    <h2>よくある質問</h2>
+    <h3>個人開発のゲームに企画書は必要ですか？</h3>
+    <p>何十ページもの企画書は必要ありません。ただし、コア・ループ、遊ぶ人、独自性、作れる規模、検証方法の5つを1枚にまとめたメモはあったほうがよいです。作る途中で迷ったとき、その1枚に戻って「何を削るか」「何を足すか」を判断できます。決めたことが口頭だけだと、作っているうちに少しずつ変わってしまいます。</p>
+    <h3>企画のアイデアが思い浮かばないときはどうすればいいですか？</h3>
+    <p>アイデアの発想法そのものは、この記事の範囲外です。<a href="/articles/game-idea-generation">ゲームのアイデアの出し方</a>を先に読んで、アイデアをいくつか出してからこの記事の5つに当てはめてください。アイデアが1つもない状態で企画の5つを決めようとすると、どれも抽象的になってしまいます。</p>
+    <h3>作っている途中で企画が変わったらどうすればいいですか？</h3>
+    <p>企画は作りながら変わってかまいません。ただし、変えるのはプロトタイプや人に見せた結果を受けたときに限ります。「なんとなく」で変えると、作り直しが増えるだけです。変えたら1枚のメモも書き直し、コア・ループと規模が新しい企画でも成り立つかを確認してください。コア・ループが崩れる変更は、別ゲームとして考え直したほうがよい場合もあります。</p>
+    <h3>プロトタイプはどのくらい作ればいいですか？</h3>
+    <p>コア・ループが試せる最小限で十分です。見た目や音、タイトル画面、セーブ機能はまだ要りません。紙のプロトタイプなら数時間、動くプロトタイプなら数日から1週間程度が目安です。プロトタイプがきれいに作り込まれてきたら、それはもう検証ではなく本制作に入っている合図です。検証の目的は「この遊びは面白いか」を確かめることで、完成品を作ることではありません。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://www.gamedeveloper.com/design/how-supporting-core-loops-and-early-prototyping-are-key-to-your-game-s-success">Game Developer：How supporting core loops and early prototyping are key to your game's success（コア・ループの定義、プロトタイプの方法、人に見せる進め方。直接確認）</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot公式ドキュメント：Your First 2D Game（小さな2Dゲームを最初から最後まで作る流れ。直接確認）</a></li>
+      <li><a href="https://learn.unity.com/">Unity Learn（無料のPathwayと初心者コース、遊べるゲームを1本作る流れ。直接確認）</a></li>
+      <li><a href="https://partner.steamgames.com/steamdirect">Steamworks：Steam Direct（Steamへの公開の流れ、1作品あたり100ドルの費用、申請から公開までの待機期間。直接確認）</a></li>
+      <li><a href="https://itch.io/docs/creators/getting-started">itch.io公式：Your first itch.io page（無料アカウントでのページ作成、非公開から公開への切り替え、デモの置き方。直接確認）</a></li>
+    </ul>
+    <p>条件や仕様、料金は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/indie-game-planning">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

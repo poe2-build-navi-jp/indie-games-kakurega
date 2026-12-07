@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Cut Game Scope | Finish Your Game by Building Less | Indie Games Kakurega</title>
+<meta name="description" content="How to cut game scope: define the core loop, build an MVP and a vertical slice, prioritize features with MoSCoW, and design so cut features can be added later.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="How to Cut Game Scope | Finish Your Game by Building Less | Indie Games Kakurega">
+<meta property="og:description" content="How to cut game scope: define the core loop, build an MVP and a vertical slice, prioritize features with MoSCoW, and design so cut features can be added later.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-scope-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Top",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Cut Game Scope",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to Cut Game Scope | Finish Your Game by Building Less",
+   "description": "How to cut game scope: define the core loop, build an MVP and a vertical slice, prioritize features with MoSCoW, and design so cut features can be added later.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-scope-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Lab"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between an MVP and a vertical slice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They answer different questions. An MVP is the smallest playable version that tests whether the core loop is fun, built with placeholder art. A vertical slice is a small part of the game built to near-final quality, testing whether you can finish the game at that standard. Build the MVP first to check the fun, then the vertical slice to check your ability to finish."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I decide what to cut?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Judge every feature by whether it directly serves the core loop. If removing a feature still leaves the central player action and a complete journey from start to finish, it is a candidate to cut. Sort everything with the MoSCoW method (Must have, Should have, Could have, Won't have) and keep Must have limited to the core loop and what it directly needs. If Must have has more than three or four items, you have not cut enough yet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add cut features back later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. But adding things later must not become an excuse to delay finishing. Finish and release the Must-have version first, and treat cut features as material for updates or a sequel. To make later additions easier, keep enemies and items data-driven so new types can be added through data, and keep the boundaries between systems clean so one system can be extended without touching the others."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Won't cutting scope make my game feel thin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not if you cut in the right place. What you cut is quantity and variety, not the depth of the core loop. A small game that polishes one loop deeply is easier for players to enjoy than a large game where everything feels half finished. If the game feels thin, polish the feel and pacing of the core loop first, before adding more features."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/game-dev-scope">日本語</a> / <a href="/en/articles/game-dev-scope">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; How to Cut Game Scope</p>
+
+  <article class="prose">
+    <h1>How to Cut Game Scope | Finish Your Game by Building Less</h1>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+
+    <p>The trick to cutting game scope is <strong>not to decide what to cut first, but to decide what to keep</strong>. Write the core loop of your game in one sentence, prove it is fun with an MVP (the smallest playable version), prove you can finish it at the intended quality with a vertical slice (one small part built to near-final quality), and sort everything else with the MoSCoW method. This article covers only the concrete techniques for cutting scope. For the full picture of why games go unfinished and how to fix it, see <a href="/en/articles/finish-your-game">Why Your Game Never Gets Finished — and How to Finish It</a>. For why indie games do not sell, see <a href="/en/articles/why-indie-games-dont-sell">Why Indie Games Don't Sell — and How to Fix It</a>. For a rough sense of how long development takes, see <a href="/en/articles/indie-game-dev-timeline">Indie Game Development Timeline</a>.</p>
+
+    <h2>Decide what to keep first — write the core loop in one sentence</h2>
+    <p>Do not start scoping from a feature list. Starting from a feature list makes everything on it feel essential, so nothing gets cut. Start from the <strong>core loop</strong> instead: the central chain of actions the player repeats, such as "defeat enemies and collect gear" or "solve puzzles to escape a room". It is the one thing that has to be fun before anything else matters.</p>
+    <p>Write the core loop as a single sentence: what the player does, and what makes it fun. Until you can say that in one sentence, the scope is not decided yet. Once the sentence exists, every feature gets judged by one test: does it serve this loop directly? What serves it stays. Everything else is a candidate to cut.</p>
+    <p>Just as important as what you keep is writing down what you will <strong>not</strong> build: extra modes, extra characters, extra platform targets, and anything else that looks attractive but is out of scope for this version. A written "won't" is a decision you never have to argue again when the idea resurfaces in month four. Without it, you end up turning down new ideas one at a time during development, and sooner or later one of them slips in and the project grows.</p>
+
+    <h2>The MVP — the smallest version you can actually play</h2>
+    <p>An MVP (Minimum Viable Product) is the smallest playable version that tests whether the core loop is fun. Placeholder art is fine: coloured boxes for characters, simple beeps for sound, one level. Its only job is to answer one question: "is this fun at all?"</p>
+    <p>There is a practical reason to use placeholder art. If the loop is not fun, you learn that before drawing the real art, so reworking it costs little. Godot's official documentation takes the same position on prototyping: it treats a prototype as a way to prove an idea works, and recommends blocking out 3D levels with CSG (simple shapes combined together) before investing in final assets. Check the feel and the core systems first; the final look comes later.</p>
+    <h3>What goes into an MVP — and what does not</h3>
+    <ul>
+      <li><strong>Include</strong> — one full pass through the core loop: a start, the central action, a win or loss, and an ending.</li>
+      <li><strong>Include</strong> — enough feel to judge the fun: responsive controls, a sense of success and failure, and good pacing.</li>
+      <li><strong>Leave out</strong> — final art, music, and effects. Placeholder assets are enough.</li>
+      <li><strong>Leave out</strong> — systems that do not serve the core loop directly: save features, settings screens, and extra modes can wait.</li>
+    </ul>
+    <p>If the MVP is not fun, that is not a failure — it is a saving. You found out before drawing the art, so the rework is cheap. And if the MVP is fun even with placeholder art, the loop is likely to get even better once the real art and sound are in.</p>
+
+    <h2>The vertical slice — one part built to final quality</h2>
+    <p>Once the MVP proves the loop is fun, build a vertical slice. A vertical slice is one part of the game — one level, one area, one mission — built to near-final quality, with finished art, audio, UI, and game feel. It shows what the finished game will look like, in one small piece.</p>
+    <p>The difference from the MVP is the question it answers. The MVP asks "is this fun?" A vertical slice asks "can we build this to a shippable standard — and how long does one polished chunk really take?" The measured time for one slice becomes the basis for every later estimate. If one polished zone took six weeks, five zones are roughly five times that amount of content work, plus a tail of integration and bug fixing.</p>
+    <p>Real projects show how powerful this is. A Game Developer report on GDC 2011 describes how the vertical slice for <em>Skulls of the Shogun</em> changed the team's thinking about the game's optimal map size, and how that one decision led to major choices about props and gameplay elements. Finishing one small piece at final quality makes the whole game's production visible.</p>
+    <p>A vertical slice is not mandatory for every project, though. For a very small or experimental game, or when the target quality is already within reach, going straight from the MVP into production is fine. Use a vertical slice when you are unsure whether you can finish at the intended quality.</p>
+
+    <h2>Prioritize with MoSCoW</h2>
+    <p>With the core loop, the MVP, and the vertical slice settled, sort the remaining features with the MoSCoW method. MoSCoW is a prioritization technique developed by Dai Clegg in 1994 and widely adopted through DSDM (Dynamic Systems Development Method). It sorts every feature into four buckets:</p>
+    <ul>
+      <li><strong>Must have</strong> — without it, the game does not work. This is the core loop and only what it directly needs. For most indie games this is just three or four things, not thirty. If your Must list has thirty items, you have not cut enough.</li>
+      <li><strong>Should have</strong> — important and valuable, but the game still ships and works without it. These are your first cuts if time runs short.</li>
+      <li><strong>Could have</strong> — nice extras that are easy to drop. Most of your exciting ideas honestly live here. That is not an insult to the ideas; it is the point.</li>
+      <li><strong>Won't have</strong> — explicitly out of scope for this version. This is the most valuable bucket, because a written "won't" is a decision you never have to argue again when the idea resurfaces.</li>
+    </ul>
+    <p>In MoSCoW terms, the MVP is made of everything marked Must have — the Must list <em>is</em> the game you will finish. Once the Must list is set, the next step is to decide your cut order in advance, while you are calm. When deadline pressure arrives, you will be tired and emotionally attached to your work, and the worst possible person to make a calm cutting decision. So write the Should-have and Could-have items as an ordered list now. When time runs short, you cut from the bottom up without agonizing.</p>
+
+    <h2>Design so cut features can be added later</h2>
+    <p>Putting a feature in Won't have does not mean "never". It can come back in an update or a sequel. But "add it later" must not become an excuse to delay finishing. Finish the Must-have version first and release it; then add the cut features. That order matters.</p>
+    <p>To make later additions easier, leave a little room in your design:</p>
+    <ul>
+      <li><strong>Keep data separate from code</strong> — if enemies, items, and levels are defined in data (tables or config files) instead of hard-coded, adding new types later is much easier.</li>
+      <li><strong>Keep systems loosely connected</strong> — if combat, movement, and UI do not tangle directly with each other, you can extend or replace one system later without touching the others.</li>
+      <li><strong>Keep the "won't have" list</strong> — do not throw it away. When you plan an update or a sequel, it is already a list of candidates.</li>
+    </ul>
+    <p>Designing for later additions is still about <em>after</em> you finish. If leaving room for expansion makes the main build heavier, you have it backwards. Ship small first, then add to a game that actually exists — that is the surest way to make cut features count instead of wasting them.</p>
+
+    <h2>Frequently asked questions</h2>
+    <h3>What is the difference between an MVP and a vertical slice?</h3>
+    <p>They answer different questions. An MVP is the smallest playable version that tests whether the core loop is fun, built with placeholder art. A vertical slice is a small part of the game built to near-final quality, testing whether you can finish the game at that standard. Build the MVP first to check the fun, then the vertical slice to check your ability to finish.</p>
+    <h3>How do I decide what to cut?</h3>
+    <p>Judge every feature by whether it directly serves the core loop. If removing a feature still leaves the central player action and a complete journey from start to finish, it is a candidate to cut. Sort everything with the MoSCoW method (Must have, Should have, Could have, Won't have) and keep Must have limited to the core loop and what it directly needs. If Must have has more than three or four items, you have not cut enough yet.</p>
+    <h3>Can I add cut features back later?</h3>
+    <p>Yes. But adding things later must not become an excuse to delay finishing. Finish and release the Must-have version first, and treat cut features as material for updates or a sequel. To make later additions easier, keep enemies and items data-driven so new types can be added through data, and keep the boundaries between systems clean so one system can be extended without touching the others.</p>
+    <h3>Won't cutting scope make my game feel thin?</h3>
+    <p>Not if you cut in the right place. What you cut is quantity and variety, not the depth of the core loop. A small game that polishes one loop deeply is easier for players to enjoy than a large game where everything feels half finished. If the game feels thin, polish the feel and pacing of the core loop first, before adding more features.</p>
+
+    <h2>Sources (official pages)</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html">Godot official documentation: Prototyping levels with CSG (CSG nodes are mainly intended for prototyping; steps for blocking out a level with basic shapes. Checked directly)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/MoSCoW_method">MoSCoW method (Wikipedia) (developed by Dai Clegg in 1994, popularized through DSDM; definitions of the four categories; an MVP is made of the items marked Must have. Checked directly)</a></li>
+      <li><a href="https://generalistprogrammer.com/tutorials/how-to-scope-an-indie-game">How to Scope an Indie Game (Generalist Programmer) (starting from the core loop, the difference between an MVP and a vertical slice, MoSCoW, and a pre-committed cut order. Checked directly)</a></li>
+      <li><a href="https://www.gamedeveloper.com/game-platforms/gdc-2011-indie-revelations-from-experienced-developers">Game Developer: GDC 2011 Indie Revelations From Experienced Developers (how the vertical slice for Skulls of the Shogun changed decisions about map size and gameplay elements. Official page confirmed via search)</a></li>
+      <li><a href="https://gtstu.com/scope-your-first-indie-game-so-you-actually-ship-it/">Indie Game Scoping Guide: MVP, Vertical Slice &amp; Timeline (the difference between an MVP and a vertical slice, sorting features with MoSCoW. Official page confirmed via search)</a></li>
+      <li><a href="https://macmyths.com/how-to-scope-an-indie-game-so-a-small-team-can-finish-it/">How to Scope an Indie Game a Small Team Can Finish (defining the smallest complete experience, when to use a prototype and when to use a vertical slice. Official page confirmed via search)</a></li>
+    </ul>
+    <p>Terms and specifications can change. Always check the latest details on each official page. For Game Developer, gtstu, and macmyths, the official pages could not be fetched directly, so the details in this article were confirmed from the search results for those pages.</p>
+
+    <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/game-dev-scope">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

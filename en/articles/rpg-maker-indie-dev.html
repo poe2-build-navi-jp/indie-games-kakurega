@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPG Maker for Indie Developers | From Free Trial to Steam Release | Indie Games Kakurega</title>
+<meta name="description" content="How to develop an indie game with RPG Maker MZ: the no-code event and database system, the free trial, one-time pricing and sales, plugins, RTP and custom assets, commercial use terms, Steam release steps, and finishing your game.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/rpg-maker-indie-dev">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/rpg-maker-indie-dev">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/rpg-maker-indie-dev">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/rpg-maker-indie-dev">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="RPG Maker for Indie Developers | From Free Trial to Steam Release | Indie Games Kakurega">
+<meta property="og:description" content="How to develop an indie game with RPG Maker MZ: the no-code event and database system, the free trial, one-time pricing and sales, plugins, RTP and custom assets, commercial use terms, Steam release steps, and finishing your game.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/rpg-maker-indie-dev">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/rpg-maker-indie-dev-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Top",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "RPG Maker for Indie Developers",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/rpg-maker-indie-dev"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "RPG Maker for Indie Developers | From Free Trial to Steam Release",
+   "description": "How to develop an indie game with RPG Maker MZ: the no-code event and database system, the free trial, one-time pricing and sales, plugins, RTP and custom assets, commercial use terms, Steam release steps, and finishing your game.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/rpg-maker-indie-dev",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/rpg-maker-indie-dev-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Lab"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is RPG Maker MZ free to use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A free trial is available, with a trial period of 30 days. The trial is for evaluation only; the full version is a one-time purchase. Prices change, so check the official website before buying."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I sell a game I made with it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. According to the official FAQ, buying RPG Maker MZ includes the licence to make commercial games, and releasing a commercial game does not require additional fees or royalties. However, the bundled assets, purchased asset packs, and plugins each have their own terms of use, so check them before release."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I make a game without programming?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. According to the official RPG Maker MZ product page, events are built with a menu-based system and require no programming knowledge. Character stats, skills, equipment, enemies, and similar data are set in the database. Plugins are written in JavaScript, but you do not need to write code just to use plugins made by others."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I publish a game I made?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "According to the official RPG Maker MZ help, deployment (export) is available for Windows, macOS, and web browsers. Selling on Steam requires separate registration with Steamworks and the Steam Direct process. For other places to publish, such as itch.io, see our article on where to publish your game."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/rpg-maker-indie-dev">日本語</a> / <a href="/en/articles/rpg-maker-indie-dev">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; RPG Maker for Indie Developers</p>
+
+  <article class="prose">
+    <h1>RPG Maker for Indie Developers | From Free Trial to Steam Release</h1>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+
+    <p>Developing an indie game with RPG Maker MZ follows this path: <strong>try the free trial → buy the full version once → build your game with events and the database → export for Windows, Mac, and web → publish on Steam or elsewhere</strong>. RPG Maker MZ (the current version) is a dedicated tool for making RPGs without programming, and buying it includes the licence to make commercial games. This article focuses on RPG Maker MZ: the trial, pricing, plugins, assets, commercial terms, Steam release steps, and how to finish. Choosing an engine in general is covered in <a href="/en/articles/choose-game-engine-beginners">how to choose a game engine</a>, and starting indie development in general in <a href="/en/articles/indie-game-dev-for-beginners">how to start indie game development</a>.</p>
+
+    <h2>What RPG Maker MZ is: a one-time purchase for making RPGs without code</h2>
+    <p>RPG Maker MZ is a dedicated tool for making 2D RPGs. According to the official product page, the basic systems an RPG needs are already programmed: you enter stats for heroes and enemies, draw maps, and drive the story with events. The official page states clearly that no programming knowledge is required. Unlike a general-purpose engine that can make many genres, MZ is specialised for RPGs — that is the biggest difference from other engines. How to make an RPG with a general-purpose engine is covered in <a href="/en/articles/godot-indie-dev">indie development with Godot</a>. Pricing is a one-time purchase with no monthly fee. Prices change, so this article does not state an amount; check the official website before buying. The system requirements are Windows 8.1 / 10 / 11 (64-bit) and macOS 10.13 or later, 8 GB of memory, and 4 GB of storage.</p>
+
+    <h2>Start with the free trial</h2>
+    <p>Before buying, try the free trial first. It is distributed on the official website, with a trial period of 30 days. Three things are worth checking in the trial:</p>
+    <ul>
+      <li><strong>How map drawing feels</strong> — whether painting maps with tiles suits you. You can choose which of four layers to draw on.</li>
+      <li><strong>How events are put together</strong> — the flow of building dialogue, treasure chests, and puzzles with menus.</li>
+      <li><strong>Whether it runs on your computer</strong> — try test play all the way through in the trial to be sure.</li>
+    </ul>
+    <p>The conditions for moving from the trial to the full version can differ depending on where you buy (the official store or Steam). Check the official pages before buying, including whether a project made in the trial can be continued in the full version. Sample games made with RPG Maker MZ are also available for free on Steam, and their project data can be seen in the Steam Workshop.</p>
+
+    <h2>One-time pricing and sales: what to watch for</h2>
+    <p>RPG Maker MZ is a one-time purchase: once bought, there is no monthly fee or extra usage charge. Prices vary by store and by time, so this article does not state an amount. Check the current price on both the official store and Steam before buying. Steam sometimes discounts it in sales, though the timing and discount rate are not guaranteed. The store you buy from can also change the conditions, such as moving from the trial or how the licence key works, so compare the conditions as well as the price. Extra asset packs and DLC are sold separately, so the cheapest way is to start with the bundled assets and buy only what you still need later. How to think about development costs in general is covered in <a href="/en/articles/indie-game-dev-costs">the cost of indie game development</a>.</p>
+
+    <h2>Events and the database: the no-code system</h2>
+    <p>The heart of RPG Maker MZ is events and the database. With these two, most of an RPG can be built without writing code.</p>
+    <h3>Events: build dialogue, treasure chests, and puzzles with menus</h3>
+    <p>Events handle everything the player interacts with: talking to villagers, treasure chests, mechanisms, and story progress. According to the official page, the menu-based system is simple enough to build complex events with no programming knowledge. An event is a sequence of "event commands" — showing text, moving to a place, handing over an item, branching on a condition, and more, in order. A door that opens only when you hold an item can be built with a conditional branch.</p>
+    <h3>Database: manage stats, skills, and enemies in tables</h3>
+    <p>The database is where an RPG's numbers are managed together. It defines characters, skills, equipment, classes, enemies, and states. You set how the hero grows, a sword's attack power, an enemy's HP, or a poison effect by entering numbers in tables. The maximum number of entries for the main categories can be changed up to 9999.</p>
+    <h3>Maps and battles: the RPG foundation is ready from the start</h3>
+    <p>Maps are drawn by painting tiles. You can choose which of four layers to draw on, so the ground and buildings can be redrawn separately. Battles offer front view and side view, plus the Time Progress Battle system, where characters act as time passes. A character's appearance is made with the character generator, combining hair, eyes, clothes, and accessories. You can test how the game plays right away with the test play function inside the editor.</p>
+
+    <h2>How to use plugins, and what to watch out for</h2>
+    <p>Plugins add what events alone cannot do. According to the official page, a plugin is a piece of code that can change almost anything in your game. You can make one yourself or find one made by someone else. Using a distributed plugin requires no coding. Plugin commands are used by picking the plugin name and command from pull-down menus. Keep these points in mind:</p>
+    <ul>
+      <li><strong>Turn them on and off in the plugin manager</strong> — the plugin author's website can be reached from the URL field in the manager.</li>
+      <li><strong>Watch the order and requirements</strong> — some plugins must be placed before others, or need another plugin as a prerequisite. If the conditions are not met, an error message appears.</li>
+      <li><strong>Add them one at a time</strong> — test play after adding one plugin, then add the next. With many added at once, you cannot tell which one broke the game.</li>
+      <li><strong>Back up before adding one</strong> — copy the whole project folder and keep it.</li>
+      <li><strong>Check the distributor's terms of use</strong> — whether commercial use is allowed and whether credit is required differs by plugin.</li>
+    </ul>
+
+    <h2>RTP assets and custom assets</h2>
+    <p>RPG Maker MZ comes with a large set of assets from the start. According to the official page, it has the largest collection out of the box in the series' history, including 31 tileset sheets, 48 BGM tracks, and 345 sound effects. These bundled assets are also called the "RTP" — the set of basic assets the software needs to run. The official FAQ has an item explaining what the RTP is. The fastest way is to start with only the bundled assets: they are enough for a complete RPG with towns, dungeons, and battles. Fill gaps with extra asset packs or DLC from the official store. Images you draw and music you make can also be added to a project, but sizes and formats have rules, so check the official help. When using assets in another game engine, check the product licence and the material terms. The official FAQ also has an item on this.</p>
+
+    <h2>Commercial use terms</h2>
+    <p>According to the official FAQ, buying RPG Maker MZ includes the licence to make commercial games, and releasing a commercial game does not require additional fees or royalties. Buy the full version and you can sell the game you made. However, the engine's commercial licence and the terms for assets and plugins are separate things. The bundled assets, purchased asset packs, and distributed plugins each have their own terms, and some require credit, so check them before release. The conditions can also differ between personal use and use by a company or group. If you publish as a company, read the original terms and contact the official side if needed. You cannot sell something made with the trial version; selling requires buying the full version.</p>
+
+    <h2>Steps to publish on Steam</h2>
+    <p>Selling a finished game on Steam needs a separate Steamworks process, apart from making the game. According to the official Steamworks documentation, the flow is as follows:</p>
+    <ul>
+      <li><strong>1. Register with Steamworks</strong> — sign the paperwork, provide bank account information, complete the tax process, and verify your identity. This takes about 15–30 days.</li>
+      <li><strong>2. Pay the Steam Direct fee</strong> — 100 US dollars (or the equivalent) per app. It is not refundable, but it is recouped in the payment after the product reaches 1,000 US dollars in Adjusted Gross Revenue. It cannot be paid with Steam Wallet funds. The amount and conditions may change, so check the official Steamworks documentation for the latest information.</li>
+      <li><strong>3. Build the store page</strong> — enter the description, screenshots, and price, then submit it for review. The review takes about 1–5 days.</li>
+      <li><strong>4. Upload the exported game</strong> — export for Windows with RPG Maker MZ's deployment and upload it with SteamPipe. According to the official help, deployment is available for Windows, macOS, and web browsers. The option to exclude unused files keeps the size down, and images and audio can be encrypted.</li>
+      <li><strong>5. Respect the release timing</strong> — you cannot release for 21 days after paying the fee, and the store page must be public as "coming soon" for at least two weeks before release.</li>
+    </ul>
+    <p>Publishing on Steam is a common process that is not specific to RPG Maker MZ. How to choose where to publish in general is covered in <a href="/en/articles/choose-where-to-publish-game">where to publish your game</a>, and publishing on itch.io in <a href="/en/articles/publish-game-on-itch-io">how to publish a game on itch.io</a>. For wishlists after publishing on Steam, see <a href="/en/articles/what-is-steam-wishlist">what is a Steam wishlist</a> and <a href="/en/articles/steam-wishlist-grow">how to grow your Steam wishlist</a>.</p>
+
+    <h2>How to finish your game</h2>
+    <p>The easy place to get stuck with RPG Maker MZ is the long road from starting to finishing. Here is how to get there:</p>
+    <ul>
+      <li><strong>Start with a short game</strong> — finishing one short RPG that takes about 30 minutes is a realistic first goal. How to think about finishing is covered in <a href="/en/articles/finish-your-game">how to finish your game</a>.</li>
+      <li><strong>Decide the order of work</strong> — first decide the story flow and the ending, then make maps and events, and balance battles last.</li>
+      <li><strong>Test play often</strong> — check with test play every time you make an event. Checking everything at the end makes it hard to find what broke.</li>
+      <li><strong>Decide the release format first</strong> — deciding in advance whether it will be free or paid, on Steam or itch.io, makes the required steps and preparation clear. For the overall picture of starting development, see <a href="/en/articles/game-dev-beginner-first-steps">the first steps of game development</a>.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+    <h3>Is RPG Maker MZ free to use?</h3>
+    <p>A free trial is available, with a trial period of 30 days. The trial is for evaluation only; the full version is a one-time purchase. Prices change, so check the official website before buying.</p>
+    <h3>Can I sell a game I made with it?</h3>
+    <p>Yes. According to the official FAQ, buying RPG Maker MZ includes the licence to make commercial games, and releasing a commercial game does not require additional fees or royalties. However, the bundled assets, purchased asset packs, and plugins each have their own terms of use, so check them before release.</p>
+    <h3>Can I make a game without programming?</h3>
+    <p>Yes. According to the official RPG Maker MZ product page, events are built with a menu-based system and require no programming knowledge. Character stats, skills, equipment, enemies, and similar data are set in the database. Plugins are written in JavaScript, but you do not need to write code just to use plugins made by others.</p>
+    <h3>Where can I publish a game I made?</h3>
+    <p>According to the official RPG Maker MZ help, deployment (export) is available for Windows, macOS, and web browsers. Selling on Steam requires separate registration with Steamworks and the Steam Direct process. For other places to publish, such as itch.io, see our article on where to publish your game.</p>
+
+    <h2>Sources (official pages)</h2>
+    <ul>
+      <li><a href="https://www.rpgmakerweb.com/products/rpg-maker-mz">RPG Maker MZ product page (map editor, character generator, bundled assets, database, events, plugins; checked directly)</a></li>
+      <li><a href="https://www.rpgmakerweb.com/faq">RPG Maker official FAQ (commercial games, additional fees and royalties, using assets in other engines, RTP, plugins; checked directly)</a></li>
+      <li><a href="https://tkool.jp/mz/">RPG Maker MZ official website in Japanese (trial information; checked directly)</a></li>
+      <li><a href="https://store.steampowered.com/app/1096900/RPG_Maker_MZ/">Steam: RPG Maker MZ (features, system requirements, sample games; checked directly)</a></li>
+      <li><a href="https://rpgmakerofficial.com/product/MZ_help-en/01_11_03.html">RPG Maker MZ Help: Output Formats (Windows, macOS, and web browsers; excluding unused files; encryption; checked directly)</a></li>
+      <li><a href="https://partner.steamgames.com/doc/gettingstarted/appfee">Steamworks Documentation: Steam Direct Fee (100 US dollars per app, recouped after 1,000 US dollars of Adjusted Gross Revenue; checked directly)</a></li>
+      <li><a href="https://partner.steamgames.com/steamdirect">Steamworks Partner Program: Steam Direct (onboarding flow, 15–30 days of paperwork, 21-day waiting period, two-week coming soon page, 1–5 day review; checked directly)</a></li>
+    </ul>
+    <p>Conditions and specifications may change. Always check the official pages for the latest information. The official FAQ is in accordion form, so the wording of its answers is included after cross-checking multiple sources that quote the official FAQ. The trial period (30 days) was likewise cross-checked against multiple sources citing the official website.</p>
+
+    <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/rpg-maker-indie-dev">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

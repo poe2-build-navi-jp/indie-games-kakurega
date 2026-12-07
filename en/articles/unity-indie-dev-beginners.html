@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting Started with Unity for Indie Dev | A Beginner's Guide | Indie Games Kakurega</title>
+<meta name="description" content="How to start indie game development with Unity: Unity Personal's free terms, installing Unity Hub, free Unity Learn courses, creating your first project, choosing 2D or 3D, using the Asset Store, and publishing your first game.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="Getting Started with Unity for Indie Dev | A Beginner's Guide | Indie Games Kakurega">
+<meta property="og:description" content="How to start indie game development with Unity: Unity Personal's free terms, installing Unity Hub, free Unity Learn courses, creating your first project, choosing 2D or 3D, using the Asset Store, and publishing your first game.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/unity-indie-dev-beginners-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Top",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Getting Started with Unity for Indie Dev",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Getting Started with Unity for Indie Dev | A Beginner's Guide",
+   "description": "How to start indie game development with Unity: Unity Personal's free terms, installing Unity Hub, free Unity Learn courses, creating your first project, choosing 2D or 3D, using the Asset Store, and publishing your first game.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/unity-indie-dev-beginners",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/unity-indie-dev-beginners-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Lab"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Unity free to use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unity Personal is a free plan for individuals and small organizations whose revenue and funding total less than $200,000 USD in the last 12 months. While you meet the terms, you can use it for commercial development. If your revenue or funding passes the threshold, you will need to switch to a paid plan, so always check the latest terms on Unity's official pricing page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to know programming to make a game in Unity?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unity's scripting language is C#, and you will need basic C# to make an original game. Unity Learn offers beginner courses where you learn by writing code, as well as microgame templates you can build without coding. Rather than learning all of C# first, follow an official tutorial and pick up the syntax you need as you go."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should my first Unity project be 2D or 3D?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a first project, 2D is the easier choice. You only need to think about movement on a flat plane, and art, physics, and cameras are simpler than in 3D. When you create a new project in Unity Hub, you can choose a 2D or 3D template. Unless the game you want to make is 3D, finish one 2D game first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I publish a game made with Unity?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With Unity Personal you can build for several platforms, including web, PC, and mobile. Building for closed console platforms requires a paid plan or a Preferred Platform license key from the platform holder, plus approval from each holder. Choosing where to publish is covered in a separate article on this site."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/unity-indie-dev-beginners">日本語</a> / <a href="/en/articles/unity-indie-dev-beginners">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; Getting Started with Unity for Indie Dev</p>
+
+  <article class="prose">
+    <h1>Getting Started with Unity for Indie Dev | A Beginner's Guide</h1>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+
+    <p>Here is the short version of how to start indie game development with Unity: <strong>check whether you qualify for the free Unity Personal plan → create a Unity ID → install Unity Hub → install the Editor (the current LTS release) → create your first project from a 2D or 3D template → build your first game with a free Unity Learn course.</strong> Everything you need for that first game is covered by Unity Personal and Unity Learn's free courses. This article covers only the steps for getting started with Unity. For a Unity vs. Godot comparison, see <a href="/en/articles/unity-vs-godot-indie-dev">Unity vs. Godot for Indie Dev</a>; for choosing an engine in general, see <a href="/en/articles/choose-game-engine-beginners">How to Choose a Game Engine for Beginners</a>; for making games with Godot, see <a href="/en/articles/godot-indie-dev">Making Indie Games with Godot</a>; and for self-taught learning in general, see <a href="/en/articles/self-taught-game-dev">How to Learn Game Development on Your Own</a>.</p>
+
+    <h2>Unity Personal's Free Terms — Check This First</h2>
+    <p>Before you install anything, check whether you qualify for Unity Personal. According to Unity's official page, Unity Personal is the free plan for individuals and small organizations with less than $200,000 USD of revenue and funds raised in the last 12 months. While you meet the terms, you can use it for commercial development, and you own the content you create.</p>
+    <ul>
+      <li><strong>The free threshold</strong> — your revenue and funding combined must be under $200,000 USD in the last 12 months. Funding counts toward the total, not just revenue — investment, grants, and similar funding are included.</li>
+      <li><strong>If you pass the threshold</strong> — once your revenue or funding exceeds the limit, you need to switch to a paid plan. Prices change, so this article does not state specific amounts. Always check the latest terms and prices on Unity's official pricing page.</li>
+      <li><strong>Consoles have separate terms</strong> — to build for closed platforms such as Nintendo Switch, PlayStation, or Xbox, you need a paid plan or a Preferred Platform license key from the platform holder, plus approval from each holder. For a first game, building for PC or the web is the realistic choice.</li>
+    </ul>
+    <p>Terms and prices can change. Get into the habit of re-checking the official page before you start, and again once your game starts earning money. The overall cost of indie development is covered in <a href="/en/articles/indie-game-dev-costs">Indie Game Development Costs</a>.</p>
+
+    <h2>Installing Unity Hub and the Editor</h2>
+    <p>Installing Unity is a two-step process: first install Unity Hub, the management app, and then install the Editor from inside Hub. The official route is to manage the Editor through Hub, not to download the Editor directly.</p>
+    <ol>
+      <li><strong>Create a Unity ID</strong> — create a Unity ID (a Unity account) on Unity's official site. You will use it to sign in to Hub and activate your license.</li>
+      <li><strong>Download Unity Hub</strong> — from Unity's official download page, download the Unity Hub installer for your operating system (Windows or macOS) and install it. The download page automatically detects your OS and shows the matching option.</li>
+      <li><strong>Install the Editor in Hub</strong> — open Hub, sign in, go to the "Installs" tab, choose "Install Editor", and pick an Editor version. For a first project, the official recommendation is to use the current Long Term Support (LTS) release. Version numbers change over time, so this article refers to it as "the current LTS" rather than fixing a number.</li>
+      <li><strong>Add the modules you need</strong> — when installing the Editor, add the "Build Support" modules for the platforms you want to target: "WebGL Build Support" for web publishing, or the Android modules for Android builds, for example. You can add modules later as well.</li>
+      <li><strong>Activate your license</strong> — with Hub signed in, activate your license and the Editor is ready to use.</li>
+    </ol>
+    <p>Installation can take a while: the Editor plus its modules are a large download, so check your free disk space and internet connection before you start. If you ever need an older version, you can find it in Hub's archive or Unity's official download archive.</p>
+
+    <h2>Creating Your First Project — 2D or 3D?</h2>
+    <p>Once the Editor is installed, create your first project. In Hub, go to the "Projects" tab, choose "New project", pick an Editor version and a template, enter a project name and location, and select "Create project". The Editor will open with your new project.</p>
+    <h3>Which to choose: 2D or 3D?</h3>
+    <p>Choose a template to match the game you want to make. Unity's official template documentation says the 2D template configures project settings for 2D applications, and the 3D template does the same for 3D applications. A simple guide:</p>
+    <ul>
+      <li><strong>2D (recommended for a first game)</strong> — you only need to think about movement on a flat plane, and art, physics, and cameras are simpler than in 3D. Side-scrolling action games, puzzle games, and shooters all suit 2D for a first project.</li>
+      <li><strong>3D (when the game you want is 3D)</strong> — you also need to think about depth and camera angles, so there is more to manage. If the game you want to make is not 3D, there is no need to start with 3D.</li>
+      <li><strong>Other templates</strong> — there are also 3D sample scenes and learning templates, but starting with the basic 2D or 3D template is the clearest way in. A template is chosen when the project is created; it is not something you switch later.</li>
+    </ul>
+    <h3>Getting to know the Editor</h3>
+    <p>When your project opens, take a moment to learn the layout. The Scene view in the middle is where you place objects, the Inspector on the right shows the settings of whatever you selected, the Play button at the top lets you test the game, and the Project window at the bottom lists your project files. Those four areas are enough to remember at first. The fastest way to learn the Editor is to follow a Unity Learn beginner course and watch the screen as you go.</p>
+
+    <h2>Building Your First Game with Unity Learn and the Asset Store</h2>
+    <p>With the environment ready, the next decision is what to build while you learn. Unity Learn, Unity's official learning site, offers free Pathways (guided courses in order) and beginner courses where you learn by building one game.</p>
+    <h3>Unity Learn — Free Pathways and Beginner Courses</h3>
+    <p>Unity Learn's front page says its free Pathways walk you through the concepts in order until you can build without help. The main beginner resources are:</p>
+    <ul>
+      <li><strong>Unity Essentials</strong> — the guided beginner Pathway. It covers the Editor basics, 2D and 3D fundamentals, audio, scripting, and publishing, in order.</li>
+      <li><strong>3D Beginner Game: Roll-a-Ball</strong> — a course where you build a 3D game in which a ball rolls around collecting items. It covers setting up the environment, writing scripts, creating a UI, and building the game.</li>
+      <li><strong>2D Beginner Game: Sprite Flight</strong> — a course where you build a 2D game from a completely blank project. You fly a triangle-shaped ship, dodge obstacles, and grow your score, learning 2D fundamentals, UI, effects, audio, and publishing along the way.</li>
+      <li><strong>Get your first game running</strong> — a collection for beginners that takes you from a blank project to a playable game, covering the Editor, C# scripting, physics, and game design fundamentals.</li>
+    </ul>
+    <p>The trick is to finish one course all the way through. Switching to another course halfway means you never get the experience of finishing. Once you have built one game, try changing the enemy movement or the visuals to make it your own.</p>
+    <h3>The Asset Store — Using Free Assets</h3>
+    <p>You do not need to make every piece of art, sound, and 3D model yourself. The Unity Asset Store gathers free and paid assets — materials and tools made by Unity and by the community. Free assets are available, and they are enough for a first game.</p>
+    <ul>
+      <li><strong>Finding assets</strong> — search by keyword or browse categories on the Asset Store site, and check reviews and the supported version of anything that catches your eye.</li>
+      <li><strong>Getting them</strong> — add free assets to your account with "Add to My Assets"; paid assets are purchased. A Unity ID is required to get assets.</li>
+      <li><strong>Importing them</strong> — with your project open, choose "Window" → "Package Manager", select "My Assets", download the asset, and click "Import" to bring it into your project. Imported assets land in your project's Assets folder.</li>
+      <li><strong>Things to watch</strong> — each asset has license terms, so check them before you use it. Leaning too heavily on store assets can also make your game look like other games, so for a first project, use them as tools to get something playable.</li>
+    </ul>
+    <p>For learning C#, Unity Learn has official courses such as "Create with Code", where you learn C# by building real projects. Rather than studying the whole language first, learn the syntax you need as you build — that approach is easier to stick with when learning on your own.</p>
+
+    <h2>From First Game to Publishing — and Common Stumbling Blocks</h2>
+    <p>Once your first game runs, push through to publishing. Think of it in four stages:</p>
+    <ol>
+      <li><strong>Build one game by following a tutorial</strong> — follow a Unity Learn course to the end and finish a playable game. The experience of finishing is the point.</li>
+      <li><strong>Modify the tutorial game</strong> — change the visuals or the rules a little and add your own ideas. From here on, it is your game.</li>
+      <li><strong>Build a small original game</strong> — make a small, tightly scoped game from start to finish on your own. How to choose where to publish is covered in <a href="/en/articles/choose-where-to-publish-game">How to Choose Where to Publish Your Game</a>.</li>
+      <li><strong>Build and publish</strong> — in the Editor's build settings, choose the platform you are publishing to, confirm the required modules are installed, and build. WebGL for the web, or Windows/macOS builds for PC, are the realistic first publishing targets.</li>
+    </ol>
+    <h3>Common stumbling blocks</h3>
+    <p>With Unity, beginners usually stumble on process rather than on the technology itself. If the Editor version does not match the version a course was made for, the screens and steps may not line up, so check the target version of any course you start and match it to the current LTS where you can. When an error appears, first look for the relevant page in the official documentation, then search for the error message itself. If one problem eats hours, timebox it and move on to something else. And keep the first project small — a game you can build in about a week is much more likely to get finished.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>Is Unity free to use?</h3>
+    <p>Unity Personal is a free plan for individuals and small organizations whose revenue and funding total less than $200,000 USD in the last 12 months. While you meet the terms, you can use it for commercial development. If your revenue or funding passes the threshold, you will need to switch to a paid plan, so always check the latest terms on Unity's official pricing page.</p>
+    <h3>Do I need to know programming to make a game in Unity?</h3>
+    <p>Unity's scripting language is C#, and you will need basic C# to make an original game. Unity Learn offers beginner courses where you learn by writing code, as well as microgame templates you can build without coding. Rather than learning all of C# first, follow an official tutorial and pick up the syntax you need as you go.</p>
+    <h3>Should my first Unity project be 2D or 3D?</h3>
+    <p>For a first project, 2D is the easier choice. You only need to think about movement on a flat plane, and art, physics, and cameras are simpler than in 3D. When you create a new project in Unity Hub, you can choose a 2D or 3D template. Unless the game you want to make is 3D, finish one 2D game first.</p>
+    <h3>Where can I publish a game made with Unity?</h3>
+    <p>With Unity Personal you can build for several platforms, including web, PC, and mobile. Building for closed console platforms requires a paid plan or a Preferred Platform license key from the platform holder, plus approval from each holder. Choosing where to publish is covered in <a href="/en/articles/choose-where-to-publish-game">How to Choose Where to Publish Your Game</a>.</p>
+
+    <h2>Sources (Official Pages)</h2>
+    <ul>
+      <li><a href="https://unity.com/products/unity-personal?currency=USD">Unity: Unity Personal (free terms — under $200,000 USD of revenue and funds raised in the last 12 months, commercial use allowed, console conditions. Checked directly)</a></li>
+      <li><a href="https://learn.unity.com/">Unity Learn (free Pathways, Unity Essentials, Roll-a-Ball, Sprite Flight, "Get your first game running". Checked directly)</a></li>
+      <li><a href="https://support.unity.com/hc/en-us/articles/205637449-How-do-I-download-Unity">Unity Support: How do I download Unity? (creating a Unity ID, downloading Unity Hub, installing the Editor. Checked directly)</a></li>
+      <li><a href="https://docs.unity.com/en-us/hub/project-create">Unity Docs: Create a new project (project creation steps in Hub, template categories. Checked directly)</a></li>
+      <li><a href="https://docs.unity3d.com/hub/manual/Templates.html">Unity Docs: Manage your templates (2D and 3D template descriptions and supported platforms. Checked directly)</a></li>
+      <li><a href="https://docs.unity3d.com/2023.2/Documentation/Manual/upm-ui-import.html">Unity Docs: Download and import an asset package (downloading and importing assets in Package Manager. Checked directly)</a></li>
+      <li><a href="https://assetstore.unity.com/">Unity Asset Store (where to get free and paid assets. Checked directly)</a></li>
+    </ul>
+    <p>Terms, specifications, and prices can change. Always check the latest information on each official page.</p>
+
+    <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/unity-indie-dev-beginners">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
