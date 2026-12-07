@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting Started with Godot | A Beginner's First Steps in Game Development | Indie Games Kakurega</title>
+<meta name="description" content="How to start game development with Godot: the free MIT license, getting the editor, nodes and scenes, your first 2D game with the official 'Your first 2D game' tutorial, GDScript basics, adding assets, and exporting for web and PC.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/godot-game-dev-beginners">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/godot-game-dev-beginners">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/godot-game-dev-beginners">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/godot-game-dev-beginners">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="Getting Started with Godot | A Beginner's First Steps in Game Development | Indie Games Kakurega">
+<meta property="og:description" content="How to start game development with Godot: the free MIT license, getting the editor, nodes and scenes, your first 2D game with the official 'Your first 2D game' tutorial, GDScript basics, adding assets, and exporting for web and PC.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/godot-game-dev-beginners">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/godot-game-dev-beginners-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Top",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Getting Started with Godot",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/godot-game-dev-beginners"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Getting Started with Godot | A Beginner's First Steps in Game Development",
+   "description": "How to start game development with Godot: the free MIT license, getting the editor, nodes and scenes, your first 2D game with the official 'Your first 2D game' tutorial, GDScript basics, adding assets, and exporting for web and PC.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/godot-game-dev-beginners",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/godot-game-dev-beginners-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Lab"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Godot free to use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Godot is free and open source software under the MIT license. You can download and use it for any purpose — personal, non-profit, or commercial — with no revenue cap and no royalties. The license text must be included somewhere in your game or derivative work. Always check the latest terms on Godot's official FAQ and license pages."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I start with Godot if I have no programming experience?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, but the official 'Your first 2D game' tutorial assumes some programming experience. If you are completely new to programming, the official documentation points you to its introduction to scripting languages first. Godot's scripting language, GDScript, uses a Python-like indentation syntax and is the recommended language for beginners."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should my first Godot game be 2D or 3D?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a first game, 2D is the easier choice. Godot's official documentation recommends that people new to game development or to Godot start with 2D games before tackling 3D, which tends to be more complicated. Once you are comfortable with 2D, moving to 3D is much smoother."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I publish a game made with Godot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Godot can export games for Windows, macOS, Linux, Android, iOS, and the web. The Godot team cannot provide an open source console export because of the licensing terms imposed by console manufacturers. Choosing where to publish is covered in a separate article on this site."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/godot-game-dev-beginners">日本語</a> / <a href="/en/articles/godot-game-dev-beginners">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; Getting Started with Godot</p>
+
+  <article class="prose">
+    <h1>Getting Started with Godot | A Beginner's First Steps in Game Development</h1>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+
+    <p>Here is the short version of how to start game development with Godot: <strong>get Godot from the official site → create a new project → learn the editor layout and how nodes and scenes work → build your first 2D game by following the official "Your first 2D game" tutorial → learn GDScript basics and how to add assets → export for the web or PC and publish.</strong> Godot is free and open source, and everything you need for that first game is in the official documentation and the official tutorial. This article covers only the steps for learning Godot for the first time. For the bigger picture of indie development with Godot, see <a href="/en/articles/godot-indie-dev">Making Indie Games with Godot</a>; for a Unity vs. Godot comparison, see <a href="/en/articles/unity-vs-godot-indie-dev">Unity vs. Godot for Indie Dev</a>; for choosing an engine in general, see <a href="/en/articles/choose-game-engine-beginners">How to Choose a Game Engine for Beginners</a>; for starting with Unity, see <a href="/en/articles/unity-indie-dev-beginners">Getting Started with Unity for Indie Dev</a>; for choosing where to publish, see <a href="/en/articles/choose-where-to-publish-game">How to Choose Where to Publish Your Game</a>; and for self-taught learning in general, see <a href="/en/articles/self-taught-game-dev">How to Learn Game Development on Your Own</a>.</p>
+
+    <h2>Godot Is Free to Start — Check This First</h2>
+    <p>Godot is free and open source software under the MIT license. According to the official FAQ, you are free to download and use Godot for any purpose — personal, non-profit, commercial, or otherwise — and to modify, redistribute, and remix it as you like. There is no revenue cap and no royalty.</p>
+    <ul>
+      <li><strong>What free covers</strong> — downloading and using the engine costs nothing, and you can sell the games you make commercially. The license of your own game is yours to choose.</li>
+      <li><strong>The one thing to respect</strong> — the MIT license requires the license text to be included somewhere in your game or derivative work. The official documentation suggests putting it on a credits screen or linking to the license page on Godot's official site.</li>
+      <li><strong>Supported operating systems</strong> — the editor runs on Windows, macOS, and Linux. Godot needs no installation: the executable runs from any location and never requires administrator privileges. Installing it from Steam or a package manager handles desktop integration automatically.</li>
+    </ul>
+    <p>Licenses and specifications can change. Before you start, check the latest information on the official FAQ and license pages. The overall cost of indie development is covered in <a href="/en/articles/indie-game-dev-costs">Indie Game Development Costs</a>.</p>
+
+    <h2>Getting Godot and Creating Your First Project</h2>
+    <p>Getting started with Godot is simple. Download the current stable release from the official site and open the executable — that is all it takes for the editor to start. Version numbers change over time, so this article refers to it as "the current stable release" rather than fixing a number.</p>
+    <ol>
+      <li><strong>Download from the official site</strong> — from Godot's official download page, get the current stable release for your operating system (Windows, macOS, or Linux).</li>
+      <li><strong>Open the executable</strong> — Godot needs no installer, so opening the downloaded executable starts the editor. Keep the executable in a stable location outside your Downloads folder, so a shortcut pointing to it does not break later.</li>
+      <li><strong>Create a new project</strong> — in the project manager that appears on launch, create a new project. When creating it, all you need is a valid project path; the other settings can stay at their defaults.</li>
+      <li><strong>Your project opens</strong> — once the project is created, an empty editor opens. This is where you will build your game.</li>
+    </ol>
+    <p>A project path is awkward to change later, so give each game a clear folder name from the start. The official documentation's "Getting started" series walks through the editor layout and the basic concepts in order from here.</p>
+
+    <h2>The Editor Layout — How Nodes and Scenes Work</h2>
+    <p>The key to understanding Godot is two words: "nodes" and "scenes". A Godot game is a tree of nodes, and a scene is a tree of nodes grouped together. The editor is essentially a tool for editing scenes.</p>
+    <h3>Nodes — the building blocks of a game</h3>
+    <p>Nodes are the fundamental building blocks of your game. There are dozens of kinds that can display an image, play a sound, represent a camera, and much more. Every node has a name and editable properties, receives callbacks to update every frame, and can be added as a child of another node. Combining nodes produces more complex behavior. A player character, for example, is built by combining a character body node with a sprite node, a camera node, and a collision shape node.</p>
+    <h3>Scenes — trees of nodes grouped together</h3>
+    <p>A tree of nodes organized together is called a scene. Once saved, a scene works like a new node type in the editor: you can add it as a child of an existing node, and the instance appears as a single node with its internals hidden. A scene always has one root node, it can be saved to your drive and loaded later, and you can create as many instances of it as you like — five or ten characters in your game, all created from one Character scene. A project can contain as many scenes as you need, but the engine requires one main scene: the scene Godot loads first when you or a player runs the game.</p>
+    <h3>The editor screen — four places to remember first</h3>
+    <p>When you open an empty project, the Scene dock on the left shows the scene's structure, the Inspector on the right shows the properties of the selected node, the FileSystem dock at the lower left shows your project folders, and the viewport in the middle shows the game view. Those four areas are enough to remember at first. Adding a 2D node switches the editor to the 2D workspace. To run a scene, use the "Run Current Scene" button at the top right (F6); to run the whole project, use the "Run Project" button (F5), which starts the main scene. If you are asked to save the scene before running, save it inside the project. Project files are shown with <code>res://</code> paths, which stand for the project's root directory.</p>
+
+    <h2>Building Your First 2D Game with "Your first 2D game"</h2>
+    <p>Once you know your way around the editor, follow the official "Your first 2D game" tutorial to build your first 2D game. In it, you make a game called "Dodge the Creeps!": your character must move and avoid the enemies for as long as possible. The official documentation recommends that people new to game development or to Godot start with 2D games before tackling 3D, which tends to be more complicated.</p>
+    <h3>What the tutorial teaches</h3>
+    <p>By the end of the tutorial series, you will have created a complete 2D game with the Godot editor and learned how the editor works and how to structure a project. The steps are:</p>
+    <ol>
+      <li><strong>Set up the project</strong> — create a new project, download the tutorial's game assets (images and sounds), and move them into your project folder. This game is designed for portrait mode, so set the window size to 480 wide by 720 high in the project settings, following the tutorial's stretch settings.</li>
+      <li><strong>Create the player scene</strong> — build the player character scene, combining a sprite and collision nodes.</li>
+      <li><strong>Code the player</strong> — write the player's movement in GDScript.</li>
+      <li><strong>Create the enemy</strong> — build the enemy scene, which spawns at random.</li>
+      <li><strong>Build the main game scene</strong> — combine the player, the enemies, and the display into the Main scene and put the game flow together.</li>
+      <li><strong>Add the HUD and finish up</strong> — build the heads-up display, including the score, and finish the game.</li>
+    </ol>
+    <p>The tutorial builds three independent scenes — Player, Mob, and HUD — and combines them into the Main scene. For a small game, scenes and scripts can stay in the project's root folder. A completed version of the project's source code is also published officially, so you can compare it when you get stuck.</p>
+    <h3>Before you start</h3>
+    <p>This tutorial assumes that you have some programming experience already. If you are completely new to programming, the official documentation points you to its introduction to scripting languages first. The trick is to finish one tutorial all the way through. Switching to another course halfway means you never get the experience of finishing. Once you have built one game, try changing the enemy movement or the visuals to make it your own.</p>
+
+    <h2>GDScript Basics and Adding Assets</h2>
+    <p>Godot's scripting language is GDScript. The official FAQ recommends GDScript for people just starting out with Godot or game development in general, since it is native to Godot. The officially supported languages are GDScript, C#, and C++.</p>
+    <h3>GDScript — a Python-like way of writing</h3>
+    <p>GDScript is a high-level, object-oriented, gradually typed programming language built for Godot. It uses an indentation-based syntax similar to Python, but it is entirely independent from Python and is not based on it. The basics are:</p>
+    <ul>
+      <li><strong>Variables and functions</strong> — define variables with <code>var</code> and functions with <code>func</code>. Constants use <code>const</code> and enumerations use <code>enum</code>.</li>
+      <li><strong>Inheritance</strong> — a script uses <code>extends</code> to say which node type it extends. A player script, for example, extends the character body node.</li>
+      <li><strong>Referring to nodes</strong> — <code>$NodePath</code> is shorthand for <code>get_node("NodePath")</code>. Use it to work with nodes inside a scene from code.</li>
+      <li><strong>Positions and directions</strong> — built-in vector types cover 2D positions with <code>Vector2</code> and 3D with <code>Vector3</code>.</li>
+      <li><strong>Signals</strong> — nodes communicate with signals. A button press or a character touching an enemy, for example, can be passed to another node through a signal.</li>
+    </ul>
+    <p>Rather than studying the whole language first, follow a tutorial and pick up the syntax you need as you go — that approach is easier to stick with when learning on your own. The full syntax is in the official GDScript reference.</p>
+    <h3>Adding assets — put them in the project folder</h3>
+    <p>Art and sound files placed in the project folder show up in the editor's FileSystem dock and are ready to use. The tutorial follows the same approach: move the folders of art and fonts into the project directory. A few things to keep in mind when adding assets:</p>
+    <ul>
+      <li><strong>Start with the tutorial's assets</strong> — for a first game, the assets supplied with the tutorial are enough. You can learn how to make a game without preparing art and sound yourself.</li>
+      <li><strong>Organize with folders</strong> — as a game grows, sort scenes, scripts, images, and sounds into folders. For a small game, keeping them in the root folder is fine.</li>
+      <li><strong>Check the license</strong> — free assets have license terms too, so check them before you use an asset. The official documentation notes that free assets often require attribution.</li>
+    </ul>
+
+    <h2>Exporting for Web and PC — and the Road to Publishing</h2>
+    <p>Once your first game runs, push through to publishing. Think of it in four stages:</p>
+    <ol>
+      <li><strong>Build one game by following a tutorial</strong> — follow "Your first 2D game" to the end and finish a playable game. The experience of finishing is the point.</li>
+      <li><strong>Modify the tutorial game</strong> — change the visuals or the rules a little and add your own ideas. From here on, it is your game.</li>
+      <li><strong>Build a small original game</strong> — make a small, tightly scoped game from start to finish on your own. How to choose where to publish is covered in <a href="/en/articles/choose-where-to-publish-game">How to Choose Where to Publish Your Game</a>.</li>
+      <li><strong>Export and publish</strong> — in the export settings (presets), choose the platform you are publishing to and export. The web and PC are the realistic first publishing targets.</li>
+    </ol>
+    <h3>Export targets and common stumbling blocks</h3>
+    <p>Godot can export games for Windows, macOS, Linux, Android, iOS, and the web. Export configuration is stored in the project's export settings files, and exporting from the command line is also supported. The Godot team cannot provide an open source console export because of the licensing terms imposed by console manufacturers. Beginners usually stumble on process rather than on the technology itself. If the editor version does not match the version a tutorial was made for, the screens and steps may not line up, so check the target version of any tutorial you start and match it to the current stable release where you can. When an error appears, first look for the relevant page in the official documentation, then search for the error message itself. If one problem eats hours, timebox it and move on to something else. And keep the first project small — a game you can build in about a week is much more likely to get finished.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>Is Godot free to use?</h3>
+    <p>Godot is free and open source software under the MIT license. You can download and use it for any purpose — personal, non-profit, or commercial — with no revenue cap and no royalties. The license text must be included somewhere in your game or derivative work. Always check the latest terms on Godot's official FAQ and license pages.</p>
+    <h3>Can I start with Godot if I have no programming experience?</h3>
+    <p>Yes, but the official "Your first 2D game" tutorial assumes some programming experience. If you are completely new to programming, the official documentation points you to its introduction to scripting languages first. Godot's scripting language, GDScript, uses a Python-like indentation syntax and is the recommended language for beginners.</p>
+    <h3>Should my first Godot game be 2D or 3D?</h3>
+    <p>For a first game, 2D is the easier choice. Godot's official documentation recommends that people new to game development or to Godot start with 2D games before tackling 3D, which tends to be more complicated. Once you are comfortable with 2D, moving to 3D is much smoother.</p>
+    <h3>Where can I publish a game made with Godot?</h3>
+    <p>Godot can export games for Windows, macOS, Linux, Android, iOS, and the web. The Godot team cannot provide an open source console export because of the licensing terms imposed by console manufacturers. Choosing where to publish is covered in <a href="/en/articles/choose-where-to-publish-game">How to Choose Where to Publish Your Game</a>.</p>
+
+    <h2>Sources (Official Pages)</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/introduction/index.html">Godot Docs: Introduction (overview of the Getting started series. Checked directly)</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html">Godot Docs: Nodes and Scenes (how nodes and scenes work, the editor layout, running scenes and the main scene. Checked directly)</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot Docs: Your first 2D game ("Dodge the Creeps!" overview, what you learn, the recommendation to start with 2D. Checked directly)</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/01.project_setup.html">Godot Docs: Setting up the project (creating a project, placing assets, 480×720 window, the Player, Mob, and HUD scenes. Checked directly)</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html">Godot Docs: GDScript reference (GDScript syntax, var, func, extends, the $NodePath shorthand. Checked directly)</a></li>
+      <li><a href="https://docs.godotengine.org/en/4.2/about/faq.html">Godot FAQ (MIT license and free terms, supported platforms, supported languages and the GDScript recommendation, installation. Checked directly)</a></li>
+      <li><a href="https://docs.godotengine.org/en/4.2/tutorials/export/exporting_projects.html">Godot Docs: Exporting projects (export settings files and exporting from the command line. Checked directly)</a></li>
+      <li><a href="https://godotengine.org/download/">Godot: Download (where to get the current stable release. The page showed a redirect notice when opened, so only the download location is given here)</a></li>
+    </ul>
+    <p>Terms, specifications, and prices can change. Always check the latest information on each official page.</p>
+
+    <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/godot-game-dev-beginners">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
