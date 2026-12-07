@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独学でゲーム開発を始める方法｜無料で学べる順番と教材｜インディーズゲームの隠れ家</title>
+<meta name="description" content="独学でゲーム開発を始める順番と無料教材を解説。プログラミング・エンジン・絵・音の優先順位、Godot・Unity・Ren'Pyの公式無料チュートリアル、つまずきやすい点と続け方、作品公開までの流れをまとめます。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/self-taught-game-dev">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="独学でゲーム開発を始める方法｜無料で学べる順番と教材｜インディーズゲームの隠れ家">
+<meta property="og:description" content="独学でゲーム開発を始める順番と無料教材を解説。プログラミング・エンジン・絵・音の優先順位、Godot・Unity・Ren'Pyの公式無料チュートリアル、つまずきやすい点と続け方、作品公開までの流れをまとめます。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/self-taught-game-dev.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "独学でゲーム開発を始める方法",
+     "item": "https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "独学でゲーム開発を始める方法｜無料で学べる順番と教材",
+   "description": "独学でゲーム開発を始める順番と無料教材を解説。プログラミング・エンジン・絵・音の優先順位、Godot・Unity・Ren'Pyの公式無料チュートリアル、つまずきやすい点と続け方、作品公開までの流れをまとめます。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/self-taught-game-dev",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/self-taught-game-dev.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "プログラミング経験がまったくなくても、独学でゲーム開発を始められますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "始められます。Godotの公式チュートリアル「Your first 2D game」は、プログラミング経験があることを前提としつつ、プログラミング未経験の人にはまずスクリプト言語の入門から始めるよう案内しています。Unity Learnにも初心者向けのコースがあり、ノーコードで作れるツールもあります。最初からすべてを理解しようとせず、公式チュートリアルに沿って手を動かしながら、必要になった部分だけを学ぶのが近道です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "独学ではどのプログラミング言語を学べばいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "使うエンジンに合わせて決めます。GodotならGDScript（C#も使えます）、UnityならC#、Ren'PyならPythonを基礎にした独自のスクリプト言語です。言語を先に決めて深く学ぶのではなく、エンジンを1つ決めて、そのエンジンで使う言語をチュートリアルの中で覚える順番が効率的です。エンジンの選び方そのものは、別の記事で詳しく扱っています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "独学で1本のゲームを作るのに、どれくらい時間がかかりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "作るものの大きさと、1日に使える時間で大きく変わるため、一律の期間は言えません。小さく作れば、公式チュートリアルをなぞるだけの1本目は数日〜数週間で完成します。オリジナルの小品でも、スコープを絞れば数週間〜数か月が目安になります。期間の考え方や工程ごとの目安は、開発期間の目安を扱った記事に譲ります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "独学に有料教材は必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "必須ではありません。Godotの公式ドキュメント、Unity Learn、Ren'Pyの公式ドキュメントはいずれも無料で公開されており、最初の1本を作るには十分な内容があります。有料教材は、公式教材でつまずいた部分を補うときや、特定のジャンルを深く学びたいときに検討すればよく、買う前に料金や内容を必ず公式サイトで確認してください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/self-taught-game-dev">日本語</a> / <a href="/en/articles/self-taught-game-dev">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 独学でゲーム開発を始める方法</p>
+
+  <article class="prose">
+    <h1>独学でゲーム開発を始める方法｜無料で学べる順番と教材</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>独学でゲーム開発を始める順番は、<strong>「作りたいゲームを1つ決める → エンジンの公式チュートリアルで手を動かす → 必要になったプログラミングだけ学ぶ → 絵と音は無料素材・仮素材で済ませる → 小さく完成させて公開する」</strong>です。最初の1本に必要な教材は、Godot・Unity・Ren'Pyなどの公式ドキュメントとチュートリアルで、無料でそろいます。この記事では、学ぶ順番と教材だけを扱います。エンジンの選び方や始め方の手順は<a href="/articles/choose-game-engine-beginners">初心者向けゲームエンジンの選び方</a>と<a href="/articles/game-dev-beginner-first-steps">ゲーム開発初心者の最初の一歩</a>、ノーコードで作る方法は<a href="/articles/no-code-game-dev">ノーコードでゲームを作る方法</a>、開発の始め方の全体像は<a href="/articles/how-to-start-indie-game-dev">インディーゲーム開発の始め方</a>と<a href="/articles/indie-game-dev-for-beginners">インディーゲーム開発入門</a>に譲ります。</p>
+
+    <h2>何から学ぶか——プログラミング・エンジン・絵・音の優先順位</h2>
+    <p>独学でいちばん多い失敗は、「全部を先に学ぼうとして、作る前に力尽きる」ことです。プログラミングの入門書を1冊読み終えてから、絵の描き方を学んでから、音楽の作り方を学んでから——そうしているうちに、ゲームを1本も作らないまま半年が過ぎます。学ぶ順番は、作ることに近いものから並べます。</p>
+    <ol>
+      <li><strong>エンジンの操作（最優先）</strong>——選んだエンジンの公式チュートリアルをなぞり、画面に何かを表示して動かすところまで進めます。エンジンが決まっていない場合は、選び方の記事を先に読んでください。</li>
+      <li><strong>必要最小限のプログラミング</strong>——チュートリアルの中で出てきたコードを理解するために、必要な文法だけを学びます。言語の全体像を先に学ぶ必要はありません。</li>
+      <li><strong>ゲームの設計（スコープ）</strong>——何を作るかを小さく決める力です。作るものが決まっていないと、学ぶ範囲も決まりません。スコープの絞り方は<a href="/articles/game-dev-scope">ゲーム開発のスコープを絞る方法</a>で扱っています。</li>
+      <li><strong>絵・音（後回しでよい）</strong>——最初のうちは仮素材や無料素材で十分です。絵と音は、遊びの面白さが確かめられてから磨けば遅くありません。</li>
+    </ol>
+    <p>この順番の考え方は、Godotの公式ドキュメントにも通じます。Godotの入門チュートリアル「Your first 2D game」は、プログラミング経験があることを前提としつつ、未経験の人にはまずスクリプト言語の入門ページから始めるよう案内しています。つまり公式も、「言語を全部学んでから作る」のではなく「作りながら必要な言語を学ぶ」順番を想定しているのです。</p>
+    <p>なお、エンジンごとの始め方や特徴の詳細はこの記事では扱いません。Godotで作る場合の進め方は<a href="/articles/godot-indie-dev">Godotでインディーゲームを作る方法</a>、GodotとUnityの比較は<a href="/articles/unity-vs-godot-indie-dev">UnityとGodotの比較</a>を参照してください。</p>
+
+    <h2>無料で学べる公式教材——まずこの3つから</h2>
+    <p>独学の教材は、まず公式の無料教材から選ぶのが安全です。公式教材はエンジンの最新版に合わせて更新され、内容の正確さが保証されています。個人の解説動画や有料講座は、バージョンが古くなっていることもあるため、公式で基礎を固めてから補う位置づけにするのが無難です。以下は、この記事の執筆時点で公式ページを直接確認した無料教材です。</p>
+    <h3>Godot公式ドキュメント——「Your first 2D game」</h3>
+    <p>Godotの公式ドキュメントには、入門シリーズとして「Your first 2D game」があります。プレイヤーの移動、敵の出現、スコアの表示まで、完成した2Dゲームを段階的に作るチュートリアルで、完成版のソースコードも公開されています。Godotのドキュメントは、入門編として「Godotの紹介」「GDScriptでコードを学ぶ」「エディタの使い方」といったページもそろっており、1つのサイトで基礎から学べます。</p>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot公式ドキュメント：Your first 2D game（2Dゲームを段階的に作る入門チュートリアル。直接確認）</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/introduction/index.html">Godot公式ドキュメント：Introduction（入門シリーズの概要と、学ぶ内容の案内。直接確認）</a></li>
+    </ul>
+    <h3>Unity Learn——無料のPathwayと初心者コース</h3>
+    <p>Unity Learnは、Unity公式の学習サイトです。「Unity Essentials」という初心者向けのPathway（順番に学べる学習コース）や、「3D Beginner Game: Roll-a-Ball」「2D Beginner Game: Sprite Flight」といった、1つのゲームを作りながら学ぶコースが用意されています。Unity Learnのトップページでは、無料のPathwayで順番に学べることが案内されています。</p>
+    <ul>
+      <li><a href="https://learn.unity.com/">Unity Learn（Unity公式の学習サイト。無料のPathwayと初心者向けコース。直接確認）</a></li>
+    </ul>
+    <h3>Ren'Py公式ドキュメント——Quickstart</h3>
+    <p>ノベルゲームを作りたい場合は、Ren'Pyの公式ドキュメントが起点になります。ドキュメントの冒頭には「Quickstart」があり、ランチャーの使い方、簡単なゲームの作り方、キャラクターや画像、音楽と効果音、選択肢や分岐まで、順番に学べる構成になっています。Ren'PyはPythonを基礎にしたスクリプト言語で作るため、プログラミングの負担が比較的小さいのも特徴です。</p>
+    <ul>
+      <li><a href="https://www.renpy.org/doc/html/">Ren'Py公式ドキュメント（Quickstartから始める入門ドキュメント。直接確認）</a></li>
+    </ul>
+    <p>有料教材の料金は、この記事では断定しません。教材を買うときは、料金・内容・対象バージョンを必ず公式サイトで確認してください。また、公式以外の学習サイトを使う場合も、教材の対象バージョンが自分の使うエンジンのバージョンと合っているかを確かめてから使うのが安全です。</p>
+
+    <h2>独学でつまずきやすい点と続け方</h2>
+    <p>独学の壁は、難しい技術そのものよりも「学び方」の側にあることが多いです。よくあるつまずきと、その対処法をまとめます。</p>
+    <h3>チュートリアル地獄——見てばかりで作らない</h3>
+    <p>チュートリアルを何本も見続け、自分のゲームを1つも作らない状態です。チュートリアルは「なぞる」ものではなく「卒業する」ものです。1本なぞり終えたら、次は同じ仕組みで別のものを作ってみます。たとえば「Dodge the Creeps!」を作り終えたら、敵の動きや見た目を変えて自分のゲームにしてみる——それが独学の転換点です。</p>
+    <h3>わからないところで止まる——調べ方を決めておく</h3>
+    <p>エラーやわからない挙動が出たとき、まず公式ドキュメントの該当ページを探し、次にエラーメッセージそのもので検索します。独学では「誰かに聞く」のではなく「公式ドキュメントと検索で答えを探す」が基本の調べ方です。1つの問題に何時間もかける前に、時間を区切って別の作業に移り、翌日改めて取り組むのも有効です。</p>
+    <h3>作るものが大きすぎる——小さく完成させる</h3>
+    <p>最初の企画が大きいほど、完成までの道のりが長くなり、途中でやめる確率が上がります。完成しない原因と対策の全体像は<a href="/articles/finish-your-game">ゲーム開発で完成しない原因と対策</a>で扱っていますが、独学の段階では「1週間で作れる大きさ」を目安にすると続けやすくなります。完成した経験が1つあるだけで、次に作るものの見通しが大きく変わります。</p>
+    <h3>続ける仕組み——短い時間でも毎日触る</h3>
+    <p>独学は、まとまった時間を待つより、短い時間でも毎日エンジンに触るほうが続きます。「今日は30分だけ、敵を1体動かす」といった小さな目標を決め、できたことを記録しておくと、進んでいる実感が残ります。締め切りが欲しい場合は、<a href="/articles/game-jam-beginner">ゲームジャム初心者ガイド</a>にあるような、期間の決まったゲームジャムへの参加も、完成まで走り切るきっかけになります。</p>
+
+    <h2>ポートフォリオ・作品公開までの流れ</h2>
+    <p>独学のゴールは「学び終えること」ではなく「遊べるものを公開すること」です。公開までの流れは、次の4段階で考えます。</p>
+    <ol>
+      <li><strong>チュートリアルをなぞって1本作る</strong>——公式チュートリアル通りのゲームを完成させます。完成させる経験そのものが目的です。</li>
+      <li><strong>チュートリアルを改造して自分のものにする</strong>——見た目やルールを少し変えて、自分のアイデアを入れます。ここからが自分の作品です。</li>
+      <li><strong>小さなオリジナルを1本作る</strong>——スコープを絞った小品を、最初から最後まで自分で作ります。完成したものが1本あれば、それがポートフォリオの1作目になります。</li>
+      <li><strong>公開して、遊んでもらう</strong>——公開先の選び方や公開の手順は<a href="/articles/choose-where-to-publish-game">ゲームの公開先の選び方</a>に譲ります。公開したら、遊んだ人の反応を見て、次に直す場所を決めます。</li>
+    </ol>
+    <p>ポートフォリオは、作品の数より「完成させたものがあること」が大事です。未完成の大きな企画を並べるより、小さくても遊べる完成品を2〜3本並べるほうが、作れることが伝わります。作品が増えてきたら、開発にかかった期間の目安は<a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間の目安</a>も参考に、次に作るものの規模を見積もってください。</p>
+
+    <h2>よくある質問</h2>
+    <h3>プログラミング経験がまったくなくても、独学でゲーム開発を始められますか？</h3>
+    <p>始められます。Godotの公式チュートリアル「Your first 2D game」は、プログラミング経験があることを前提としつつ、プログラミング未経験の人にはまずスクリプト言語の入門から始めるよう案内しています。Unity Learnにも初心者向けのコースがあり、ノーコードで作れるツールもあります。最初からすべてを理解しようとせず、公式チュートリアルに沿って手を動かしながら、必要になった部分だけを学ぶのが近道です。</p>
+    <h3>独学ではどのプログラミング言語を学べばいいですか？</h3>
+    <p>使うエンジンに合わせて決めます。GodotならGDScript（C#も使えます）、UnityならC#、Ren'PyならPythonを基礎にした独自のスクリプト言語です。言語を先に決めて深く学ぶのではなく、エンジンを1つ決めて、そのエンジンで使う言語をチュートリアルの中で覚える順番が効率的です。エンジンの選び方そのものは<a href="/articles/choose-game-engine-beginners">初心者向けゲームエンジンの選び方</a>で扱っています。</p>
+    <h3>独学で1本のゲームを作るのに、どれくらい時間がかかりますか？</h3>
+    <p>作るものの大きさと、1日に使える時間で大きく変わるため、一律の期間は言えません。小さく作れば、公式チュートリアルをなぞるだけの1本目は数日〜数週間で完成します。オリジナルの小品でも、スコープを絞れば数週間〜数か月が目安になります。期間の考え方や工程ごとの目安は<a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間の目安</a>に譲ります。</p>
+    <h3>独学に有料教材は必要ですか？</h3>
+    <p>必須ではありません。Godotの公式ドキュメント、Unity Learn、Ren'Pyの公式ドキュメントはいずれも無料で公開されており、最初の1本を作るには十分な内容があります。有料教材は、公式教材でつまずいた部分を補うときや、特定のジャンルを深く学びたいときに検討すればよく、買う前に料金や内容を必ず公式サイトで確認してください。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot公式ドキュメント：Your first 2D game（段階的に作る2Dゲームの入門チュートリアル、プログラミング未経験者への案内、2Dから始める推奨。直接確認）</a></li>
+      <li><a href="https://docs.godotengine.org/en/stable/getting_started/introduction/index.html">Godot公式ドキュメント：Introduction（入門シリーズの概要。直接確認）</a></li>
+      <li><a href="https://learn.unity.com/">Unity Learn（無料のPathway、初心者向けコース「Unity Essentials」「Roll-a-Ball」「Sprite Flight」。直接確認）</a></li>
+      <li><a href="https://www.renpy.org/doc/html/">Ren'Py公式ドキュメント（Quickstartから始まる入門構成。直接確認）</a></li>
+    </ul>
+    <p>条件や仕様は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/self-taught-game-dev">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo Game Development | How to Make a Game Alone | Indie Games Kakurega</title>
+<meta name="description" content="How to make a game alone: how one person handles planning, code, art, sound, and promotion, when to do it yourself, outsource it, or use free assets, and how to manage time and scope as a solo developer.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/solo-indie-game-dev">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/solo-indie-game-dev">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="Solo Game Development | How to Make a Game Alone | Indie Games Kakurega">
+<meta property="og:description" content="How to make a game alone: how one person handles planning, code, art, sound, and promotion, when to do it yourself, outsource it, or use free assets, and how to manage time and scope as a solo developer.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/solo-indie-game-dev-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Top",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Solo Game Development",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Solo Game Development | How to Make a Game Alone",
+   "description": "How to make a game alone: how one person handles planning, code, art, sound, and promotion, when to do it yourself, outsource it, or use free assets, and how to manage time and scope as a solo developer.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/solo-indie-game-dev-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Lab"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What should I do first when making a game alone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Decide your core gameplay in one sentence. Once you know the central action the player repeats, you can rank every job — planning, code, art, and sound — by how directly it serves that action. Settle what the player does and why it is fun before choosing an engine or preparing art."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I make a game alone if I am bad at art and music?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Using free assets for art and music is a standard choice for solo developers. Kenney assets are CC0 (public domain), free to use even in commercial projects, with no credit required. OpenGameArt assets each carry their own license, so always check the license on each asset's page before using it. Test the core gameplay with placeholder assets first, then draw or outsource only the parts you truly need."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When should I outsource work on a solo game?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A good guide is after you have confirmed with placeholder assets that the core gameplay is fun. Outsourcing before that risks large costs and rework if the game changes. Keep each job small, such as one title logo or three music tracks, and agree on the specifications, deliverable format, and copyright terms in writing first. Prices change, so check each service's official site before ordering."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I make a game alone while working or studying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Decide first how many hours a week you can spend, then cut the scope to fit that time. Break tasks into units that take 30 minutes to an hour, and record what you finished in a devlog. If you miss a day, do not try to catch up the next day — just do the next day's planned work. That is how a solo project keeps going."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/solo-indie-game-dev">日本語</a> / <a href="/en/articles/solo-indie-game-dev">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; Solo Game Development</p>
+
+  <article class="prose">
+    <h1>Solo Game Development | How to Make a Game Alone</h1>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+
+    <p>The trick to making a game alone is <strong>not to do everything yourself, but to narrow down what you do yourself and handle the rest with free assets, outsourcing, or cutting</strong>. When one person carries planning, code, art, sound, and promotion, the moment one job eats all your time, the whole project stops. So solo development starts by defining the core gameplay and ranking everything by it, moving forward with placeholder art and sound, outsourcing only what you truly need, and keeping time and scope within your own reach. This article covers only that way of working. For how to start development and the step-by-step basics, see <a href="/en/articles/how-to-start-indie-game-dev">How to Start Indie Game Development</a>, <a href="/en/articles/indie-game-dev-for-beginners">Indie Game Development for Beginners</a>, and <a href="/en/articles/game-dev-beginner-first-steps">First Steps in Game Development for Beginners</a>. For choosing an engine in detail, see <a href="/en/articles/choose-game-engine-beginners">How to Choose a Game Engine for Beginners</a> and <a href="/en/articles/godot-indie-dev">Making Indie Games with Godot</a>; for building without code, see <a href="/en/articles/no-code-game-dev">No-Code Game Development</a>.</p>
+
+    <h2>Solo development has six roles — do not treat them all equally</h2>
+    <p>Making a game involves six broad roles: planning, programming, art (graphics), sound (music and effects), promotion, and testing. A team splits them between people; a solo developer carries all six. The key point is not to treat all six as equal. Trying to do all of them at the same quality by yourself is how a project runs out of steam.</p>
+    <p>Rank them by one question: what decides whether this game is fun? In most cases, the answer is the core gameplay built by planning and programming. Art and sound are the vessel that carries that gameplay. A beautiful vessel with a boring core will not be played, while a fun core can be played even with placeholder art. So the basic solo order is: build the planning and the core gameplay first, and polish art and sound later.</p>
+    <ul>
+      <li><strong>Planning</strong> — define the core gameplay in one sentence. Only you can do this, and it matters most.</li>
+      <li><strong>Programming</strong> — turn the core gameplay into something playable, using placeholder assets from the start.</li>
+      <li><strong>Art</strong> — placeholder and free assets are enough at first. Final art comes after the core gameplay is proven.</li>
+      <li><strong>Sound</strong> — even one sound effect changes how the game feels. Start with free assets.</li>
+      <li><strong>Promotion</strong> — build it up little by little alongside development. Starting after release is too late.</li>
+      <li><strong>Testing</strong> — getting other people to play. The role most often missing in solo development.</li>
+    </ul>
+    <p>Testing is the one role you cannot fully cover alone. You play your own game the way you imagined it, so you miss what other players will trip over. Plan from the start to borrow someone else's eyes — a friend, family, or fellow game jam participants — at some point in the project.</p>
+
+    <h2>How to set priorities — everything except the core gameplay can wait</h2>
+    <p>The first thing to decide in solo development is the core gameplay: the central action the player repeats, written in one sentence. Examples are "defeat enemies and collect equipment" or "solve puzzles to escape a room." Once that sentence exists, every task can be ranked. Work that serves the core gameplay directly comes first; everything else can wait.</p>
+    <p>The practical order is: first, make the core gameplay move with placeholder assets and check whether it is fun. Next, make it playable from start to finish — beginning, central action, win or lose, ending. Only then is it time to raise art and sound to final quality. If you polish art and sound first and then rebuild the core gameplay, you rebuild the art and sound too. Working in the order where rework costs least is the iron rule of solo development.</p>
+    <p>How to cut scope in detail is covered in a separate article. For the criteria for cutting features and how to rank them, see <a href="/en/articles/game-dev-scope">How to Narrow Your Game Development Scope</a>; for the overall picture of why projects never finish, see <a href="/en/articles/finish-your-game">Why Game Development Never Finishes, and How to Fix It</a>.</p>
+
+    <h2>Do it yourself, outsource it, or use free assets — three questions decide</h2>
+    <p>The fork in the road for solo developers is deciding, for each job, whether to do it yourself, outsource it, or cover it with free assets. Three questions decide: are you good at it, do you have time for it, and does its quality directly decide how fun the game is?</p>
+    <ul>
+      <li><strong>Do it yourself</strong> — things you are good at, where quality directly decides how fun the game is. Planning and programming the core gameplay are the default do-it-yourself jobs, because doing them yourself means you can rework and adjust them any time.</li>
+      <li><strong>Use free assets</strong> — things where decent quality is enough, or things outside your strengths. Most art and sound belong here. Use them as placeholders to test the core gameplay, and keep using them in the final game if they fit.</li>
+      <li><strong>Outsource it</strong> — things free assets cannot cover, where quality defines the face of the game. A title logo, key visual, or theme song are candidates. Outsourcing costs money, so keep the scope narrow.</li>
+    </ul>
+    <p>When you are unsure, ask: "How much time for the core gameplay will I lose by doing this myself?" If drawing one piece of art takes a week, that week could have polished the core gameplay. Do not put art ahead of the core gameplay. On the other hand, if drawing is fun and works as a break, doing it briefly is fine — just set a time limit so a "break" does not become a week.</p>
+    <h3>A quick decision table</h3>
+    <ul>
+      <li><strong>Planning and the core gameplay</strong> — do it yourself. Nothing else can replace them.</li>
+      <li><strong>Backgrounds, props, and UI assets</strong> — free assets are the first choice.</li>
+      <li><strong>Characters and key visuals</strong> — if no free asset fits, outsource only the pieces you need.</li>
+      <li><strong>Music and sound effects</strong> — free assets are the first choice. Outsourcing only the theme song is another option.</li>
+      <li><strong>Promotional videos and images</strong> — make them yourself or with free editing tools.</li>
+    </ul>
+
+    <h2>How to use free assets, and what to watch for with licenses</h2>
+    <p>Free assets are a strong ally for solo developers. But "free" and "you can do anything with it" are different things. Every asset has a license, and what you may do depends on it. Always check the license on the asset's own page before using it.</p>
+    <p>Two well-known sources are Kenney and OpenGameArt. Kenney's official support page states that all game assets on its asset pages are public domain licensed (CC0), free to use even in commercial projects, and that attribution is not required. Kenney's assets cover 2D, 3D, UI, and sound in one shared style, which makes it easy to keep a consistent look in a solo project. Godot is a free and open source engine under the MIT license, and the copyright of the games you make with it belongs to you — confirmed on Godot's official license page.</p>
+    <p>OpenGameArt is a site where the license is set per asset. Licenses include CC0, CC-BY, CC-BY-SA, OGA-BY, and GPL, and the conditions differ by asset. CC-BY requires crediting the author, and CC-BY-SA requires derivatives to be shared under the same license. OpenGameArt's FAQ explains that you may use the art even in commercial projects as long as you follow each license's terms. Never skip the license check just because something is free.</p>
+    <ul>
+      <li><strong>Check the license on the asset's page</strong> — trust the page you download from, not a summary site. Terms can change.</li>
+      <li><strong>Keep a list of the assets you used</strong> — record the asset name, source, license, and date. It is your evidence if questions come up after release.</li>
+      <li><strong>Credit assets that require it</strong> — for CC-BY and similar licenses, write the author and license in the in-game credits or on the store page.</li>
+      <li><strong>Preview images are not the asset</strong> — a site's sample image may not share the downloadable file's license. Use only the downloaded files.</li>
+      <li><strong>Keep one art style</strong> — mixing assets from different sources makes the game look cheap and inconsistent. Building around one asset collection is the safe choice.</li>
+    </ul>
+
+    <h2>How to outsource — keep jobs small and put decisions in writing</h2>
+    <p>Outsourcing does not mean "pay money and everything is solved." The trick to using it well in solo development is to keep each job small and to put every decision in writing.</p>
+    <p>First, cut each job into a small unit, such as "one title logo" or "three music tracks." A large job means large rework if the result differs from what you imagined. Order one small job first, check the fit and quality, and then order the next. Outsourcing should only start after the core gameplay has been proven fun with placeholder assets. If the fun is still unproven, a rebuild costs both money and rework.</p>
+    <p>When ordering, agree on the specifications in writing: size, format, color direction, deliverable format, deadline, number of revisions, and how copyright is handled (whether the work may be used and modified in the game). Decisions made in passing in chat easily become "I said / you said" disputes later. Prices vary widely by service and job, so this article does not state any amounts. Check each service's official site for its pricing before ordering. For the overall picture of costs, see <a href="/en/articles/indie-game-dev-costs">How Much Indie Game Development Costs</a>.</p>
+
+    <h2>Time management for one person — decide your weekly hours first</h2>
+    <p>Solo time management does not work on "when I have free time." Free time usually never appears. Decide first how many hours a week you will spend on the game, then cut the scope to fit that time. If you have five hours a week, plan a game that fits five hours a week. For a guide to how long development takes, see <a href="/en/articles/indie-game-dev-timeline">How Long Indie Game Development Takes</a>.</p>
+    <ul>
+      <li><strong>Cut tasks into 30-minute to 1-hour units</strong> — not "make the stage" but "decide the enemy layout for stage 1." Small tasks fit into spare moments.</li>
+      <li><strong>Write only what you finished in a devlog</strong> — record each day's progress briefly. The record shows how far you have come, and that keeps you going. A public devlog also doubles as promotion.</li>
+      <li><strong>Decide on rest days</strong> — aiming to work every day makes one missed day feel like failure. A fixed weekly rest day makes rest part of the plan.</li>
+      <li><strong>Do not catch up after a missed day</strong> — adding the missed work to the next day creates an impossible plan and another missed day. Just do the next day's planned work.</li>
+      <li><strong>Separate thinking time from building time</strong> — think while commuting or in the bath, and build when you sit at your desk. Thinking needs no desk.</li>
+    </ul>
+    <p>The biggest enemy in solo development is not skill or money — it is quitting halfway. Build a system for continuing with the same care you build the game's systems.</p>
+
+    <h2>Scope management — for one person, cutting is the lifeline</h2>
+    <p>In solo development, the amount you can build has a clear ceiling. Work a team could split still falls entirely on your own time. That is why managing scope — how much you build — is your lifeline. When you want to add more, you must either build less or take longer. Stretching the schedule again and again pushes completion further away.</p>
+    <p>The practical method is covered in the scope article, but one tool works especially well alone: a "won't do" list. Writing down what you will not build lets you refuse attractive new ideas mid-development with "that was already decided." For the detailed method, see <a href="/en/articles/game-dev-scope">How to Narrow Your Game Development Scope</a>. The overall picture of finishing is in <a href="/en/articles/finish-your-game">Why Game Development Never Finishes, and How to Fix It</a>.</p>
+    <p>It also helps to decide early where to publish. itch.io lets you publish a game for free, and you choose the platform's share of sales yourself (the default is 10%). Selling on Steam requires the Steam Direct process and an application fee; check the latest terms on the official Steamworks pages. For the details of each route, see <a href="/en/articles/publish-game-on-itch-io">How to Publish a Game on itch.io</a> and <a href="/en/articles/steam-direct-indie-dev">How to Release a Game with Steam Direct</a>.</p>
+
+    <h2>Promotion is your job too — starting after release is too late</h2>
+    <p>In solo development, promotion is your job as well. That does not mean spending hours a day on it. Build it up little by little alongside development: publish a devlog once a week, post a short video or image of what moved forward, join a game jam and let people play. Small steps like these become the foundation for release day.</p>
+    <p>The methods themselves are covered elsewhere. For the overall picture, see <a href="/en/articles/promote-your-indie-game">How to Promote an Indie Game</a>; for promotion through devlogs, see <a href="/en/articles/game-devlog-promotion">How to Promote a Game with a Devlog</a>.</p>
+
+    <h2>Frequently asked questions</h2>
+    <h3>What should I do first when making a game alone?</h3>
+    <p>Decide your core gameplay in one sentence. Once you know the central action the player repeats, you can rank every job — planning, code, art, and sound — by how directly it serves that action. Settle what the player does and why it is fun before choosing an engine or preparing art.</p>
+    <h3>Can I make a game alone if I am bad at art and music?</h3>
+    <p>Yes. Using free assets for art and music is a standard choice for solo developers. Kenney assets are CC0 (public domain), free to use even in commercial projects, with no credit required. OpenGameArt assets each carry their own license, so always check the license on each asset's page before using it. Test the core gameplay with placeholder assets first, then draw or outsource only the parts you truly need.</p>
+    <h3>When should I outsource work on a solo game?</h3>
+    <p>A good guide is after you have confirmed with placeholder assets that the core gameplay is fun. Outsourcing before that risks large costs and rework if the game changes. Keep each job small, such as one title logo or three music tracks, and agree on the specifications, deliverable format, and copyright terms in writing first. Prices change, so check each service's official site before ordering.</p>
+    <h3>How can I make a game alone while working or studying?</h3>
+    <p>Decide first how many hours a week you can spend, then cut the scope to fit that time. Break tasks into units that take 30 minutes to an hour, and record what you finished in a devlog. If you miss a day, do not try to catch up the next day — just do the next day's planned work. That is how a solo project keeps going.</p>
+
+    <h2>Sources (official pages)</h2>
+    <ul>
+      <li><a href="https://godotengine.org/license/">Godot official: License (Godot is free and open source under the MIT license, and the copyright of the games you make with it belongs to you. Checked directly)</a></li>
+      <li><a href="https://kenney.nl/support">Kenney official: Support (all game assets on the asset pages are CC0, free to use even in commercial projects, and attribution is not required. Checked directly)</a></li>
+      <li><a href="https://opengameart.org/content/faq">OpenGameArt: FAQ (the license is set per asset, and the art may be used even in commercial projects as long as the license terms are followed. Confirmed via search results)</a></li>
+      <li><a href="https://partner.steamgames.com/steamdirect">Steamworks: Steam Direct (an application fee is required, and the details are on the official pages. Confirmed via search results)</a></li>
+      <li><a href="https://itch.io/docs/creators/faq">itch.io: Creator FAQ (itch.io costs nothing to use, and the seller sets the platform's share of sales, with 10% as the default. Confirmed via search results)</a></li>
+    </ul>
+    <p>Terms and specifications can change. Always check the latest details on each official page. For OpenGameArt, Steamworks, and itch.io, the official pages could not be fetched directly, so the details in this article were confirmed from the search results for those pages.</p>
+
+    <!-- Fixed footer at the end of every article. Do not change the wording or the link targets. -->
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/solo-indie-game-dev">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
