@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIゲーム開発ツール比較｜コード・画像・音楽の選び方｜インディーズゲームの隠れ家</title>
+<meta name="description" content="AIゲーム開発ツールを用途別に比較。コード生成のGitHub Copilot・Claude Code・Cursor、アイデア出しのChatGPT・Claude、画像のMidjourney・Adobe Firefly、音楽のSuno、音声のElevenLabsの特徴・無料プランの有無・商用利用の条件と選び方を解説。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/ai-game-dev-tools">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="AIゲーム開発ツール比較｜コード・画像・音楽の選び方｜インディーズゲームの隠れ家">
+<meta property="og:description" content="AIゲーム開発ツールを用途別に比較。コード生成のGitHub Copilot・Claude Code・Cursor、アイデア出しのChatGPT・Claude、画像のMidjourney・Adobe Firefly、音楽のSuno、音声のElevenLabsの特徴・無料プランの有無・商用利用の条件と選び方を解説。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/ai-game-dev-tools.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AIゲーム開発ツール比較",
+     "item": "https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "AIゲーム開発ツール比較｜コード・画像・音楽の選び方",
+   "description": "AIゲーム開発ツールを用途別に比較。コード生成のGitHub Copilot・Claude Code・Cursor、アイデア出しのChatGPT・Claude、画像のMidjourney・Adobe Firefly、音楽のSuno、音声のElevenLabsの特徴・無料プランの有無・商用利用の条件と選び方を解説。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/ai-game-dev-tools.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "無料プランだけでゲームを作れますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "一部は作れますが、全部を無料でまかなうのは難しいです。コード生成のGitHub CopilotとCursor、対話型のChatGPTとClaudeには無料プランがあります。ただし無料プランは回数や機能に制限があり、商用利用の条件もツールごとに違います。画像のMidjourneyには無料プランがなく、音楽のSunoと音声のElevenLabsは無料プランがありますが、無料プランで作ったものは商用利用できない扱いです。公開・販売するゲームに使う素材は、有料プランの条件を公式ページで確認してから決めるのが安全です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "どのツールを最初に試せばいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いちばん困っている作業に対応するものを1つだけ試すのがおすすめです。コードを書くのが大変ならGitHub CopilotかCursor、企画や文章の相談がしたいならChatGPTかClaude、キービジュアルやアイコンがほしいならAdobe Firefly、曲がほしいならSuno、ナレーションがほしいならElevenLabs、というように用途で選びます。無料プランがあるツールから触って、自分の作業に合うかどうかを確かめてから有料プランを検討します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "生成した画像や音楽をゲームに使ってもいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ツールごとに条件が違うため、一律に「使える」とは言えません。Midjourneyは有料プランで作った画像の商用利用を認めていますが、年商100万ドルを超える会社はProまたはMegaプランが必要です。Sunoは有料プランで作った曲に商用利用の権利が付きますが、無料プランで作った曲には付きません。ElevenLabsは無料プランでは商用利用ができず、有料プランから商用ライセンスが付きます。Adobe Fireflyは自社モデルの出力を商用利用できると説明しています。使う前に、必ず各ツールの利用規約で最新の条件を確認してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AIを使ったことを公開先に申告する必要はありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "公開先によって扱いが違います。Steamでは、プレイヤーが見たり聞いたりする内容（画像・音・文章・翻訳など）をAIで作った場合、コンテンツ調査の「生成AIコンテンツ」の欄で申告します。コード補完のような作業効率化の道具は申告の対象ではありません。itch.ioでは、生成AIを使った素材を含むプロジェクトにAI開示の欄があり、素材の販売では開示が必須とされています。詳しい申告の考え方と著作権の注意点は、AIを使った個人ゲーム開発のまとめ記事に譲ります。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/ai-game-dev-tools">日本語</a> / <a href="/en/articles/ai-game-dev-tools">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ AIゲーム開発ツール比較</p>
+
+  <article class="prose">
+    <h1>AIゲーム開発ツール比較｜コード・画像・音楽の選び方</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>AIゲーム開発ツールの選び方のコツは、<strong>「いちばん良いツールを1つ探す」のではなく、「いちばん困っている作業」に合うツールを用途別に選ぶことです</strong>。コード・画像・音楽・音声は得意なツールが違います。この記事では、代表的なツールを用途別に比べ、無料プランの有無や商用利用の条件、向いている使い方を整理します。開発の工程全体の進め方や実際の作業の流れは、<a href="/articles/ai-indie-game-dev">AIを使った個人ゲーム開発</a>と<a href="/articles/make-games-with-ai-workflow">AIでゲームを作る方法</a>にまとめています。この記事は「どのツールを選ぶか」に絞ります。料金は変更されるため具体的な金額は断定せず、契約前に必ず各ツールの公式サイトで確認してください。</p>
+
+    <h2>選び方の3つの軸</h2>
+    <p>ツールを比べるときは、次の3つを軸にすると迷いにくくなります。</p>
+    <ul>
+      <li><strong>用途</strong>——コードか、絵か、曲か。1つのツールで全部をまかなおうとすると、どれも中途半端になります。</li>
+      <li><strong>無料で試せるか</strong>——無料プランがあれば、まず触って相性を確かめられます。ないツールは用途がはっきりしてから選ぶのが無難です。</li>
+      <li><strong>商用利用の条件</strong>——公開・販売するなら生成物の扱いが決め手です。無料プランでは商用利用できないツールもあり、条件はツールごとに違います。必ず利用規約で確認してください。</li>
+    </ul>
+    <p>公開先の条件も選び方に影響します。Steamやitch.ioでは、AIで作った内容の申告が求められる場合があります。詳しくは後の節で説明します。</p>
+
+    <h2>コード生成：書く・直す・任せる</h2>
+    <p>コード生成ツールは、書きながら提案を受ける「補完型」と、指示を出してまとまった作業を任せる「エージェント型」に分かれます。まず補完型で慣れてから、大きな作業をエージェント型に任せる進め方が無理なく続けられます。どのエンジンで作るか決まっていない場合は、<a href="/articles/choose-game-engine-beginners">ゲームエンジンの選び方</a>と<a href="/articles/godot-indie-dev">Godotでの個人開発</a>も参考にしてください。</p>
+
+    <h3>GitHub Copilot：エディタに組み込む補完型の定番</h3>
+    <p>GitHub Copilotは、エディタでコードを書いている最中に次の行や関数を提案してくれるツールです。VS Codeをはじめ主要なエディタで使え、チャットでの質問やエージェントモードでの修正もできます。無料プランがあり、月あたりの補完回数に上限があります。有料プランは月額制で、上位ほど使えるモデルとクレジットが増えます。GitHubのリポジトリと連携した作業（プルリクエストの要約やコードレビュー）が強みです。</p>
+
+    <h3>Claude Code：ターミナルで動くエージェント型</h3>
+    <p>Claude Codeは、AnthropicのClaudeを使ったエージェント型のコーディングツールです。ターミナルから指示を出すと、複数のファイルをまたいでコードを書いたり直したりします。Claudeの有料プランに含まれ、無料プランには含まれていません。プランが上がるほど使える量が増えます。長い作業をまとめて任せたい人や、ターミナル作業に慣れた人に向いています。</p>
+
+    <h3>Cursor：AIエージェントを内蔵したエディタ</h3>
+    <p>Cursorは、AIエージェントを内蔵したコードエディタです。エディタそのものがAI前提に作られており、チャットで指示を出しながらコードを書く・直す流れが一体になっています。無料プランがあり、エージェントとチャットの利用回数に制限があります。有料プランは月額制で、上位ほど使える量や機能が増えます。コードを書く画面とAIのやり取りを1か所にまとめたい人に向いています。</p>
+
+    <h2>アイデア出し・企画：相談相手としてのチャットAI</h2>
+    <p>企画やアイデア出しでは、対話型のチャットAIが役立ちます。ゲームのコンセプト、システム案、ストーリーの骨組み、タイトル案などを相談し、出てきた案を自分で取捨選択するのが基本です。どちらも無料プランがあり、まず無料で試せます。</p>
+
+    <h3>ChatGPT：幅広い相談と画像生成もできる汎用型</h3>
+    <p>ChatGPTは、OpenAIの対話型AIです。企画の壁打ち、仕様書の下書き、文章の推敲など、幅広い相談に使えます。無料プランがあり、テキストのやり取りは無料で使えます。有料プランは月額制で、使えるモデルや機能が増えます。画像生成も限定的に使えるため、企画書のイメージ図や仮のキービジュアルの検討にも使えます。生成した画像を製品に使う場合は、利用規約の条件を確認してください。</p>
+
+    <h3>Claude：長い文章の整理と相談が得意</h3>
+    <p>Claudeは、Anthropicの対話型AIです。長い企画書や仕様書を読み込ませて整理したり、複雑な相談を段階的に進めたりするのが得意です。無料プランがあり、利用量に制限があります。有料プランは月額制で、使える量が増え、Claude Codeも使えるようになります。企画書をじっくり練りたい人や、文章量の多い相談をしたい人に向いています。</p>
+
+    <h2>画像生成：キービジュアル・アイコン・テクスチャ</h2>
+    <p>画像生成ツールは、ゲームの見た目を左右します。キービジュアルやアイコン、背景、テクスチャなど用途に合わせて選び、商用利用の条件と生成物の公開範囲が決め手になります。</p>
+
+    <h3>Midjourney：画風の強さが売りの画像専門ツール</h3>
+    <p>Midjourneyは、画像生成に特化したツールです。WebサイトとDiscordで使え、テキストの指示から画像を生成します。画風の幅と仕上がりの強さが特徴で、キービジュアルやコンセプトアートに向いています。無料プランはなく、4つの有料プランから選ぶ月額制（または年額制）です。料金はGPUの使用時間にもとづき、上位プランほど使える時間が増え、ゆっくり待つ代わりに無制限に作れる「リラックスモード」が付きます。生成した画像は既定では公開ギャラリーに表示され、非公開の「ステルスモード」は上位プランのみです。商用利用は有料プランで作った画像について認められていますが、年商100万ドルを超える会社はProまたはMegaプランが必要です。</p>
+
+    <h3>Adobe Firefly：商用利用の安心感とAdobe連携が強み</h3>
+    <p>Adobe Fireflyは、Adobeの画像・動画・音声の生成サービスです。無料プランがあり、1日あたりの生成回数に制限があります。有料プランは月額制で、生成に使うクレジットの量がプランごとに決まっています。Fireflyの自社モデルはライセンスされた素材とパブリックドメインの素材で学習していると説明され、自社モデルの出力は商用利用できるとされています。PhotoshopやIllustratorとの連携が強く、生成した画像をそのまま編集して仕上げる流れに向いています。なお、他社のモデルを選べる場合もあり、その出力は自社モデルと同じ条件とは限らないため、使うモデルごとに利用規約を確認してください。</p>
+
+    <h2>音楽・効果音：Suno</h2>
+    <p>ゲーム音楽は、作曲家への依頼が難しい個人開発で、AI生成の出番が多い分野です。代表的なツールがSunoで、テキストの指示や歌詞から歌入りの曲を丸ごと生成できます。無料プランがあり、1日あたりのクレジットが付きます。ただし無料プランで作った曲は商用利用ができず、ダウンロードもできません。有料プランは月額制で、作った曲をダウンロードして商用利用できる権利が付きます。ダウンロードできる曲の数には月あたりの上限があります。BGMとして使う場合は、長さやループのしやすさ、雰囲気に合うかを無料プランで試してから決めるのがおすすめです。</p>
+
+    <h2>音声・ナレーション：ElevenLabs</h2>
+    <p>ナレーションやキャラクターの声、トレーラーの読み上げには、音声生成ツールが使えます。代表的なツールがElevenLabsで、テキストを入力すると自然な音声で読み上げてくれます。声のクローン（指定した声を再現する機能）や吹き替えもできます。無料プランがあり、月あたりのクレジットが付きます。ただし無料プランでは商用利用ができず、公開する場合はElevenLabsのクレジット表記が必要です。商用ライセンスは有料プランから付き、上位ほど使えるクレジットと機能が増えます。人の声を再現するときは本人の同意が必要な場合があるため、利用規約を確認してください。</p>
+
+    <h2>用途別まとめ比較表</h2>
+    <p>ここまでの内容を用途別にまとめます。料金の金額は変更されるため載せていません。契約前に必ず各ツールの公式サイトで確認してください。</p>
+    <ul>
+      <li><strong>コード補完・チャット：GitHub Copilot</strong>——無料プランあり。エディタ組み込み型。GitHub連携が強み。</li>
+      <li><strong>コードのエージェント作業：Claude Code</strong>——無料プランなし。Claudeの有料プランに含まれる。</li>
+      <li><strong>AI内蔵エディタ：Cursor</strong>——無料プランあり。エディタとAIが一体。</li>
+      <li><strong>企画・アイデア出し：ChatGPT・Claude</strong>——どちらも無料プランあり。</li>
+      <li><strong>画像：Midjourney</strong>——無料プランなし。4つの有料プラン。画風の強さが特徴。</li>
+      <li><strong>画像：Adobe Firefly</strong>——無料プランあり。自社モデルは商用利用できると説明されている。</li>
+      <li><strong>音楽：Suno</strong>——無料プランあり。商用利用は有料プランで作った曲のみ。</li>
+      <li><strong>音声：ElevenLabs</strong>——無料プランあり。商用利用は有料プランから。</li>
+    </ul>
+    <p>全部のツールをそろえる必要はありません。いちばん困っている作業のツールを1つ選び、無料プランで試してから有料プランへ進むのが、無駄の少ない進め方です。</p>
+
+    <h2>公開先の開示がツール選びに影響する条件</h2>
+    <p>AIツールは、作る段階だけでなく公開する段階にも影響します。Steamでは、プレイヤーが見たり聞いたりする内容（画像・音・文章・翻訳など）をAIで作った場合、コンテンツ調査の「生成AIコンテンツ」の欄で申告します。ゲームの実行中にAIが内容を生成する場合は、違法な内容を作らないための対策（ガードレール）も申告します。一方、コード補完のような作業効率化の道具は申告の対象ではありません。itch.ioでは、生成AIを使った素材を含むプロジェクトにAI開示の欄があり、素材の販売では開示が必須とされています。つまり画像や音楽をAIで作るなら「公開先で申告が必要になる」ことを前提にツールを選ぶのが現実的です。申告の詳しい考え方や著作権・開示の注意点は、<a href="/articles/ai-indie-game-dev">AIを使った個人ゲーム開発</a>にまとめています。公開先の決め方は<a href="/articles/where-to-publish-indie-games">ゲームの公開先の選び方</a>と<a href="/articles/publish-game-on-itch-io">itch.ioでの公開方法</a>を参考にしてください。</p>
+
+    <h2>よくある質問</h2>
+    <h3>無料プランだけでゲームを作れますか？</h3>
+    <p>一部は作れますが、全部を無料でまかなうのは難しいです。コード生成のGitHub CopilotとCursor、対話型のChatGPTとClaudeには無料プランがあります。ただし無料プランは回数や機能に制限があり、商用利用の条件もツールごとに違います。画像のMidjourneyには無料プランがなく、音楽のSunoと音声のElevenLabsは無料プランがありますが、無料プランで作ったものは商用利用できない扱いです。公開・販売するゲームに使う素材は、有料プランの条件を公式ページで確認してから決めるのが安全です。</p>
+    <h3>どのツールを最初に試せばいいですか？</h3>
+    <p>いちばん困っている作業に対応するものを1つだけ試すのがおすすめです。コードを書くのが大変ならGitHub CopilotかCursor、企画や文章の相談がしたいならChatGPTかClaude、キービジュアルやアイコンがほしいならAdobe Firefly、曲がほしいならSuno、ナレーションがほしいならElevenLabs、というように用途で選びます。無料プランがあるツールから触って、自分の作業に合うかどうかを確かめてから有料プランを検討します。</p>
+    <h3>生成した画像や音楽をゲームに使ってもいいですか？</h3>
+    <p>ツールごとに条件が違うため、一律に「使える」とは言えません。Midjourneyは有料プランで作った画像の商用利用を認めていますが、年商100万ドルを超える会社はProまたはMegaプランが必要です。Sunoは有料プランで作った曲に商用利用の権利が付きますが、無料プランで作った曲には付きません。ElevenLabsは無料プランでは商用利用ができず、有料プランから商用ライセンスが付きます。Adobe Fireflyは自社モデルの出力を商用利用できると説明しています。使う前に、必ず各ツールの利用規約で最新の条件を確認してください。</p>
+    <h3>AIを使ったことを公開先に申告する必要はありますか？</h3>
+    <p>公開先によって扱いが違います。Steamでは、プレイヤーが見たり聞いたりする内容（画像・音・文章・翻訳など）をAIで作った場合、コンテンツ調査の「生成AIコンテンツ」の欄で申告します。コード補完のような作業効率化の道具は申告の対象ではありません。itch.ioでは、生成AIを使った素材を含むプロジェクトにAI開示の欄があり、素材の販売では開示が必須とされています。詳しい申告の考え方と著作権の注意点は、AIを使った個人ゲーム開発のまとめ記事に譲ります。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://github.com/features/copilot/plans">GitHub Copilot：プランと料金（無料プランあり、月額制の有料プラン、AIクレジット制。直接確認）</a></li>
+      <li><a href="https://claude.com/pricing">Claude：プランと料金（Claude Codeはすべての有料プランに含まれる。無料プランには含まれない。直接確認）</a></li>
+      <li><a href="https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans">Midjourney：プラン比較（4つの有料プラン、GPU時間制、ステルスモードはPro・Megaのみ、年商100万ドル超の会社はPro・Megaが必要。直接確認）</a></li>
+      <li><a href="https://www.adobe.com/products/firefly/plans.html">Adobe Firefly：プラン（無料プランあり、有料プランは月額制で生成クレジット制。ページを直接開いたが内容が表示されなかったため、複数の情報源で照合）</a></li>
+      <li><a href="https://chatgpt.com/pricing">ChatGPT：プランと料金（無料プランあり、有料プランは月額制。公式ページを検索経由で確認）</a></li>
+      <li><a href="https://cursor.com/pricing">Cursor：料金（無料プランあり、有料プランは月額制。複数の情報源で照合）</a></li>
+      <li><a href="https://suno.com/pricing">Suno：料金（無料プランあり、商用利用は有料プランで作った曲のみ。ページが取得制限のため複数の情報源で照合）</a></li>
+      <li><a href="https://elevenlabs.io/pricing">ElevenLabs：料金（無料プランは商用利用不可、有料プランから商用ライセンス。ページが取得制限のため複数の情報源で照合）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/gettingstarted/contentsurvey">Steamworks：コンテンツ調査（生成AIコンテンツの申告範囲、事前生成・実行時生成の区分。直接確認）</a></li>
+      <li><a href="https://itch.io/docs/creators/quality-guidelines">itch.io：クリエイター向け品質ガイドライン（AI開示の欄、素材販売での開示必須、大量生成の禁止。複数の情報源で照合）</a></li>
+    </ul>
+    <p>条件や仕様は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。なお、Adobe Firefly・Cursor・Suno・ElevenLabs・itch.ioについては、公式ページを直接取得できなかったため、公式ページの内容を引用した複数の情報源で照合したうえで記載しています。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/ai-game-dev-tools">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
