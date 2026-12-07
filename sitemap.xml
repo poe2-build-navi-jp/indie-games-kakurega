@@ -487,4 +487,14 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/terra-machina-release"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/terra-machina-release"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/taskbar-dragons-early-access</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/taskbar-dragons-early-access"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/taskbar-dragons-early-access"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/taskbar-dragons-early-access</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/taskbar-dragons-early-access"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/taskbar-dragons-early-access"/>
+  </url>
 </urlset>
