@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発でゲームを作り始める5つのステップを解説します。ジャンルと規模の決め方、無料で始められるGodot・Unity Personal、最初におすすめの脱出・謎解きと短編ホラー、itch.ioでの無料公開まで。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/how-to-start-indie-game-dev">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/how-to-start-indie-game-dev">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/how-to-start-indie-game-dev">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/how-to-start-indie-game-dev">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル｜インディーズゲームの隠れ家">
+<meta property="og:description" content="個人開発でゲームを作り始める5つのステップを解説します。ジャンルと規模の決め方、無料で始められるGodot・Unity Personal、最初におすすめの脱出・謎解きと短編ホラー、itch.ioでの無料公開まで。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/how-to-start-indie-game-dev">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/how-to-start-indie-game-dev.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発でゲームを作る始め方",
+     "item": "https://indie-games-kakurega.pages.dev/articles/how-to-start-indie-game-dev"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル",
+   "description": "個人開発でゲームを作り始める5つのステップを解説します。ジャンルと規模の決め方、無料で始められるGodot・Unity Personal、最初におすすめの脱出・謎解きと短編ホラー、itch.ioでの無料公開まで。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/how-to-start-indie-game-dev",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/how-to-start-indie-game-dev.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "個人開発のゲーム作りはお金がかかりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最初の1本なら、無料で始められます。GodotはMITライセンスの無料・オープンソースでロイヤリティもありません。Unity Personalは直近12か月の収益と資金調達の合計が20万ドル未満なら無料で使えます。公開先もitch.ioなら無料で公開できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プログラミングができないとゲームは作れませんか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "作れます。ノベルゲームや脱出・謎解きのように、文章と選択肢、画面の切り替えが中心のジャンルなら、書くコードの量は少なくてすみます。どうしても必要な部分は、公式ドキュメントの入門チュートリアルに沿って少しずつ覚えていくのが近道です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "最初のゲームはどのジャンルがいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "脱出・謎解き、短編ホラー、短編ノベルが向いています。1部屋・1つの謎・10分程度のプレイ時間で完結する形なら、絵・音・プログラムの量を抑えながら「遊んで終わる」形まで作り切れます。RPGの大作やオープンワールド、オンライン対戦は最初の1本には向きません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "作ったゲームはどこで公開できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最初の公開先としてはitch.ioとunityroomが向いています。どちらもブラウザで遊べる形で無料公開でき、リンクを踏んだ人がそのまま遊び始められます。Steamで販売するにはSteam Directの登録料（1タイトルあたり100ドル）がかかります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "作り始めても途中で投げ出してしまいます。どうすれば完成しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "規模を「10分で終わる1本」に絞り、公開日を先に決めるのがいちばん効きます。遊べる部分ができたら早めに人に遊んでもらい、感想をもらうと次の一手が見えます。完成した1本が、次の1本の土台になります。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/how-to-start-indie-game-dev">日本語</a> / <a href="/en/articles/how-to-start-indie-game-dev">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発でゲームを作る始め方</p>
+
+  <article class="prose">
+    <h1>個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p><strong>結論から言えば、個人開発のゲーム作りは「10分で終わる小さな1本」を5つのステップで作り切ることから始めるのがいちばん確実です。</strong>最初の1本は、お金をかけずに始められます。Godotは無料・オープンソースのゲームエンジンで、UnityもPersonalプランなら直近12か月の収益と資金調達の合計が20万ドル未満のあいだ無料で使えます。公開もitch.ioなら無料です。つまり、最初の壁はお金ではなく「どこまで作るかを決めて、最後まで作り切ること」です。この記事では、そのための5ステップと、最初に作るのにおすすめのジャンルを整理します。</p>
+
+    <h2>5ステップの全体像</h2>
+    <ol>
+      <li><strong>作るものを小さく決める</strong>（ジャンル・プレイ時間・終わり方）</li>
+      <li><strong>ツール（ゲームエンジン）を1つ選ぶ</strong>（GodotかUnity）</li>
+      <li><strong>最初に作るジャンルを決める</strong>（脱出・謎解き、短編ホラー、短編ノベル）</li>
+      <li><strong>遊べる最小の形を先に作る</strong>（タイトル→遊ぶ→終わる、の流れ）</li>
+      <li><strong>人に遊んでもらって、公開する</strong>（itch.io・unityroom）</li>
+    </ol>
+    <p>まず「何を、どれくらいの大きさで作るか」を決めてから、道具を選ぶのが近道です。</p>
+
+    <h2>ステップ1：作るものを小さく決める</h2>
+    <p>最初に決めるのは、ジャンルとプレイ時間と「終わり方」の3つです。たとえば「1部屋だけの脱出ゲームで、謎は3つ、プレイ時間は10分、クリアしたらエンディングが1枚出る」。これくらい具体的に決めると、作る量が見えてきます。反対に「面白いRPGを作る」だけでは、作る量が無限に広がり、完成が見えなくなります。</p>
+    <p>目安として、最初の1本は<strong>プレイ時間10分程度、画面は数枚、登場する仕組みは1〜2個</strong>に絞るのがおすすめです。短いからこそ、タイトル画面・遊ぶ部分・エンディングまでを一通り作り切れます。「作り切る」経験が1回あると、2本目はその経験の上に積めます。</p>
+
+    <h2>ステップ2：ツール（ゲームエンジン）を1つ選ぶ</h2>
+    <p>個人開発でよく使われるゲームエンジンは、GodotとUnityです。どちらも最初の1本は無料で始められます。迷ったら、次の基準で選んでください。</p>
+    <h3>Godot：無料・オープンソースで、軽くて始めやすい</h3>
+    <p>GodotはMITライセンスの無料・オープンソースのゲームエンジンで、ロイヤリティはありません。2Dと3Dの両方に対応し、ブラウザ向けの書き出しにも対応しています。公式ドキュメントの入門チュートリアルが整っているので、独学で始めやすいエンジンです。</p>
+    <h3>Unity：情報が多く、日本の投稿サイトとの相性がよい</h3>
+    <p>Unityは、個人開発でもっとも使われている商用エンジンのひとつです。Unity Personalは、直近12か月の収益と資金調達の合計が20万ドル未満なら無料で使えます。日本語の解説やQ&amp;Aが多く、ブラウザゲーム投稿サイトのunityroomはUnity製の作品が中心の場として知られています。3Dをしっかり作りたい場合はUnityが向いています。</p>
+    <p>どちらを選んでも、最初の1本を作り切るには十分です。大事なのは「どちらが優れているか」ではなく、「1つに決めて、途中で乗り換えないこと」です。エンジンを比べ直す時間は、作る時間に回したほうが完成に近づきます。</p>
+
+    <h2>ステップ3：最初に作るジャンルを決める</h2>
+    <p>最初の1本におすすめなのは、<strong>脱出・謎解き、短編ホラー、短編ノベル</strong>の3つです。理由は共通しています。画面の数が少なくてすみ、仕組みが1〜2個に絞れ、絵や音の量を抑えても面白さが作れるからです。</p>
+    <h3>脱出・謎解き：1部屋・数個の謎で完結する</h3>
+    <p>「部屋の中を調べて、謎を解いて脱出する」形は、最初の1本に向いています。舞台は1部屋でよく、謎は3つ程度あれば遊びとして成立します。背景は1〜2枚、操作は「調べる」「使う」だけでも作れます。当サイトの<a href="/escape/">脱出・謎解きの棚</a>にある作品も、ブラウザで短時間遊べる形のものが中心です。</p>
+    <h3>短編ホラー：短いからこそ怖さが作れる</h3>
+    <p>ホラーは「短さ」が強みになるジャンルです。10分程度の短編なら、演出を1か所に集中させられます。暗い画面と音、1つの仕掛けだけでも、遊んだ人の印象に残ります。ただし、怖さの演出に凝りすぎて完成が遅れないよう、仕掛けの数は最初から1〜2個に絞っておくのが安全です。<a href="/horror/">ホラーの棚</a>も参考に、短編の形を確かめてみてください。</p>
+    <h3>短編ノベル：文章と選択肢が中心で、絵や音が少なくてすむ</h3>
+    <p>文章と選択肢、背景1枚だけでも成立するのがノベルゲームです。プログラミングの量も少なく、文章を書くことが好きな人にはいちばん始めやすい形です。分岐を増やしすぎると文章量がふくらむので、最初は「1本道＋エンディング2つ」程度に抑えるのがおすすめです。</p>
+    <h3>最初の1本には向かないジャンル</h3>
+    <p>反対に、最初の1本には向かないのは、<strong>RPGの大作、オープンワールド、オンライン対戦</strong>です。どれも作る量が多く、絵・音・プログラム・バランス調整のすべてを1人で回す必要があります。作りたい気持ちは大事にして、2本目・3本目に取っておくのが現実的です。</p>
+
+    <h2>ステップ4：遊べる最小の形を先に作る</h2>
+    <p>作り始めるときは、絵や音から入らず、<strong>「タイトル画面→遊ぶ→終わる」という一連の流れ</strong>を先に作ります。仮の絵（四角や文字だけ）でかまいません。流れが一通り動けば、それはもう「遊べるゲームの骨格」です。そこから謎を1つ足し、演出を1つ足す、という順に肉付けしていきます。</p>
+    <p>この進め方の利点は、途中で止まっても「遊べるもの」が手元に残ることです。絵から作り始めると、絵がそろわない限り遊べず、完成が遠のきます。</p>
+
+    <h2>ステップ5：人に遊んでもらって、公開する</h2>
+    <p>遊べる形ができたら、早めに人に遊んでもらいます。身近な人に遊んでもらうだけでも、「どこで詰まったか」「どこが分かりにくかったか」が分かります。直すのは、言われたことの全部ではなく、遊ぶ人を止めてしまった部分からです。感想をもらうたびに、直す場所の優先順位が見えてきます。</p>
+    <p>公開先は、最初の1本なら無料の場所で十分です。itch.ioは、ページの作成とファイルのアップロードが無料で、ブラウザで遊べるHTML5形式のまま出せます。日本のブラウザゲーム投稿サイトのunityroomも、無料で作品を公開できる場所です。公開先の特徴や選び方は、<a href="/articles/where-to-publish-indie-games.html">個人開発ゲームの公開先の選び方</a>にまとめています。</p>
+    <p>Steamでの販売は、最初の1本の公開先としては後回しでかまいません。Steamに出すにはSteam Directの登録料（1タイトルあたり100ドル）がかかり、ストアページの準備や審査の手間も増えます。まずは無料の公開先で反応を見て、手応えが出てから有料版やSteam版を考える順番が現実的です。</p>
+    <p>公開したら、紹介サイトへ掲載を出すのもひとつの手です。当サイトでは個人開発ゲームの<a href="/submit">掲載申請</a>を無料で受け付けています。掲載の流れや週間ランキングの仕組みは、<a href="/articles/promote-your-indie-game.html">自作ゲームを遊んでもらう方法と、掲載・週間ランキングの仕組み</a>にまとめています。同じ個人開発者と感想を交換したい場合は、<a href="/community">開発者コミュニティ</a>もあります。</p>
+
+    <h2>よくある質問</h2>
+    <h3>個人開発のゲーム作りはお金がかかりますか？</h3>
+    <p>最初の1本なら、無料で始められます。GodotはMITライセンスの無料・オープンソースでロイヤリティもありません。Unity Personalは直近12か月の収益と資金調達の合計が20万ドル未満なら無料で使えます。公開先もitch.ioなら無料で公開できます。</p>
+    <h3>プログラミングができないとゲームは作れませんか？</h3>
+    <p>作れます。ノベルゲームや脱出・謎解きのように、文章と選択肢、画面の切り替えが中心のジャンルなら、書くコードの量は少なくてすみます。どうしても必要な部分は、公式ドキュメントの入門チュートリアルに沿って少しずつ覚えていくのが近道です。</p>
+    <h3>最初のゲームはどのジャンルがいいですか？</h3>
+    <p>脱出・謎解き、短編ホラー、短編ノベルが向いています。1部屋・1つの謎・10分程度のプレイ時間で完結する形なら、絵・音・プログラムの量を抑えながら「遊んで終わる」形まで作り切れます。RPGの大作やオープンワールド、オンライン対戦は最初の1本には向きません。</p>
+    <h3>作ったゲームはどこで公開できますか？</h3>
+    <p>最初の公開先としてはitch.ioとunityroomが向いています。どちらもブラウザで遊べる形で無料公開でき、リンクを踏んだ人がそのまま遊び始められます。Steamで販売するにはSteam Directの登録料（1タイトルあたり100ドル）がかかります。</p>
+    <h3>作り始めても途中で投げ出してしまいます。どうすれば完成しますか？</h3>
+    <p>規模を「10分で終わる1本」に絞り、公開日を先に決めるのがいちばん効きます。遊べる部分ができたら早めに人に遊んでもらい、感想をもらうと次の一手が見えます。完成した1本が、次の1本の土台になります。</p>
+
+    <h2>参考・出典</h2>
+    <ul>
+      <li><a href="https://docs.godotengine.org/en/stable/about/introduction.html">Godot Engine 公式ドキュメント「Introduction」</a>（Godotは無料・オープンソース、MITライセンス、ロイヤリティなし）</li>
+      <li><a href="https://support.unity.com/hc/en-us/articles/28114350573460-Which-Unity-Editor-license-should-I-use-purchase">Unity サポート「Which Unity Editor license should I use/purchase?」</a>（Unity Personalは20万ドル未満で無料）</li>
+      <li><a href="https://partner.steamgames.com/steamdirect">Steamworks「Steam Direct」</a>（Steam Directの登録料は1タイトルあたり100ドル、売上1,000ドル到達後に返金対象）</li>
+      <li><a href="https://github.com/itchio/itch.io/blob/HEAD/docs/creators/faq.md">itch.io Creator FAQ</a>（itch.ioは無料で利用でき、収益分配は作者が割合を選ぶ方式）</li>
+    </ul>
+    <p>料金やライセンスの条件は変わることがあるため、公開や販売の前には各公式ページで最新の条件を確認してください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/how-to-start-indie-game-dev">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
