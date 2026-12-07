@@ -1017,4 +1017,34 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/ai-game-dev-tools"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/ai-game-dev-tools"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/no-code-game-dev</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/no-code-game-dev"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/no-code-game-dev"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/no-code-game-dev</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/no-code-game-dev"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/no-code-game-dev"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-timeline"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-timeline</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-timeline"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/articles/game-dev-scope</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-dev-scope"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-dev-scope"/>
+  </url>
 </urlset>

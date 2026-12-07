@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発ゲームの開発期間｜規模別の目安とスケジュールの立て方｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発ゲームの開発期間の目安を規模別に解説。ゲームジャム48時間、小さなゲームは数週間〜数か月、中規模は半年〜2年の考え方と、マイルストーン設計、遅れたときの対処、Steamの締め切りから逆算する方法を紹介。平均期間の公式統計がない点にも触れています。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-dev-timeline">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発ゲームの開発期間｜規模別の目安とスケジュールの立て方｜インディーズゲームの隠れ家">
+<meta property="og:description" content="個人開発ゲームの開発期間の目安を規模別に解説。ゲームジャム48時間、小さなゲームは数週間〜数か月、中規模は半年〜2年の考え方と、マイルストーン設計、遅れたときの対処、Steamの締め切りから逆算する方法を紹介。平均期間の公式統計がない点にも触れています。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-dev-timeline.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発ゲームの開発期間",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発ゲームの開発期間｜規模別の目安とスケジュールの立て方",
+   "description": "個人開発ゲームの開発期間の目安を規模別に解説。ゲームジャム48時間、小さなゲームは数週間〜数か月、中規模は半年〜2年の考え方と、マイルストーン設計、遅れたときの対処、Steamの締め切りから逆算する方法を紹介。平均期間の公式統計がない点にも触れています。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-dev-timeline",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-dev-timeline.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-07"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "個人開発ゲームの平均開発期間はどれくらいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "個人開発ゲーム全体の平均開発期間を示す公式統計は見つからなかったため、この記事では平均値は使いません。期間は作るゲームの規模で大きく変わるため、「ゲームジャム48時間」「小さなゲーム数週間〜数か月」「中規模で半年〜2年」という規模感で考えるのが現実的です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "初めてのゲームはどれくらいの期間で作るのがいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "初めてなら、小さなゲームを数週間〜数か月で作り切る計画がおすすめです。短い期間で1本完成させる経験が、次のゲームの見積もりの基準になります。始める前の準備と最初の1週間の進め方は、ゲーム開発初心者が最初にやることにまとめています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "スケジュールが遅れたらどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "まず作るものを減らせないか考えます。新しい要素の追加を止め、見た目の磨き上げや追加のモードは後回しにします。作るものを減らす方法はスコープの削り方の記事にまとめています。期間を延ばす場合は、区切りごとに見直して、どこが遅れているのかを確認してから決め直します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Steamで出すならいつから準備すればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Coming Soonページは発売の少なくとも2週間前から公開しなければならず、審査の申請は公開したい日の少なくとも7営業日前までに出す必要があります。Steam Next Festへの参加を狙うなら、デモの審査提出がイベントの3〜5週間前になるため、デモの完成をイベントの1か月以上前に置く計画が必要です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-dev-timeline">日本語</a> / <a href="/en/articles/indie-game-dev-timeline">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発ゲームの開発期間</p>
+
+  <article class="prose">
+    <h1>個人開発ゲームの開発期間｜規模別の目安とスケジュールの立て方</h1>
+    <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
+
+    <p>個人開発ゲームの開発期間に、万人に当てはまる正解はありません。期間を決めるのは才能や根性ではなく、<strong>作るゲームの規模</strong>です。この記事では、ゲームジャムの48時間、小さなゲームの数週間〜数か月、中規模の半年〜2年という規模感の考え方と、そこからマイルストーンとスケジュールを立てる方法を解説します。なお、個人開発ゲーム全体の平均開発期間を示す公式統計は見つからなかったため、この記事では平均値や成功率のような数字は使いません。目安は「規模から考える考え方」として読んでください。開発を始める前の準備と最初の1週間の進め方は<a href="/articles/game-dev-beginner-first-steps">ゲーム開発初心者が最初にやること</a>、完成まで持っていくコツは<a href="/articles/finish-your-game">ゲーム開発で完成しない原因と対策</a>にまとめています。この記事は「期間の目安とスケジュールの立て方」に絞ります。</p>
+
+    <h2>開発期間の目安は「規模」で考える</h2>
+    <p>期間の見積もりは、まず作るものの大きさを決めることから始まります。同じ「ゲーム1本」でも、1画面の短いゲームと、複数のステージや育成要素のあるゲームでは必要な作業量がまったく違います。目安は次の3つの規模感で考えると整理しやすくなります。</p>
+
+    <h3>ゲームジャム：48時間が1つの単位</h3>
+    <p>Global Game Jamは48時間のゲームジャムで、Ludum Dareは1人で作るCompoが48時間、チームでも参加できるJamが72時間です。itch.ioのゲームジャムも、48時間のものもあれば1週間のものもあり、期間はジャムごとに違います。ジャムは「短い期間で遊べるものを1本作り切る」練習にちょうどよく、期間の感覚をつかむ最初の物差しになります。参加の進め方は<a href="/articles/game-jam-beginner">ゲームジャム初心者の参加方法</a>にまとめています。</p>
+
+    <h3>小さなゲーム：数週間〜数か月</h3>
+    <p>1つの仕組みを中心にした短いゲームなら、仕事や学業の合間に作る場合でも数週間〜数か月で1本の形にしやすい規模です。ステージを1つに絞る、登場する要素を少なくするなど、作るものを小さく決めた分だけ期間は短くなります。</p>
+
+    <h3>中規模のゲーム：半年〜2年</h3>
+    <p>複数のステージ、育成や収集の要素、しっかりしたストーリーなど、要素を組み合わせたゲームは、半年〜2年かかることを想定しておくのが現実的です。要素が増えると、作る作業だけでなく、組み合わせたときの調整や不具合の修正も増えるため、期間は要素の数以上に伸びやすい点に注意してください。ここでいう期間はあくまで規模感の目安で、作業に使える時間や経験によって変わります。</p>
+
+    <h2>マイルストーン設計の進め方</h2>
+    <p>期間の目安が決まったら、開発をいくつかの区切り（マイルストーン）に分けます。区切りがないと、進んでいるのか遅れているのかが分からず、気づいたときには期限を過ぎています。</p>
+
+    <h3>まず「遊べる状態」を作る</h3>
+    <p>最初のマイルストーンは、見た目が整っていなくても「遊べる状態」にすることです。操作して目的が達成できる、という核の部分が動けば、そこからは少しずつ足していく進め方ができます。</p>
+
+    <h3>区切りは「完成するもの」で決める</h3>
+    <p>マイルストーンは「○月までに△△が遊べる状態になる」のように、完成するもので区切ります。「作業を進める」のような曖昧な区切りでは、終わったかどうかの判断ができません。区切りの数は、開発期間の長さに合わせて3〜5個程度にすると管理しやすくなります。</p>
+
+    <h3>見積もりは「使える時間」から逆算する</h3>
+    <p>期間の見積もりは、暦の日数ではなく「実際に作業できる時間」で考えます。平日は1時間、休日は3時間のように、1週間あたりの作業時間を先に決め、その合計で計画を立てると、現実に近い予定になります。見積もりが甘くなりやすい作業（調整や不具合修正）には、余裕を持たせておくのが安全です。</p>
+
+    <h2>スケジュールが遅れたときの対処</h2>
+    <p>計画通りに進まないのは珍しいことではありません。遅れたときに大事なのは、期間を延ばす前に「作るものを減らせないか」を考えることです。</p>
+    <ul>
+      <li><strong>追加の要素を入れない</strong>——作る途中で思いついた要素は、完成後に回します。</li>
+      <li><strong>後回しにできる作業を分ける</strong>——見た目の磨き上げや追加のモードは、遊べる状態ができてからにします。</li>
+      <li><strong>期限を決め直すときは、区切りごとに見直す</strong>——全体を延ばすのではなく、どの区切りが遅れているのかを確認します。</li>
+    </ul>
+    <p>作るものを減らす具体的な方法は<a href="/articles/game-dev-scope">スコープの削り方</a>、完成まで持っていく考え方は<a href="/articles/finish-your-game">ゲーム開発で完成しない原因と対策</a>にまとめています。期間が延びると費用の面で何が変わるかは、<a href="/articles/indie-game-dev-costs">個人開発ゲームにかかる費用</a>も参考にしてください。</p>
+
+    <h2>公開の締め切りから逆算する</h2>
+    <p>Steamで出す場合は、公開の締め切りがスケジュールの後ろの基準になります。開発の途中で知るのでは遅いため、計画の段階で確認しておきましょう。</p>
+
+    <h3>SteamのComing Soonは発売の少なくとも2週間前から公開する</h3>
+    <p>Steamworksのドキュメントでは、新しいゲームはComing Soonページを発売の少なくとも2週間前から公開しなければならないとされています。ページの審査も必要で、審査の申請はページを公開したい日の少なくとも7営業日前までに出すよう求められています。つまり、発売日の2週間前ぎりぎりでは間に合わず、審査の時間も含めて余裕を持った計画が必要です。ストアページの作り方は<a href="/articles/steam-store-page-guide">Steamストアページの作り方</a>にまとめています。</p>
+
+    <h3>Steam Next Festは1回限り。デモの締め切りが先に来る</h3>
+    <p>Steam Next Festは、発売前のゲームのデモを集めたSteamのイベントで、年に3回（2月・6月・10月）開かれます。参加できるのは未発売のゲームで、公開済みのストアページと、イベント開始までに遊べるデモが必要で、1つのゲームが参加できるのは1回だけです。デモの審査提出は、プレス向けのプレビューに間に合わせるならイベントの5週間前、イベント開始に間に合わせるなら3週間前が目安とされています。Next Festを狙うなら、デモの完成をイベントの1か月以上前に置く計画が必要です。参加条件の詳細は<a href="/articles/steam-next-fest">Steam Next Festとは</a>も参考にしてください。</p>
+    <p>公開先をまだ決めていない場合は、<a href="/articles/where-to-publish-indie-games">ゲームの公開先の選び方</a>も参考にしてください。</p>
+
+    <h2>よくある質問</h2>
+    <h3>個人開発ゲームの平均開発期間はどれくらいですか？</h3>
+    <p>個人開発ゲーム全体の平均開発期間を示す公式統計は見つからなかったため、この記事では平均値は使いません。期間は作るゲームの規模で大きく変わるため、「ゲームジャム48時間」「小さなゲーム数週間〜数か月」「中規模で半年〜2年」という規模感で考えるのが現実的です。</p>
+    <h3>初めてのゲームはどれくらいの期間で作るのがいいですか？</h3>
+    <p>初めてなら、小さなゲームを数週間〜数か月で作り切る計画がおすすめです。短い期間で1本完成させる経験が、次のゲームの見積もりの基準になります。始める前の準備と最初の1週間の進め方は<a href="/articles/game-dev-beginner-first-steps">ゲーム開発初心者が最初にやること</a>にまとめています。</p>
+    <h3>スケジュールが遅れたらどうすればいいですか？</h3>
+    <p>まず作るものを減らせないか考えます。新しい要素の追加を止め、見た目の磨き上げや追加のモードは後回しにします。作るものを減らす方法は<a href="/articles/game-dev-scope">スコープの削り方</a>にまとめています。期間を延ばす場合は、区切りごとに見直して、どこが遅れているのかを確認してから決め直します。</p>
+    <h3>Steamで出すならいつから準備すればいいですか？</h3>
+    <p>Coming Soonページは発売の少なくとも2週間前から公開しなければならず、審査の申請は公開したい日の少なくとも7営業日前までに出す必要があります。Steam Next Festへの参加を狙うなら、デモの審査提出がイベントの3〜5週間前になるため、デモの完成をイベントの1か月以上前に置く計画が必要です。</p>
+
+    <h2>出典（公式ページ）</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/store/coming_soon">Steamworks：Coming Soon（新しいゲームはComing Soonページを発売の少なくとも2週間前から公開すること、審査の申請は公開したい日の少なくとも7営業日前までに。直接確認）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest">Steamworks：Steam Next Fest（年3回（2月・6月・10月）、1タイトル1回限り、公開済みのストアページとイベント開始までに遊べるデモが必要、デモの審査提出はプレス向け5週間前・イベント開始向け3週間前。直接確認）</a></li>
+      <li><a href="https://globalgamejam.org/about">Global Game Jam：About（48時間のゲームジャム。公式ページを検索経由で確認）</a></li>
+      <li><a href="https://ldjam.com/events/ludum-dare/rules">Ludum Dare：Rules（Compoは1人で48時間、Jamは72時間。公式ページを検索経由で確認）</a></li>
+      <li><a href="https://itch.io/jam/official-unity-game-jam-2026">itch.io：Official 2026 Unity Game Jam（7日間のゲームジャム。期間はジャムごとに違う。公式ページを検索経由で確認）</a></li>
+    </ul>
+    <p>条件や仕様は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。なお、Global Game Jam・Ludum Dare・itch.ioについては、公式ページを直接取得できなかったため、公式ページの内容を引用した検索結果で確認したうえで記載しています。個人開発ゲーム全体の平均開発期間や成功率については、公式・信頼できる一次情報による統計が見つからなかったため、この記事では使いませんでした。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/indie-game-dev-timeline">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
