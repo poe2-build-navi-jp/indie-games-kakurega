@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "起動バベルタワー",
+   "u": "/games/kido-babel-tower",
+   "i": "/assets/capsules/small/kido-babel-tower.webp",
+   "k": "RPG ロボット 育成 オートバトル 登録不要"
+  },
+  {
+   "t": "AI箱庭諸島ワールド",
+   "u": "/games/ai-hakoniwa-islands",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
+   "k": "シミュレーション 箱庭 島育成 オンライン"
+  },
+  {
    "t": "呪物ストレージ",
    "u": "/games/cursed-storage",
    "i": "/assets/capsules/small/cursed-storage.webp",
@@ -97,6 +109,18 @@
   }
  ],
  "en": [
+  {
+   "t": "KIDO BABEL TOWER",
+   "u": "/en/games/kido-babel-tower",
+   "i": "/assets/capsules/small/kido-babel-tower.webp",
+   "k": "RPG Robots Raising Auto battle No sign-up"
+  },
+  {
+   "t": "AI Hakoniwa Islands World",
+   "u": "/en/games/ai-hakoniwa-islands",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
+   "k": "Simulation Sandbox Island building Online"
+  },
   {
    "t": "Cursed Storage",
    "u": "/en/games/cursed-storage",

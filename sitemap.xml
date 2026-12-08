@@ -1607,4 +1607,52 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-games-2027-new-releases"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-games-2027-new-releases"/>
 </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/simulation/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/simulation/"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/simulation/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/simulation/"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/rpg/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/rpg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/rpg/"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/rpg/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/rpg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/rpg/"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/ai-hakoniwa-islands</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/ai-hakoniwa-islands"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/ai-hakoniwa-islands"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/ai-hakoniwa-islands</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/ai-hakoniwa-islands"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/ai-hakoniwa-islands"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/kido-babel-tower</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/kido-babel-tower"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/kido-babel-tower"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/kido-babel-tower</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/kido-babel-tower"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/kido-babel-tower"/>
+  </url>
 </urlset>

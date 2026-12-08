@@ -122,6 +122,11 @@ dd a,
   scrollbar-width: none;
 }
 .nav-links::-webkit-scrollbar { display: none; }
+/* PC幅ではジャンルが増えても隠れないよう折り返す（スマホは従来どおり横スクロール） */
+@media (min-width: 721px) {
+  .nav-links { flex-wrap: wrap; overflow-x: visible; }
+  .site-nav a { padding: 8px 10px; }
+}
 .site-nav a {
   color: #cfdfeb;
   font-size: 0.88rem;
