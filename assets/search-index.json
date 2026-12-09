@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "音声バトラー SHIRYU",
+   "u": "/games/voice-battler-shiryu",
+   "i": "/assets/capsules/small/voice-battler-shiryu.webp",
+   "k": "アクション 音声操作 バトル Windows"
+  },
+  {
+   "t": "カルミ",
+   "u": "/games/karmi",
+   "i": "/assets/capsules/small/karmi.webp",
+   "k": "ストラテジー 領地争奪 オンライン対戦 Windows Android"
+  },
+  {
    "t": "起動バベルタワー",
    "u": "/games/kido-babel-tower",
    "i": "/assets/capsules/small/kido-babel-tower.webp",
@@ -109,6 +121,18 @@
   }
  ],
  "en": [
+  {
+   "t": "VOICE BATTLER SHIRYU",
+   "u": "/en/games/voice-battler-shiryu",
+   "i": "/assets/capsules/small/voice-battler-shiryu.webp",
+   "k": "Action Voice control Battle Windows"
+  },
+  {
+   "t": "Karmi",
+   "u": "/en/games/karmi",
+   "i": "/assets/capsules/small/karmi.webp",
+   "k": "Strategy Territory Online multiplayer Windows Android"
+  },
   {
    "t": "KIDO BABEL TOWER",
    "u": "/en/games/kido-babel-tower",
