@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /tools/
-
-Sitemap: https://indie-games-kakurega.pages.dev/sitemap.xml
