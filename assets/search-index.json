@@ -1,6 +1,24 @@
 {
  "ja": [
   {
+   "t": "海を飛べ！『ドルフィンクルーズ！』",
+   "u": "/games/dolphin-cruise",
+   "i": "/assets/capsules/dolphin-cruise.jpg",
+   "k": "アクション イルカ 海 スピード 短編 スマホ対応"
+  },
+  {
+   "t": "ドレインシューティング",
+   "u": "/games/drain-shooting",
+   "i": "/assets/capsules/drain-shooting.jpg",
+   "k": "シューティング 吸い込み 弾幕 サバイバル 短編 ブラウザ"
+  },
+  {
+   "t": "Rope Rush 100",
+   "u": "/games/rope-rush-100",
+   "i": "/assets/capsules/rope-rush-100.jpg",
+   "k": "アクション ロープ スピード ランキング 短編 スマホ対応"
+  },
+  {
    "t": "紙折りパーフェクト",
    "u": "/games/paper-fold-perfect",
    "i": "/assets/capsules/small/paper-fold-perfect.jpg",
@@ -17,12 +35,6 @@
    "u": "/games/fair-share-slice",
    "i": "/assets/capsules/small/fair-share-slice.jpg",
    "k": "パズル ケーキ 精密採点 デイリー 短編 登録不要"
-  },
-  {
-   "t": "ネクロマンサー：アンデッドロード",
-   "u": "/games/necromancer-undead-lord",
-   "i": "/assets/capsules/small/necromancer-undead-lord.jpg",
-   "k": "RPG ダークファンタジー ネクロマンサー 育成 アクション スマホ対応"
   },
   {
    "t": "音声バトラー SHIRYU",
@@ -47,6 +59,18 @@
    "u": "/games/kido-babel-tower",
    "i": "/assets/capsules/small/kido-babel-tower.jpg",
    "k": "RPG ロボット 育成 オートバトル 登録不要"
+  },
+  {
+   "t": "INDIE Live Expo 2026.12.1まとめ｜大賞は『Titanium Court』、声だけで運転を教える妹シムも",
+   "u": "/articles/indie-live-expo-2026-12-1",
+   "i": "/assets/eyecatch/indie-live-expo-2026-12-1.jpg",
+   "k": ""
+  },
+  {
+   "t": "The Game Awards 2026は日本時間12月11日午前9時30分から｜インディー部門の見どころと視聴ガイド",
+   "u": "/articles/the-game-awards-2026-watch-guide",
+   "i": "/assets/eyecatch/the-game-awards-2026-watch-guide.webp",
+   "k": ""
   },
   {
    "t": "The Game Awards 2026 インディー部門ノミネート全10作まとめ｜受賞作は12月11日追記",
@@ -847,6 +871,12 @@
    "k": "精密採点で100%を目指す"
   },
   {
+   "t": "シューティング",
+   "u": "/shooting/",
+   "i": "/assets/capsules/small/drain-shooting.webp",
+   "k": "敵を倒してレベルアップ"
+  },
+  {
    "t": "RPG",
    "u": "/rpg/",
    "i": "/assets/capsules/small/kido-babel-tower.webp",
@@ -854,6 +884,24 @@
   }
  ],
  "en": [
+  {
+   "t": "Dolphin Cruise!",
+   "u": "/en/games/dolphin-cruise",
+   "i": "/assets/capsules/dolphin-cruise.jpg",
+   "k": "Action Dolphin Ocean Speed Short Mobile OK"
+  },
+  {
+   "t": "Drain Shooting",
+   "u": "/en/games/drain-shooting",
+   "i": "/assets/capsules/drain-shooting.jpg",
+   "k": "Shooting Absorb Bullet hell Survival Short Browser"
+  },
+  {
+   "t": "Rope Rush 100",
+   "u": "/en/games/rope-rush-100",
+   "i": "/assets/capsules/rope-rush-100.jpg",
+   "k": "Action Rope Speed Ranking Short Mobile OK"
+  },
   {
    "t": "Paper Fold Perfect",
    "u": "/en/games/paper-fold-perfect",
@@ -871,12 +919,6 @@
    "u": "/en/games/fair-share-slice",
    "i": "/assets/capsules/small/fair-share-slice.jpg",
    "k": "Puzzle Cake Precision scoring Daily Short No sign-up"
-  },
-  {
-   "t": "Necromancer: Undead Lord",
-   "u": "/en/games/necromancer-undead-lord",
-   "i": "/assets/capsules/small/necromancer-undead-lord.jpg",
-   "k": "RPG Dark fantasy Necromancer Raising Action Smartphone"
   },
   {
    "t": "VOICE BATTLER SHIRYU",
@@ -901,6 +943,18 @@
    "u": "/en/games/kido-babel-tower",
    "i": "/assets/capsules/small/kido-babel-tower.jpg",
    "k": "RPG Robots Raising Auto battle No sign-up"
+  },
+  {
+   "t": "INDIE Live Expo 2026.12.1 Recap: 'Titanium Court' Takes the Grand Prize, 150+ Indie Games Shown",
+   "u": "/en/articles/indie-live-expo-2026-12-1",
+   "i": "/assets/eyecatch/indie-live-expo-2026-12-1-en.jpg",
+   "k": ""
+  },
+  {
+   "t": "The Game Awards 2026 starts December 11 at 9:30 AM JST | Indie highlights and how to watch",
+   "u": "/en/articles/the-game-awards-2026-watch-guide",
+   "i": "/assets/eyecatch/the-game-awards-2026-watch-guide-en.webp",
+   "k": ""
   },
   {
    "t": "The Game Awards 2026 Indie Nominees: All 10 Games in the Two Indie Categories",
@@ -1711,6 +1765,12 @@
    "u": "/en/puzzle/",
    "i": "/assets/capsules/small/paper-fold-perfect.webp",
    "k": "Aim for 100% with precision scoring"
+  },
+  {
+   "t": "Shooting",
+   "u": "/en/shooting/",
+   "i": "/assets/capsules/small/drain-shooting.webp",
+   "k": "Defeat enemies and level up"
   },
   {
    "t": "RPG",
