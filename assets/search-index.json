@@ -3,240 +3,1720 @@
   {
    "t": "紙折りパーフェクト",
    "u": "/games/paper-fold-perfect",
-   "i": "/assets/capsules/small/paper-fold-perfect.webp",
+   "i": "/assets/capsules/small/paper-fold-perfect.jpg",
    "k": "パズル 折り紙 精密採点 デイリー スマホ対応 登録不要"
   },
   {
    "t": "ビール注ぎ名人",
    "u": "/games/beer-pour-master",
-   "i": "/assets/capsules/small/beer-pour-master.webp",
+   "i": "/assets/capsules/small/beer-pour-master.jpg",
    "k": "パズル ビール 精密採点 デイリー 短編 登録不要"
   },
   {
    "t": "均等取り分け名人",
    "u": "/games/fair-share-slice",
-   "i": "/assets/capsules/small/fair-share-slice.webp",
+   "i": "/assets/capsules/small/fair-share-slice.jpg",
    "k": "パズル ケーキ 精密採点 デイリー 短編 登録不要"
   },
   {
    "t": "ネクロマンサー：アンデッドロード",
    "u": "/games/necromancer-undead-lord",
-   "i": "/assets/capsules/small/necromancer-undead-lord.webp",
+   "i": "/assets/capsules/small/necromancer-undead-lord.jpg",
    "k": "RPG ダークファンタジー ネクロマンサー 育成 アクション スマホ対応"
   },
   {
    "t": "音声バトラー SHIRYU",
    "u": "/games/voice-battler-shiryu",
-   "i": "/assets/capsules/small/voice-battler-shiryu.webp",
+   "i": "/assets/capsules/small/voice-battler-shiryu.jpg",
    "k": "アクション 音声操作 紙模型 マイク キーボード対応"
   },
   {
    "t": "カルミ（Karmi）",
    "u": "/games/karmi",
-   "i": "/assets/capsules/small/karmi.webp",
+   "i": "/assets/capsules/small/karmi.jpg",
    "k": "シミュレーション RTS ファンタジー オンライン対戦 スマホ対応"
-  },
-  {
-   "t": "起動バベルタワー",
-   "u": "/games/kido-babel-tower",
-   "i": "/assets/capsules/small/kido-babel-tower.webp",
-   "k": "RPG ロボット 育成 オートバトル 登録不要"
   },
   {
    "t": "AI箱庭諸島ワールド",
    "u": "/games/ai-hakoniwa-islands",
-   "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.jpg",
    "k": "シミュレーション 箱庭 島育成 オンライン"
   },
   {
-   "t": "ブラウザで遊べる無料の脱出ゲームおすすめ｜ダウンロード不要・スマホOK",
-   "u": "/articles/escape-games-browser-free",
+   "t": "起動バベルタワー",
+   "u": "/games/kido-babel-tower",
+   "i": "/assets/capsules/small/kido-babel-tower.jpg",
+   "k": "RPG ロボット 育成 オートバトル 登録不要"
+  },
+  {
+   "t": "The Game Awards 2026 インディー部門ノミネート全10作まとめ｜受賞作は12月11日追記",
+   "u": "/articles/the-game-awards-2026-indie-nominees",
+   "i": "/assets/eyecatch/the-game-awards-2026-indie-nominees.webp",
    "k": ""
   },
   {
-   "t": "ブラウザで遊べる謎解きゲーム無料おすすめ｜登録不要ですぐ遊べる",
-   "u": "/articles/nazotoki-games-browser",
+   "t": "Steam Deck インディーゲームおすすめ5選｜全作「確認済み」で携帯プレイに向く名作",
+   "u": "/articles/steam-deck-indie-games",
+   "i": "/assets/eyecatch/steam-deck-indie-games.webp",
    "k": ""
   },
   {
-   "t": "フリーゲームのホラーおすすめ｜ブラウザで無料・ダウンロードなしで遊べる",
-   "u": "/articles/free-horror-games-browser",
+   "t": "猫のインディーゲームおすすめ5選｜話題のMewgenicsから癒やし系まで",
+   "u": "/articles/cat-indie-games",
+   "i": "/assets/eyecatch/cat-indie-games.webp",
    "k": ""
   },
   {
-   "t": "『幽霊エレベーターからの脱出』攻略｜紫の手帳と3桁ダイヤルの考え方",
-   "u": "/articles/ghost-elevator-walkthrough",
+   "t": "釣りのインディーゲームおすすめ5選｜のんびり派もやり込み派も楽しめる名作",
+   "u": "/articles/fishing-indie-games",
+   "i": "/assets/eyecatch/fishing-indie-games.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説",
+   "u": "/articles/steam-awards-2026-voting-guide",
+   "i": "/assets/eyecatch/steam-awards-2026-voting-guide.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam セール・フェス 2027 日程一覧｜上半期（1〜7月）の確定スケジュール",
+   "u": "/articles/steam-2027-schedule",
+   "i": "/assets/eyecatch/steam-2027-schedule.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲーム 2027 新作5選｜Steamで発売予定の注目作",
+   "u": "/articles/indie-games-2027-new-releases",
+   "i": "/assets/eyecatch/indie-games-2027-new-releases.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam ウィンターセール2026 インディー注目作5選｜セールで買いたい名作",
+   "u": "/articles/steam-winter-sale-2026-indie-picks",
+   "i": "/assets/eyecatch/steam-winter-sale-2026-indie-picks.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのボードゲームおすすめ5選｜テーブルで遊ぶ楽しさの名作",
+   "u": "/articles/indie-board-game-recommendations",
+   "i": "/assets/eyecatch/indie-board-game-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのサンドボックスおすすめ5選｜掘る・作る・育てる名作",
+   "u": "/articles/indie-sandbox-recommendations",
+   "i": "/assets/eyecatch/indie-sandbox-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "探偵・推理インディーゲームおすすめ5選｜謎を解く楽しさが詰まったSteamの名作",
+   "u": "/articles/indie-detective-mystery-recommendations",
+   "i": "/assets/eyecatch/indie-detective-mystery-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "ブラウザで無料で遊べるインディーゲームおすすめ5選｜インストール不要",
+   "u": "/articles/free-browser-indie-games",
+   "i": "/assets/eyecatch/free-browser-indie-games.webp",
+   "k": ""
+  },
+  {
+   "t": "X広告でインディーゲームを宣伝する方法｜種類・予算・ターゲティング・効果測定の実践ガイド",
+   "u": "/articles/x-ads-game-promotion-guide",
+   "i": "/assets/eyecatch/x-ads-game-promotion-guide.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームを配信者に依頼した後の進め方｜返信・キー・日程・配信後のお礼まで",
+   "u": "/articles/game-streamer-request-followup",
+   "i": "/assets/eyecatch/game-streamer-request-followup.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの経営・タイクーンおすすめ5選｜会社を育てる名作",
+   "u": "/articles/indie-management-tycoon-recommendations",
+   "i": "/assets/eyecatch/indie-management-tycoon-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲーム開発のX運用方法｜投稿リズム・プロフィール・返信・分析のやり方",
+   "u": "/articles/game-x-account-operation",
+   "i": "/assets/eyecatch/game-x-account-operation.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのマーケティング方法｜発売前・発売日・発売後の計画の立て方",
+   "u": "/articles/game-marketing-plan",
+   "i": "/assets/eyecatch/game-marketing-plan.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのタワーディフェンスおすすめ5選｜防衛戦の名作",
+   "u": "/articles/indie-tower-defense-recommendations",
+   "i": "/assets/eyecatch/indie-tower-defense-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのコミュニティの作り方｜Discord以外でファンを集める方法",
+   "u": "/articles/game-community-building",
+   "i": "/assets/eyecatch/game-community-building.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの3Dおすすめ5選｜立体世界で遊ぶ名作",
+   "u": "/articles/indie-3d-recommendations",
+   "i": "/assets/eyecatch/indie-3d-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの2Dおすすめ5選｜ドット絵だけじゃない名作",
+   "u": "/articles/indie-2d-recommendations",
+   "i": "/assets/eyecatch/indie-2d-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのドット絵おすすめ5選｜美しいピクセルアートの名作",
+   "u": "/articles/indie-pixel-art-recommendations",
+   "i": "/assets/eyecatch/indie-pixel-art-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの協力プレイおすすめ5選｜ふたりで遊ぶ名作",
+   "u": "/articles/indie-coop-recommendations",
+   "i": "/assets/eyecatch/indie-coop-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの恋愛おすすめ5選｜ときめく名作",
+   "u": "/articles/indie-romance-recommendations",
+   "i": "/assets/eyecatch/indie-romance-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "短時間で遊べるインディーゲームおすすめ5選｜スキマ時間の名作",
+   "u": "/articles/indie-short-games-recommendations",
+   "i": "/assets/eyecatch/indie-short-games-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのビジュアルノベルおすすめ5選｜物語に浸れる名作",
+   "u": "/articles/indie-visual-novel-recommendations",
+   "i": "/assets/eyecatch/indie-visual-novel-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの戦略おすすめ5選｜頭脳戦が楽しい名作",
+   "u": "/articles/indie-strategy-recommendations",
+   "i": "/assets/eyecatch/indie-strategy-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの音楽ゲームおすすめ5選｜リズムで遊ぶ名作",
+   "u": "/articles/indie-rhythm-game-recommendations",
+   "i": "/assets/eyecatch/indie-rhythm-game-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのカードゲームおすすめ5選｜デッキ構築の名作",
+   "u": "/articles/indie-card-game-recommendations",
+   "i": "/assets/eyecatch/indie-card-game-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのシューティングおすすめ5選｜爽快な銃撃戦の名作",
+   "u": "/articles/indie-shooter-recommendations",
+   "i": "/assets/eyecatch/indie-shooter-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲーム開発の勉強方法｜独学・講座・学校の選び方と学習計画",
+   "u": "/articles/game-dev-study-methods",
+   "i": "/assets/eyecatch/game-dev-study-methods.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーズゲームおすすめ5選｜ジャンルを超えた定番の名作",
+   "u": "/articles/indie-games-recommendations",
+   "i": "/assets/eyecatch/indie-games-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの農場おすすめ5選｜作物を育てて暮らす名作",
+   "u": "/articles/indie-farming-recommendations",
+   "i": "/assets/eyecatch/indie-farming-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのアドベンチャーおすすめ5選｜物語に浸れる名作",
+   "u": "/articles/indie-adventure-recommendations",
+   "i": "/assets/eyecatch/indie-adventure-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのシミュレーションおすすめ5選｜作って育てる名作",
+   "u": "/articles/indie-simulation-recommendations",
+   "i": "/assets/eyecatch/indie-simulation-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのサバイバルおすすめ5選｜生き延びる楽しさの名作",
+   "u": "/articles/indie-survival-recommendations",
+   "i": "/assets/eyecatch/indie-survival-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのアクションおすすめ5選｜爽快感で選ぶ名作",
+   "u": "/articles/indie-action-recommendations",
+   "i": "/assets/eyecatch/indie-action-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのメトロイドヴァニアおすすめ5選｜探索が楽しい名作",
+   "u": "/articles/indie-metroidvania-recommendations",
+   "i": "/assets/eyecatch/indie-metroidvania-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamのインディーゲームおすすめ5選｜買って損しない名作",
+   "u": "/articles/indie-games-steam-recommendations",
+   "i": "/assets/eyecatch/indie-games-steam-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの広告は効果があるのか｜X広告・Reddit広告・YouTube広告の使い方と判断基準",
+   "u": "/articles/indie-game-ads-effectiveness",
+   "i": "/assets/eyecatch/indie-game-ads-effectiveness.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの売上を伸ばす方法｜発売後にできる7つの施策",
+   "u": "/articles/grow-indie-game-sales",
+   "i": "/assets/eyecatch/grow-indie-game-sales.webp",
+   "k": ""
+  },
+  {
+   "t": "無料の謎解きゲームおすすめ5選｜0円で遊べるミステリー・パズル",
+   "u": "/articles/free-mystery-puzzle-games",
+   "i": "/assets/eyecatch/free-mystery-puzzle-games.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのホラーおすすめ5選｜怖さの種類別に選ぶ名作",
+   "u": "/articles/indie-horror-recommendations",
+   "i": "/assets/eyecatch/indie-horror-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamのインディーゲーム新作2026｜今年発売の注目作5選",
+   "u": "/articles/steam-indie-new-releases-2026",
+   "i": "/assets/eyecatch/steam-indie-new-releases-2026.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Next Festでウィッシュリストを増やす方法｜参加前後の準備と手順",
+   "u": "/articles/steam-next-fest-wishlist",
+   "i": "/assets/eyecatch/steam-next-fest-wishlist.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発でチームを組む方法｜仲間の見つけ方と役割分担・報酬の決め方",
+   "u": "/articles/indie-game-team-building",
+   "i": "/assets/eyecatch/indie-game-team-building.webp",
+   "k": ""
+  },
+  {
+   "t": "Nintendo Switchのインディーゲームおすすめ5選｜携帯でもテレビでも遊べる名作",
+   "u": "/articles/indie-games-switch-recommendations",
+   "i": "/assets/eyecatch/indie-games-switch-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのプレスへの連絡方法｜記事にしてもらうための送り方とタイミング",
+   "u": "/articles/indie-game-press-outreach",
+   "i": "/assets/eyecatch/indie-game-press-outreach.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのマルチプレイおすすめ5選｜友達と遊べる名作を厳選",
+   "u": "/articles/indie-multiplayer-recommendations",
+   "i": "/assets/eyecatch/indie-multiplayer-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamのカプセルアートの作り方｜サイズ・ルール・目立たせるコツ",
+   "u": "/articles/steam-capsule-art-guide",
+   "i": "/assets/eyecatch/steam-capsule-art-guide.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのクラウドファンディングで宣伝する方法｜支援を集める進め方と注意点",
+   "u": "/articles/game-crowdfunding-promotion",
+   "i": "/assets/eyecatch/game-crowdfunding-promotion.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームの企画の考え方｜作る前に決める5つのこと",
+   "u": "/articles/indie-game-planning",
+   "i": "/assets/eyecatch/indie-game-planning.webp",
+   "k": ""
+  },
+  {
+   "t": "Godotでゲーム開発を始める方法｜初心者が最初にやる手順",
+   "u": "/articles/godot-game-dev-beginners",
+   "i": "/assets/eyecatch/godot-game-dev-beginners.webp",
+   "k": ""
+  },
+  {
+   "t": "Unityで1週間ゲームジャムに参加する方法｜7日間の進め方と提出まで",
+   "u": "/articles/unity-one-week-game-jam",
+   "i": "/assets/eyecatch/unity-one-week-game-jam.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームのモチベーションを維持する方法｜やめずに続ける仕組み",
+   "u": "/articles/indie-game-dev-motivation",
+   "i": "/assets/eyecatch/indie-game-dev-motivation.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのアイデアの出し方｜個人開発で使える発想法と絞り方",
+   "u": "/articles/game-idea-generation",
+   "i": "/assets/eyecatch/game-idea-generation.webp",
+   "k": ""
+  },
+  {
+   "t": "Unityで個人開発を始める方法｜無料で始める手順と最初の1本",
+   "u": "/articles/unity-indie-dev-beginners",
+   "i": "/assets/eyecatch/unity-indie-dev-beginners.webp",
+   "k": ""
+  },
+  {
+   "t": "1人でゲームを作る方法｜個人開発の進め方と外注・時間の使い方",
+   "u": "/articles/solo-indie-game-dev",
+   "i": "/assets/eyecatch/solo-indie-game-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームの成功事例｜売れた作品に共通するポイント",
+   "u": "/articles/indie-game-success-stories",
+   "i": "/assets/eyecatch/indie-game-success-stories.webp",
+   "k": ""
+  },
+  {
+   "t": "独学でゲーム開発を始める方法｜無料で学べる順番と教材",
+   "u": "/articles/self-taught-game-dev",
+   "i": "/assets/eyecatch/self-taught-game-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "プログラミングなしでゲームを作る方法｜ノーコードツールの選び方",
+   "u": "/articles/no-code-game-dev",
+   "i": "/assets/eyecatch/no-code-game-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームの開発期間｜規模別の目安とスケジュールの立て方",
+   "u": "/articles/indie-game-dev-timeline",
+   "i": "/assets/eyecatch/indie-game-dev-timeline.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲーム開発のスコープを絞る方法｜完成させるための削り方",
+   "u": "/articles/game-dev-scope",
+   "i": "/assets/eyecatch/game-dev-scope.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Directで個人開発ゲームを出す方法｜登録料・審査・公開までの手順",
+   "u": "/articles/steam-direct-indie-dev",
+   "i": "/assets/eyecatch/steam-direct-indie-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "RPGツクールで個人開発する方法｜無料体験版からSteam公開まで",
+   "u": "/articles/rpg-maker-indie-dev",
+   "i": "/assets/eyecatch/rpg-maker-indie-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "AIゲーム開発ツール比較｜コード・画像・音楽の選び方",
+   "u": "/articles/ai-game-dev-tools",
+   "i": "/assets/eyecatch/ai-game-dev-tools.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのSNS集客｜フォロワーをプレイヤーに変える方法",
+   "u": "/articles/game-sns-marketing",
+   "i": "/assets/eyecatch/game-sns-marketing.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのGIFでX宣伝｜短いループ動画で見つけてもらう方法",
+   "u": "/articles/game-gif-promotion-x",
+   "i": "/assets/eyecatch/game-gif-promotion-x.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのDiscordコミュニティの作り方｜集めて育てる運営のコツ",
+   "u": "/articles/indie-game-discord-community",
+   "i": "/assets/eyecatch/indie-game-discord-community.webp",
+   "k": ""
+  },
+  {
+   "t": "itch.ioの無料インディーゲームおすすめ5選｜0円で遊べる名作",
+   "u": "/articles/free-indie-games-on-itch-io",
+   "i": "/assets/eyecatch/free-indie-games-on-itch-io.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのYouTube宣伝｜動画とShortsで見つけてもらう方法",
+   "u": "/articles/indie-game-youtube-promotion",
+   "i": "/assets/eyecatch/indie-game-youtube-promotion.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのデモを公開して宣伝する方法｜体験版で遊んでもらうまでの手順",
+   "u": "/articles/game-demo-promotion",
+   "i": "/assets/eyecatch/game-demo-promotion.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamのセールでインディーゲームを売る方法｜割引・露出・タイミングの考え方",
+   "u": "/articles/steam-indie-game-sales",
+   "i": "/assets/eyecatch/steam-indie-game-sales.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamの無料インディーゲームおすすめ5選｜0円で遊べる名作",
+   "u": "/articles/free-indie-games-on-steam",
+   "i": "/assets/eyecatch/free-indie-games-on-steam.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのTikTok宣伝｜短い動画で見つけてもらう方法",
+   "u": "/articles/indie-game-tiktok-promotion",
+   "i": "/assets/eyecatch/indie-game-tiktok-promotion.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発で売れやすいゲームのジャンル｜規模・開発期間・見つけやすさで選ぶ",
+   "u": "/articles/profitable-indie-game-genres",
+   "i": "/assets/eyecatch/profitable-indie-game-genres.webp",
+   "k": ""
+  },
+  {
+   "t": "インディー放置ゲームおすすめ5選｜スキマ時間に育てる、無料で遊べる作品も",
+   "u": "/articles/indie-idle-games-recommendations",
+   "i": "/assets/eyecatch/indie-idle-games-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームの開発日誌で宣伝する方法｜読まれる devlog の書き方と届け方",
+   "u": "/articles/game-devlog-promotion",
+   "i": "/assets/eyecatch/game-devlog-promotion.webp",
+   "k": ""
+  },
+  {
+   "t": "Godotで個人開発する方法｜無料エンジンで小さく作って公開するまで",
+   "u": "/articles/godot-indie-dev",
+   "i": "/assets/eyecatch/godot-indie-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームでよくある失敗と回避策｜つまずきやすい5つのパターン",
+   "u": "/articles/indie-game-dev-failures",
+   "i": "/assets/eyecatch/indie-game-dev-failures.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのパズルおすすめ5選｜頭を使う名作をSteamで探す",
+   "u": "/articles/indie-puzzle-recommendations",
+   "i": "/assets/eyecatch/indie-puzzle-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較",
+   "u": "/articles/unity-vs-godot-indie-dev",
+   "i": "/assets/eyecatch/unity-vs-godot-indie-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームのプレスキット作り方｜必要な素材とメディアへの送り方",
+   "u": "/articles/game-press-kit-guide",
+   "i": "/assets/eyecatch/game-press-kit-guide.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのローグライクおすすめ5選｜何度も遊べる名作を厳選",
+   "u": "/articles/indie-roguelike-recommendations",
+   "i": "/assets/eyecatch/indie-roguelike-recommendations.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲーム開発エンジンの選び方｜初心者が最初に選ぶときの判断軸",
+   "u": "/articles/choose-game-engine-beginners",
+   "i": "/assets/eyecatch/choose-game-engine-beginners.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金",
+   "u": "/articles/indie-game-dev-costs",
+   "i": "/assets/eyecatch/indie-game-dev-costs.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームトレーラーの作り方｜最初の数秒で伝える構成と公開までの手順",
+   "u": "/articles/how-to-make-game-trailer",
+   "i": "/assets/eyecatch/how-to-make-game-trailer.webp",
+   "k": ""
+  },
+  {
+   "t": "自作ゲームを公開する場所の選び方｜Steam・itch.io・スマホ・ブラウザの比較",
+   "u": "/articles/choose-where-to-publish-game",
+   "i": "/assets/eyecatch/choose-where-to-publish-game.webp",
+   "k": ""
+  },
+  {
+   "t": "無料でできるゲーム宣伝まとめ｜公開前・公開時・公開後にやることチェックリスト",
+   "u": "/articles/free-game-promotion-methods",
+   "i": "/assets/eyecatch/free-game-promotion-methods.webp",
+   "k": ""
+  },
+  {
+   "t": "itch.ioとは｜無料で遊べる・公開できるインディーゲームの場の使い方と安全性",
+   "u": "/articles/what-is-itch-io",
+   "i": "/assets/eyecatch/what-is-itch-io.webp",
+   "k": ""
+  },
+  {
+   "t": "itch.ioとは？初心者向け解説と新作・デモ特集フェスティバル（2027年2月下旬）",
+   "u": "/articles/itch-io-new-games-demos-festival",
+   "i": "/assets/eyecatch/itch-io-new-games-demos-festival.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamのリリース審査が変更｜最低動作環境の申告が必須に、ビルド審査は最大12営業日",
+   "u": "/articles/steam-release-review-changes",
+   "i": "/assets/eyecatch/steam-release-review-changes.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲーム開発初心者が最初にやること｜始める前の準備と最初の1週間の進め方",
+   "u": "/articles/game-dev-beginner-first-steps",
+   "i": "/assets/eyecatch/game-dev-beginner-first-steps.webp",
+   "k": ""
+  },
+  {
+   "t": "AIでゲームを作る方法｜企画から公開までの実践ワークフロー",
+   "u": "/articles/make-games-with-ai-workflow",
+   "i": "/assets/eyecatch/make-games-with-ai-workflow.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの収益化の設計｜価格設定と無料から有料への導線",
+   "u": "/articles/indie-game-monetization-strategy",
+   "i": "/assets/eyecatch/indie-game-monetization-strategy.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamでゲームを宣伝する方法｜Steam内とSteam外の宣伝を整理する",
+   "u": "/articles/steam-promotion-methods",
+   "i": "/assets/eyecatch/steam-promotion-methods.webp",
+   "k": ""
+  },
+  {
+   "t": "itch.ioで自作ゲームを公開する方法｜無料・審査なしの手順と設定",
+   "u": "/articles/publish-game-on-itch-io",
+   "i": "/assets/eyecatch/publish-game-on-itch-io.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲーム初心者の最初の一本の選び方｜ジャンル・規模・ツールの判断軸",
+   "u": "/articles/indie-game-dev-for-beginners",
+   "i": "/assets/eyecatch/indie-game-dev-for-beginners.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamウィッシュリストとは｜仕組み・通知・表示への影響を公式情報だけで解説",
+   "u": "/articles/what-is-steam-wishlist",
+   "i": "/assets/eyecatch/what-is-steam-wishlist.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamストアページの作り方｜Coming Soon公開までの手順と必須項目",
+   "u": "/articles/steam-store-page-guide",
+   "i": "/assets/eyecatch/steam-store-page-guide.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのマーケティング設計｜認知から購入までの流れと無料施策の優先順位",
+   "u": "/articles/indie-game-marketing",
+   "i": "/assets/eyecatch/indie-game-marketing.webp",
+   "k": ""
+  },
+  {
+   "t": "Xで自作ゲームを宣伝する方法｜フォロワーを増やす投稿の型",
+   "u": "/articles/x-promote-indie-game",
+   "i": "/assets/eyecatch/x-promote-indie-game.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームジャム初心者の参加方法｜初めての1週間の進め方",
+   "u": "/articles/game-jam-beginner",
+   "i": "/assets/eyecatch/game-jam-beginner.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲーム開発で完成しない原因と対策｜小さく作って終わらせる方法",
+   "u": "/articles/finish-your-game",
+   "i": "/assets/eyecatch/finish-your-game.webp",
+   "k": ""
+  },
+  {
+   "t": "『アノマラスシティ』ウィッシュリスト1万件突破、体験版Ver.1.7公開｜SCP×クトゥルフ風の探索ADV",
+   "u": "/articles/anomalous-city-demo",
+   "i": "/assets/eyecatch/anomalous-city-demo.webp",
+   "k": ""
+  },
+  {
+   "t": "インディーズゲームとは｜定義・特徴・歴史・代表作と探し方",
+   "u": "/articles/what-is-indie-game",
+   "i": "/assets/eyecatch/what-is-indie-game.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Next Festとは？デモの探し方と参加方法｜おすすめの見つけ方",
+   "u": "/articles/steam-next-fest",
+   "i": "/assets/eyecatch/steam-next-fest.webp",
+   "k": ""
+  },
+  {
+   "t": "ゲームを実況者・配信者に遊んでもらう方法｜依頼メールの書き方とキーの渡し方",
+   "u": "/articles/how-to-ask-streamers",
+   "i": "/assets/eyecatch/how-to-ask-streamers.webp",
+   "k": ""
+  },
+  {
+   "t": "Steamウィッシュリストを増やす方法｜Coming SoonからNext Festまでの手順",
+   "u": "/articles/steam-wishlist-grow",
+   "i": "/assets/eyecatch/steam-wishlist-grow.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す",
+   "u": "/articles/why-indie-games-dont-sell",
+   "i": "/assets/eyecatch/why-indie-games-dont-sell.webp",
+   "k": ""
+  },
+  {
+   "t": "自作ゲームを遊んでもらう方法｜試してもらうまでの導線づくり",
+   "u": "/articles/get-people-to-play-your-game",
+   "i": "/assets/eyecatch/get-people-to-play-your-game.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発でゲームを作る始め方｜5ステップと最初におすすめのジャンル",
+   "u": "/articles/how-to-start-indie-game-dev",
+   "i": "/assets/eyecatch/how-to-start-indie-game-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "AIを使った個人ゲーム開発｜工程別の活用法と注意点まとめ",
+   "u": "/articles/ai-indie-game-dev",
+   "i": "/assets/eyecatch/ai-indie-game-dev.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理する",
+   "u": "/articles/indie-game-revenue",
+   "i": "/assets/eyecatch/indie-game-revenue.webp",
+   "k": ""
+  },
+  {
+   "t": "『Amiko Legends』Steamプレイテスト実施中｜脱出×モンスター収集RPG、早期アクセスは2026年内予定",
+   "u": "/articles/amiko-legends",
+   "i": "/assets/eyecatch/amiko-legends.webp",
+   "k": ""
+  },
+  {
+   "t": "『タスクバー＆ドラゴンズ』12月23日早期アクセス開始｜デスクトップ常駐型・放置ディフェンス",
+   "u": "/articles/taskbar-dragons-early-access",
+   "i": "/assets/eyecatch/taskbar-dragons-early-access.webp",
+   "k": ""
+  },
+  {
+   "t": "『Terra Machina』12月14日に正式リリース｜掘るほど工場が育つ2D採掘＆工場建設",
+   "u": "/articles/terra-machina-release",
+   "i": "/assets/eyecatch/terra-machina-release.webp",
+   "k": ""
+  },
+  {
+   "t": "透明麻雀とは｜相手の手牌が見える麻雀を、運営の作品として紹介します",
+   "u": "/articles/toumei-mahjong-intro",
+   "i": "/assets/eyecatch/toumei-mahjong-intro.webp",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームの公開先の選び方｜ブラウザ公開の3サイトと、掲載の出し方",
+   "u": "/articles/where-to-publish-indie-games",
+   "i": "/assets/eyecatch/where-to-publish-indie-games.webp",
+   "k": ""
+  },
+  {
+   "t": "週間ランキングの読み方｜「プレイ開始数」の意味と、数字の決め方",
+   "u": "/articles/how-to-read-weekly-ranking",
+   "i": "/assets/eyecatch/how-to-read-weekly-ranking.webp",
+   "k": ""
+  },
+  {
+   "t": "ホラーゲームの怖さは5種類｜驚かし・違和感・雰囲気・緊張感・後味",
+   "u": "/articles/types-of-horror-fear",
+   "i": "/assets/eyecatch/types-of-horror-fear.webp",
+   "k": ""
+  },
+  {
+   "t": "スマホで遊べる無料ブラウザゲーム｜アプリ不要で今すぐ遊べる2本と選び方",
+   "u": "/articles/browser-games-on-smartphone",
+   "i": "/assets/eyecatch/browser-games-on-smartphone.webp",
    "k": ""
   },
   {
    "t": "脱出ゲーム初心者の選び方｜所要時間・難易度・ヒントの見方",
    "u": "/articles/escape-games-for-beginners",
+   "i": "/assets/eyecatch/escape-games-for-beginners.webp",
    "k": ""
   },
   {
    "t": "自作ゲームを遊んでもらう方法と、掲載・週間ランキングの仕組み",
    "u": "/articles/promote-your-indie-game",
+   "i": "/assets/eyecatch/promote-your-indie-game.webp",
    "k": ""
   },
   {
    "t": "じっくり遊べる30分〜1時間のホラー・謎解きゲーム集",
    "u": "/articles/horror-games-30-to-60-minutes",
+   "i": "/assets/eyecatch/horror-games-30-to-60-minutes.webp",
    "k": ""
   },
   {
    "t": "ジャンプスケアなしのホラーゲーム集",
    "u": "/articles/no-jump-scare-horror-games",
+   "i": "/assets/eyecatch/no-jump-scare-horror-games.webp",
    "k": ""
   },
   {
    "t": "5分・10分で終わる短編ホラーゲーム集",
    "u": "/articles/short-horror-games",
+   "i": "/assets/eyecatch/short-horror-games.webp",
    "k": ""
   },
   {
    "t": "スマホで遊べるホラーゲーム集",
    "u": "/articles/horror-games-on-smartphone",
-   "k": ""
-  },
-  {
-   "t": "実況OKのホラーゲームまとめ＋権利確認のしかた",
-   "u": "/articles/horror-games-streaming-ok",
+   "i": "/assets/eyecatch/horror-games-on-smartphone.webp",
    "k": ""
   },
   {
    "t": "ホラー",
    "u": "/horror/",
+   "i": "/assets/eyecatch/shelf-horror.webp",
    "k": "和風・異変探し・心理ホラー"
   },
   {
    "t": "脱出・謎解き",
    "u": "/escape/",
+   "i": "/assets/eyecatch/shelf-escape.webp",
    "k": "一室脱出からWeb謎解きまで"
+  },
+  {
+   "t": "シミュレーション",
+   "u": "/simulation/",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
+   "k": "箱庭・島育成をじっくり"
+  },
+  {
+   "t": "アクション",
+   "u": "/action/",
+   "i": "/assets/capsules/small/voice-battler-shiryu.webp",
+   "k": "声で遊ぶものから王道アクションまで"
+  },
+  {
+   "t": "パズル",
+   "u": "/puzzle/",
+   "i": "/assets/capsules/small/paper-fold-perfect.webp",
+   "k": "精密採点で100%を目指す"
+  },
+  {
+   "t": "RPG",
+   "u": "/rpg/",
+   "i": "/assets/capsules/small/kido-babel-tower.webp",
+   "k": "育成・バトル・冒険"
   }
  ],
  "en": [
   {
    "t": "Paper Fold Perfect",
    "u": "/en/games/paper-fold-perfect",
-   "i": "/assets/capsules/small/paper-fold-perfect.webp",
+   "i": "/assets/capsules/small/paper-fold-perfect.jpg",
    "k": "Puzzle Origami Precision scoring Daily Mobile OK No sign-up"
   },
   {
    "t": "Beer Pour Master",
    "u": "/en/games/beer-pour-master",
-   "i": "/assets/capsules/small/beer-pour-master.webp",
+   "i": "/assets/capsules/small/beer-pour-master.jpg",
    "k": "Puzzle Beer Precision scoring Daily Short No sign-up"
   },
   {
    "t": "Fair Share Slice",
    "u": "/en/games/fair-share-slice",
-   "i": "/assets/capsules/small/fair-share-slice.webp",
+   "i": "/assets/capsules/small/fair-share-slice.jpg",
    "k": "Puzzle Cake Precision scoring Daily Short No sign-up"
   },
   {
    "t": "Necromancer: Undead Lord",
    "u": "/en/games/necromancer-undead-lord",
-   "i": "/assets/capsules/small/necromancer-undead-lord.webp",
-   "k": "RPG dark fantasy necromancer raising action smartphone"
+   "i": "/assets/capsules/small/necromancer-undead-lord.jpg",
+   "k": "RPG Dark fantasy Necromancer Raising Action Smartphone"
   },
   {
    "t": "VOICE BATTLER SHIRYU",
    "u": "/en/games/voice-battler-shiryu",
-   "i": "/assets/capsules/small/voice-battler-shiryu.webp",
+   "i": "/assets/capsules/small/voice-battler-shiryu.jpg",
    "k": "Action Voice controls Papercraft Microphone Keyboard OK"
   },
   {
    "t": "Karmi",
    "u": "/en/games/karmi",
-   "i": "/assets/capsules/small/karmi.webp",
+   "i": "/assets/capsules/small/karmi.jpg",
    "k": "Simulation RTS Fantasy Online multiplayer Mobile OK"
-  },
-  {
-   "t": "KIDO BABEL TOWER",
-   "u": "/en/games/kido-babel-tower",
-   "i": "/assets/capsules/small/kido-babel-tower.webp",
-   "k": "RPG Robots Raising Auto battle No sign-up"
   },
   {
    "t": "AI Hakoniwa Islands World",
    "u": "/en/games/ai-hakoniwa-islands",
-   "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.jpg",
    "k": "Simulation Sandbox Island building Online"
   },
   {
-   "t": "Free Browser Escape Games: No Download, No Sign-Up",
-   "u": "/en/articles/escape-games-browser-free",
+   "t": "KIDO BABEL TOWER",
+   "u": "/en/games/kido-babel-tower",
+   "i": "/assets/capsules/small/kido-babel-tower.jpg",
+   "k": "RPG Robots Raising Auto battle No sign-up"
+  },
+  {
+   "t": "The Game Awards 2026 Indie Nominees: All 10 Games in the Two Indie Categories",
+   "u": "/en/articles/the-game-awards-2026-indie-nominees",
+   "i": "/assets/eyecatch/the-game-awards-2026-indie-nominees-en.webp",
    "k": ""
   },
   {
-   "t": "Free Mystery and Puzzle Games in Your Browser: No Sign-Up Needed",
-   "u": "/en/articles/nazotoki-games-browser",
+   "t": "Best Indie Games on Steam Deck: 5 Picks That Are All Steam Deck Verified",
+   "u": "/en/articles/steam-deck-indie-games",
+   "i": "/assets/eyecatch/steam-deck-indie-games-en.webp",
    "k": ""
   },
   {
-   "t": "Free Horror Games in Your Browser: No Download Required",
-   "u": "/en/articles/free-horror-games-browser",
+   "t": "Best Cat Indie Games: 5 Picks from Mewgenics to Cozy Adventures",
+   "u": "/en/articles/cat-indie-games",
+   "i": "/assets/eyecatch/cat-indie-games-en.webp",
    "k": ""
   },
   {
-   "t": "Escape from the Ghost Elevator: How to Think About the Notebook Dial",
-   "u": "/en/articles/ghost-elevator-walkthrough",
+   "t": "Best Indie Fishing Games: 5 Picks for Relaxed and Dedicated Anglers",
+   "u": "/en/articles/fishing-indie-games",
+   "i": "/assets/eyecatch/fishing-indie-games-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Awards 2026 Voting Guide: Dates, All 14 Categories & How to Vote",
+   "u": "/en/articles/steam-awards-2026-voting-guide",
+   "i": "/assets/eyecatch/steam-awards-2026-voting-guide-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Sale & Fest Schedule 2027: Confirmed Dates for January–July",
+   "u": "/en/articles/steam-2027-schedule",
+   "i": "/assets/eyecatch/steam-2027-schedule-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Indie Games 2027 New Releases: 5 Upcoming Steam Picks",
+   "u": "/en/articles/indie-games-2027-new-releases",
+   "i": "/assets/eyecatch/indie-games-2027-new-releases-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Games to Grab in the Steam Winter Sale 2026: 5 Picks",
+   "u": "/en/articles/steam-winter-sale-2026-indie-picks",
+   "i": "/assets/eyecatch/steam-winter-sale-2026-indie-picks-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Board Games: 5 Picks for Tabletop Fun",
+   "u": "/en/articles/indie-board-game-recommendations",
+   "i": "/assets/eyecatch/indie-board-game-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Sandbox Games: 5 Picks to Dig, Build and Grow",
+   "u": "/en/articles/indie-sandbox-recommendations",
+   "i": "/assets/eyecatch/indie-sandbox-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Detective & Mystery Games | Top Picks on Steam",
+   "u": "/en/articles/indie-detective-mystery-recommendations",
+   "i": "/assets/eyecatch/indie-detective-mystery-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Free Indie Games You Can Play in Your Browser | No Downloads Needed",
+   "u": "/en/articles/free-browser-indie-games",
+   "i": "/assets/eyecatch/free-browser-indie-games-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Promote an Indie Game with X Ads | Formats, Budget, Targeting, and Measurement",
+   "u": "/en/articles/x-ads-game-promotion-guide",
+   "i": "/assets/eyecatch/x-ads-game-promotion-guide-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What to Do After Asking a Streamer to Play Your Game | Replies, Keys, Schedule & Thanks",
+   "u": "/en/articles/game-streamer-request-followup",
+   "i": "/assets/eyecatch/game-streamer-request-followup-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Management & Tycoon Games | Build Your Business Empire",
+   "u": "/en/articles/indie-management-tycoon-recommendations",
+   "i": "/assets/eyecatch/indie-management-tycoon-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Run an X Account for Game Development | Posting Rhythm, Profile, Replies, and Analytics",
+   "u": "/en/articles/game-x-account-operation",
+   "i": "/assets/eyecatch/game-x-account-operation-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Game Marketing Methods: How to Plan Before, During, and After Launch",
+   "u": "/en/articles/game-marketing-plan",
+   "i": "/assets/eyecatch/game-marketing-plan-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Tower Defense Games | Great Defense Battles",
+   "u": "/en/articles/indie-tower-defense-recommendations",
+   "i": "/assets/eyecatch/indie-tower-defense-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Build a Game Community Without Discord | Gather Fans on X, Bluesky, Steam, Reddit, and itch.io",
+   "u": "/en/articles/game-community-building",
+   "i": "/assets/eyecatch/game-community-building-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best 3D Indie Games | Masterpieces to Play in a Three-Dimensional World",
+   "u": "/en/articles/indie-3d-recommendations",
+   "i": "/assets/eyecatch/indie-3d-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best 2D Indie Games | Great Picks Beyond Pixel Art",
+   "u": "/en/articles/indie-2d-recommendations",
+   "i": "/assets/eyecatch/indie-2d-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Pixel Art Indie Games | Beautiful Indie Games with Stunning Pixel Art",
+   "u": "/en/articles/indie-pixel-art-recommendations",
+   "i": "/assets/eyecatch/indie-pixel-art-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Co-op Indie Games | Great Picks to Play Together",
+   "u": "/en/articles/indie-coop-recommendations",
+   "i": "/assets/eyecatch/indie-coop-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Romance Games | Heartwarming Picks Worth Playing",
+   "u": "/en/articles/indie-romance-recommendations",
+   "i": "/assets/eyecatch/indie-romance-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Short Indie Games | Masterpieces You Can Finish in a Few Hours",
+   "u": "/en/articles/indie-short-games-recommendations",
+   "i": "/assets/eyecatch/indie-short-games-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Visual Novels | Story-Driven Masterpieces Worth Playing",
+   "u": "/en/articles/indie-visual-novel-recommendations",
+   "i": "/assets/eyecatch/indie-visual-novel-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Strategy Games | Tactical Masterpieces Worth Playing",
+   "u": "/en/articles/indie-strategy-recommendations",
+   "i": "/assets/eyecatch/indie-strategy-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Rhythm Games: 5 Picks to Play to the Beat",
+   "u": "/en/articles/indie-rhythm-game-recommendations",
+   "i": "/assets/eyecatch/indie-rhythm-game-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Card Games: 5 Deck-Building Picks",
+   "u": "/en/articles/indie-card-game-recommendations",
+   "i": "/assets/eyecatch/indie-card-game-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Shooter Games: 5 Picks for Fast-Paced Action",
+   "u": "/en/articles/indie-shooter-recommendations",
+   "i": "/assets/eyecatch/indie-shooter-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Study Game Development: Choosing Self-Study, Courses, and Schools",
+   "u": "/en/articles/game-dev-study-methods",
+   "i": "/assets/eyecatch/game-dev-study-methods-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Games: 5 Timeless Picks Across Genres",
+   "u": "/en/articles/indie-games-recommendations",
+   "i": "/assets/eyecatch/indie-games-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Farming Games: 5 Picks to Grow and Live",
+   "u": "/en/articles/indie-farming-recommendations",
+   "i": "/assets/eyecatch/indie-farming-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Adventure Games: 5 Story-Driven Picks",
+   "u": "/en/articles/indie-adventure-recommendations",
+   "i": "/assets/eyecatch/indie-adventure-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Simulation Games: 5 Picks to Build and Grow",
+   "u": "/en/articles/indie-simulation-recommendations",
+   "i": "/assets/eyecatch/indie-simulation-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Survival Games: 5 Picks for Staying Alive",
+   "u": "/en/articles/indie-survival-recommendations",
+   "i": "/assets/eyecatch/indie-survival-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Action Games: 5 Picks for Fast, Satisfying Combat",
+   "u": "/en/articles/indie-action-recommendations",
+   "i": "/assets/eyecatch/indie-action-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Metroidvania Games: 5 Picks for Exploration Fans",
+   "u": "/en/articles/indie-metroidvania-recommendations",
+   "i": "/assets/eyecatch/indie-metroidvania-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Games on Steam: 5 Must-Play Picks",
+   "u": "/en/articles/indie-games-steam-recommendations",
+   "i": "/assets/eyecatch/indie-games-steam-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Do Ads Work for Indie Games? | X Ads, Reddit Ads & YouTube Ads Guide",
+   "u": "/en/articles/indie-game-ads-effectiveness",
+   "i": "/assets/eyecatch/indie-game-ads-effectiveness-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Grow Indie Game Sales | 7 Post-Launch Strategies That Work",
+   "u": "/en/articles/grow-indie-game-sales",
+   "i": "/assets/eyecatch/grow-indie-game-sales-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Free Mystery & Puzzle Games | Best Free Indie Picks",
+   "u": "/en/articles/free-mystery-puzzle-games",
+   "i": "/assets/eyecatch/free-mystery-puzzle-games-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Horror Games | 5 Picks by Type of Fear",
+   "u": "/en/articles/indie-horror-recommendations",
+   "i": "/assets/eyecatch/indie-horror-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "New Indie Games on Steam in 2026 | 5 Notable Releases",
+   "u": "/en/articles/steam-indie-new-releases-2026",
+   "i": "/assets/eyecatch/steam-indie-new-releases-2026-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Grow Your Steam Wishlist with Steam Next Fest | Before, During, and After",
+   "u": "/en/articles/steam-next-fest-wishlist",
+   "i": "/assets/eyecatch/steam-next-fest-wishlist-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Build a Team for Solo Indie Game Dev | Finding Collaborators, Roles, and Revenue Sharing",
+   "u": "/en/articles/indie-game-team-building",
+   "i": "/assets/eyecatch/indie-game-team-building-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Games on Nintendo Switch | 5 Picks to Play Handheld or on TV",
+   "u": "/en/articles/indie-games-switch-recommendations",
+   "i": "/assets/eyecatch/indie-games-switch-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Contact Press About Your Indie Game | Pitching, Timing, and Follow-Ups",
+   "u": "/en/articles/indie-game-press-outreach",
+   "i": "/assets/eyecatch/indie-game-press-outreach-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Indie Multiplayer Games | 5 Picks to Play with Friends",
+   "u": "/en/articles/indie-multiplayer-recommendations",
+   "i": "/assets/eyecatch/indie-multiplayer-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Make Steam Capsule Art | Sizes, Rules, and Tips to Stand Out",
+   "u": "/en/articles/steam-capsule-art-guide",
+   "i": "/assets/eyecatch/steam-capsule-art-guide-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Promoting Your Game with Crowdfunding | How to Win Backers and Spread the Word",
+   "u": "/en/articles/game-crowdfunding-promotion",
+   "i": "/assets/eyecatch/game-crowdfunding-promotion-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Planning Your Indie Game | 5 Things to Decide Before You Start Building",
+   "u": "/en/articles/indie-game-planning",
+   "i": "/assets/eyecatch/indie-game-planning-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Getting Started with Godot | A Beginner's First Steps in Game Development",
+   "u": "/en/articles/godot-game-dev-beginners",
+   "i": "/assets/eyecatch/godot-game-dev-beginners-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Joining a One-Week Game Jam with Unity | A 7-Day Plan from Start to Submission",
+   "u": "/en/articles/unity-one-week-game-jam",
+   "i": "/assets/eyecatch/unity-one-week-game-jam-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Staying Motivated in Solo Game Dev | How to Keep Going Without Burning Out",
+   "u": "/en/articles/indie-game-dev-motivation",
+   "i": "/assets/eyecatch/indie-game-dev-motivation-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Come Up with Game Ideas | Brainstorming Methods for Indie Devs",
+   "u": "/en/articles/game-idea-generation",
+   "i": "/assets/eyecatch/game-idea-generation-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Getting Started with Unity for Indie Dev | A Beginner's Guide",
+   "u": "/en/articles/unity-indie-dev-beginners",
+   "i": "/assets/eyecatch/unity-indie-dev-beginners-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Solo Game Development | How to Make a Game Alone",
+   "u": "/en/articles/solo-indie-game-dev",
+   "i": "/assets/eyecatch/solo-indie-game-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Indie Game Success Stories | What Successful Games Have in Common",
+   "u": "/en/articles/indie-game-success-stories",
+   "i": "/assets/eyecatch/indie-game-success-stories-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Self-Taught Game Development | How to Learn Game Dev for Free",
+   "u": "/en/articles/self-taught-game-dev",
+   "i": "/assets/eyecatch/self-taught-game-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "No-Code Game Development | How to Choose the Right Tool",
+   "u": "/en/articles/no-code-game-dev",
+   "i": "/assets/eyecatch/no-code-game-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Indie Game Development Time | Realistic Timelines by Scale",
+   "u": "/en/articles/indie-game-dev-timeline",
+   "i": "/assets/eyecatch/indie-game-dev-timeline-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Cut Game Scope | Finish Your Game by Building Less",
+   "u": "/en/articles/game-dev-scope",
+   "i": "/assets/eyecatch/game-dev-scope-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Direct for Indie Developers | Fee, Review, and How to Publish",
+   "u": "/en/articles/steam-direct-indie-dev",
+   "i": "/assets/eyecatch/steam-direct-indie-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "RPG Maker for Indie Developers | From Free Trial to Steam Release",
+   "u": "/en/articles/rpg-maker-indie-dev",
+   "i": "/assets/eyecatch/rpg-maker-indie-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "AI Game Development Tools Compared | How to Choose for Code, Art, and Music",
+   "u": "/en/articles/ai-game-dev-tools",
+   "i": "/assets/eyecatch/ai-game-dev-tools-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Indie Game SNS Marketing | Turn Followers into Players",
+   "u": "/en/articles/game-sns-marketing",
+   "i": "/assets/eyecatch/game-sns-marketing-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Promote Your Game with GIFs on X | Short Loops That Get Noticed",
+   "u": "/en/articles/game-gif-promotion-x",
+   "i": "/assets/eyecatch/game-gif-promotion-x-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Build a Discord Community for Your Indie Game | Grow and Nurture Your Players",
+   "u": "/en/articles/indie-game-discord-community",
+   "i": "/assets/eyecatch/indie-game-discord-community-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Best Free Indie Games on itch.io | 5 Great Games for 0 Yen",
+   "u": "/en/articles/free-indie-games-on-itch-io",
+   "i": "/assets/eyecatch/free-indie-games-on-itch-io-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Promoting Your Indie Game on YouTube | Videos and Shorts That Get Discovered",
+   "u": "/en/articles/indie-game-youtube-promotion",
+   "i": "/assets/eyecatch/indie-game-youtube-promotion-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Release and Promote a Game Demo | Turn a Free Trial into Players",
+   "u": "/en/articles/game-demo-promotion",
+   "i": "/assets/eyecatch/game-demo-promotion-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Sell Your Indie Game in Steam Sales: Discounts, Visibility, and Timing",
+   "u": "/en/articles/steam-indie-game-sales",
+   "i": "/assets/eyecatch/steam-indie-game-sales-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Free Indie Games on Steam | Great Games to Play for Free",
+   "u": "/en/articles/free-indie-games-on-steam",
+   "i": "/assets/eyecatch/free-indie-games-on-steam-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Promote Your Indie Game on TikTok | Short Videos That Get Your Game Found",
+   "u": "/en/articles/indie-game-tiktok-promotion",
+   "i": "/assets/eyecatch/indie-game-tiktok-promotion-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Which Indie Game Genres Sell Best for Solo Developers? Choosing by Scope, Dev Time, and Discoverability",
+   "u": "/en/articles/profitable-indie-game-genres",
+   "i": "/assets/eyecatch/profitable-indie-game-genres-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Idle Games to Play in Your Spare Time, Including Free Ones",
+   "u": "/en/articles/indie-idle-games-recommendations",
+   "i": "/assets/eyecatch/indie-idle-games-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Promote Your Game with Devlogs: Writing and Sharing Updates People Read",
+   "u": "/en/articles/game-devlog-promotion",
+   "i": "/assets/eyecatch/game-devlog-promotion-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Make Indie Games with Godot: Build Small and Publish with a Free Engine",
+   "u": "/en/articles/godot-indie-dev",
+   "i": "/assets/eyecatch/godot-indie-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Common Indie Game Dev Mistakes and How to Avoid Them | 5 Patterns That Trip Up Solo Developers",
+   "u": "/en/articles/indie-game-dev-failures",
+   "i": "/assets/eyecatch/indie-game-dev-failures-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Puzzle Games to Sharpen Your Mind | Top Picks on Steam",
+   "u": "/en/articles/indie-puzzle-recommendations",
+   "i": "/assets/eyecatch/indie-puzzle-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Unity vs Godot for Indie Devs | Price, 2D/3D, and Learning Cost Compared",
+   "u": "/en/articles/unity-vs-godot-indie-dev",
+   "i": "/assets/eyecatch/unity-vs-godot-indie-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Make a Game Press Kit | What to Include and How to Send It to Media",
+   "u": "/en/articles/game-press-kit-guide",
+   "i": "/assets/eyecatch/game-press-kit-guide-en.webp",
+   "k": ""
+  },
+  {
+   "t": "5 Best Indie Roguelikes to Play Again and Again | Top Picks for Beginners",
+   "u": "/en/articles/indie-roguelike-recommendations",
+   "i": "/assets/eyecatch/indie-roguelike-recommendations-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Choose a Game Engine: What Beginners Should Check First",
+   "u": "/en/articles/choose-game-engine-beginners",
+   "i": "/assets/eyecatch/choose-game-engine-beginners-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How Much Does It Cost to Make an Indie Game? The Free Starting Range and What Publishing Requires",
+   "u": "/en/articles/indie-game-dev-costs",
+   "i": "/assets/eyecatch/indie-game-dev-costs-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Make a Game Trailer | Structure, Recording, and Publishing",
+   "u": "/en/articles/how-to-make-game-trailer",
+   "i": "/assets/eyecatch/how-to-make-game-trailer-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Choose Where to Publish Your Game | Steam, itch.io, Mobile, and Browser Compared",
+   "u": "/en/articles/choose-where-to-publish-game",
+   "i": "/assets/eyecatch/choose-where-to-publish-game-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Free Ways to Promote Your Indie Game: Checklists for Before, During, and After Launch",
+   "u": "/en/articles/free-game-promotion-methods",
+   "i": "/assets/eyecatch/free-game-promotion-methods-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What Is itch.io? How to Play and Publish Free Indie Games, and Stay Safe",
+   "u": "/en/articles/what-is-itch-io",
+   "i": "/assets/eyecatch/what-is-itch-io-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What Is itch.io? A Beginner's Guide and the New Games, Demos and More Festival (Late February 2027)",
+   "u": "/en/articles/itch-io-new-games-demos-festival",
+   "i": "/assets/eyecatch/itch-io-new-games-demos-festival-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Steam Changes Its Release Review: Minimum System Requirements Required, Build Reviews Take Up to 12 Business Days",
+   "u": "/en/articles/steam-release-review-changes",
+   "i": "/assets/eyecatch/steam-release-review-changes-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What to Do First as a Beginner Game Developer: Preparation and Your First Week",
+   "u": "/en/articles/game-dev-beginner-first-steps",
+   "i": "/assets/eyecatch/game-dev-beginner-first-steps-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Make a Game with AI: A Practical Workflow from Idea to Release",
+   "u": "/en/articles/make-games-with-ai-workflow",
+   "i": "/assets/eyecatch/make-games-with-ai-workflow-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Design Indie Game Monetization: Pricing and the Free-to-Paid Funnel",
+   "u": "/en/articles/indie-game-monetization-strategy",
+   "i": "/assets/eyecatch/indie-game-monetization-strategy-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Promote Your Game on Steam | Inside Steam vs. Outside Steam, Explained",
+   "u": "/en/articles/steam-promotion-methods",
+   "i": "/assets/eyecatch/steam-promotion-methods-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Publish Your Game on itch.io: Free, No-Approval Steps and Settings",
+   "u": "/en/articles/publish-game-on-itch-io",
+   "i": "/assets/eyecatch/publish-game-on-itch-io-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Choose Your First Indie Game: Genre, Scope, Tools, and Timeline",
+   "u": "/en/articles/indie-game-dev-for-beginners",
+   "i": "/assets/eyecatch/indie-game-dev-for-beginners-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What Is a Steam Wishlist? How It Works, Notifications & Visibility",
+   "u": "/en/articles/what-is-steam-wishlist",
+   "i": "/assets/eyecatch/what-is-steam-wishlist-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Make a Steam Store Page | Steps and Requirements Before Coming Soon",
+   "u": "/en/articles/steam-store-page-guide",
+   "i": "/assets/eyecatch/steam-store-page-guide-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Indie Game Marketing Plan: From Discovery to Purchase, and Free Tactics in Priority Order",
+   "u": "/en/articles/indie-game-marketing",
+   "i": "/assets/eyecatch/indie-game-marketing-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Promote Your Indie Game on X | Post Formats That Grow Followers",
+   "u": "/en/articles/x-promote-indie-game",
+   "i": "/assets/eyecatch/x-promote-indie-game-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Join a Game Jam as a Beginner | Your First Week, Step by Step",
+   "u": "/en/articles/game-jam-beginner",
+   "i": "/assets/eyecatch/game-jam-beginner-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Why Your Game Never Gets Finished — and How to Finish It",
+   "u": "/en/articles/finish-your-game",
+   "i": "/assets/eyecatch/finish-your-game-en.webp",
+   "k": ""
+  },
+  {
+   "t": "“Anomalous City” Passes 10,000 Steam Wishlists as Demo Ver.1.7 Goes Live: An SCP- and Cthulhu-Inspired Exploration Adventure",
+   "u": "/en/articles/anomalous-city-demo",
+   "i": "/assets/eyecatch/anomalous-city-demo-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What Is an Indie Game? Definition, Features, History, and How to Find Them",
+   "u": "/en/articles/what-is-indie-game",
+   "i": "/assets/eyecatch/what-is-indie-game-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What Is Steam Next Fest? How to Find Demos and Join as a Developer",
+   "u": "/en/articles/steam-next-fest",
+   "i": "/assets/eyecatch/steam-next-fest-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Ask Streamers to Play Your Game | Outreach Email and Game Keys",
+   "u": "/en/articles/how-to-ask-streamers",
+   "i": "/assets/eyecatch/how-to-ask-streamers-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Grow Your Steam Wishlist",
+   "u": "/en/articles/steam-wishlist-grow",
+   "i": "/assets/eyecatch/steam-wishlist-grow-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Why Indie Games Don't Sell — and How to Fix It",
+   "u": "/en/articles/why-indie-games-dont-sell",
+   "i": "/assets/eyecatch/why-indie-games-dont-sell-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Get People to Actually Play Your Game",
+   "u": "/en/articles/get-people-to-play-your-game",
+   "i": "/assets/eyecatch/get-people-to-play-your-game-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Start Making Indie Games: 5 Steps and the Best First Genre",
+   "u": "/en/articles/how-to-start-indie-game-dev",
+   "i": "/assets/eyecatch/how-to-start-indie-game-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Solo Game Development with AI: A Stage-by-Stage Guide",
+   "u": "/en/articles/ai-indie-game-dev",
+   "i": "/assets/eyecatch/ai-indie-game-dev-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How Indie Games Make Money: Revenue Channels, Fees, and Realistic Earnings",
+   "u": "/en/articles/indie-game-revenue",
+   "i": "/assets/eyecatch/indie-game-revenue-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Amiko Legends Steam Playtest Now Live: Extraction Creature-Collector RPG, Early Access Targeted for 2026",
+   "u": "/en/articles/amiko-legends",
+   "i": "/assets/eyecatch/amiko-legends-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Task Bar & Dragons Early Access Starts December 23: A Desktop Idle Defense Game",
+   "u": "/en/articles/taskbar-dragons-early-access",
+   "i": "/assets/eyecatch/taskbar-dragons-early-access-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Terra Machina Full Release on December 14: A 2D Mining & Factory Sandbox Where Digging Grows Your Factory",
+   "u": "/en/articles/terra-machina-release",
+   "i": "/assets/eyecatch/terra-machina-release-en.webp",
+   "k": ""
+  },
+  {
+   "t": "What Is Transparent Mahjong? The Operator's Own Game, Introduced as Such",
+   "u": "/en/articles/toumei-mahjong-intro",
+   "i": "/assets/eyecatch/toumei-mahjong-intro-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Where to Publish Your Indie Game: Browser Platforms Compared",
+   "u": "/en/articles/where-to-publish-indie-games",
+   "i": "/assets/eyecatch/where-to-publish-indie-games-en.webp",
+   "k": ""
+  },
+  {
+   "t": "How to Read the Weekly Ranking: What the Play-Start Count Means",
+   "u": "/en/articles/how-to-read-weekly-ranking",
+   "i": "/assets/eyecatch/how-to-read-weekly-ranking-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Five Kinds of Fear in Horror Games: Shocks, Wrongness, Atmosphere, Tension, Aftertaste",
+   "u": "/en/articles/types-of-horror-fear",
+   "i": "/assets/eyecatch/types-of-horror-fear-en.webp",
+   "k": ""
+  },
+  {
+   "t": "Free Browser Games You Can Play on Your Phone: No App Needed",
+   "u": "/en/articles/browser-games-on-smartphone",
+   "i": "/assets/eyecatch/browser-games-on-smartphone-en.webp",
    "k": ""
   },
   {
    "t": "How to Choose Your First Browser Escape Game",
    "u": "/en/articles/escape-games-for-beginners",
+   "i": "/assets/eyecatch/escape-games-for-beginners-en.webp",
    "k": ""
   },
   {
    "t": "How to Get Your Indie Game Played: Listing and the Weekly Ranking",
    "u": "/en/articles/promote-your-indie-game",
+   "i": "/assets/eyecatch/promote-your-indie-game-en.webp",
    "k": ""
   },
   {
    "t": "Best itch.io Horror Games That Run in Your Browser",
    "u": "/en/articles/best-itch-horror-games-browser",
+   "i": "/assets/eyecatch/best-itch-horror-games-browser-en.webp",
    "k": ""
   },
   {
    "t": "Horror & Mystery Games That Take 30–60 Minutes",
    "u": "/en/articles/horror-games-30-to-60-minutes",
+   "i": "/assets/eyecatch/horror-games-30-to-60-minutes-en.webp",
    "k": ""
   },
   {
    "t": "Japanese Horror Games You Can Play Free in Your Browser",
    "u": "/en/articles/japanese-horror-games-browser",
+   "i": "/assets/eyecatch/japanese-horror-games-browser-en.webp",
    "k": ""
   },
   {
    "t": "Horror Games with No Jump Scares",
    "u": "/en/articles/no-jump-scare-horror-games",
+   "i": "/assets/eyecatch/no-jump-scare-horror-games-en.webp",
    "k": ""
   },
   {
    "t": "Short Horror Games That End in 5–10 Minutes",
    "u": "/en/articles/short-horror-games",
+   "i": "/assets/eyecatch/short-horror-games-en.webp",
    "k": ""
   },
   {
    "t": "Horror Games You Can Play on Your Smartphone",
    "u": "/en/articles/horror-games-on-smartphone",
-   "k": ""
-  },
-  {
-   "t": "Horror Games That Allow Streaming, Plus a Rights Checklist",
-   "u": "/en/articles/horror-games-streaming-ok",
+   "i": "/assets/eyecatch/horror-games-on-smartphone-en.webp",
    "k": ""
   },
   {
    "t": "Horror",
    "u": "/en/horror/",
+   "i": "/assets/eyecatch/shelf-horror.webp",
    "k": "Japanese, anomaly and psychological horror"
   },
   {
    "t": "Escape & Mystery",
    "u": "/en/escape/",
+   "i": "/assets/eyecatch/shelf-escape.webp",
    "k": "From one-room escapes to web puzzles"
+  },
+  {
+   "t": "Simulation",
+   "u": "/en/simulation/",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
+   "k": "Sandbox and island building"
+  },
+  {
+   "t": "Action",
+   "u": "/en/action/",
+   "i": "/assets/capsules/small/voice-battler-shiryu.webp",
+   "k": "Voice-controlled and classic action"
+  },
+  {
+   "t": "Puzzle",
+   "u": "/en/puzzle/",
+   "i": "/assets/capsules/small/paper-fold-perfect.webp",
+   "k": "Aim for 100% with precision scoring"
+  },
+  {
+   "t": "RPG",
+   "u": "/en/rpg/",
+   "i": "/assets/capsules/small/kido-babel-tower.webp",
+   "k": "Raising, battles and adventure"
   }
  ]
 }
