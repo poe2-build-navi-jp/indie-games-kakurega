@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "ネクロマンサー：アンデッドロード",
+   "u": "/games/necromancer-undead-lord",
+   "i": "/assets/capsules/small/necromancer-undead-lord.webp",
+   "k": "RPG ダークファンタジー ネクロマンサー 育成 アクション スマホ対応"
+  },
+  {
    "t": "音声バトラー SHIRYU",
    "u": "/games/voice-battler-shiryu",
    "i": "/assets/capsules/small/voice-battler-shiryu.webp",
@@ -121,6 +127,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Necromancer: Undead Lord",
+   "u": "/en/games/necromancer-undead-lord",
+   "i": "/assets/capsules/small/necromancer-undead-lord.webp",
+   "k": "RPG dark fantasy necromancer raising action smartphone"
+  },
   {
    "t": "VOICE BATTLER SHIRYU",
    "u": "/en/games/voice-battler-shiryu",
