@@ -1,6 +1,24 @@
 {
  "ja": [
   {
+   "t": "紙折りパーフェクト",
+   "u": "/games/paper-fold-perfect",
+   "i": "/assets/capsules/small/paper-fold-perfect.webp",
+   "k": "パズル 折り紙 精密採点 デイリー スマホ対応 登録不要"
+  },
+  {
+   "t": "ビール注ぎ名人",
+   "u": "/games/beer-pour-master",
+   "i": "/assets/capsules/small/beer-pour-master.webp",
+   "k": "パズル ビール 精密採点 デイリー 短編 登録不要"
+  },
+  {
+   "t": "均等取り分け名人",
+   "u": "/games/fair-share-slice",
+   "i": "/assets/capsules/small/fair-share-slice.webp",
+   "k": "パズル ケーキ 精密採点 デイリー 短編 登録不要"
+  },
+  {
    "t": "ネクロマンサー：アンデッドロード",
    "u": "/games/necromancer-undead-lord",
    "i": "/assets/capsules/small/necromancer-undead-lord.webp",
@@ -29,36 +47,6 @@
    "u": "/games/ai-hakoniwa-islands",
    "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
    "k": "シミュレーション 箱庭 島育成 オンライン"
-  },
-  {
-   "t": "呪物ストレージ",
-   "u": "/games/cursed-storage",
-   "i": "/assets/capsules/small/cursed-storage.webp",
-   "k": "ホラー パズル ジャンプスケアなし スマホ対応"
-  },
-  {
-   "t": "心霊写真仕分けバイト",
-   "u": "/games/ghost-photo-sorting",
-   "i": "/assets/capsules/small/ghost-photo-sorting.webp",
-   "k": "ホラー 異変探し 仕分け"
-  },
-  {
-   "t": "幽霊エレベーターからの脱出",
-   "u": "/games/ghost-elevator-escape",
-   "i": "/assets/capsules/small/ghost-elevator-escape.webp",
-   "k": "脱出 謎解き ホラー"
-  },
-  {
-   "t": "last seen online",
-   "u": "/games/last-seen-online",
-   "i": "/assets/capsules/small/last-seen-online.webp",
-   "k": "心理ホラー 脱出 日本語対応"
-  },
-  {
-   "t": "ふたりぼっちの海",
-   "u": "/games/futaribocchi-no-umi",
-   "i": "/assets/capsules/small/futaribocchi-no-umi.webp",
-   "k": "ホラー ノベル 短編 スマホ対応"
   },
   {
    "t": "ブラウザで遊べる無料の脱出ゲームおすすめ｜ダウンロード不要・スマホOK",
@@ -128,6 +116,24 @@
  ],
  "en": [
   {
+   "t": "Paper Fold Perfect",
+   "u": "/en/games/paper-fold-perfect",
+   "i": "/assets/capsules/small/paper-fold-perfect.webp",
+   "k": "Puzzle Origami Precision scoring Daily Mobile OK No sign-up"
+  },
+  {
+   "t": "Beer Pour Master",
+   "u": "/en/games/beer-pour-master",
+   "i": "/assets/capsules/small/beer-pour-master.webp",
+   "k": "Puzzle Beer Precision scoring Daily Short No sign-up"
+  },
+  {
+   "t": "Fair Share Slice",
+   "u": "/en/games/fair-share-slice",
+   "i": "/assets/capsules/small/fair-share-slice.webp",
+   "k": "Puzzle Cake Precision scoring Daily Short No sign-up"
+  },
+  {
    "t": "Necromancer: Undead Lord",
    "u": "/en/games/necromancer-undead-lord",
    "i": "/assets/capsules/small/necromancer-undead-lord.webp",
@@ -156,36 +162,6 @@
    "u": "/en/games/ai-hakoniwa-islands",
    "i": "/assets/capsules/small/ai-hakoniwa-islands.webp",
    "k": "Simulation Sandbox Island building Online"
-  },
-  {
-   "t": "Cursed Storage",
-   "u": "/en/games/cursed-storage",
-   "i": "/assets/capsules/small/cursed-storage.webp",
-   "k": "Horror Puzzle No jump scares Mobile OK"
-  },
-  {
-   "t": "Ghost Photo Sorting Job",
-   "u": "/en/games/ghost-photo-sorting",
-   "i": "/assets/capsules/small/ghost-photo-sorting.webp",
-   "k": "Horror Anomaly hunt Sorting"
-  },
-  {
-   "t": "Escape from the Ghost Elevator",
-   "u": "/en/games/ghost-elevator-escape",
-   "i": "/assets/capsules/small/ghost-elevator-escape.webp",
-   "k": "Escape Mystery Horror"
-  },
-  {
-   "t": "last seen online",
-   "u": "/en/games/last-seen-online",
-   "i": "/assets/capsules/small/last-seen-online.webp",
-   "k": "Psychological horror Escape Japanese available"
-  },
-  {
-   "t": "Futaribocchi no Umi",
-   "u": "/en/games/futaribocchi-no-umi",
-   "i": "/assets/capsules/small/futaribocchi-no-umi.webp",
-   "k": "Horror Visual novel Short Mobile OK"
   },
   {
    "t": "Free Browser Escape Games: No Download, No Sign-Up",
