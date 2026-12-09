@@ -11,10 +11,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract site.zip
+      - name: Extract site.zip (mirror)
         run: |
-          unzip -o site.zip -d .
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          unzip -q site.zip -d "$tmp"
           rm site.zip
+          src="$tmp"
+          # zip の中身がすべて site/ フォルダに入っている場合は、その中身をルートとして扱う
+          if [ ! -f "$src/index.html" ] && [ -f "$src/site/index.html" ]; then
+            src="$src/site"
+          fi
+          # 中身が想定と違う zip で全ファイルを消さないよう、必須ファイルを確認する
+          for f in index.html sitemap.xml; do
+            if [ ! -f "$src/$f" ]; then
+              echo "site.zip に $f がありません。取り込みを中止します。" >&2
+              exit 1
+            fi
+          done
+          # zip にないファイルは削除する（リポジトリ専用のファイルは残す）
+          git ls-files | grep -vE '^(\.github/|\.wrangler/|README\.md$)' | while IFS= read -r f; do
+            if [ ! -e "$src/$f" ]; then
+              git rm -q -- "$f"
+            fi
+          done
+          cp -a "$src/." .
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
