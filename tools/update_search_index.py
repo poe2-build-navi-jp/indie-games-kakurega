@@ -14,10 +14,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import make_thumbs  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-# ジャンルの棚は、トップの「気分で探す」タイル（/horror/ や /en/rpg/ など）から読む。
-# 棚を増やしたときに、このファイルを直す必要はありません。
-SHELF_TILE = re.compile(r'<a class="cat-tile" href="(/(?:en/)?[a-z0-9-]+/)"><img src="([^"]*)"[^>]*>'
-                        r'<span class="cat-label">(.*?)</span><span class="cat-sub">(.*?)</span>', re.S)
+SHELVES = {'ja': [('ホラー', '/horror/', '和風・異変探し・心理ホラー'), ('脱出・謎解き', '/escape/', '一室脱出からWeb謎解きまで')],
+           'en': [('Horror', '/en/horror/', 'Japanese, anomaly and psychological horror'),
+                  ('Escape & Mystery', '/en/escape/', 'From one-room escapes to web puzzles')]}
 
 
 def text(s):
@@ -38,21 +37,12 @@ def build(lang):
                       'k': ' '.join(text(t) for t in re.findall(r'<span class="tag-chip">(.*?)</span>', row))})
     arts = (ROOT / (pre + 'articles/index.html')).read_text(encoding='utf-8')
     arts = re.sub(r'<!--.*?-->', '', arts, flags=re.S)
-    for card in re.findall(r'<div class="card">.*?</div>', arts, re.S):
-        m = re.search(r'<h3><a href="(/[^"]+)">(.*?)</a></h3>', card, re.S)
-        if not m or m[1] in seen:
-            continue
-        seen.add(m[1])
-        item = {'t': text(m[2]), 'u': m[1]}
-        img = re.search(r'<img src="(/assets/eyecatch/[^"]+)"', card)
-        if img:
-            item['i'] = img[1]
-        item['k'] = ''
-        items.append(item)
-    for href, img, name, sub in SHELF_TILE.findall(top):
+    for href, title in re.findall(r'<h3><a href="(/[^"]+)">(.*?)</a></h3>', arts, re.S):
         if href not in seen:
             seen.add(href)
-            items.append({'t': text(name), 'u': href, 'i': img, 'k': text(sub)})
+            items.append({'t': text(title), 'u': href, 'k': ''})
+    for name, href, sub in SHELVES[lang]:
+        items.append({'t': name, 'u': href, 'k': sub})
     return items
 
 

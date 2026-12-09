@@ -44,7 +44,7 @@
       ["価格", "無料"]
     ],
     "review": [
-      "作品紹介の1段落目（作者の説明や配信ページの公開情報をもとに書く）。",
+      "運営の実プレイ感想の1段落目。",
       "2段落目。段落ごとに1つの文字列で書く。"
     ],
     "notes": "遊ぶときのメモ（操作方法、スマホ対応、実況の可否など）。不要なら空にする",
@@ -76,7 +76,7 @@
       ["Price", "Free"]
     ],
     "review": [
-      "First paragraph of the game introduction (based on the developer's description and store page).",
+      "First paragraph of the editor's hands-on impressions.",
       "Second paragraph."
     ],
     "notes": "",
