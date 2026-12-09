@@ -5,3 +5,41 @@
 
 /tools/*
   X-Robots-Tag: noindex
+
+# キャッシュ（ファイル名にハッシュがないので、差し替えが数日で行き渡る長さにする）
+# 同じヘッダーを2つのルールで付けると値がつながるため、パスは重ならないように書く
+/assets/eyecatch/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/capsules/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/shots/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/og-default.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/og-default-small.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/logo-512.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/style.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/site.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/ga-events.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/search-index.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/favicon.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
