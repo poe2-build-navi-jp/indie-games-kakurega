@@ -27,6 +27,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from add_game import all_games, fix_carousel_lazy, rebuild_related  # noqa: E402
 import make_thumbs  # noqa: E402
 from article_cards import refresh_card_thumbs  # noqa: E402
+import check_articles  # noqa: E402  # 2026-12-10: <article 欠けの崩れ防止
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://indie-games-kakurega.pages.dev'
@@ -280,6 +281,9 @@ def main():
 
     if not args.dry_run:
         make_thumbs.apply_all()
+        # 2026-12-10 の <article 欠け崩れの再発防止：書き込み後に全 HTML を検査する。
+        if check_articles.main() != 0:
+            sys.exit('article タグ検査に失敗しました。デプロイしないでください。')
         print('完了しました。' + ('上の残りを直してから' if needs_hand else '') + 'デプロイしてください。')
         if not others:
             print('※ 掲載作品が0になりました。トップのカルーセルなどが空になるので、表示を確認してください。')

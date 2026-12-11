@@ -10,10 +10,9 @@
 記事を追加・取り込みしたあとに毎回実行して構いません。
 カードの中身（画像・作品名・一言紹介・タグ）は、トップページの一覧から読みます。
 
-あわせて、記事へリンクしている一覧のカード（読みもの一覧や、棚ページの「切り口から探す」）に
-サムネイルを付けます。記事ごとのアイキャッチ（assets/eyecatch/<slug>.webp、英語版は <slug>-en.webp）が
-あればそれを使い、なければその記事で最初に紹介している作品の画像、それもなければサイト共通の画像の
-縮小版を使います。
+あわせて、記事へリンクしている一覧のカード（読みもの一覧や、棚ページの「切り口から探す」）に、
+その記事で最初に紹介している作品の画像をサムネイルとして付けます（掲載作品を紹介していない記事には、
+サイト共通の画像の縮小版を使います）。
 """
 import argparse, pathlib, re, sys
 
@@ -62,18 +61,6 @@ def first_game(article_href):
     return m[1] if m and (ROOT / ('assets/capsules/%s.jpg' % m[1])).exists() else None
 
 
-def eyecatch(article_href):
-    """記事のアイキャッチ（assets/eyecatch/<slug>.webp、英語版は <slug>-en.webp）。なければ None。"""
-    m = re.fullmatch(r'/(en/)?articles/([a-z0-9-]+)', article_href)
-    if not m:
-        return None
-    name = m[2] + ('-en' if m[1] else '')
-    for ext in ('webp', 'jpg'):
-        if (ROOT / ('assets/eyecatch/%s.%s' % (name, ext))).exists():
-            return '/assets/eyecatch/%s.%s' % (name, ext)
-    return None
-
-
 def refresh_card_thumbs(dry=False):
     """記事へリンクしているカードのサムネイルを、今の記事の中身に合わせて付け直す。"""
     changed = 0
@@ -83,10 +70,7 @@ def refresh_card_thumbs(dry=False):
         s = p.read_text(encoding='utf-8')
         def rep(m):
             slug = first_game(m[3])
-            img = eyecatch(m[3])
-            if img:
-                pass  # 記事ごとのアイキャッチがあれば、それを使う
-            elif slug:
+            if slug:
                 img = make_thumbs.small_cap(slug)
             elif (ROOT / 'assets/og-default-small.jpg').exists():
                 img = '/assets/og-default-small.jpg'  # 外部の作品だけを紹介している記事

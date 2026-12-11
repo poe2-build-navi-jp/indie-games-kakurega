@@ -24,6 +24,7 @@ import argparse, datetime, html, json, pathlib, re, struct, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import make_thumbs  # noqa: E402
+import check_articles  # noqa: E402  # 2026-12-10: <article 欠けの崩れ防止
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://indie-games-kakurega.pages.dev'
@@ -33,25 +34,32 @@ RELATED_MAX = 4
 SHELF = {
     'horror': {'ja': ('ホラー', '/horror/'), 'en': ('Horror', '/en/horror/')},
     'escape': {'ja': ('脱出・謎解き', '/escape/'), 'en': ('Escape & Mystery', '/en/escape/')},
+    'simulation': {'ja': ('シミュレーション', '/simulation/'), 'en': ('Simulation', '/en/simulation/')},
+    'roguelike': {'ja': ('ローグライク', '/roguelike/'), 'en': ('Roguelike', '/en/roguelike/')},
+    'action': {'ja': ('アクション', '/action/'), 'en': ('Action', '/en/action/')},
+    'card': {'ja': ('カードゲーム', '/card/'), 'en': ('Card Games', '/en/card/')},
+    'puzzle': {'ja': ('パズル', '/puzzle/'), 'en': ('Puzzle', '/en/puzzle/')},
+    'rpg': {'ja': ('RPG', '/rpg/'), 'en': ('RPG', '/en/rpg/')},
+    'shooting': {'ja': ('シューティング', '/shooting/'), 'en': ('Shooting', '/en/shooting/')},
 }
 T = {
     'ja': dict(pre='', site='インディーズゲームの隠れ家', top='トップ', free='無料', slide='作品',
                title='{t}｜インディーズゲームの隠れ家', title_alt='{t}（{a}）｜インディーズゲームの隠れ家',
-               desc='{t}（作者：{au}）の紹介ページ。作品の紹介、プレイ時間、対応言語・スマホ対応の情報と、作者のページへのプレイリンク。',
+               desc='{t}（作者：{au}）の紹介ページ。運営の実プレイ感想、プレイ時間、対応言語・スマホ対応の情報と、作者のページへのプレイリンク。',
                author='作者：{au}', meta='作者：{au} ・ {m}', play='▶ 作者のページで遊ぶ',
                play_h='「{t}」をプレイ', play_note='リンク先は作者のサイト（{p}）です。ダウンロード不要で遊べます。',
                credit='画像：作者の配信ページ（{p}）より', shots='スクリーンショット',
-               review_h='作品の紹介', notes_h='遊ぶときのメモ', players_h='プレイヤーレビュー',
+               review_h='運営の実プレイ感想', notes_h='遊ぶときのメモ', players_h='プレイヤーレビュー',
                players_p='レビューはまだありません。最初のレビューを書いてみませんか？',
                players_btn='レビューを書く（Googleフォーム）', players_note='いただいたレビューは、運営が確認してからこのページに掲載します。',
                details='作品の詳細', more='こちらもおすすめ', more_sub='タグが近い作品', locale='ja_JP', cur='JPY'),
     'en': dict(pre='/en', site='Indie Games Kakurega', top='Home', free='Free', slide='Game',
                title='{t} — Indie Games Kakurega', title_alt='{t} ({a}) — Indie Games Kakurega',
-               desc="{t} by {au} — an introduction to the game, play time, language and smartphone support, and a link to play on the developer's page.",
+               desc="{t} by {au} — hands-on impressions from the editor, play time, language and smartphone support, and a link to play on the developer's page.",
                author='By {au}', meta='By {au} · {m}', play="▶ Play on the developer's page",
                play_h='Play {t}', play_note="The link goes to the developer's page ({p}). No download needed.",
                credit="Images: from the developer's {p} page", shots='Screenshots',
-               review_h='About the game', notes_h='Notes before you play', players_h='Player reviews',
+               review_h="Editor's hands-on impressions", notes_h='Notes before you play', players_h='Player reviews',
                players_p='No reviews yet. Why not write the first one?',
                players_btn='Write a review (Google Form)', players_note='Reviews are checked by the editor before they appear on this page.',
                details='Game details', more='More like this', more_sub='Games with similar tags', locale='en_US', cur='USD'),
@@ -496,6 +504,10 @@ def main():
         make_thumbs.apply_all()
         order = [x[0] for x in all_games('ja', files['index.html'])]
         print('■ 共通OGP画像\n  ' + redraw_og(order))
+        # 2026-12-10 の <article 欠け崩れの再発防止：書き込み後に全 HTML を検査する。
+        # 失敗したらデプロイせず、原因を直してから add_game.py を再実行する。
+        if check_articles.main() != 0:
+            sys.exit('article タグ検査に失敗しました。デプロイしないでください。')
         print('完了しました。作品ページを開いて表示を確認してから、デプロイしてください。')
         print('ジャンルページの説明文（「掲載作品はまだ1本だけです」など）は自動では変わらないので、必要なら手で直してください。')
 

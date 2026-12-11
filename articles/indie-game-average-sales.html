@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>インディーゲームの平均売上は？中央値・本数・分布をデータで見る｜インディーズゲームの隠れ家</title>
+<meta name="description" content="2025年にSteamでリリースされた新作の売上を、Gamalyticの推計データで見ます。売上中央値は249ドル、約半数の作品が100本未満しか売れていません。平均売上358,900ドルとの違いも解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-average-sales">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="インディーゲームの平均売上は？中央値・本数・分布をデータで見る｜インディーズゲームの隠れ家">
+<meta property="og:description" content="2025年にSteamでリリースされた新作の売上を、Gamalyticの推計データで見ます。売上中央値は249ドル、約半数の作品が100本未満しか売れていません。平均売上358,900ドルとの違いも解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-average-sales.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "インディーゲームの平均売上",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "インディーゲームの平均売上は？中央値・本数・分布をデータで見る",
+   "description": "2025年にSteamでリリースされた新作の売上を、Gamalyticの推計データで見ます。売上中央値は249ドル、約半数の作品が100本未満しか売れていません。平均売上358,900ドルとの違いも解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-average-sales.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-10"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "インディーゲームの平均売上はいくらですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2025年にSteamでリリースされた新作の平均売上は358,900ドルです（Gamalyticの推計）。ただし平均は一部のヒット作に大きく引っ張られるため、実感に近いのは売上中央値の249ドルです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "半分以上のゲームが100本も売れていないのですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2025年のSteam新作のうち、100本未満しか売れなかった作品は47.5%です（Gamalyticの推計）。約半数の作品が100本に届いていません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "売上中央値249ドルとはどういう意味ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "すべての作品を売上の順に並べたとき、ちょうど真ん中に来る作品の売上です。半分の作品は249ドル以下、残りの半分は249ドル以上ということになります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "この数字はどこから来たものですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Steamの売上データを分析するGamalyticの推計です。Valveは個別タイトルの売上を公表していないため、公式の数字ではなく推計であることに注意してください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-average-sales">日本語</a> / <a href="/en/articles/indie-game-average-sales">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ インディーゲームの平均売上</p>
+
+  <article class="prose">
+    <h1>インディーゲームの平均売上は？中央値・本数・分布をデータで見る</h1>
+    <p class="article-date"><time datetime="2026-12-10">2026年12月10日</time></p>
+
+    <p>結論を先に書きます。2025年にSteamでリリースされた新作の売上は、<strong>中央値が249ドル、約半数の作品が100本未満しか売れていません</strong>。平均売上は358,900ドルですが、この平均は一部のヒット作に大きく引っ張られた数字で、多くの開発者の実感とはかけ離れています。実感に近いのは中央値の249ドルです。</p>
+    <p>この記事で使う数字はすべて、Steamの売上データを分析する<strong>Gamalyticの推計</strong>です。Valveは個別タイトルの売上を公表していないため、公式の数字ではなく推計であることを先に書いておきます。対象は2025年にSteamでリリースされた新作で、比較期間は2020〜2025年です。</p>
+
+    <h2>まず結論：2025年のSteam新作を数字で見る</h2>
+    <p>2025年のSteam新作の売上を、押さえておきたい数字だけ並べます。</p>
+    <ul>
+      <li><strong>売上中央値：249ドル</strong>（2024年の222ドルに次いで、過去6年で2番目に低い）</li>
+      <li><strong>平均売上：358,900ドル</strong>（近年で最低）</li>
+      <li><strong>100本未満しか売れなかった作品：47.5%</strong>（約半数）</li>
+      <li><strong>1,000ドル未満の売上しかなかった作品：66%</strong></li>
+      <li><strong>5万ドル以上の売上をあげた作品：9.9%</strong></li>
+      <li><strong>Steamの手数料100ドルを回収できなかった作品：40%</strong></li>
+      <li><strong>2025年の新作全体の総売上：47億ドル</strong>（2024年の76億ドルから大きく減少し、近年で最低）</li>
+      <li><strong>2025年のリリース本数：過去6年で2番目に多い</strong>（2024年だけが上回る）</li>
+    </ul>
+    <p>作品の数は増えているのに、総売上は減っている。2025年のSteamは、そういう年でした。</p>
+
+    <h2>平均売上と中央値の違い：「平均358,900ドル」は実感とかけ離れている</h2>
+    <p>平均売上358,900ドルと、売上中央値249ドル。この2つの数字の開きが、この記事でいちばん大事なところです。</p>
+    <p>平均は、すべての作品の売上を足して作品数で割った数字です。ごく一部のヒット作が何百万ドルも売れれば、平均は一気に押し上げられます。中央値は、すべての作品を売上の順に並べたとき、ちょうど真ん中に来る作品の売上です。半分の作品は中央値以下、残りの半分は中央値以上、という意味になります。</p>
+    <p>2025年の場合、平均が358,900ドルなのに対して中央値は249ドルです。つまり、売上の分布は一部のヒット作に極端に偏っていて、「平均的な作品」の売上は249ドル前後、というのが実態に近い読み方です。「平均売上」をそのまま「自分の作品もこれくらい売れるはず」と受け取るのは、数字の読み方として間違っています。</p>
+
+    <h2>販売本数の分布：約半数が100本未満、10万本超は1.8%</h2>
+    <p>2025年のSteam新作を、売れた本数で分けると次のようになります（Gamalyticの推計）。</p>
+    <table>
+      <tr><th>販売本数</th><th>割合</th></tr>
+      <tr><td>100本未満</td><td>47.5%</td></tr>
+      <tr><td>100〜1,000本</td><td>28%</td></tr>
+      <tr><td>1,000〜10,000本</td><td>16%</td></tr>
+      <tr><td>10,000〜50,000本</td><td>5.4%</td></tr>
+      <tr><td>50,000〜100,000本</td><td>1.2%</td></tr>
+      <tr><td>100,000本超</td><td>1.8%</td></tr>
+    </table>
+    <p>100本未満が47.5%、100〜1,000本が28%で、合わせて75.5%の作品が1,000本に届いていません。反対に、10万本を超えた作品は1.8%しかありません。売れる作品と売れない作品の差が、はっきりと分かれる分布です。</p>
+
+    <h2>売上の分布：66%が1,000ドル未満、5万ドル以上は9.9%</h2>
+    <p>売上金額で見ても、同じような偏りがあります。</p>
+    <ul>
+      <li><strong>1,000ドル未満の売上：66%</strong>（3分の2の作品が1,000ドルに届かない）</li>
+      <li><strong>5万ドル以上の売上：9.9%</strong>（約1割）</li>
+      <li><strong>Steamの手数料100ドルを回収できなかった作品：40%</strong>（Steamへの出店に必要な100ドルの登録料を、売上で取り返せていない）</li>
+    </ul>
+    <p>売上中央値が249ドルであることと合わせて読むと、多くの作品が「手数料すら回収できないか、回収できてもわずか」という水準にとどまっていることが分かります。</p>
+
+    <h2>2025年は総売上も過去最低水準：47億ドル（2024年は76億ドル）</h2>
+    <p>2025年のSteam新作全体の総売上は47億ドルで、2024年の76億ドルから大きく減り、近年で最低となりました。平均売上358,900ドルも近年で最低です。</p>
+    <p>一方で、2025年のリリース本数は過去6年で2番目に多く、2024年だけが上回っています。作品の数が増えているのに、全体の売上は減っている。つまり、1作品あたりに回ってくる売上が小さくなっている、ということです。新しい作品が増えるほど、1本1本が見つけてもらいにくくなっている、という読み方もできます。</p>
+
+    <h2>数字の読み方と注意点</h2>
+    <p>この記事の数字を読むときは、次の点に注意してください。</p>
+    <ul>
+      <li><strong>すべて推計です</strong>。Valveは個別タイトルの売上を公表していないため、Gamalyticの推計にもとづく数字です。正確な実数ではありません。</li>
+      <li><strong>対象はSteamの新作です</strong>。2025年にSteamでリリースされた作品の数字で、itch.ioやスマホアプリ、過去にリリースされた作品のその後の売上は含まれていません。</li>
+      <li><strong>売上は価格やセール、地域によって変わります</strong>。同じ本数が売れても、価格設定や割引のしかたで売上は変わります。本数と売上を分けて読むことが大事です。</li>
+      <li><strong>「売れない理由」や「成功法則」をこの数字から断定することはできません</strong>。数字は分布を示しているだけで、なぜ売れたのか、なぜ売れなかったのかまでは分かりません。</li>
+    </ul>
+    <p>売上について考えるうえでの現実的な出発点は、「平均」ではなく「中央値」と「分布」です。自分の作品の価格と、目指す本数を当てはめて試算してみてください。収益化の考え方そのものは、<a href="/articles/indie-game-revenue">個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理する</a>で整理しています。</p>
+
+    <h2>よくある質問</h2>
+    <h3>インディーゲームの平均売上はいくらですか？</h3>
+    <p>2025年にSteamでリリースされた新作の平均売上は358,900ドルです（Gamalyticの推計）。ただし平均は一部のヒット作に大きく引っ張られるため、実感に近いのは売上中央値の249ドルです。</p>
+    <h3>半分以上のゲームが100本も売れていないのですか？</h3>
+    <p>2025年のSteam新作のうち、100本未満しか売れなかった作品は47.5%です（Gamalyticの推計）。約半数の作品が100本に届いていません。</p>
+    <h3>売上中央値249ドルとはどういう意味ですか？</h3>
+    <p>すべての作品を売上の順に並べたとき、ちょうど真ん中に来る作品の売上です。半分の作品は249ドル以下、残りの半分は249ドル以上ということになります。</p>
+    <h3>この数字はどこから来たものですか？</h3>
+    <p>Steamの売上データを分析するGamalyticの推計です。Valveは個別タイトルの売上を公表していないため、公式の数字ではなく推計であることに注意してください。</p>
+
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://80.lv/articles/analysts-report-drop-in-game-revenue-on-steam-despite-growing-number-of-releases">80.lv：Analysts Report Drop in Game Revenue on Steam Despite Growing Number of Releases（2025年10月22日、Gamalyticの分析を報道）</a></li>
+    </ul>
+    <p>この記事の数字はすべて、上記の記事で報じられたGamalyticの推計にもとづいています。Steamの売上そのものはValveが公表しておらず、推計である点にご注意ください。</p>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/indie-game-revenue">個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理する</a></li>
+      <li><a href="/articles/why-indie-games-dont-sell">個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</a></li>
+      <li><a href="/articles/grow-indie-game-sales">インディーゲームの売上を伸ばす方法｜発売後にできる7つの施策</a></li>
+    </ul>
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/indie-game-average-sales">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

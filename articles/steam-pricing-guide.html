@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steamの価格はいくらにすべき？インディーゲームの値付けの決め方｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Steamでインディーゲームを出すときの価格の決め方を、Steamworks公式の考え方と実例で解説します。地域別価格と最低価格、ローンチ割引と30日ルール、手取りの計算まで。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-pricing-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steamの価格はいくらにすべき？インディーゲームの値付けの決め方｜インディーズゲームの隠れ家">
+<meta property="og:description" content="Steamでインディーゲームを出すときの価格の決め方を、Steamworks公式の考え方と実例で解説します。地域別価格と最低価格、ローンチ割引と30日ルール、手取りの計算まで。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-pricing-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steamの価格の決め方",
+     "item": "https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steamの価格はいくらにすべき？インディーゲームの値付けの決め方",
+   "description": "Steamでインディーゲームを出すときの価格の決め方を、Steamworks公式の考え方と実例で解説します。地域別価格と最低価格、ローンチ割引と30日ルール、手取りの計算まで。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-pricing-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-10"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Steamでインディーゲームの価格はいくらが普通ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "決まった相場はありません。短い体験のゲームは790円のような低価格もあり、何十時間も遊べるゲームは$14.99程度の例もあります。Steamworks公式が示す6つの観点（クリア時間・リプレイ性・マルチプレイ・早期アクセスか・類似作の価格・将来のセール）で決めるのが公式の考え方です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "価格はあとから変えられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "変えられます。ただし発売後30日間は価格変更を控えるようValveは求めています。値上げをすると30日間は割引ができません（例外なし）。値下げにはクールダウンはつきません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "最も安くできる価格はいくらですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最低基本価格は$0.99相当です。最低取引価格は約$0.49で、これを下回る割引はできません。たとえば$1.99の作品は最大75%引き、$4.99の作品は最大90%引きまで可能です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ローンチ割引はどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発売前に設定します。期間は7〜14日、最大40%引き、推奨は10〜15%引きです。発売後に設定することはできません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ウィッシュリストが多ければ売れますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Valveは公式ドキュメントで、ウィッシュリストから売上を正確に予測する数式はないと明言しています。GameDiscoverCoの推計（2025年10月）では、初週の売上はウィッシュリスト1件あたり中央値で0.10〜0.15本ですが、作品ごとのばらつきは10〜20倍あります。ウィッシュリストの数だけで売上を予測しないことです。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-pricing-guide">日本語</a> / <a href="/en/articles/steam-pricing-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Steamの価格の決め方</p>
+
+  <article class="prose">
+    <h1>Steamの価格はいくらにすべき？インディーゲームの値付けの決め方</h1>
+    <p class="article-date"><time datetime="2026-12-10">2026年12月10日</time></p>
+
+    <p>Steamでインディーゲームを出すとき、最初に悩むのが価格です。高すぎれば買ってもらえず、安すぎれば回収できません。結論を先に書きます。<strong>Steamの価格に「正解」はありません。</strong>Steamworks公式も具体的な金額を示していません。代わりに公式が示しているのは、価格を決めるときに考えるべき6つの観点と、守らなければいけないルールです。この記事では、その6つの観点とルール、実際のインディーゲームの価格の例を整理します。</p>
+
+    <h2>まず結論：価格を決める6つの観点（Steamworks公式）</h2>
+    <p>Steamworksの価格設定ドキュメントは、発売価格を考えるときに次の6つを検討するよう求めています。</p>
+    <ol>
+      <li>クリアまでどれくらいかかるか</li>
+      <li>リプレイ性は高いか</li>
+      <li>マルチプレイはあるか</li>
+      <li>早期アクセスで出すか</li>
+      <li>似たゲームはいくらで売られているか</li>
+      <li>将来のセール・割引を見越しているか</li>
+    </ol>
+    <p>公式の助言は、市場調査をすることです。似たゲームを買って遊び、レビューや感想を読んで、買った人がどれだけの価値を得ているかを把握してから決めること。「競合より安くすること」が目的ではありません。買う人が払ったお金に見合う価値を感じられるかどうかが大事、という趣旨です。</p>
+
+    <h2>インディーゲームの価格の実例</h2>
+    <p>インディーゲームの価格は幅広いです。実際の作品の価格を並べると、値付けの感覚がつかめます。</p>
+    <table>
+      <tr><th>作品</th><th>価格</th><th>ひとこと</th></tr>
+      <tr><td>めっちゃカメレオン</td><td>790円</td><td>日本の2人組による作品。開発期間は本作のみ約2か月（2026年6月9日発売）</td></tr>
+      <tr><td>Vampire Survivors</td><td>$4.99（米ドル）</td><td>低価格で人気を集めた代表例。英語レビュー約13万件、好評率98%</td></tr>
+      <tr><td>Stardew Valley</td><td>$14.99（米ドル）</td><td>農場づくり・釣り・住人との交流など、遊べる要素が多い作品</td></tr>
+      <tr><td>Hollow Knight</td><td>$14.99（米ドル）</td><td>手描きの2D世界を冒険するアクションゲーム</td></tr>
+    </table>
+    <p>価格は2026年12月10日時点のSteamストア表示です。セールで変わることがあります。日本円の価格は地域別価格で決まり、米ドル価格をそのまま換算したものではありません。</p>
+    <p>この4作だけでも、790円から$14.99まで幅があります。短い体験のゲームと、何十時間も遊べるゲームでは、買う人が納得する価格が違います。自分のゲームがどこに当てはまるかを考えるのが、値付けの出発点です。</p>
+
+    <h2>価格を決めるときの考え方</h2>
+    <h3>似たゲームと比べる（安さ勝負ではない）</h3>
+    <p>同じジャンルで、同じ規模・同じプレイ時間のゲームの価格を調べます。安くすれば売れるわけではありません。2025年のSteam新作のうち、約半数が100本未満しか売れていないという推計があります（Gamalyticの推計。詳しくは「<a href="/articles/indie-game-average-sales">インディーゲームの平均売上は？中央値・本数・分布をデータで見る</a>」）。価格を下げても、見つけてもらえなければ売れません。価格は「価値の信号」でもあるため、安さだけを武器にするのは避けたほうがよいでしょう。</p>
+    <h3>プレイ時間とリプレイ性を考える</h3>
+    <p>クリアまでの時間、リプレイ性、マルチプレイの有無は、公式が挙げる価格の決め手です。短い一本道のゲームと、何十時間も遊べるゲームでは、買う人が納得する価格が違います。ただし「1時間あたり○円」という公式の計算式はありません。プレイ時間は目安のひとつとして考えます。</p>
+    <h3>早期アクセスで出すかどうか</h3>
+    <p>早期アクセスで出す場合、正式版への移行時に値上げできます。ただし、値上げの申請は移行の数日前に出す必要があります。また、値上げから30日間は割引ができないため、移行と同時に値上げするとローンチ割引は使えません。公式が示す選択肢は次の3つです。</p>
+    <ul>
+      <li>値段を据え置いてローンチ割引を行う（30日後に値上げ）</li>
+      <li>値上げして割引は行わない</li>
+      <li>正式版の30日以上前に値上げし、ローンチ割引を行う</li>
+    </ul>
+    <h3>ウィッシュリストから売上を予測しない</h3>
+    <p>ウィッシュリストの数が多ければ売れる、と考えるのは危険です。Valveは公式ドキュメントで、ウィッシュリストから売上を正確に予測する数式はないと明言しています。GameDiscoverCoの推計（2025年10月）では、初週の売上はウィッシュリスト1件あたり中央値で0.10〜0.15本（$10超の作品は0.10、2万5,000件以上の作品は0.15）ですが、作品ごとのばらつきは10〜20倍あります。ウィッシュリストの数だけで「初週○本売れる」とは言えません。価格を決めるときは、ウィッシュリスト数に頼った試算をそのまま信じないことです。</p>
+    <h3>値下げ・セールを見越して決める</h3>
+    <p>定価はセールの基準になります。定価を低くしすぎると、セールで下げられる幅が小さくなります（最低取引価格の制限もあります）。ローンチ割引は発売前にしか設定できず、最大40%、推奨10〜15%、期間7〜14日です。発売直後の大幅な割引は、定価で買った人の印象を悪くする、という公式の助言もあります。</p>
+
+    <h2>値付けの前に知っておきたいSteamのルール</h2>
+    <h3>最も安くできる価格：$0.99相当が下限</h3>
+    <p>Steamの最低基本価格は$0.99相当です。日本円でいくらになるかは、多変数換算（購買力・同種の娯楽の価格・為替）で決まります。最低取引価格は約$0.49で、これを下回る割引はできません。たとえば$1.99の作品は最大75%引き、$4.99の作品は最大90%引きまで可能です。</p>
+    <h3>価格の変更：発売後30日間は待つ</h3>
+    <p>発売後30日間は価格変更を控えるよう、Valveは求めています。発売時の大きな価格ミスは例外で、Valveに連絡すれば対応してもらえます。値上げをすると30日間は割引ができません（例外なし）。値下げにはクールダウンはつきません。価格変更は自動スケジュールできません。</p>
+    <h3>地域別価格：37通貨、3つの換算方法</h3>
+    <p>Steamは37通貨に対応しています。米ドル価格を基準に、次の3つの換算方法が用意されています。</p>
+    <ul>
+      <li>為替レートのみで換算する</li>
+      <li>購買力のみで換算する</li>
+      <li>多変数で換算する（購買力・同種の娯楽の価格・為替）</li>
+    </ul>
+    <p>開発者が通貨ごとに自分で価格を決めることもできます。通貨の価格が未設定だと、その通貨を使う国のユーザーは買えません（例：日本円の価格がなければ、日本のユーザーは買えません）。</p>
+    <h3>税金と手取り</h3>
+    <p>税金の表示は国ごとに違います。Steamは現地の慣習に合わせて、税込み・税別を表示します。手数料は、税金・返金・チャージバックを差し引いたあとの金額にかかります。</p>
+    <p>Steamの取り分は、1作品あたりの累計売上に応じて変わります（Valveの2018年11月30日発表）。</p>
+    <ul>
+      <li>1,000万ドルまで：30%</li>
+      <li>1,000万〜5,000万ドル：25%</li>
+      <li>5,000万ドル超：20%</li>
+    </ul>
+    <p>低い率は、しきい値を超えた分にだけ適用されます。1作品ごとで、2018年10月1日以降の売上が対象です。</p>
+    <p>たとえば$14.99のゲームが1,000本売れた場合、売上は$14,990です。税金や返金を考えない単純計算では、開発者の取り分は約70%の$10,493になります。実際にはここから税金や返金分が差し引かれます。Steam Directの登録料は1作品あたり100ドルで、売上1,000ドルで返金されます。</p>
+    <p>2025年の新作の売上中央値は249ドルで、約半数が100本未満しか売れていないという推計があります。登録料100ドルすら回収できない作品が約40%ある、という現実も、平均売上の記事で整理しています。価格を決めるときは「売れたときの手取り」と「売れなかったときの現実」の両方を見ることです。</p>
+
+    <h2>割引とセールのルール（価格とセットで考える）</h2>
+    <p>価格は、割引・セールとセットで考えるものです。Steamの割引ルールは次のとおりです。</p>
+    <ul>
+      <li>割引の範囲は10%〜95%。ローンチ割引は最大40%、期間7〜14日、発売前の設定のみ。</li>
+      <li>30日クールダウンは3種類あります。発売後30日間、値上げ後30日間、割引後30日間は、次の割引ができません。</li>
+      <li>例外は季節セールです。季節セールは割引クールダウンからのみ免除されます。発売後・値上げ後のクールダウン中は、季節セールにも参加できません。</li>
+      <li>割引率を段階的に上げるのが公式の助言です。33%→50%→66%→75%という例が挙げられています。発売直後の大幅な割引は、定価で買った人の印象を悪くします。</li>
+      <li>20%以上の割引で、ウィッシュリスト登録者へメール通知が自動送信されます（割引期間は8時間超・最低価格のパッケージへの適用が条件）。</li>
+      <li>季節セールは年4回（春・夏・秋・冬）あります。</li>
+    </ul>
+
+    <h2>価格の決め方の手順まとめ</h2>
+    <ol>
+      <li>似たゲームの価格を調べる（ジャンル・規模・プレイ時間が近い作品を5本ほど）</li>
+      <li>自分のゲームのクリア時間・リプレイ性・マルチプレイを書き出す</li>
+      <li>早期アクセスで出すか、正式版のみかを決める</li>
+      <li>地域別価格を確認する（日本円を含む主要通貨の価格が入っているか）</li>
+      <li>ローンチ割引（10〜15%）と発売後のセール計画を先に決める</li>
+      <li>手取りを試算する（価格×本数×約70%−登録料100ドル）</li>
+      <li>発売後30日間は価格を変えない前提で決める</li>
+    </ol>
+
+    <h2>よくある質問</h2>
+    <h3>Steamでインディーゲームの価格はいくらが普通ですか？</h3>
+    <p>決まった相場はありません。短い体験のゲームは790円のような低価格もあり、何十時間も遊べるゲームは$14.99程度の例もあります。Steamworks公式が示す6つの観点（クリア時間・リプレイ性・マルチプレイ・早期アクセスか・類似作の価格・将来のセール）で決めるのが公式の考え方です。</p>
+    <h3>価格はあとから変えられますか？</h3>
+    <p>変えられます。ただし発売後30日間は価格変更を控えるようValveは求めています。値上げをすると30日間は割引ができません（例外なし）。値下げにはクールダウンはつきません。</p>
+    <h3>最も安くできる価格はいくらですか？</h3>
+    <p>最低基本価格は$0.99相当です。最低取引価格は約$0.49で、これを下回る割引はできません。たとえば$1.99の作品は最大75%引き、$4.99の作品は最大90%引きまで可能です。</p>
+    <h3>ローンチ割引はどうすればいいですか？</h3>
+    <p>発売前に設定します。期間は7〜14日、最大40%引き、推奨は10〜15%引きです。発売後に設定することはできません。</p>
+    <h3>ウィッシュリストが多ければ売れますか？</h3>
+    <p>Valveは公式ドキュメントで、ウィッシュリストから売上を正確に予測する数式はないと明言しています。GameDiscoverCoの推計（2025年10月）では、初週の売上はウィッシュリスト1件あたり中央値で0.10〜0.15本ですが、作品ごとのばらつきは10〜20倍あります。ウィッシュリストの数だけで売上を予測しないことです。</p>
+
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/store/pricing">Steamworksドキュメント「価格設定」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/discounts">Steamworksドキュメント「割引」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworksドキュメント「Steam上での露出」（ウィッシュリストの予測式について）</a></li>
+      <li><a href="https://www.geekwire.com/2018/valves-new-steam-revenue-sharing-tiers-spur-controversy-among-indie-game-developers/">Valve「New Revenue Share Tiers and other updates to the Steam Distribution Agreement」（2018年11月30日発表。報道：GeekWire）</a></li>
+      <li><a href="https://manalens.dev/blog/steam-wishlist-conversion-rate">GameDiscoverCo「The state of Steam wishlist conversions: 2024-2025」（2025年10月の推計。数値のまとめ）</a></li>
+      <li><a href="https://80.lv/articles/analysts-report-drop-in-game-revenue-on-steam-despite-growing-number-of-releases">Gamalyticの2025年Steam売上推計（80.lvの報道）</a></li>
+      <li>Steamストア各作品ページ（価格確認、2026年12月10日）：Vampire Survivors（$4.99）、Stardew Valley（$14.99）、Hollow Knight（$14.99）</li>
+      <li>『めっちゃカメレオン』の価格790円は、Steam公式API（appid 4704690、日本円）で2026年12月10日に確認</li>
+    </ul>
+
+    <!-- 記事末尾の定型フッター。文言とリンク先は変えないこと。 -->
+
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/indie-game-average-sales">インディーゲームの平均売上は？中央値・本数・分布をデータで見る</a></li>
+      <li><a href="/articles/indie-game-revenue">個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理する</a></li>
+      <li><a href="/articles/why-indie-games-dont-sell">個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</a></li>
+    </ul>
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/steam-pricing-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
