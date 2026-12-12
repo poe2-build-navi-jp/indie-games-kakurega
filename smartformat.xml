@@ -1,0 +1,1849 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:snf="http://www.smartnews.be/snf">
+<channel>
+<title>インディーズゲームの隠れ家</title>
+<link>https://indie-games-kakurega.pages.dev/</link>
+<description>個人開発ゲームの紹介メディア</description>
+<language>ja</language>
+<copyright>© オカピ研究所</copyright>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<lastBuildDate>Sat, 12 Dec 2026 21:26:55 +0900</lastBuildDate>
+<ttl>60</ttl>
+<snf:logo>https://indie-games-kakurega.pages.dev/assets/snf-logo.png</snf:logo>
+<snf:darkModeLogo>https://indie-games-kakurega.pages.dev/assets/snf-logo-dark.png</snf:darkModeLogo>
+<item>
+<title>The Game Awards 2026 インディー部門の結果｜受賞作とノミネート全10作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/tga-2026-indie-awards</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/tga-2026-indie-awards</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/tga-2026-indie-awards.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/tga-2026-indie-awards.jpg" alt="The Game Awards 2026 インディー部門の結果｜受賞作とノミネート全10作" width="1200" height="630" /></p>
+<p>The Game Awards 2026の授賞式は、2026年12月10日（木）にロサンゼルスのピーコック・シアターで開催されました。この記事では、インディー部門の2部門（Best Independent Game／Best Debut Indie Game）の結果と、ノミネートされた全10作を、Steamの発売日・日本語対応・システム要件とあわせて紹介します。この記事は公開情報をもとにしたニュース紹介です。運営はまだプレイしていません。</p>
+<h2>受賞結果まとめ</h2>
+<p>Best Independent Gameは『Mina the Hollower』、Best Debut Indie Gameは『Orbitals』が受賞しました。</p>
+<ul>
+<li>Best Independent Game（最優秀インディーゲーム賞）：『Mina the Hollower』</li>
+<li>Best Debut Indie Game（最優秀デビューインディーゲーム賞）：『Orbitals』</li>
+</ul>
+<h2>Best Independent Game ノミネート5作</h2>
+<p>最優秀インディーゲーム賞は、2026年に発売されたインディーゲームの中から選ばれる部門です。ノミネートは次の5作です。</p>
+<h3>Big Walk</h3>
+<p>『Untitled Goose Game』の開発チームHouse Houseによる、仲間と協力して広い世界を歩き回るオンライン協力型アドベンチャーです。パズルや発見に挑みながら、道具やおもちゃを使って仲間と連絡を取り合います。</p>
+<p>→ <a href="https://store.steampowered.com/app/1478500/Big_Walk/">『Big Walk』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年8月4日（Steam）</li>
+<li>日本語対応：あり</li>
+<li>開発：House House／販売：Panic</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i7-7700K／AMD Ryzen 5 1600X</li>
+<li>メモリ：12 GB RAM</li>
+<li>グラフィック：NVIDIA GeForce GTX 750 Ti（2GB）／AMD Radeon R7 370（2GB）／Intel Arc A380（6GB）</li>
+</ul>
+<p><strong>推奨スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 11（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i5-10600K／AMD Ryzen 7 3700X</li>
+<li>メモリ：16 GB RAM</li>
+<li>グラフィック：NVIDIA GeForce GTX 1070（8GB）／AMD Radeon RX 5600 XT（8GB）／Intel Arc A750（8GB）</li>
+</ul>
+<h3>Cairn</h3>
+<p>『Furi』『Haven』の開発チームThe Game Bakersによるサバイバル・クライミングゲームです。誰も登ったことのない山「カミ山」の頂を目指し、ピトンや資源を管理しながらルートを計画して登ります。</p>
+<p>→ <a href="https://store.steampowered.com/app/1588550/Cairn/">『Cairn』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年1月29日（Steam）</li>
+<li>日本語対応：あり</li>
+<li>開発・販売：The Game Bakers</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i7-6700／AMD Ryzen 5 1500X、または同等品</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：GeForce GTX 1050 Ti（4GB）／Radeon RX 570（8GB）</li>
+<li>ストレージ：10 GBの空き容量</li>
+<li>備考：SSD必須。コントローラー推奨。</li>
+</ul>
+<p><strong>推奨スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i7-10700／AMD Ryzen 7 3700X、または同等品</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：GeForce RTX 2060 Super（6GB）／Radeon RX 5700（8GB）</li>
+<li>ストレージ：10 GBの空き容量</li>
+<li>備考：SSD必須。コントローラー推奨。</li>
+</ul>
+<h3>Denshattack!</h3>
+<p>電車を操ってトリックやグラインドを決める、スピード感のあるアクションゲームです。日本のディストピアを舞台に、ライバルギャングと競い、巨大企業に立ち向かいます。Steamの日本語版タイトルは『電車アタック』です。</p>
+<p>→ <a href="https://store.steampowered.com/app/2524850/Denshattack/">『Denshattack!』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年7月15日（Steam）</li>
+<li>日本語対応：あり（フル音声対応）</li>
+<li>開発：Undercoders／販売：Fireshine Games、Boltray Games</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i5-6600K／AMD Ryzen 3 2200G</li>
+<li>メモリ：12 GB RAM</li>
+<li>グラフィック：NVIDIA GeForce GTX 1050 Ti（4GB）／AMD Radeon RX 570（4GB）</li>
+<li>DirectX：Version 12</li>
+<li>ストレージ：8 GBの空き容量</li>
+</ul>
+<p><strong>推奨スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 11（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i5-9600K／AMD Ryzen 5 1600</li>
+<li>メモリ：16 GB RAM</li>
+<li>グラフィック：NVIDIA GeForce GTX 1060（6GB）／AMD Radeon RX 580（8GB）</li>
+<li>DirectX：Version 12</li>
+<li>ストレージ：8 GBの空き容量</li>
+</ul>
+<h3>Mewgenics</h3>
+<p>『The Binding of Isaac』のEdmund McMillenとTyler Glaielによる、猫の育成とターン制タクティクスを組み合わせたローグライクです。猫を交配させて能力を引き継ぎ、世代を超えて最強の猫軍団を作ります。2026年の新作です。</p>
+<p>→ <a href="https://store.steampowered.com/app/686060/Mewgenics/">『Mewgenics』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年2月10日（Steam）</li>
+<li>日本語対応：あり</li>
+<li>開発・販売：Edmund McMillen、Tyler Glaiel</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビット）</li>
+<li>プロセッサ：4コア（2014年以降）</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：2GB VRAM、OpenGL 4.4以上</li>
+<li>ストレージ：6 GBの空き容量</li>
+<li>備考：スペックを満たさない環境でも動作する場合がありますが、低解像度・低フレームレートになることがあります。</li>
+</ul>
+<p><strong>推奨スペック</strong>：公式に掲載なし（Steamストアページには「64ビットプロセッサとOSが必要」の記載のみ。2026年12月8日確認）</p>
+<h3>Mina the Hollower</h3>
+<p>『Shovel Knight』のYacht Club Gamesによる、ゴシックホラー風のアクションアドベンチャーです。呪われた島を救うため、鞭を振るい、地中に潜って進む主人公ミナの冒険を描きます。</p>
+<p>→ <a href="https://store.steampowered.com/app/1875580/Mina_the_Hollower/">『Mina the Hollower』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年5月28日（Steam）</li>
+<li>日本語対応：あり</li>
+<li>開発・販売：Yacht Club Games</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 8以降（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core 第4世代（Haswell、2013年）／AMD Bulldozer（2011年）</li>
+<li>メモリ：4 GB RAM</li>
+<li>グラフィック：Intel HD 5000（2013年）／Radeon HD 7000（2012年）／Nvidia 900シリーズ（Maxwell、2014年）</li>
+<li>DirectX：Version 12</li>
+<li>ストレージ：860 MBの空き容量</li>
+</ul>
+<p><strong>推奨スペック</strong>：公式に掲載なし（Steamストアページには「64ビットプロセッサとOSが必要」の記載のみ。2026年12月8日確認）</p>
+<h2>Best Debut Indie Game ノミネート5作</h2>
+<p>最優秀デビューインディーゲーム賞は、2026年に初めてのゲームを発表したインディースタジオをたたえる部門です。ノミネートは次の5作です。</p>
+<h3>Dressmaker</h3>
+<p>ドレスメーカーになって、布を選び、型紙を切り、縫い合わせて夢のドレスを作る、のんびりしたクラフトゲームです。実際のドレス作りを参考にした作りになっています。</p>
+<p>→ <a href="https://store.steampowered.com/app/4019220/Dressmaker/">『Dressmaker』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年9月21日（Steam）</li>
+<li>日本語対応：あり（フル音声対応）</li>
+<li>開発：Cozy Lives／販売：Free Lives</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10以降</li>
+<li>プロセッサ：Intel Core i5／AMD Ryzen</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：Intel UHD 630以上</li>
+<li>DirectX：Version 11</li>
+<li>ストレージ：2 GBの空き容量</li>
+</ul>
+<p><strong>推奨スペック</strong>：公式に掲載なし（2026年12月8日確認）</p>
+<h3>Esoteric Ebb</h3>
+<p>テーブルトークRPGの自由さに着想を得たシングルプレイヤーCRPGです。ゴブリンの相棒とともに政治的な陰謀を解き明かし、サイコロを振る緊迫した場面に挑みます。ノミネート10作の中で、Steamの対応言語が英語のみの唯一の作品です。</p>
+<p>→ <a href="https://store.steampowered.com/app/2057760/Esoteric_Ebb/">『Esoteric Ebb』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年3月3日（Steam）</li>
+<li>日本語対応：なし（Steamの対応言語は英語のみ）</li>
+<li>開発：Christoffer Bodegård／販売：Raw Fury</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel i5-2500K／AMD FX-8350</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：NVIDIA GTX 1050／AMD RX 560</li>
+<li>DirectX：Version 11</li>
+<li>ストレージ：8 GBの空き容量</li>
+</ul>
+<p><strong>推奨スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10／11（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel i7-8700K／AMD Ryzen 5 3600</li>
+<li>メモリ：16 GB RAM</li>
+<li>グラフィック：NVIDIA GTX 1060／AMD RX 580</li>
+<li>DirectX：Version 11</li>
+<li>ストレージ：8 GBの空き容量</li>
+</ul>
+<h3>Orbitals</h3>
+<p>東京のインディースタジオShapefarmのデビュー作で、2人専用の非対称協力パズルアドベンチャーです。宇宙飛行士のマキとオムラが、崩壊しつつある宇宙ステーションを救うため協力します。レトロアニメ風の世界と、Studio Massketによる手描きカットシーンが特徴です。</p>
+<p>→ <a href="https://www.orbitalsgame.com/">『Orbitals』の公式サイト</a></p>
+<ul>
+<li>発売日：2026年9月3日（Nintendo Switch 2）</li>
+<li>日本語対応：あり（日本語を含むフルボイス対応）</li>
+<li>開発：Shapefarm／販売：Kepler Interactive</li>
+<li>対応機種：Nintendo Switch 2専用（発売時点ではSteam版はありません）</li>
+</ul>
+<p><strong>システム要件</strong>：Nintendo Switch 2専用タイトルのため、PCのシステム要件は公式に掲載なし（2026年12月8日確認）。Nintendo公式ストアによると、ゲームのファイルサイズは13.4 GBです。</p>
+<h3>Replaced</h3>
+<p>人体に閉じ込められたAI「R.E.A.C.H.」が、もうひとつの1980年代アメリカを旅するシネマティックなアドベンチャーです。2.5Dピクセルアートで描かれたサイバーパンクの世界で、アクションと探索が展開します。2021年に発表され、当初は2022年の発売が予定されていましたが、延期を繰り返し、2026年3月12日から4月14日へさらに延期された末に発売されました。</p>
+<p>→ <a href="https://store.steampowered.com/app/1663850/REPLACED/">『Replaced』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年4月14日（Steam）</li>
+<li>日本語対応：あり</li>
+<li>開発：Sad Cat Studios／販売：Thunderful Publishing</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビット）</li>
+<li>プロセッサ：Intel Core i5-8400</li>
+<li>メモリ：16 GB RAM</li>
+<li>グラフィック：GeForce GTX 1060（6GB）または同等品</li>
+<li>ストレージ：8 GBの空き容量</li>
+</ul>
+<p><strong>推奨スペック</strong>：公式に掲載なし（2026年12月8日確認）</p>
+<h3>Silver Pines</h3>
+<p>アメリカの小さな町を舞台にした、サバイバルホラー・メトロイドヴァニアです。限られた資源を管理しながら、悪夢のような恐怖と戦い、謎を解いて街の秘密に迫ります。</p>
+<p>→ <a href="https://store.steampowered.com/app/2333000/Silver_Pines/">『Silver Pines』のSteamストアページ</a></p>
+<ul>
+<li>発売日：2026年10月8日（Steam）</li>
+<li>日本語対応：あり</li>
+<li>開発：Wych Elm／販売：Team17</li>
+</ul>
+<p><strong>最低スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 10（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i5-4460／AMD Ryzen 3 1200</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：NVIDIA GeForce GTX 660 Ti／AMD Radeon R9 270X</li>
+<li>DirectX：Version 11</li>
+<li>ストレージ：5 GBの空き容量</li>
+</ul>
+<p><strong>推奨スペック</strong>（Steamストアページ掲載、2026年12月8日確認）</p>
+<ul>
+<li>OS：Windows 11（64ビットプロセッサとOSが必要）</li>
+<li>プロセッサ：Intel Core i5-6600／AMD Ryzen 5 1600</li>
+<li>メモリ：8 GB RAM</li>
+<li>グラフィック：NVIDIA GeForce GTX 770／AMD Radeon R9 380</li>
+<li>DirectX：Version 11</li>
+<li>ストレージ：5 GBの空き容量</li>
+</ul>
+<h2>出典</h2>
+<p>ノミネート一覧はThe Game Awardsの公式発表、発売日・日本語対応・システム要件は各作品のSteamストアページ（Steam公式ストアAPIで照合）によります。OrbitalsについてはNintendo公式ストアと公式サイト（orbitalsgame.com）によります。Replacedの発売延期の経緯はThunderful Gamesの公式発表によります。</p>
+<p><a href="https://store.steampowered.com/app/1478500/Big_Walk/">Big Walk on Steam</a><br>
+<a href="https://store.steampowered.com/app/1588550/Cairn/">Cairn on Steam</a><br>
+<a href="https://store.steampowered.com/app/2524850/Denshattack/">Denshattack! on Steam</a><br>
+Mewgenics on Steam<br>
+Mina the Hollower on Steam<br>
+Dressmaker on Steam<br>
+Esoteric Ebb on Steam<br>
+Orbitals 公式サイト<br>
+Orbitals — Nintendo Official Site<br>
+REPLACED on Steam<br>
+Silver Pines on Steam<br>
+REPLACED Release Date Shifts To April 14th（Thunderful Games）</p>
+<h2>よくある質問</h2>
+<h3>The Game Awards 2026の授賞式はいつですか？インディー部門の結果はどこで分かりますか？</h3>
+<p>授賞式は2026年12月10日（木）にロサンゼルスのピーコック・シアターで開催されました。Best Independent Gameは『Mina the Hollower』、Best Debut Indie Gameは『Orbitals』が受賞しました。</p>
+<h3>Best Independent Game（最優秀インディーゲーム賞）のノミネート作品は何ですか？</h3>
+<p>Big Walk、Cairn、Denshattack!、Mewgenics、Mina the Hollowerの5作です。いずれも2026年にSteamなどで発売されたインディーゲームです。</p>
+<h3>Best Debut Indie Game（最優秀デビューインディーゲーム賞）のノミネート作品は何ですか？</h3>
+<p>Dressmaker、Esoteric Ebb、Orbitals、Replaced、Silver Pinesの5作です。2026年にデビュー作を発表したインディースタジオが対象の部門です。</p>
+<h3>ノミネートされた10作は日本語で遊べますか？</h3>
+<p>10作のうち9作が日本語に対応しています。対応していないのはEsoteric Ebbのみで、Steamの対応言語は英語のみです。OrbitalsはNintendo Switch 2専用タイトルで、日本語を含むフルボイスに対応しています。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/tga-2026-indie-awards', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamウィンターセール2026直前特集｜始まる前にやるべき3つの準備</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-guide</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-winter-sale-2026-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-winter-sale-2026-guide.jpg" alt="Steamウィンターセール2026直前特集｜始まる前にやるべき3つの準備" width="1200" height="630" /></p>
+<p>結論を先に書きます。Steamウィンターセール2026は<strong>2026年12月17日〜2027年1月4日、10:00 PT（太平洋時間）</strong>に開催されます。セールが始まる前にやっておきたい準備は、次の3つです。(1)ウィッシュリストの整理、(2)割引の30日ルールの確認、(3)開発者は割引設定の事前準備です。どれもセールが始まってからでは遅いものばかりなので、12月17日までに済ませておきましょう。</p>
+    <p>なお、個別タイトルの割引率は2026年12月11日時点で未発表です。Steamworksの公式ページに個別タイトルの割引率一覧はありません。この記事では割引率を扱わず、始まる前にできる準備だけを整理します。</p>
+    <h2>準備1：ウィッシュリストを整理する（買い手向け）</h2>
+    <p>まずやっておきたいのは、気になるゲームをウィッシュリストに入れておくことです。Steamでは、ウィッシュリストに入れたゲームが<strong>20%以上の割引</strong>になると、登録者へメール通知が自動送信されます。条件は、割引期間が8時間を超えることと、最低価格のパッケージへの適用です。</p>
+    <p>セール期間中は大量のゲームが割引されるため、目当てのゲームを見逃さないためには、通知が頼りになります。買いたいゲームが決まっている人は、セール開始前にウィッシュリストへ入れておきましょう。逆に、もう遊ぶ見込みのないゲームがウィッシュリストに残っていると通知が埋もれてしまうので、この機会に整理しておくのもおすすめです。</p>
+    <p>開発者にとっては、ウィッシュリストはセール時の通知の入口です。自分のゲームがどれだけウィッシュリストに入っているかは、セール開始前の露出に直結します。ウィッシュリストを増やす考え方は、Steamのウィッシュリストを増やす方法で整理しています。</p>
+    <h2>準備2：割引の30日ルールを確認する（買い手・開発者向け）</h2>
+    <p>Steamの割引には「30日ルール」があります。Steamworksの割引ドキュメントによると、ルールは次のとおりです。</p>
+    <ul>
+      <li><strong>発売から30日間は割引不可</strong>：発売（早期アクセス・正式版いずれも）から30日間は割引ができません。例外は、発売前に設定したローンチ割引のみです。</li>
+      <li><strong>値上げから30日間は割引不可</strong>：いずれかの通貨での値上げから30日間は割引ができません。こちらに例外はありません（値下げは対象外です）。</li>
+      <li><strong>割引から30日以内の次の割引は不可</strong>：ただしシーズンセールは割引間クールダウンの例外であり、シーズンセール前後30日以内でも参加可能です。</li>
+    </ul>
+    <p>ここで注意したいのは、シーズンセールが例外になるのは割引同士の間隔だけで、<strong>発売クールダウン・値上げクールダウン中のタイトルはシーズンセールにも参加できない</strong>ことです。シーズンセールFAQでも「Generally, you cannot submit a discount within 30 days of release or a price increase in any currency.」（一般に、発売またはいずれかの通貨での値上げから30日以内の割引は提出できない、という趣旨）とされています。</p>
+    <p>12月17日の30日前は11月17日です。30日ルールから計算すると、12月17日の初日から参加するには、11月17日までに発売・値上げを済ませておく必要があったことになります。ただし「11月17日」という日付は公式ドキュメントに記載があるものではなく、30日ルールからの計算です。</p>
+    <p>なお、クールダウンがセール期間中に明ける場合は、途中からの参加が可能です。発売したばかりのタイトルでも、セール後半に割引が始まる可能性があるので、気になる新作はセール期間中もストアページをチェックしてみてください。</p>
+    <h2>準備3：開発者は割引設定を事前に済ませる（開発者向け）</h2>
+    <p>開発者は、Steamworksで割引を事前に設定できます。セール当日にあわてて設定するのではなく、始まる前に割引率と期間を決めて設定しておくことが大事です。</p>
+    <p>発売時の割引にも公式の仕組みがあります。ローンチ割引は7〜14日・最大40%で、発売前に設定するものです。値付けと割引の考え方は、Steamの価格はいくらにすべき？インディーゲームの値付けの決め方で整理しています。</p>
+    <p>セールでの露出を考えるうえでは、割引率だけでなく、ストアページの整備も忘れずに。セール期間中は多くのプレイヤーがストアを回遊するため、カプセル画像や説明文、スクリーンショットが古いままでは、割引してもクリックされにくくなります。セール前のこのタイミングで、ストアページの見直しも済ませておきましょう。</p>
+    <h2>Steam Awardsの投票も同時期に行われる</h2>
+    <p>ウィンターセール公式ページの冒頭には、「The Steam Winter Sale is all about shopping for great games and voting for your favorites in the 2026 Steam Awards.」（ウィンターセールは、素晴らしいゲームを買って、2026年のSteamアワードでお気に入りに投票するイベントだ、という趣旨）と書かれています。つまり、ウィンターセールとSteam Awardsの投票は同時期に行われます。</p>
+    <p>具体的な投票期間やカテゴリー数については、Valve公式ページを引用する二次情報によるもので直接確認はできていないため、この記事では書きません。投票の進め方については、Steamアワード2026 投票ガイドも参考にしてください。</p>
+    <h2>セールが始まったら：まずは注目作をチェック</h2>
+    <p>準備ができたら、あとは12月17日の開始を待つだけです。セールが始まったら、ウィッシュリストの通知を頼りに、気になるゲームの割引をチェックしてみてください。インディーゲームの注目作については、Steam ウィンターセール2026 インディー注目作5選で5本を紹介しています。セール開始後の買い物の参考にどうぞ。</p>
+    <p>セールでインディーゲームを売る側の考え方については、Steamのセールでインディーゲームを売る方法で、割引・露出・タイミングの考え方を整理しています。</p>
+    <h2>よくある質問</h2>
+    <h3>Steamウィンターセール2026はいつからいつまでですか？</h3>
+    <p>2026年12月17日〜2027年1月4日、10:00 PT（太平洋時間）です。Steamworksのウィンターセール2026専用ページに記載されています。</p>
+    <h3>ウィンターセール2026の割引率はいつ分かりますか？</h3>
+    <p>2026年12月11日時点では、個別タイトルの割引率は未発表です。Steamworksの公式ページに個別タイトルの割引率一覧はありません。割引率はセール開始後に各ストアページで確認できます。</p>
+    <h3>発売から30日以内のゲームはセールに参加できますか？</h3>
+    <p>できません。発売（早期アクセス・正式版いずれも）から30日間は割引ができません。シーズンセールは割引同士の間隔の例外ですが、発売から30日以内のタイトルはシーズンセールにも参加できません。ただしクールダウンがセール期間中に明ける場合は、途中からの参加が可能です。</p>
+    <h3>ウィッシュリストに入れておくと何かいいことはありますか？</h3>
+    <p>気になるゲームをウィッシュリストに入れておくと、20%以上の割引でウィッシュリスト登録者へメール通知が自動送信されます。条件は割引期間が8時間を超えることと、最低価格のパッケージへの適用です。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale">Steamworksドキュメント「2026 Winter Sale」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/discounts/seasonalsales">Steamworksドキュメント「Seasonal Sales」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/discounts">Steamworksドキュメント「Discounts」</a></li>
+    </ul>
+    <p>「12月17日の30日前は11月17日」という計算は、30日ルールからの計算であり、公式ドキュメントに「11月17日」という日付の記載はありません。Steam Awardsの具体的な投票期間・カテゴリー数は、Valve公式ページを引用する二次情報によるもので直接確認できていないため、この記事では書いていません。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-winter-sale-2026-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamタグの選び方｜20枠の順番と「最初の5つ」の決め方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-tags-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-tags-guide</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-tags-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-tags-guide.jpg" alt="Steamタグの選び方｜20枠の順番と「最初の5つ」の決め方" width="1200" height="630" /></p>
+<p>結論を先に書きます。Steamタグは、<strong>発売前に最低5個が必須で、最大20個までの追加が推奨</strong>されています（Steamworks公式ドキュメント）。そして20個のうち、<strong>最初の5つが最も重みが大きく、ゲームの説明にも使われます</strong>。タグは「どれを付けるか」だけでなく「どの順番に並べるか」までが露出を左右します。</p>
+    <h2>まず結論：最低5個、最大20個、最初の5つが最重要</h2>
+    <p>公式ドキュメント「Steam Tags」には、次のように書かれています。</p>
+    <ul>
+      <li>「We began requiring at least 5 tags be applied to a title before its launch on Steam, but we recommend you add up to 20.」（発売前に最低5個のタグが必須で、最大20個までの追加を推奨）</li>
+      <li>「Your title's top 5 tags should paint a fairly clear picture of your game」（上位5つのタグはゲームをかなり明確に表すものであるべき）</li>
+      <li>「Some store filters prioritize the first 15 tags」（一部のストアフィルターは最初の15個のタグを優先）</li>
+    </ul>
+    <p>上位20個だけが表示され、露出に使われます。決め方で大事なのは次の3点です。</p>
+    <ol>
+      <li><strong>最初の5つ</strong>に、ジャンルと核となる遊び方を入れる</li>
+      <li><strong>15枠目まで</strong>を、関連性の高い順に並べる</li>
+      <li><strong>20枠まで</strong>使い切ることを目指す</li>
+    </ol>
+    <p>なお、公式ドキュメント「Steam Tags」の正しいURLは https://partner.steamgames.com/doc/store/tags です。旧URLはドキュメントトップへリダイレクトされます。</p>
+    <h2>タグの仕組み：誰が付けて、どう直すのか</h2>
+    <p>タグは、開発者（Steamworksのタグウィザード経由）、制限のないアカウントを持つプレイヤー、Steamモデレーターが付けられます。タグは承認済みの固定リストから選ぶ仕組みで、開発者が自由に新しいタグを作れるという記載はドキュメントにありません。</p>
+    <p>自分のゲームに不正確なタグが付いた場合、開発者はタグウィザードまたはストアページから削除できます。タグの重みは、コミュニティがタグを付けることで時間とともに変わることもあります。つまりタグは一度決めたら終わりではなく、発売後も見直すものです。</p>
+    <p>タグウィザードの「Suggest Prioritization（優先順位の提案）」機能は、サブジャンルなど情報量の多いタグを上に、「indie」や「singleplayer」のような冗長・情報量の少ないタグを下に動かします。順番に迷ったら、まずこの提案を参考にしましょう。</p>
+    <h2>タグと露出の関係：どこに表示されるかを決める</h2>
+    <p>タグは、ゲームがSteamのどこに表示されるか、どのゲームと似ていると判断されるかに影響します。上位20個が「More Like This」やタグページでの表示を決めます。</p>
+    <p>大事なのは、順序よりもタグの重なりです。2つのゲームが同じタグを多く共有しているほど、「似ている」と判断されやすくなります。また、あまり使われていないタグは、よく使われるタグより推薦への影響が大きいとされています。誰もが付ける「indie」より、自分のゲームの特徴を表すタグのほうが、似たゲームを探す人の目に留まりやすいのです。</p>
+    <p>Steamworks公式「Steam上での露出」の「Tags Matter」節にも、タグはストアページ設定時に付ける必要があり、古いゲームでもタグウィザードで一式揃えることが推奨されると書かれています。</p>
+    <h2>2026年5月のタグ更新：17個追加、28個削除</h2>
+    <p>2026年5月の更新では、新規タグ17個が追加され、28個のタグが削除されました。前回のタグ追加は2024年で、約2年ぶりの更新です。正確な実施日は未確認のため、この記事では「2026年5月」とだけ書きます。</p>
+    <p>新規タグ17個は次のとおりです。Bullet Heaven、Desktop Companion、Organizing、Cleaning、Decorating、Wuxia、Xianxia、Falling Blocks、Espionage、Samurai、Zoo、Wolves、Capybaras、Animals、Cult、Poker、Language Learning。</p>
+    <p>削除された28個のタグは次のとおりです。3D Vision、Ambient、America、Blood、Crowdfunded、Cult Classic、Documentary、Drama、Dungeons &amp; Dragons、Electronic、Experience、Feature Film、Foreign、GameMaker、Games Workshop、Illuminati、Kickstarter、LEGO、Masterpiece、Mature、Movie、Narration、NSFW、Roguevania、RPGMaker、Warhammer 40K、Web Publishing、Well-Written。</p>
+    <p>改名・統合もありました。「Clicker」→「Incremental」、「Conversation」→「Dialogue Heavy」、「Pool」→「Billiards」に改名され、「Jet」は「Flight」へ、「Unforgiving」は「Difficult」へ統合されました。一部は複数形化されました（Dogs、Foxes、Vampires、Elves、Dwarves、Assassins）。削除の理由は、主観的すぎるもの（Well-Written、Masterpiece）、IPに固有のもの（LEGO、Warhammer 40Kなど）、汎用的すぎるもの（NSFW、Matureなど）です。</p>
+    <p>使っていたタグが削除されると、そのタグでの露出はなくなります。タグの更新があったときは、自分のゲームのタグが今も有効か、タグウィザードで確認しましょう。</p>
+    <h2>タグ選びの実践ポイント</h2>
+    <ul>
+      <li><strong>最初の5つにジャンルと核となる遊び方を入れる</strong>：「このゲームは何をするゲームか」が5つのタグで伝わるようにしましょう。</li>
+      <li><strong>15枠目までを関連性順に並べる</strong>：関連性の高いものから順に並べ、情報量の少ないタグは後ろに回しましょう。</li>
+      <li><strong>「indie」「singleplayer」だけでは情報量が足りない</strong>：誰もが付けるタグは、ゲームの特徴を伝えません。サブジャンルなど、情報量の多いタグを上に置くのがタグウィザードの提案する考え方です。</li>
+      <li><strong>自分のゲームに合わない人気タグを付けない</strong>：合わない客が来てレビューが悪化するおそれがあります。タグは「来てほしい人」に届くためのものです。</li>
+      <li><strong>発売後もタグウィザードで見直す</strong>：タグの重みはコミュニティの付け方で変わります。定期的に開き、不正確なタグや順番を確認しましょう。</li>
+    </ul>
+    <h2>よくある質問</h2>
+    <h3>Steamタグは最低いくつ必要ですか？</h3>
+    <p>発売前に最低5個のタグが必須で、最大20個までの追加が推奨されています。上位20個だけがユーザーに表示され、ストアでの露出に使われます。</p>
+    <h3>最初の5つのタグが重要なのはなぜですか？</h3>
+    <p>上位5つのタグが最も重みが大きく、ゲームの説明にも使われるからです。公式ドキュメントでは「上位5つのタグはゲームをかなり明確に表すものであるべき」とされています。</p>
+    <h3>タグは後から変えられますか？</h3>
+    <p>変えられます。開発者は自分のゲームに不正確なタグが付いた場合、タグウィザードまたはストアページから削除できます。タグの重みはコミュニティがタグを付けることで時間とともに変わることもあります。</p>
+    <h3>2026年5月のタグ更新で何が変わりましたか？</h3>
+    <p>新規タグ17個が追加され、28個のタグが削除されました。「Clicker」が「Incremental」に改名されるなど、一部のタグは改名・統合されました。削除の理由として、主観的すぎるもの、IPに固有のもの、汎用的すぎるものが挙げられています。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/store/tags">Steamworks公式ドキュメント「Steam Tags」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworks公式ドキュメント「Steam上での露出」（「Tags Matter」節）</a></li>
+      <li><a href="https://store.steampowered.com/news/app/593110/view/673994309884707518">Steam公式ニュース：2026年5月のタグ更新</a></li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-tags-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steam Next Fest 2027年2月版が中止｜理由と開発者への影響、次回6月の動き</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-next-fest-february-2027-cancelled</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-next-fest-february-2027-cancelled</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-next-fest-february-2027-cancelled.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-next-fest-february-2027-cancelled.jpg" alt="Steam Next Fest 2027年2月版が中止｜理由と開発者への影響、次回6月の動き" width="1200" height="630" /></p>
+<p>結論を先に書きます。Valveは、<strong>Steam Next Fest 2027年2月版の中止</strong>を発表しました（2026年11月30日発表、報道による）。2月版は当初、2027年2月22日10:00 PT〜3月1日10:00 PTの開催が予定されていました。登録していたタイトルは自動的に登録解除され、開発者側の対応は不要です。次回の開催は2027年6月を目指すとしています。</p>
+    <p>この記事では、Valveの公式発表をもとに、中止の理由、登録済みタイトルの扱い、次回6月版の見通しを整理します。Steam Next Festはインディーゲームのデモを世界中のプレイヤーに届ける大きな機会だけに、参加を予定していた開発者への影響は小さくありません。</p>
+    <h2>中止の理由：Valveが挙げた3点</h2>
+    <p>ValveはSteamworks Developmentブログ「An update on February 2027 Next Fest」で、中止の理由として次の3点を挙げています。</p>
+    <ol>
+      <li><strong>提出の大幅な増加による審査の遅延</strong>：ゲームや関連コンテンツ（デモ・DLC）の提出が大幅に増え、審査プロセスに大幅な遅延が生じている。Next Fest直前はデモの審査希望が集中し、遅延がさらに悪化する。</li>
+      <li><strong>参加ゲームの増加に伴う仕組みの見直し</strong>：Next Festへの参加ゲームの増加により、フェスの仕組みやゲームの見せ方の一部を作り直す必要がある。</li>
+      <li><strong>新規パートナー登録の大幅な増加</strong>：Steam Direct経由の新規パートナー登録が大幅に増え、オンボーディング完了までの待ち時間が通常より長くなっている。</li>
+    </ol>
+    <p>対策として、提出プロセスの改善、追加スタッフの採用、新ツールの開発などが挙げられています。Valveはブログで次のように述べています。</p>
+    <p>“Though we're cancelling the upcoming February edition of Steam Next Fest, we think doing so will help ensure future editions of Next Fest are even better.”（2月版の中止は残念だが、この判断が今後のNext Festをさらに良いものにすると考えている、という趣旨）</p>
+    <p>つまり、2月版を無理に開催するよりも、審査の遅れを解消し、仕組みを作り直す時間を取ることを選んだ、という判断です。</p>
+    <h2>2月版に登録していたゲームはどうなるのか</h2>
+    <p>公式FAQによると、2月版に登録していたタイトルは<strong>自動的に2月版から登録解除され、将来の回に登録できるようになります</strong>。開発者側の対応は不要です。</p>
+    <p>次回6月版への登録はすでに可能です。ただし注意点が1つあります。2月版に登録してから次回までに発売してしまった場合は、未発売のゲームだけが対象のため次回参加はできません。発売時期を調整中の開発者は、この条件を頭に入れておく必要があります。</p>
+    <p>また、2月版の代わりに別のフェスを開催する予定はありません。公式FAQは次のように明言しています。</p>
+    <p>“We're not planning on running a fest later to replace the February edition.”（2月版の代わりとなるフェスを後で開催する予定はない、という趣旨）</p>
+    <p>12月8日に予定されていた開発者Q&amp;Aも延期となり、次回イベントが近づいたら改めて日程を組むとしています。今後の情報提供は2027年初頭を予定しています。</p>
+    <h2>次回は2027年6月を目標</h2>
+    <p>Valveはブログで、6月のフェスに間に合うよう準備を進めることを目標にしていると述べています。</p>
+    <p>“it's our goal to be ready with those in time for the June fest.”（6月のフェスに間に合うよう準備を整えることが目標だ、という趣旨）</p>
+    <p>Steamworksのイベント一覧と6月版ドキュメントでは、次回は<strong>2027年6月14日10:00 PDT〜6月21日10:00 PDT</strong>とされています。日程そのものはすでに公表されているため、参加を予定している開発者は、この期間に向けてデモの準備を進めることができます。</p>
+    <p>規模の参考として、2026年10月版の参加数は7,240作と報じられています。ただしこれはValveの公式発表ではなく、マーケティングコンサルタントのChris Zukowski氏（How To Market A Game）のライブカウントによる数字として複数メディアが報じているものです。SteamDBのカウントでは7,164作とされています。2026年6月版は4,382作（同氏のカウントによる報道）でした。フェスの規模が回を追うごとに大きくなっていることが、中止の理由の背景にもなっています。</p>
+    <h2>AI生成ゲームが原因なのか：Valveの発表では言及なし</h2>
+    <p>一部メディアは、AI生成ゲームの増加と審査の遅延を結びつけて報じています。しかし、Valveの公式ブログ全文に「AI」という語は出てきません。SteamDBも「The post does not mention AI.」と報じています。</p>
+    <p>つまり、AIが審査遅延の原因の一部かどうかは、公式発表からは判断できません。Valveが挙げた理由はあくまで提出物の増加、参加ゲームの増加、新規パートナー登録の増加の3点です。AIが原因だと断定する報道は、Valveの発表を根拠にしたものではない点に注意が必要です。</p>
+    <p>審査の遅延そのものは、AIの有無にかかわらず、提出されるゲームの数が増え続けていることが背景にあります。開発者にとって大事なのは、原因の推測よりも、審査に時間がかかる前提で早めに提出する運用に切り替えることです。</p>
+    <h2>開発者は今、何をすればいいのか</h2>
+    <p>2月版の中止を受けて、開発者が今できることは次の3つです。</p>
+    <ul>
+      <li><strong>6月版への登録を検討する</strong>：6月版への登録はすでに可能です。参加予定のタイトルは、早めに登録の準備を進めましょう。</li>
+      <li><strong>デモの提出は余裕を持って進める</strong>：審査プロセスに遅延が生じていることが公式に認められています。締め切りぎりぎりではなく、前倒しで提出する前提で計画を立てましょう。</li>
+      <li><strong>発売時期と参加条件を確認する</strong>：2月版に登録していたタイトルは自動解除されるため対応は不要ですが、6月版より前に発売してしまうと次回参加はできません。発売日とフェスの日程を合わせて確認しましょう。</li>
+    </ul>
+    <p>Next Festは年に3回開催される、インディーゲームにとって最大級の露出の場です。2月版の中止は残念ですが、6月版に向けてデモの完成度を上げる時間と捉えることもできます。Next Festの仕組みや参加方法は、Steam Next Festとは？デモの探し方と参加方法で整理しています。</p>
+    <h2>よくある質問</h2>
+    <h3>Steam Next Fest 2027年2月版はなぜ中止になったのですか？</h3>
+    <p>Valveの公式発表によると、(1)ゲームやデモ・DLCの提出の大幅な増加による審査の遅延、(2)参加ゲームの増加に伴うフェスの仕組みの見直しの必要性、(3)Steam Direct経由の新規パートナー登録の大幅な増加によるオンボーディングの待ち時間の長期化、の3点が理由です。</p>
+    <h3>2月版に登録していたゲームはどうなりますか？</h3>
+    <p>自動的に2月版から登録解除され、将来の回に登録できるようになります。開発者側の対応は不要です。6月版への登録はすでに可能です。ただし2月版への登録後に発売してしまった場合は、未発売のゲームだけが対象のため次回参加はできません。</p>
+    <h3>2月版の代わりに別のフェスは開催されますか？</h3>
+    <p>開催されません。公式FAQでは「We're not planning on running a fest later to replace the February edition.」としています。</p>
+    <h3>次回のSteam Next Festはいつですか？</h3>
+    <p>Valveは2027年6月の開催を目標としています。Steamworksのイベント一覧と6月版ドキュメントでは、2027年6月14日10:00 PDT〜6月21日10:00 PDTとされています。今後の情報提供は2027年初頭を予定しています。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://store.steampowered.com/news/group/4145017/view/696530069632320391">Valve「An update on February 2027 Next Fest」（Steamworks Developmentブログ）</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027">Steamworksドキュメント「February 2027 Next Fest」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027">Steamworksドキュメント「June 2027 Next Fest」</a></li>
+      <li>Steamworksドキュメント「Upcoming Events」</li>
+    </ul>
+    <p>発表日時は公式ブログの抽出テキストでは確認できていないため、この記事では「2026年11月30日発表（報道による）」としています。2026年10月版・6月版の参加数はValveの公式発表ではなく、報道による数字です。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-next-fest-february-2027-cancelled', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>2026年のSteamは「店番・放置・コージー」が急増｜タグ集計で見る潮流</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-2026-cozy-shop-idler-trend</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-2026-cozy-shop-idler-trend</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-2026-cozy-shop-idler-trend.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-2026-cozy-shop-idler-trend.jpg" alt="2026年のSteamは「店番・放置・コージー」が急増｜タグ集計で見る潮流" width="1200" height="630" /></p>
+<p>結論を先に書きます。2026年のSteamでは、<strong>「店番・放置・コージー」系のゲームが急増</strong>しています。Steam Page Analyzerの集計によると、店舗経営（Shop Keeper）タグの新作は2026年1月1日〜9月27日に477作で、前年同期の65作から+634%です。自動化（+170%）、放置／アイドラー（+150%）、コージー（+143%）も大きく伸びています。一方で、ソウルライクやメトロイドヴァニアはSteam全体の伸びを下回っています。</p>
+    <p>この記事で使う数字はすべて、Steam Page Analyzerの記事「Steam Niches in 2026: Which Genres Are Filling Up Fastest」によるものです。集計期間は2026年1月1日〜9月27日で、2025年の同じ週との比較です。Steamの公開ストア検索を2026年9月27日にページごとに読んで数えたもので、Steamのコミュニティタグにもとづく集計である点に注意が必要です。タグの限界については、記事の最後で詳しく書きます。</p>
+    <h2>急増した4つのニッチ：店番・自動化・放置・コージー</h2>
+    <p>2026年1月1日〜9月27日の集計で、大きく伸びたニッチは次のとおりです。</p>
+    <table>
+      <tr><th>タグ</th><th>2026年の新作数</th><th>前年同期比</th></tr>
+      <tr><td>店舗経営（Shop Keeper）</td><td>477作</td><td>+634%（前年同期65作）</td></tr>
+      <tr><td>自動化（Automation）</td><td>822作</td><td>+170%</td></tr>
+      <tr><td>放置／アイドラー（Idler）</td><td>1,566作</td><td>+150%（前年同期626作）</td></tr>
+      <tr><td>コージー（Cozy）</td><td>1,041作</td><td>+143%（前年同期428作）</td></tr>
+    </table>
+    <p>店舗経営の伸びがとくに目立ちます。2025年通年の発売数が134作だったのに対し、2026年は9月27日時点ですでに477作です。コージーも1,041作と4桁に乗り、今後90日の発売予定は333作（日付ありのもの）とされています。</p>
+    <p>この4つに共通するのは、「のんびり遊べる」「放置しても進む」「経営する」という方向性です。激しいアクションや高難度ではなく、自分のペースで進められるゲームへの需要が、作り手の側にも広がっていることが分かります。</p>
+    <h2>店番ゲームの代表例：『Dressmaker』『Probably Stolen』『TCG Card Shop Simulator』</h2>
+    <p>店番ゲームの流れを代表する3本を紹介します。なお、運営はこれらのゲームをプレイしていません。ここでは事実関係だけを書きます。</p>
+    <ul>
+      <li><strong>『<a href="https://store.steampowered.com/app/4019220/Dressmaker/">Dressmaker</a>』</strong>：2026年9月21日発売、$14.99、開発Cozy Lives／販売Free Lives。ドレス作りと、町の人々への販売が内容です。</li>
+      <li><strong>『Probably Stolen』</strong>：2026年10月28日発売、$19.99、開発Questing Goose Studio／販売tinyBuildのサイバーパンク店番シムです。</li>
+      <li><strong>『<a href="https://store.steampowered.com/app/3070070">TCG Card Shop Simulator</a>』</strong>：正式版2026年9月14日発売、$19.99、開発・販売OPNeon Games。カードショップ経営シムです。</li>
+    </ul>
+    <p>店番ゲームは、作る・売る・育てるというループが分かりやすく、コージーな雰囲気とも相性がよいジャンルです。『TCG Card Shop Simulator』のように、正式版の発売が話題になった作品もあります。</p>
+    <h2>伸びが鈍いジャンル：ソウルライク・メトロイドヴァニアは全体の伸びを下回る</h2>
+    <p>一方で、伸びが鈍いジャンルもあります。Steam全体では2026年9月27日までに19,375作が発売され、前年同期の13,339作から+45%でした。この全体の伸びを下回ったジャンルは次のとおりです。</p>
+    <ul>
+      <li><strong>メトロイドヴァニア：+9%</strong></li>
+      <li><strong>サバイバルホラー：+17%</strong></li>
+      <li><strong>プレシジョンプラットフォーマー：+17%</strong></li>
+      <li><strong>ソウルライク：+18%</strong>（311作、前年同期264作）</li>
+    </ul>
+    <p>これらは減っているわけではありません。ソウルライクもメトロイドヴァニアも作数は増えています。ただしSteam全体の+45%を下回っており、相対的には勢いが鈍っています。対照的に、デッキ構築ローグライクは+93%、アクション・ローグライクは+57%（1,505作）と、ローグライク系は引き続き伸びています。</p>
+    <p>作り手が増えているジャンルと、作り手の増加が落ち着いてきたジャンル。その差が、2026年のSteamの顔つきを変えています。</p>
+    <h2>農業シムは「1,000レビュー到達率」が全体の約1.9倍</h2>
+    <p>作数の伸びとは別に、売れ行きの目安として注目したい数字があります。農業シムの1,000レビュー到達率は8%で、Steam全体の4.2%の約1.9倍です。農業シムの作数は361作で、前年同期の263作から+37%でした。</p>
+    <p>ここでいう到達率は、2024年1月1日〜2025年6月30日に発売された固定コホートを2026年9月27日時点で数えたもので、2026年発売分の到達率ではありません。また「1,000レビュー」は売上額そのものではなく目安で、よく使われる経験則ではおおむね15万ドルの売上総額に相当するとされています。作数が増えているうえに、レビューを集めやすいジャンルだということです。</p>
+    <p>作るジャンルを選ぶときは、作数の伸びだけでなく、こうした到達率も合わせて見ることが大事です。ジャンル選びの考え方は、個人開発で売れやすいゲームのジャンルで整理しています。</p>
+    <h2>タグ集計の注意点：数字を読む前に知っておくこと</h2>
+    <p>この記事の数字は、Steamのコミュニティタグ1つずつを数えた集計です。読むときは次の限界を知っておく必要があります。</p>
+    <ul>
+      <li><strong>タグは人気に左右される</strong>：タグはコミュニティが付けるもので、人気のあるタグほど使われやすくなります。狭いタグを有利に見せる傾向があります。</li>
+      <li><strong>タグの普及が増加に見える</strong>：Shop Keeperタグ自体が最近普及したため（2021年は2作のみ）、増加の一部はタグの普及によるもので、新作増だけではありません。</li>
+      <li><strong>ニッチは重複する</strong>：1作が複数のニッチに数えられます。たとえば店番ゲームがコージータグも持っていれば、両方に数えられます。</li>
+      <li><strong>対象はゲームのみ</strong>：DLC・サウンドトラック・ソフトウェアを除き、USストアフロント、デフォルトのコンテンツフィルターでの数え方です。削除済み・年齢制限ゲームはデフォルト検索に含まれません。</li>
+    </ul>
+    <p>つまり「+634%」という数字は、「店舗経営という遊び方への関心が高まっている」という潮流を示すものではありますが、「店舗経営のゲームが7倍売れている」という意味ではありません。タグの普及と新作増の両方が混ざった数字だという前提で読むことが大事です。</p>
+    <p>それでも、店番・放置・コージーという方向に作り手が集まっていること自体は、複数のタグで同じ傾向が出ている以上、無視できない潮流です。作り手が増えるということは、プレイヤーの選択肢が増えるということでもあります。気になるジャンルの新作は、インディー放置ゲームおすすめ5選やインディーゲームの経営・タイクーンおすすめ5選も参考にしてください。</p>
+    <h2>よくある質問</h2>
+    <h3>2026年にSteamで最も急増したジャンルは何ですか？</h3>
+    <p>Steam Page Analyzerの集計では、店舗経営（Shop Keeper）タグの新作が2026年1月1日〜9月27日に477作で、前年同期の65作から+634%と最も大きく増えています。自動化（+170%）、放置／アイドラー（+150%）、コージー（+143%）も大きく伸びています。</p>
+    <h3>コージーゲームは今後も増えますか？</h3>
+    <p>集計によると、コージータグの今後90日の発売予定は333作（日付ありのもの）です。ただしこれは発売予定の数であり、実際に発売される数を保証するものではありません。</p>
+    <h3>ソウルライクやメトロイドヴァニアは減っているのですか？</h3>
+    <p>減ってはいません。ソウルライクは+18%（311作、前年同期264作）、メトロイドヴァニアは+9%で、いずれも増えています。ただしSteam全体の伸び（+45%）を下回っており、相対的には勢いが鈍っています。</p>
+    <h3>この集計の数字はどこまで信用できますか？</h3>
+    <p>Steamのコミュニティタグ1つずつを数えた集計で、タグの普及や重複などの限界があります。たとえばShop Keeperタグ自体が最近普及したため、増加の一部はタグの普及によるもので、新作増だけではありません。対象はゲームのみ（DLC・サウンドトラック・ソフトウェアを除く）、USストアフロント、デフォルトのコンテンツフィルターでの数え方です。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://www.steampageanalyzer.com/blog/steam-niches-2026-filling-fastest">Steam Page Analyzer「Steam Niches in 2026: Which Genres Are Filling Up Fastest」</a></li>
+      <li><a href="https://store.steampowered.com/app/4019220/Dressmaker/">Steamストアページ『Dressmaker』</a></li>
+      <li><a href="https://store.steampowered.com/bundle/91768/">Steamバンドルページ（『Probably Stolen』を含むバンドル）</a></li>
+      <li>Steamストアページ『TCG Card Shop Simulator』</li>
+    </ul>
+    <p>この記事の集計数字はすべて、上記のSteam Page Analyzerの記事によるものです。集計期間は2026年1月1日〜9月27日で、2025年の同じ週との比較です。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-2026-cozy-shop-idler-trend', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>『Sandcastle』12月15日発売｜ソロ開発のコージーな砂浜サンドボックス</title>
+<link>https://indie-games-kakurega.pages.dev/articles/sandcastle-release</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/sandcastle-release</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/sandcastle-release.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/sandcastle-release.jpg" alt="『Sandcastle』12月15日発売｜ソロ開発のコージーな砂浜サンドボックス" width="1200" height="630" /></p>
+<p>結論を先に書きます。砂浜に城を築くコージーなサンドボックスゲーム『Sandcastle』が、<strong>2026年12月15日にSteamで発売</strong>されます。開発者はソロ開発者のFabien Weibel氏（Bubblebird Studioの創設者）、パブリッシャーはFuture Friends Gamesです。日本語対応もあります。なお、運営はまだプレイしていません。この記事ではプレイ感想ではなく、公式発表とストアページの情報をもとに、発売日・内容・対応環境を整理します。</p>
+    <h2>どんなゲームか：波と砂の物理で城を築くサンドボックス</h2>
+    <p>『Sandcastle』は、砂浜を舞台にしたサンドボックスゲームです。Steamストアページの説明文では、次のように紹介されています。</p>
+    <p>“<a href="https://store.steampowered.com/app/3216520/Sandcastle/">Sandcastle</a> is the ultimate sandbox game. Unlock a variety of tools to gather wet sand, shape towering walls, carve intricate battlements, and engineer elaborate moats designed to withstand or divert the encroaching waves.”（『Sandcastle』は究極のサンドボックスゲーム。さまざまな道具をアンロックし、湿った砂を集め、そびえ立つ壁を作り、入り組んだ胸壁を掘り、押し寄せる波に耐えたり逸らしたりするための手の込んだ堀を設計する、という趣旨）</p>
+    <p>いちばんの特徴は、時間制限がないことです。ストアページにはこう書かれています。</p>
+    <p>“There are no ticking clocks. Only the slow rhythm of the tide and the warm glow of the sun.”（刻む時計はない。あるのは潮のゆっくりとしたリズムと、太陽の温かい輝きだけ、という趣旨）</p>
+    <p>波と砂の物理シミュレーションが動き、築いた城は波に削られたり、堀が水の流れを変えたりします。10種類のビーチレイアウトが用意されており、目標や敵に追われることなく、自分のペースで砂浜づくりを楽しむコージーなゲームです。</p>
+    <h2>開発者とパブリッシャー：ソロ開発×Future Friends Games</h2>
+    <p>『Sandcastle』は、ソロ開発者のFabien Weibel氏が手がける作品です。パブリッシャーのプレスリリースには、“being created by solo dev Fabien Weibel, founder of Bubblebird Studio”（Bubblebird Studioの創設者であるソロ開発者Fabien Weibel氏が制作中、という趣旨）と明記されています。</p>
+    <p>パブリッシャーはFuture Friends Gamesで、プレスリリースでは「launching on PC via Steam December 15th!」（12月15日にSteamでPC向けに発売、という趣旨）と発表されています。発売日はWholesome Snackで発表されました。</p>
+    <p>ソロ開発の作品でありながら、発売前から大きな注目を集めています。パブリッシャー発表によると、Instagramで450万回再生、Steamのウィッシュリストは30万件超とされています。ただしこれらの数字はパブリッシャー発表によるもので、SteamやInstagramの一次データでの裏取りはできていません。数字そのものよりも、発売前から多くの人の目に留まっている作品だ、という受け止め方がよさそうです。</p>
+    <h2>対応プラットフォームと言語：SteamでWindows／Mac／Linux／Steam Deck、日本語対応あり</h2>
+    <p>対応プラットフォームはSteamで、Windows／Mac／Linux／Steam Deckです。公式サイトの対応言語一覧には日本語が含まれており（英語、フランス語、ドイツ語、スペイン語、イタリア語、ポルトガル語、ロシア語、日本語、中国語（簡体字・繁体字）、韓国語）、SteamDBでも日本語インターフェース対応が確認されています。ただし言語数の数え方にはばらつきがある二次情報もあるため、この記事では「日本語対応あり」とだけ書いておきます。</p>
+    <p>価格は、2026年12月11日時点で確認できていません。Steamストアページ・公式サイト・SteamDBのいずれにも価格情報がなかったため、この記事では価格を書きません。価格は発売時にストアページで確認してください。</p>
+    <p>無料デモはSteamで2026年8月6日に配信されています（二次情報・SteamDBによる）。発売前にデモで遊んで、波と砂の手触りを確かめることができます。</p>
+    <h2>発売日までにやっておきたいこと</h2>
+    <p>『Sandcastle』は12月15日の発売です。発売日までにできることは、ウィッシュリストへの登録と、無料デモを遊んでみることです。ウィッシュリストに入れておけば、発売や割引のタイミングで通知を受け取ることができます。</p>
+    <p>コージーなサンドボックスが好きな人、波の音を聞きながらゆっくり遊べるゲームを探している人は、発売日をチェックしておきましょう。なお、この記事は公式発表とストアページの情報をもとに書いており、運営はまだプレイしていません。</p>
+    <h2>よくある質問</h2>
+    <h3>『Sandcastle』はいつ発売されますか？</h3>
+    <p>2026年12月15日に、PC（Steam）で発売されます。開発者公式サイトに「Release | 15 December 2026」と記載されており、パブリッシャーFuture Friends Gamesのプレスリリースでも同日が発表されています。</p>
+    <h3>『Sandcastle』は日本語に対応していますか？</h3>
+    <p>対応しています。公式サイトの対応言語一覧に日本語が含まれており、SteamDBでも日本語インターフェース対応が確認されています。</p>
+    <h3>『Sandcastle』の価格はいくらですか？</h3>
+    <p>2026年12月11日時点では確認できていません。Steamストアページ・公式サイト・SteamDBのいずれにも価格情報がありませんでした。価格は発売時にストアページで確認してください。</p>
+    <h3>『Sandcastle』の無料デモはありますか？</h3>
+    <p>あります。無料デモがSteamで2026年8月6日に配信されています（二次情報・SteamDBによる）。発売前にデモで遊ぶことができます。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://www.sandcastlegame.com/">開発者公式サイト（Sandcastle）</a></li>
+      <li><a href="https://www.gamespress.com/Viral-Sandcastle-builder-gets-release-date">Future Friends Gamesのプレスリリース（Games Press掲載）</a></li>
+      <li><a href="https://store.steampowered.com/app/3216520/Sandcastle/">Steamストアページ『Sandcastle』</a></li>
+    </ul>
+    <p>「Instagramで450万回再生」「ウィッシュリスト30万件超」は、パブリッシャー発表（Games Press掲載のプレスリリース）による数字で、SteamやInstagramの一次データでの裏取りはできていません。無料デモの配信日は二次情報（SteamDB）によるものです。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/sandcastle-release', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Switchに個人開発のゲームを出す方法｜登録から審査・発売まで</title>
+<link>https://indie-games-kakurega.pages.dev/articles/publish-game-on-switch-indie</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/publish-game-on-switch-indie</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/publish-game-on-switch-indie.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/publish-game-on-switch-indie.jpg" alt="Switchに個人開発のゲームを出す方法｜登録から審査・発売まで" width="1200" height="630" /></p>
+<p>結論を先に書きます。Nintendo Switchに個人開発のゲームを出すには、<strong>Nintendo Developer Portalに登録し、開発キットを使ってゲームを作り、任天堂との契約と審査を経てeShopで発売する</strong>、という流れです。登録は数分で完了し、法人でなくても個人でも登録できます。登録とツールのダウンロードは完全に無料です。この記事では、任天堂の公式情報をもとに、登録から発売までの6つのステップを解説します。</p>
+    <h2>登録の条件：個人でも、開発経験がなくても大丈夫</h2>
+    <p>公式FAQによると、Nintendo Developer Portalの登録に必要なのは、法定年齢（成人）であることです。法人である必要も、一定の開発経験も不要です。公式原文では「No, the Nintendo Developer Portal is for anyone interested in developing software for Nintendo platforms. No prior development experience is required.」（Nintendo Developer Portalは、任天堂のプラットフォーム向けにソフトを開発したいすべての人のためのものです。事前の開発経験は不要です）と書かれています。</p>
+    <p>自宅での作業も可能で、事業所の住所は不要です。登録とツールのダウンロードは完全に無料です。完成後、価格と発売日を自分で決めてeShopでセルフパブリッシングできます。</p>
+    <p>費用がかかるのは、開発ハードウェア（開発キット）の取得です。ただし詳細はポータル内で確認できるとだけ書かれており、公開ページに価格は記載されていません。開発キット自体の申請にあたり任天堂側の個別審査があるかどうか、承認の基準や所要日数についても、公開ページに記載がなく未確認です。こうした詳細は、ポータルに登録してから確認することになります。</p>
+    <h2>公式の6ステップ：登録から発売まで</h2>
+    <p>任天堂の公式ページ「The Process」では、発売までの流れが6つのステップで示されています。</p>
+    <ol>
+      <li><strong>アカウントを取得する</strong>：登録フォームで申請し、開発者アカウントを取得します。登録は簡単で数分で完了します。</li>
+      <li><strong>開発の準備をする</strong>：利用規約・NDAに同意し、Nintendo Switch向けの情報を取得するために専用フォームで申請します。</li>
+      <li><strong>ゲーム開発する</strong>：ドキュメントを活用し、掲示板で質問できます。</li>
+      <li><strong>発売の準備をする</strong>：発売の目処が立ったら任天堂と契約を締結します。契約の締結には時間が掛かるので、余裕をもって申請しましょう。年齢レーティングの取得も必要です。発売前に任天堂へ審査提出します。</li>
+      <li><strong>広報素材を提出する</strong>：eショップや任天堂ホームページの紹介ページのための商品情報や画像素材を提出します。</li>
+      <li><strong>発売</strong>：発売後もカスタマーサポートが必要です。</li>
+    </ol>
+    <p>とくに注意したいのはステップ4です。契約の締結には時間が掛かるため、発売の目処が立ったら早めに申請する必要があります。デジタル専用タイトルはIARCシステムで年齢レーティングを無料で取得できます。</p>
+    <h2>eShopでの発売：価格と発売日は自分で決める</h2>
+    <p>完成したゲームは、価格と発売日を自分で決めてeShopでセルフパブリッシングできます。パブリッシャーを通さずに自分で発売できる、というのがSwitchの個人開発における大きな特徴です。</p>
+    <p>ただし、eShopでの販売手数料率については、公式の公開ページに数字は確認できていないため、この記事では書きません。手数料や売上報告のしかたは、任天堂との契約のなかで確認することになります。契約の内容は、契約ごとに異なるものです。</p>
+    <p>発売後もカスタマーサポートが必要で、発売して終わりではありません。不具合への対応や問い合わせへの返信など、発売後の運営も開発者の仕事として続きます。</p>
+    <h2>Switch 2向け開発と開発キットの価格について</h2>
+    <p>Switch 2向け開発の案内が2025年1月16日付でトップページにあることは確認済みです。ただし申請の可否や具体的な手順の詳細はポータル内（ログイン後）のため、公開ページでは未確認です。この記事では「Switch 2向け開発の案内も出ている」程度にとどめます。</p>
+    <p>開発キットの価格についても、任天堂公式の公表はありません。「約450〜600ドル」という説はnoteの個人記事など二次情報で見られるもので、任天堂公式の発表ではないため、この記事では価格の数字を断定しません。開発キットの費用については、ポータルに登録してから確認してください。</p>
+    <p>まとめると、Switchへの個人開発ゲームの出し方は、登録のハードルは低く、費用も登録自体は無料です。一方で、開発キットの取得、任天堂との契約、審査提出、発売後のサポートと、発売までに越えるべき段取りは少なくありません。まずはNintendo Developer Portalに登録し、公式のドキュメントと掲示板で情報を集めるところから始めましょう。</p>
+    <h2>よくある質問</h2>
+    <h3>個人開発者でもSwitchにゲームを出せますか？</h3>
+    <p>出せます。Nintendo Developer Portalの登録は法人でなくても個人でもでき、一定の開発経験も不要です。ただし登録には法定年齢（成人）であることが必要です。</p>
+    <h3>登録にお金はかかりますか？</h3>
+    <p>登録とツールのダウンロードは完全に無料です。開発ハードウェア（開発キット）の取得には費用がかかりますが、詳細はポータル内で確認できるとだけ書かれており、公開ページに価格は記載されていません。</p>
+    <h3>Switchにゲームを出すまでの流れを教えてください。</h3>
+    <p>公式の6ステップは次のとおりです。(1)アカウントを取得する、(2)開発の準備をする、(3)ゲーム開発する、(4)発売の準備をする（任天堂と契約を締結し、年齢レーティングを取得し、発売前に任天堂へ審査提出する）、(5)広報素材を提出する、(6)発売です。</p>
+    <h3>Switch 2向けの開発もできますか？</h3>
+    <p>Switch 2向け開発の案内が2025年1月16日付でトップページに出ています。ただし申請の可否や具体的な手順の詳細はポータル内（ログイン後）のため、公開ページでは未確認です。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://developer.nintendo.com/">Nintendo Developer Portal</a></li>
+      <li><a href="https://developer.nintendo.com/ja/the-process">Nintendo Developer Portal：公式の6ステップ</a></li>
+      <li><a href="https://developer.nintendo.com/web/development/faq">Nintendo Developer Portal：公式FAQ</a></li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/publish-game-on-switch-indie', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>インディーゲームのパブリッシャーとは？探し方・契約・一覧まとめ</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-publishers</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-publishers</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-publishers.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-publishers.jpg" alt="インディーゲームのパブリッシャーとは？探し方・契約・一覧まとめ" width="1200" height="630" /></p>
+<p>結論を先に書きます。インディーゲームのパブリッシャーとは、<strong>開発したゲームの発売・販売・宣伝を代わりに担ってくれる会社</strong>のことです。開発者はゲーム作りに集中でき、パブリッシャーは移植やローカライズ、PR、イベント出展などを引き受けます。ただし契約内容は各社・各契約で異なり、収益分配率などの数字は公開されていません。この記事では、パブリッシャーの役割、日本の主要パブリッシャーの一覧、契約前に確認すべき項目、探し方をまとめます。</p>
+    <h2>パブリッシャーとは？何をしてくれるのか</h2>
+    <p>パブリッシャーの仕事は、ゲームの開発そのものではなく、その周辺です。4GamerのIDC2026座談会（2026年11月28日開催、PLAYISM・Phoenixx・あまた・松竹の4社が登壇）によると、担う役割は次のとおりです。</p>
+    <ul>
+      <li>開発へのフィードバック</li>
+      <li>スケジュール管理</li>
+      <li>移植（他のプラットフォームへの対応）</li>
+      <li>ローカライズ（他言語への翻訳）</li>
+      <li>海外メディアへのPR</li>
+      <li>イベント出展</li>
+      <li>PV制作</li>
+      <li>発売後のカスタマー対応</li>
+      <li>長期展開の支援</li>
+    </ul>
+    <p>一方で、企画そのものには口を出さない場合が多いとされています。つまりパブリッシャーは「ゲームの中身を作る人」ではなく、「作られたゲームを世に届ける人」です。発売から販売、宣伝、発売後の対応までをまとめて任せられるのが、パブリッシャーと契約する大きな意味です。</p>
+    <h2>日本のインディーゲームパブリッシャー一覧</h2>
+    <p>日本でインディーゲームを扱う主なパブリッシャーをまとめました。会社の特徴と、公式サイトへのリンクを付けています。</p>
+    <table>
+      <tr><th>パブリッシャー</th><th>特徴</th></tr>
+      <tr><td><a href="https://playism.com/ja/">PLAYISM</a></td><td>株式会社アクティブゲーミングメディアが運営。2011年から約15年パブリッシングを続け、手がけたタイトルは延べ200〜300本。</td></tr>
+      <tr><td><a href="https://phoenixx.ne.jp/">Phoenixx</a></td><td>2019年10月25日設立。「Creators-Centric」を理念に掲げる。2023年より「TOKYO INDIE GAMES SUMMIT」の企画・運営・共同主催も行っている。</td></tr>
+      <tr><td><a href="https://www.kakehashigames.com/">Kakehashi Games</a></td><td>2013年設立。海外インディーゲームの日本市場向けローカライズやリリース支援。300タイトル以上を日本に届けた。2023年7月にパブリッシング事業を開始。</td></tr>
+      <tr><td><a href="https://www.wakuwakugames.com/">わくわくゲームズ</a></td><td>2021年9月から活動する、インディー・同人ゲームに特化した日本のゲームパブリッシャー。「ゲームは世に出てからがスタートライン」を標榜。</td></tr>
+      <tr><td><a href="https://creatorslab.kodansha.co.jp/game/">講談社ゲームラボ</a></td><td>講談社クリエイターズラボの一部門。「年間最大1000万円差し上げますから、好きなゲームを作りませんか？」と公式に記載。資金支援（年間最大1,000万円）と編集者によるサポート。</td></tr>
+      <tr><td><a href="https://chorusworldwide.com/">Chorus Worldwide</a></td><td>標語は「Publishing indie games 24/7 - from anywhere, by anyone, to everyone.」。『コーヒートーク トーキョー』『A Space for the Unbound』『Last Time I Saw You』などをSteam／Switch／PS／Xboxで展開。</td></tr>
+      <tr><td><a href="https://amata.games/">あまた（AMATA Games）</a></td><td>2021年8月立ち上げ。マルチプラットフォーム移植や配信を担う。</td></tr>
+      <tr><td><a href="https://game.shochiku.co.jp/">松竹ゲームズ</a></td><td>松竹のゲーム事業専門組織として2024年に始動。PCおよびコンソール向けゲームを日本やアジアを中心にグローバルでパブリッシング。公式サイトに問い合わせフォームあり。</td></tr>
+      <tr><td><a href="https://happinet-games.com">ハピネット</a></td><td>2021年立ち上げのインディーゲームレーベル「Happinet Indie Collection」を展開。</td></tr>
+    </table>
+    <p>各社の取り扱いジャンルや募集の有無は変わることがあるため、連絡する前に公式サイトで最新の情報を確認してください。</p>
+    <h2>契約前に確認すべきこと</h2>
+    <p>パブリッシャーと契約するときは、契約書で次の7つを確認しましょう。契約ごとに内容が変わる一般的なチェック項目で、特定の会社の契約内容ではありません。</p>
+    <ul>
+      <li><strong>収益分配</strong>：売上を開発者とパブリッシャーでどう分けるか</li>
+      <li><strong>前払い（アドバンス）の有無</strong>：発売前に開発資金などの前払いがあるか</li>
+      <li><strong>IP（知的財産権）の帰属</strong>：ゲームの権利が誰のものになるか</li>
+      <li><strong>契約期間と終了条件</strong>：契約がいつまで続き、どう終わるか</li>
+      <li><strong>対応プラットフォームと地域</strong>：どの機種・どの国で売るか</li>
+      <li><strong>マーケティング支援の範囲</strong>：どこまで宣伝してもらえるか</li>
+      <li><strong>売上報告の方法</strong>：売上をいつ、どう知らせてもらえるか</li>
+    </ul>
+    <p>収益分配率については、日本の各社が公表している数字は見つからなかったため、この記事では具体的な分配率は書きません。契約内容は各社・各契約で異なり、公開されていないのが確認できた事実です。</p>
+    <p>参考までに、海外の調査では次の数字があります。海外の法律事務所Voyer Lawによる100件超の契約分析（二次情報・日本ではない）では、アドバンスありの契約で開発者取り分は平均58.2％（中央値50％）、アドバンスなしで平均67.9％（中央値70％）です。あくまで海外の数字で、日本のパブリッシャーの数字ではありません。</p>
+    <h2>パブリッシャーの探し方</h2>
+    <p>パブリッシャーを探す方法は、次の4つです。</p>
+    <ul>
+      <li><strong>Steamのパブリッシャーページ</strong>：気になる会社の取り扱いタイトルを見て、自分のゲームと相性が合いそうか確かめます。たとえばChorus Worldwideのパブリッシャーページでは、同社が扱うタイトルを一覧で見られます。</li>
+      <li><strong>イベント</strong>：BitSummit・東京ゲームショウ・TOKYO INDIE GAMES SUMMITなどのイベントでは、パブリッシャーの担当者と直接話す機会があります。出展や来場の予定を公式サイトで確認しましょう。</li>
+      <li><strong>公式サイトの問い合わせフォーム</strong>：松竹ゲームズのように、公式サイトに問い合わせフォームを用意している会社もあります。ゲームの概要と一緒に連絡するのが一般的です。</li>
+      <li><strong>他の開発者からの紹介</strong>：すでにパブリッシャーと契約している開発者から話を聞く、紹介してもらう方法です。実際の契約の進め方や対応の様子を知る手がかりになります。</li>
+    </ul>
+    <p>どの方法でも、まずは自分のゲームがどんなゲームで、どこまで完成しているかを伝えられる状態にしておきましょう。パブリッシャーに連絡する前に、プレイできる状態のビルドや紹介動画を用意しておくのがおすすめです。</p>
+    <h2>よくある質問</h2>
+    <h3>インディーゲームのパブリッシャーとは何ですか？</h3>
+    <p>開発したゲームの発売・販売・宣伝を代わりに担う会社です。移植、ローカライズ、海外メディアへのPR、イベント出展、PV制作、発売後のカスタマー対応、長期展開の支援などを引き受け、開発者はゲーム作りに集中できます。企画そのものには口を出さない場合が多いとされています。</p>
+    <h3>収益分配率はどれくらいですか？</h3>
+    <p>日本の各社が公表している分配率の数字は見つからなかったため、この記事では具体的な分配率は書きません。契約内容は各社・各契約で異なり、公開されていません。海外の法律事務所Voyer Lawによる100件超の契約分析では、前払いありの契約で開発者取り分は平均58.2％（中央値50％）、前払いなしで平均67.9％（中央値70％）とされていますが、これは海外の調査で、日本のパブリッシャーの数字ではありません。</p>
+    <h3>契約前に確認すべきことは何ですか？</h3>
+    <p>収益分配、前払い（アドバンス）の有無、IP（知的財産権）の帰属、契約期間と終了条件、対応プラットフォームと地域、マーケティング支援の範囲、売上報告の方法の7つです。どれも契約ごとに内容が変わるため、契約書で一つずつ確認することが大切です。</p>
+    <h3>パブリッシャーはどうやって探せばいいですか？</h3>
+    <p>Steamのパブリッシャーページで気になる会社の取り扱いタイトルを見る、BitSummit・東京ゲームショウ・TOKYO INDIE GAMES SUMMITなどのイベントで直接話す、公式サイトの問い合わせフォームから連絡する、他の開発者から紹介してもらう、という方法があります。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://www.4gamer.net/games/991/G999104/20261203038/">4Gamer：IDC2026座談会（PLAYISM・Phoenixx・あまた・松竹の4社登壇、2026年11月28日開催）</a></li>
+      <li><a href="https://playism.com/ja/">PLAYISM 公式サイト</a></li>
+      <li><a href="https://phoenixx.ne.jp/">Phoenixx 公式サイト</a></li>
+      <li>Kakehashi Games：About Us</li>
+      <li>わくわくゲームズ 公式サイト</li>
+      <li>講談社ゲームラボ 公式サイト</li>
+      <li>Steam：Chorus Worldwide パブリッシャーページ</li>
+      <li>あまた（AMATA Games）公式サイト</li>
+      <li>松竹ゲームズ 公式サイト</li>
+      <li>ハピネット 公式サイト</li>
+      <li>Voyer Lawによる100件超の契約分析（海外の調査、二次情報）</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-publishers', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamの価格はいくらにすべき？インディーゲームの値付けの決め方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-pricing-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-pricing-guide.jpg" alt="Steamの価格はいくらにすべき？インディーゲームの値付けの決め方" width="1200" height="630" /></p>
+<p>Steamでインディーゲームを出すとき、最初に悩むのが価格です。高すぎれば買ってもらえず、安すぎれば回収できません。結論を先に書きます。<strong>Steamの価格に「正解」はありません。</strong>Steamworks公式も具体的な金額を示していません。代わりに公式が示しているのは、価格を決めるときに考えるべき6つの観点と、守らなければいけないルールです。この記事では、その6つの観点とルール、実際のインディーゲームの価格の例を整理します。</p>
+    <h2>まず結論：価格を決める6つの観点（Steamworks公式）</h2>
+    <p>Steamworksの価格設定ドキュメントは、発売価格を考えるときに次の6つを検討するよう求めています。</p>
+    <ol>
+      <li>クリアまでどれくらいかかるか</li>
+      <li>リプレイ性は高いか</li>
+      <li>マルチプレイはあるか</li>
+      <li>早期アクセスで出すか</li>
+      <li>似たゲームはいくらで売られているか</li>
+      <li>将来のセール・割引を見越しているか</li>
+    </ol>
+    <p>公式の助言は、市場調査をすることです。似たゲームを買って遊び、レビューや感想を読んで、買った人がどれだけの価値を得ているかを把握してから決めること。「競合より安くすること」が目的ではありません。買う人が払ったお金に見合う価値を感じられるかどうかが大事、という趣旨です。</p>
+    <h2>インディーゲームの価格の実例</h2>
+    <p>インディーゲームの価格は幅広いです。実際の作品の価格を並べると、値付けの感覚がつかめます。</p>
+    <table>
+      <tr><th>作品</th><th>価格</th><th>ひとこと</th></tr>
+      <tr><td>めっちゃカメレオン</td><td>790円</td><td>日本の2人組による作品。開発期間は本作のみ約2か月（2026年6月9日発売）</td></tr>
+      <tr><td>Vampire Survivors</td><td>$4.99（米ドル）</td><td>低価格で人気を集めた代表例。英語レビュー約13万件、好評率98%</td></tr>
+      <tr><td>Stardew Valley</td><td>$14.99（米ドル）</td><td>農場づくり・釣り・住人との交流など、遊べる要素が多い作品</td></tr>
+      <tr><td>Hollow Knight</td><td>$14.99（米ドル）</td><td>手描きの2D世界を冒険するアクションゲーム</td></tr>
+    </table>
+    <p>価格は2026年12月10日時点のSteamストア表示です。セールで変わることがあります。日本円の価格は地域別価格で決まり、米ドル価格をそのまま換算したものではありません。</p>
+    <p>この4作だけでも、790円から$14.99まで幅があります。短い体験のゲームと、何十時間も遊べるゲームでは、買う人が納得する価格が違います。自分のゲームがどこに当てはまるかを考えるのが、値付けの出発点です。</p>
+    <h2>価格を決めるときの考え方</h2>
+    <h3>似たゲームと比べる（安さ勝負ではない）</h3>
+    <p>同じジャンルで、同じ規模・同じプレイ時間のゲームの価格を調べます。安くすれば売れるわけではありません。2025年のSteam新作のうち、約半数が100本未満しか売れていないという推計があります（Gamalyticの推計。詳しくは「インディーゲームの平均売上は？中央値・本数・分布をデータで見る」）。価格を下げても、見つけてもらえなければ売れません。価格は「価値の信号」でもあるため、安さだけを武器にするのは避けたほうがよいでしょう。</p>
+    <h3>プレイ時間とリプレイ性を考える</h3>
+    <p>クリアまでの時間、リプレイ性、マルチプレイの有無は、公式が挙げる価格の決め手です。短い一本道のゲームと、何十時間も遊べるゲームでは、買う人が納得する価格が違います。ただし「1時間あたり○円」という公式の計算式はありません。プレイ時間は目安のひとつとして考えます。</p>
+    <h3>早期アクセスで出すかどうか</h3>
+    <p>早期アクセスで出す場合、正式版への移行時に値上げできます。ただし、値上げの申請は移行の数日前に出す必要があります。また、値上げから30日間は割引ができないため、移行と同時に値上げするとローンチ割引は使えません。公式が示す選択肢は次の3つです。</p>
+    <ul>
+      <li>値段を据え置いてローンチ割引を行う（30日後に値上げ）</li>
+      <li>値上げして割引は行わない</li>
+      <li>正式版の30日以上前に値上げし、ローンチ割引を行う</li>
+    </ul>
+    <h3>ウィッシュリストから売上を予測しない</h3>
+    <p>ウィッシュリストの数が多ければ売れる、と考えるのは危険です。Valveは公式ドキュメントで、ウィッシュリストから売上を正確に予測する数式はないと明言しています。GameDiscoverCoの推計（2025年10月）では、初週の売上はウィッシュリスト1件あたり中央値で0.10〜0.15本（$10超の作品は0.10、2万5,000件以上の作品は0.15）ですが、作品ごとのばらつきは10〜20倍あります。ウィッシュリストの数だけで「初週○本売れる」とは言えません。価格を決めるときは、ウィッシュリスト数に頼った試算をそのまま信じないことです。</p>
+    <h3>値下げ・セールを見越して決める</h3>
+    <p>定価はセールの基準になります。定価を低くしすぎると、セールで下げられる幅が小さくなります（最低取引価格の制限もあります）。ローンチ割引は発売前にしか設定できず、最大40%、推奨10〜15%、期間7〜14日です。発売直後の大幅な割引は、定価で買った人の印象を悪くする、という公式の助言もあります。</p>
+    <h2>値付けの前に知っておきたいSteamのルール</h2>
+    <h3>最も安くできる価格：$0.99相当が下限</h3>
+    <p>Steamの最低基本価格は$0.99相当です。日本円でいくらになるかは、多変数換算（購買力・同種の娯楽の価格・為替）で決まります。最低取引価格は約$0.49で、これを下回る割引はできません。たとえば$1.99の作品は最大75%引き、$4.99の作品は最大90%引きまで可能です。</p>
+    <h3>価格の変更：発売後30日間は待つ</h3>
+    <p>発売後30日間は価格変更を控えるよう、Valveは求めています。発売時の大きな価格ミスは例外で、Valveに連絡すれば対応してもらえます。値上げをすると30日間は割引ができません（例外なし）。値下げにはクールダウンはつきません。価格変更は自動スケジュールできません。</p>
+    <h3>地域別価格：37通貨、3つの換算方法</h3>
+    <p>Steamは37通貨に対応しています。米ドル価格を基準に、次の3つの換算方法が用意されています。</p>
+    <ul>
+      <li>為替レートのみで換算する</li>
+      <li>購買力のみで換算する</li>
+      <li>多変数で換算する（購買力・同種の娯楽の価格・為替）</li>
+    </ul>
+    <p>開発者が通貨ごとに自分で価格を決めることもできます。通貨の価格が未設定だと、その通貨を使う国のユーザーは買えません（例：日本円の価格がなければ、日本のユーザーは買えません）。</p>
+    <h3>税金と手取り</h3>
+    <p>税金の表示は国ごとに違います。Steamは現地の慣習に合わせて、税込み・税別を表示します。手数料は、税金・返金・チャージバックを差し引いたあとの金額にかかります。</p>
+    <p>Steamの取り分は、1作品あたりの累計売上に応じて変わります（Valveの2018年11月30日発表）。</p>
+    <ul>
+      <li>1,000万ドルまで：30%</li>
+      <li>1,000万〜5,000万ドル：25%</li>
+      <li>5,000万ドル超：20%</li>
+    </ul>
+    <p>低い率は、しきい値を超えた分にだけ適用されます。1作品ごとで、2018年10月1日以降の売上が対象です。</p>
+    <p>たとえば$14.99のゲームが1,000本売れた場合、売上は$14,990です。税金や返金を考えない単純計算では、開発者の取り分は約70%の$10,493になります。実際にはここから税金や返金分が差し引かれます。Steam Directの登録料は1作品あたり100ドルで、売上1,000ドルで返金されます。</p>
+    <p>2025年の新作の売上中央値は249ドルで、約半数が100本未満しか売れていないという推計があります。登録料100ドルすら回収できない作品が約40%ある、という現実も、平均売上の記事で整理しています。価格を決めるときは「売れたときの手取り」と「売れなかったときの現実」の両方を見ることです。</p>
+    <h2>割引とセールのルール（価格とセットで考える）</h2>
+    <p>価格は、割引・セールとセットで考えるものです。Steamの割引ルールは次のとおりです。</p>
+    <ul>
+      <li>割引の範囲は10%〜95%。ローンチ割引は最大40%、期間7〜14日、発売前の設定のみ。</li>
+      <li>30日クールダウンは3種類あります。発売後30日間、値上げ後30日間、割引後30日間は、次の割引ができません。</li>
+      <li>例外は季節セールです。季節セールは割引クールダウンからのみ免除されます。発売後・値上げ後のクールダウン中は、季節セールにも参加できません。</li>
+      <li>割引率を段階的に上げるのが公式の助言です。33%→50%→66%→75%という例が挙げられています。発売直後の大幅な割引は、定価で買った人の印象を悪くします。</li>
+      <li>20%以上の割引で、ウィッシュリスト登録者へメール通知が自動送信されます（割引期間は8時間超・最低価格のパッケージへの適用が条件）。</li>
+      <li>季節セールは年4回（春・夏・秋・冬）あります。</li>
+    </ul>
+    <h2>価格の決め方の手順まとめ</h2>
+    <ol>
+      <li>似たゲームの価格を調べる（ジャンル・規模・プレイ時間が近い作品を5本ほど）</li>
+      <li>自分のゲームのクリア時間・リプレイ性・マルチプレイを書き出す</li>
+      <li>早期アクセスで出すか、正式版のみかを決める</li>
+      <li>地域別価格を確認する（日本円を含む主要通貨の価格が入っているか）</li>
+      <li>ローンチ割引（10〜15%）と発売後のセール計画を先に決める</li>
+      <li>手取りを試算する（価格×本数×約70%−登録料100ドル）</li>
+      <li>発売後30日間は価格を変えない前提で決める</li>
+    </ol>
+    <h2>よくある質問</h2>
+    <h3>Steamでインディーゲームの価格はいくらが普通ですか？</h3>
+    <p>決まった相場はありません。短い体験のゲームは790円のような低価格もあり、何十時間も遊べるゲームは$14.99程度の例もあります。Steamworks公式が示す6つの観点（クリア時間・リプレイ性・マルチプレイ・早期アクセスか・類似作の価格・将来のセール）で決めるのが公式の考え方です。</p>
+    <h3>価格はあとから変えられますか？</h3>
+    <p>変えられます。ただし発売後30日間は価格変更を控えるようValveは求めています。値上げをすると30日間は割引ができません（例外なし）。値下げにはクールダウンはつきません。</p>
+    <h3>最も安くできる価格はいくらですか？</h3>
+    <p>最低基本価格は$0.99相当です。最低取引価格は約$0.49で、これを下回る割引はできません。たとえば$1.99の作品は最大75%引き、$4.99の作品は最大90%引きまで可能です。</p>
+    <h3>ローンチ割引はどうすればいいですか？</h3>
+    <p>発売前に設定します。期間は7〜14日、最大40%引き、推奨は10〜15%引きです。発売後に設定することはできません。</p>
+    <h3>ウィッシュリストが多ければ売れますか？</h3>
+    <p>Valveは公式ドキュメントで、ウィッシュリストから売上を正確に予測する数式はないと明言しています。GameDiscoverCoの推計（2025年10月）では、初週の売上はウィッシュリスト1件あたり中央値で0.10〜0.15本ですが、作品ごとのばらつきは10〜20倍あります。ウィッシュリストの数だけで売上を予測しないことです。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://partner.steamgames.com/doc/store/pricing">Steamworksドキュメント「価格設定」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/discounts">Steamworksドキュメント「割引」</a></li>
+      <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworksドキュメント「Steam上での露出」（ウィッシュリストの予測式について）</a></li>
+      <li>Valve「New Revenue Share Tiers and other updates to the Steam Distribution Agreement」（2018年11月30日発表。報道：GeekWire）</li>
+      <li>GameDiscoverCo「The state of Steam wishlist conversions: 2024-2025」（2025年10月の推計。数値のまとめ）</li>
+      <li>Gamalyticの2025年Steam売上推計（80.lvの報道）</li>
+      <li>Steamストア各作品ページ（価格確認、2026年12月10日）：Vampire Survivors（$4.99）、Stardew Valley（$14.99）、Hollow Knight（$14.99）</li>
+      <li>『めっちゃカメレオン』の価格790円は、Steam公式API（appid 4704690、日本円）で2026年12月10日に確認</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-pricing-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>『めっちゃカメレオン』がGolden Joystick Awards 2026で4冠｜日本発2人組インディーの快挙</title>
+<link>https://indie-games-kakurega.pages.dev/articles/meccha-chameleon-golden-joystick-4-crowns</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/meccha-chameleon-golden-joystick-4-crowns</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/meccha-chameleon-golden-joystick-4-crowns.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/meccha-chameleon-golden-joystick-4-crowns.jpg" alt="『めっちゃカメレオン』がGolden Joystick Awards 2026で4冠｜日本発2人組インディーの快挙" width="1200" height="630" /></p>
+<p>結論から言うと、<strong>日本の2人組が作った『めっちゃカメレオン』が、2026年11月11日にロンドンで開かれたGolden Joystick Awards 2026で4冠を達成しました。『バイオハザード レクイエム』と並ぶ、今回最多の受賞</strong>です。開発したのはLEMORION（レモリオン）とHAGANEIRO（はがねいろ）の2人で、開発期間はおよそ2か月、広告費はゼロだったと報じられています。この記事は公開情報をもとにしたニュース紹介です。運営は本作をまだプレイしていません。</p>
+    <h2>4冠の内訳｜マルチプレイと自主出版の2部門＋審査員賞2つ</h2>
+    <p>『めっちゃカメレオン』が受賞した4部門は次のとおりです。Best Multiplayer GameとBest Indie Game – Self-Publishedは一般投票で決まる部門で、Streamers' ChoiceとDevelopers' Choiceは審査員が選ぶ部門です。</p>
+    <ul>
+      <li><strong>Best Multiplayer Game（最優秀マルチプレイヤーゲーム賞）</strong>— 『ARC Raiders』『Big Walk』『Valheim』などを抑えての受賞</li>
+      <li><strong>Best Indie Game – Self-Published（最優秀インディーゲーム賞・自主出版部門）</strong>— 『Mewgenics』『Cairn』『Fields of Mistria』などを抑えての受賞</li>
+      <li><strong>Streamers' Choice（配信者が選ぶ賞）</strong>— 配信者の投票・選出による賞</li>
+      <li><strong>Developers' Choice（開発者が選ぶ賞）</strong>— 開発者が選ぶ賞</li>
+    </ul>
+    <p>なお、Best Indie Game部門（パブリッシャー付きを含む総合のインディー部門）の受賞は『Valheim』で、『めっちゃカメレオン』はPC Game of the Yearにもノミネートされましたが、こちらは『Crimson Desert』が受賞しました。つまり『めっちゃカメレオン』は、ノミネートされた部門のうちPC Game of the Year以外をすべて獲ったことになります。</p>
+    <h2>なぜ勝てたのか｜2人組・約2か月・広告費ゼロ</h2>
+    <p>『めっちゃカメレオン』を開発したのは、日本の2人組、LEMORIONとHAGANEIROです。LEMORIONがマップやモデル、ビジュアル全般を、HAGANEIROがシステムやゲームロジック、ネットワークを担当しました。</p>
+    <p>開発期間は、共同開発者のHAGANEIROによれば「わずか2か月」。ただしこれは本作そのものの制作期間で、過去作『Penguin Hotel』や『LINK Penguins』から流用した素材やシステムを含めると、4〜5か月ほどになるそうです。作り方は「まず遊べる最小限の形を作り、そこから磨き上げる」というもので、発売直前には「マップが少ない」というテストプレイの声を受けて、発売2週間前に3つの新マップを追加したといいます。</p>
+    <p>そして広告費はゼロ。サーバー費もゼロです。マルチプレイのマッチングにはEpic Online Services（EOS）の無料枠を使っているため、サーバー代がかからない仕組みになっています。広がったきっかけは配信と動画でした。自分の体に絵を描いて擬態する遊びは、うまくいっても失敗しても映像として面白く、TwitchやYouTube、TikTokのクリップを通じて自然に拡散しました。配信者が視聴者参加型の企画を簡単に開ける設計も、広がりを後押ししました。Streamers' Choiceの受賞は、まさにその広がり方を象徴する賞だと言えます。</p>
+    <p>売上本数については、開発者の公式サイトでは「Steam版が2,000万本を突破」とされていますが、第三者の推計とは大きく食い違うため、この記事では売上本数を断定しません。確かなのは、Steamのレビュー総数が10万件を超え、発売から半年も経たないうちに世界的な賞を4つも獲ったという事実です。</p>
+    <h2>どんなゲームか｜体に絵を描いて溶け込むかくれんぼ</h2>
+    <p>『めっちゃカメレオン』は、オンラインのマルチプレイかくれんぼゲームです。ルールはシンプルで、鬼チームと隠れチームに分かれてかくれんぼをします。鬼は制限時間内に全員を見つけ出すと勝利です。</p>
+    <p>隠れ方がちょっと特殊で、真っ白な自分の体に絵を描いて、ステージに溶け込みます。隠れる場所、ポーズ、そして何より「画力」がものを言います。壁や本棚、絵画になりきって、鬼の目を欺くのが醍醐味です。フレンドと遊ぶのはもちろん、プライベートに設定していないサーバーを作れば、知らない人とも一緒に遊べます。2〜10人でのプレイが推奨されています。プレイ動画や配信も歓迎されており、タイトルにゲーム名を含めることが条件になっています。</p>
+    <p>発売は2026年6月9日（Steamの表記。日本時間では6月10日）で、発売から半年も経たないうちに、世界的な賞レースの主役になりました。アップデートも続いており、12月4日にはアップデート4.4.0が配信され、配信イベント「Hyper Game Tournament」のために作られた新公式マップ「Hyper Game Tournament」が追加されました。</p>
+    <h2>ほかの受賞と広がり｜日本ゲーム大賞、配信者の賞、Discordでも1位</h2>
+    <p>Golden Joystickの4冠以外にも、『めっちゃカメレオン』の受賞と広がりは続いています。</p>
+    <ul>
+      <li><strong>日本ゲーム大賞2026 ムーブメント賞</strong>— 2026年9月15日に発表。自分の体をペイントして周囲に溶け込む遊びと、隠れる側・探す側の駆け引きが広く楽しまれ、大きなムーブメントにつながったことが評価されました。</li>
+      <li><strong>The Streamer Awards 2026「Stream Game of the Year」</strong>— 2026年11月12日（現地時間）に受賞。配信者の祭典でも、その年の顔に選ばれました。</li>
+      <li><strong>Discord「Checkpoint 2026」で2部門1位</strong>— 2026年12月9日に発表されたDiscordの年間振り返りで、「2026年に最もプレイされた新作ゲーム」と「2026年に最もプレイされたインディーゲーム」の両方で1位になりました。</li>
+    </ul>
+    <p>グッズやコラボも広がっており、カプセルトイやアクリルグッズが2027年2〜3月に発売予定で、Nintendo Switch 2版のパッケージ版も2026年12月17日に発売予定です。あわしまマリンパークでは、2026年12月26日から島でリアルかくれんぼができるコラボイベントも始まります。</p>
+    <h2>TGAの結果｜Best Multiplayerは『Big Walk』が受賞</h2>
+    <p>『めっちゃカメレオン』は、The Game Awards 2026のBest Multiplayer（最優秀マルチプレイヤーゲーム）部門にノミネートされました。授賞式は日本時間2026年12月11日午前9時30分から行われ、受賞は『Big Walk』でした。Golden Joystickでの勢いそのままの2冠とはなりませんでしたが、ノミネート自体が2人組の快挙です。（12月11日追記）</p>
+    <p>また、開発者はSteamアワード2026でも「Better With Friends」部門へのノミネートを呼びかけており、年末の賞レースでもまだまだ名前を聞くことになりそうです。アップデートでは、12月16日にMODマップを全プラットフォームで遊べるようにする新システムの導入も予告されています。</p>
+    <h2>Steamで遊ぶには｜価格・日本語対応・対応機種</h2>
+    <p>『めっちゃカメレオン』はSteamで遊べます。価格は<strong>790円</strong>です（2026年12月10日確認時点。価格は変動することがあります）。買い切りで、追加課金のシーズンパスなどはありません。</p>
+    <ul>
+      <li><strong>価格：</strong>790円（2026年12月10日確認時点。セールや値上げで変動することがあります）</li>
+      <li><strong>日本語対応：</strong>対応しています。インターフェースと字幕は日本語を含む13言語に対応</li>
+      <li><strong>対応機種：</strong>Windows（Steam）。Nintendo Switch 2版も配信中で、パッケージ版は2026年12月17日発売予定</li>
+      <li><strong>発売日：</strong>2026年6月9日（Steamの表記。日本時間では6月10日）</li>
+      <li><strong>プレイ人数：</strong>2〜10人推奨（最大人数はホストの回線状況で変わります）</li>
+      <li><strong>Steamレビュー：</strong>総数10万件超（2026年12月10日確認時点）</li>
+    </ul>
+    <p>2026年12月17日からはSteamウィンターセール2026も始まる予定です。セールで値引きされるかはまだ分かりませんが、ウィッシュリストに入れておけば、セールやアップデートの通知を受け取れます。</p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>The Game Awards 2026は日本時間12月11日午前9時30分から｜インディー部門の見どころと視聴ガイド</li>
+      <li>The Game Awards 2026 インディー部門の受賞作は『Mina the Hollower』と『Orbitals』｜ノミネート全10作まとめ</li>
+      <li>Steamウィンターセール2026 インディーゲーム注目作｜12月17日開始</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://www.polygon.com/golden-joystick-awards-2026-all-winners-game-of-the-year/">Golden Joystick Awards 2026: All the Winners（Polygon）</a><br>
+    <a href="https://store.steampowered.com/news/app/4704690/view/708914333639246070">MECCHA CHAMELEON wins 4 awards at the Golden Joystick Awards 2026!（Steamニュース・開発者発表）</a><br>
+    <a href="https://lemorion.com/">株式会社LEMORION 公式サイト</a><br>
+    MECCHA CHAMELEON on Steam<br>
+    日本ゲーム大賞2026 公式サイト<br>
+    Meccha Chameleon developers on their 2-month dev cycle（AUTOMATON WEST）</p>
+    <h2>よくある質問</h2>
+    <h3>『めっちゃカメレオン』はGolden Joystick Awards 2026で何部門を受賞しましたか？</h3>
+    <p>4部門です。Best Multiplayer Game（最優秀マルチプレイヤーゲーム賞）、Best Indie Game – Self-Published（最優秀インディーゲーム賞・自主出版部門）、Streamers' Choice（配信者が選ぶ賞）、Developers' Choice（開発者が選ぶ賞）で、『バイオハザード レクイエム』と並ぶ今回最多の受賞となりました。</p>
+    <h3>『めっちゃカメレオン』は誰が作ったゲームですか？</h3>
+    <p>日本の2人組、LEMORION（レモリオン）とHAGANEIRO（はがねいろ）です。開発期間はおよそ2か月（過去作から流用した素材を含めると4〜5か月ほど）、広告費とサーバー費はゼロだったと報じられています。</p>
+    <h3>『めっちゃカメレオン』はどんなゲームですか？</h3>
+    <p>真っ白な自分の体に絵を描いてステージに溶け込む、オンラインのかくれんぼゲームです。鬼チームと隠れチームに分かれ、鬼は制限時間内に全員を見つけると勝利。2〜10人でのプレイが推奨されています。</p>
+    <h3>『めっちゃカメレオン』はThe Game Awards 2026にもノミネートされていますか？</h3>
+    <p>はい、Best Multiplayer（最優秀マルチプレイヤーゲーム）部門にノミネートされました。授賞式は日本時間2026年12月11日に行われ、受賞は『Big Walk』でした。（12月11日追記）</p>
+    <h3>『めっちゃカメレオン』はSteamでいくらで遊べますか？日本語に対応していますか？</h3>
+    <p>Steamでの価格は790円です（2026年12月10日確認時点。価格は変動することがあります）。日本語に対応しており、インターフェースと字幕は日本語を含む13言語に対応しています。対応機種はWindows（Steam）で、Nintendo Switch 2版も配信中です。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/meccha-chameleon-golden-joystick-4-crowns', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>インディーゲームの平均売上は？中央値・本数・分布をデータで見る</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-average-sales.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-average-sales.jpg" alt="インディーゲームの平均売上は？中央値・本数・分布をデータで見る" width="1200" height="630" /></p>
+<p>結論を先に書きます。2025年にSteamでリリースされた新作の売上は、<strong>中央値が249ドル、約半数の作品が100本未満しか売れていません</strong>。平均売上は358,900ドルですが、この平均は一部のヒット作に大きく引っ張られた数字で、多くの開発者の実感とはかけ離れています。実感に近いのは中央値の249ドルです。</p>
+    <p>この記事で使う数字はすべて、Steamの売上データを分析する<strong>Gamalyticの推計</strong>です。Valveは個別タイトルの売上を公表していないため、公式の数字ではなく推計であることを先に書いておきます。対象は2025年にSteamでリリースされた新作で、比較期間は2020〜2025年です。</p>
+    <h2>まず結論：2025年のSteam新作を数字で見る</h2>
+    <p>2025年のSteam新作の売上を、押さえておきたい数字だけ並べます。</p>
+    <ul>
+      <li><strong>売上中央値：249ドル</strong>（2024年の222ドルに次いで、過去6年で2番目に低い）</li>
+      <li><strong>平均売上：358,900ドル</strong>（近年で最低）</li>
+      <li><strong>100本未満しか売れなかった作品：47.5%</strong>（約半数）</li>
+      <li><strong>1,000ドル未満の売上しかなかった作品：66%</strong></li>
+      <li><strong>5万ドル以上の売上をあげた作品：9.9%</strong></li>
+      <li><strong>Steamの手数料100ドルを回収できなかった作品：40%</strong></li>
+      <li><strong>2025年の新作全体の総売上：47億ドル</strong>（2024年の76億ドルから大きく減少し、近年で最低）</li>
+      <li><strong>2025年のリリース本数：過去6年で2番目に多い</strong>（2024年だけが上回る）</li>
+    </ul>
+    <p>作品の数は増えているのに、総売上は減っている。2025年のSteamは、そういう年でした。</p>
+    <h2>平均売上と中央値の違い：「平均358,900ドル」は実感とかけ離れている</h2>
+    <p>平均売上358,900ドルと、売上中央値249ドル。この2つの数字の開きが、この記事でいちばん大事なところです。</p>
+    <p>平均は、すべての作品の売上を足して作品数で割った数字です。ごく一部のヒット作が何百万ドルも売れれば、平均は一気に押し上げられます。中央値は、すべての作品を売上の順に並べたとき、ちょうど真ん中に来る作品の売上です。半分の作品は中央値以下、残りの半分は中央値以上、という意味になります。</p>
+    <p>2025年の場合、平均が358,900ドルなのに対して中央値は249ドルです。つまり、売上の分布は一部のヒット作に極端に偏っていて、「平均的な作品」の売上は249ドル前後、というのが実態に近い読み方です。「平均売上」をそのまま「自分の作品もこれくらい売れるはず」と受け取るのは、数字の読み方として間違っています。</p>
+    <h2>販売本数の分布：約半数が100本未満、10万本超は1.8%</h2>
+    <p>2025年のSteam新作を、売れた本数で分けると次のようになります（Gamalyticの推計）。</p>
+    <table>
+      <tr><th>販売本数</th><th>割合</th></tr>
+      <tr><td>100本未満</td><td>47.5%</td></tr>
+      <tr><td>100〜1,000本</td><td>28%</td></tr>
+      <tr><td>1,000〜10,000本</td><td>16%</td></tr>
+      <tr><td>10,000〜50,000本</td><td>5.4%</td></tr>
+      <tr><td>50,000〜100,000本</td><td>1.2%</td></tr>
+      <tr><td>100,000本超</td><td>1.8%</td></tr>
+    </table>
+    <p>100本未満が47.5%、100〜1,000本が28%で、合わせて75.5%の作品が1,000本に届いていません。反対に、10万本を超えた作品は1.8%しかありません。売れる作品と売れない作品の差が、はっきりと分かれる分布です。</p>
+    <h2>売上の分布：66%が1,000ドル未満、5万ドル以上は9.9%</h2>
+    <p>売上金額で見ても、同じような偏りがあります。</p>
+    <ul>
+      <li><strong>1,000ドル未満の売上：66%</strong>（3分の2の作品が1,000ドルに届かない）</li>
+      <li><strong>5万ドル以上の売上：9.9%</strong>（約1割）</li>
+      <li><strong>Steamの手数料100ドルを回収できなかった作品：40%</strong>（Steamへの出店に必要な100ドルの登録料を、売上で取り返せていない）</li>
+    </ul>
+    <p>売上中央値が249ドルであることと合わせて読むと、多くの作品が「手数料すら回収できないか、回収できてもわずか」という水準にとどまっていることが分かります。</p>
+    <h2>2025年は総売上も過去最低水準：47億ドル（2024年は76億ドル）</h2>
+    <p>2025年のSteam新作全体の総売上は47億ドルで、2024年の76億ドルから大きく減り、近年で最低となりました。平均売上358,900ドルも近年で最低です。</p>
+    <p>一方で、2025年のリリース本数は過去6年で2番目に多く、2024年だけが上回っています。作品の数が増えているのに、全体の売上は減っている。つまり、1作品あたりに回ってくる売上が小さくなっている、ということです。新しい作品が増えるほど、1本1本が見つけてもらいにくくなっている、という読み方もできます。</p>
+    <h2>数字の読み方と注意点</h2>
+    <p>この記事の数字を読むときは、次の点に注意してください。</p>
+    <ul>
+      <li><strong>すべて推計です</strong>。Valveは個別タイトルの売上を公表していないため、Gamalyticの推計にもとづく数字です。正確な実数ではありません。</li>
+      <li><strong>対象はSteamの新作です</strong>。2025年にSteamでリリースされた作品の数字で、itch.ioやスマホアプリ、過去にリリースされた作品のその後の売上は含まれていません。</li>
+      <li><strong>売上は価格やセール、地域によって変わります</strong>。同じ本数が売れても、価格設定や割引のしかたで売上は変わります。本数と売上を分けて読むことが大事です。</li>
+      <li><strong>「売れない理由」や「成功法則」をこの数字から断定することはできません</strong>。数字は分布を示しているだけで、なぜ売れたのか、なぜ売れなかったのかまでは分かりません。</li>
+    </ul>
+    <p>売上について考えるうえでの現実的な出発点は、「平均」ではなく「中央値」と「分布」です。自分の作品の価格と、目指す本数を当てはめて試算してみてください。収益化の考え方そのものは、個人開発ゲームで稼ぐ方法｜収益化の窓口と手数料、現実的な額を整理するで整理しています。</p>
+    <h2>よくある質問</h2>
+    <h3>インディーゲームの平均売上はいくらですか？</h3>
+    <p>2025年にSteamでリリースされた新作の平均売上は358,900ドルです（Gamalyticの推計）。ただし平均は一部のヒット作に大きく引っ張られるため、実感に近いのは売上中央値の249ドルです。</p>
+    <h3>半分以上のゲームが100本も売れていないのですか？</h3>
+    <p>2025年のSteam新作のうち、100本未満しか売れなかった作品は47.5%です（Gamalyticの推計）。約半数の作品が100本に届いていません。</p>
+    <h3>売上中央値249ドルとはどういう意味ですか？</h3>
+    <p>すべての作品を売上の順に並べたとき、ちょうど真ん中に来る作品の売上です。半分の作品は249ドル以下、残りの半分は249ドル以上ということになります。</p>
+    <h3>この数字はどこから来たものですか？</h3>
+    <p>Steamの売上データを分析するGamalyticの推計です。Valveは個別タイトルの売上を公表していないため、公式の数字ではなく推計であることに注意してください。</p>
+    <h2>出典</h2>
+    <ul>
+      <li><a href="https://80.lv/articles/analysts-report-drop-in-game-revenue-on-steam-despite-growing-number-of-releases">80.lv：Analysts Report Drop in Game Revenue on Steam Despite Growing Number of Releases（2025年10月22日、Gamalyticの分析を報道）</a></li>
+    </ul>
+    <p>この記事の数字はすべて、上記の記事で報じられたGamalyticの推計にもとづいています。Steamの売上そのものはValveが公表しておらず、推計である点にご注意ください。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-average-sales', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>The Game Awards 2026の視聴ガイド｜日本時間12月11日9時30分から</title>
+<link>https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-watch-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-watch-guide</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/the-game-awards-2026-watch-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/the-game-awards-2026-watch-guide.jpg" alt="The Game Awards 2026の視聴ガイド｜日本時間12月11日9時30分から" width="1200" height="630" /></p>
+<p>結論から言うと、<strong>The Game Awards 2026の授賞式は現地時間2026年12月10日、オープニングアクトが午後4時30分（日本時間12月11日午前9時30分）から始まり、本編は午後5時（日本時間午前10時）から</strong>です。会場はロサンゼルスのPeacock Theaterで、YouTube、Twitch、X、Steam、TikTok Live、Disney+、Prime Videoなど40以上のプラットフォームで無料配信されます。インディー部門の見どころは「Best Independent Game」と「Best Debut Indie Game」の2部門で、計10作がノミネートされています。<strong>（12月11日追記）授賞式の結果、Best Independent Gameは『Mina the Hollower』、Best Debut Indie Gameは『Orbitals』が受賞しました</strong>。この記事は公開情報をもとにしたニュース紹介です。運営は各作品をまだプレイしていません。</p>
+    <h2>授賞式の日時と視聴方法</h2>
+    <ul>
+      <li>オープニングアクト：現地時間2026年12月10日午後4時30分（日本時間12月11日午前9時30分）</li>
+      <li>本編：現地時間2026年12月10日午後5時（日本時間12月11日午前10時）</li>
+      <li>会場：ロサンゼルス・Peacock Theater</li>
+      <li>配信：YouTube、Twitch、X、Steam、TikTok Live、Disney+、Prime Videoなど40以上のプラットフォームで無料配信</li>
+      <li>所要時間：約3時間半（報道ベース）</li>
+      <li>司会：Geoff Keighley</li>
+    </ul>
+    <p>日本から見る場合は、12月11日（金）の午前中です。平日の午前中なので、リアルタイムで全部見るのが難しい方は、公式YouTubeチャンネルのアーカイブで後から見ることもできます（例年、アーカイブが公開されています）。</p>
+    <h2>インディー部門の見どころ</h2>
+    <p>インディー部門は2部門、計10作です。全10作の詳しい紹介は、ノミネート全10作まとめをご覧ください。ここでは、授賞式で注目したいポイントを3つ挙げます。</p>
+    <h3>『Big Walk』と『Cairn』の一騎打ち</h3>
+    <p>Best Independent Gameの中心は、『Untitled Goose Game』のHouse Houseによる『Big Walk』と、『Furi』『Haven』のThe Game Bakersによるサバイバルクライミング『Cairn』の2作です。どちらも「Games for Impact」部門にもノミネートされており、インディー部門の枠を超えて評価されています。『Big Walk』は2026年8月4日発売、『Cairn』は2026年1月29日発売で、どちらも日本語対応です。</p>
+    <h3>新人部門は『REPLACED』と『Orbitals』に注目</h3>
+    <p>Best Debut Indie Game（初めての作品が対象の部門）では、2021年の発表から延期を繰り返し、2026年4月14日にようやく発売された『REPLACED』（Sad Cat Studios）と、Nintendo Switch 2専用でSteam版のない『Orbitals』（Shapefarm）が目を引きます。『Orbitals』は日本語フルボイス対応です。</p>
+    <h3>日本語で遊べるのは10作中9作</h3>
+    <p>ノミネート10作のうち、日本語に対応しているのは9作です。唯一の例外は『Esoteric Ebb』で、Steamの対応言語は英語のみです。日本語で遊びたい方は、『Esoteric Ebb』以外なら日本語で遊べます。</p>
+    <p>なお、2026年は2023年以来初めて、Game of the Yearにインディー作品がノミネートされませんでした。『Big Walk』『Cairn』『Mewgenics』『Mina the Hollower』は、Game of the Year候補になれなかった有力作として海外メディアで話題になっています。</p>
+    <h2>授賞式でインディーファンが注目すべきポイント</h2>
+    <ul>
+      <li><strong>新作発表（ワールドプレミア）が名物</strong>：The Game Awardsでは、受賞発表だけでなく、新作の初公開映像や発表が恒例です。インディー作品の新発表がオープニングアクトや本編の合間に出ることもあります。</li>
+      <li><strong>インディー部門の発表は本編の中で</strong>：部門発表の順番は当日まで分かりません。見逃したくない方は、配信のアーカイブで後から確認できます。</li>
+      <li><strong>音楽も見どころ</strong>：The Game Awards Orchestraによる生演奏も恒例で、2026年はLorne Balfeの指揮です。</li>
+      <li><strong>一般投票は12月9日まで</strong>：公式サイトでの一般投票は、現地時間12月9日午後6時（日本時間12月10日午前11時）で締め切られました。審査員投票が90%、一般投票が10%の割合で受賞作が決まります。</li>
+    </ul>
+    <h2>インディー部門の受賞作（12月11日追記）</h2>
+    <p>授賞式の結果、Best Independent Gameは『Mina the Hollower』（Yacht Club Games）、Best Debut Indie Gameは『Orbitals』（Shapefarm／Kepler Interactive）が受賞しました。各作品の紹介は受賞作とノミネート全10作まとめをご覧ください。</p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>The Game Awards 2026 インディー部門の受賞作は『Mina the Hollower』と『Orbitals』｜ノミネート全10作まとめ</li>
+      <li>Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法</li>
+      <li>Steamウィンターセール2026 インディーゲーム注目作｜12月17日開始</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://thegameawards.com/">The Game Awards 公式サイト</a><br>
+    <a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026">The Game Awards 2026（Wikipedia英語版）</a><br>
+    The Game Awards 2026 インディー部門ノミネート全10作まとめ</p>
+    <h2>よくある質問</h2>
+    <h3>The Game Awards 2026の授賞式はいつですか？</h3>
+    <p>現地時間2026年12月10日に、ロサンゼルスのPeacock Theaterで行われます。日本時間では12月11日午前9時30分から配信が始まります。</p>
+    <h3>どこで見られますか？</h3>
+    <p>YouTube、Twitch、X、Steam、TikTok Liveなどで無料配信されます。Disney+やPrime Videoでも配信されます。</p>
+    <h3>インディー部門のノミネート作は何本ですか？</h3>
+    <p>Best Independent GameとBest Debut Indie Gameの2部門に5作ずつ、計10作です。詳しくはノミネートまとめ記事をご覧ください。</p>
+    <h3>インディー部門の受賞作は？</h3>
+    <p>Best Independent Gameは『Mina the Hollower』、Best Debut Indie Gameは『Orbitals』が受賞しました。詳しくはノミネートまとめ記事をご覧ください。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/the-game-awards-2026-watch-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>TGA 2026 インディー部門の受賞作とノミネート全10作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-indie-nominees</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-indie-nominees</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/the-game-awards-2026-indie-nominees.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/the-game-awards-2026-indie-nominees.jpg" alt="TGA 2026 インディー部門の受賞作とノミネート全10作" width="1200" height="630" /></p>
+<p>結論から言うと、<strong>The Game Awards 2026のインディー部門は、Best Independent Gameを『Mina the Hollower』、Best Debut Indie Gameを『Orbitals（オービタルズ）』が受賞</strong>しました。授賞式は現地時間2026年12月10日（日本時間12月11日）に、ロサンゼルスで行われました。ノミネートは2部門で計10作です。Best Independent Gameは『Big Walk』『Cairn』『Denshattack!』『Mewgenics』『Mina the Hollower』、Best Debut Indie Gameは『Dressmaker』『Esoteric Ebb』『Orbitals』『REPLACED』『Silver Pines』でした。この記事は公開情報をもとにしたニュース紹介です。運営は各作品をまだプレイしていません。</p>
+    <h2>The Game Awards 2026 インディー部門の受賞作</h2>
+    <ul>
+      <li><strong>Best Independent Game：『Mina the Hollower』</strong>（開発・パブリッシャー：Yacht Club Games）</li>
+      <li><strong>Best Debut Indie Game：『Orbitals（オービタルズ）』</strong>（開発：Shapefarm／パブリッシャー：Kepler Interactive）</li>
+    </ul>
+    <p>『Mina the Hollower』は、『ショベルナイト』のYacht Club Gamesによるドット絵のアクションアドベンチャーです。『Orbitals』は東京を拠点とする開発チームShapefarmのデビュー作で、Nintendo Switch 2専用の2人協力アドベンチャーです。</p>
+    <p>受賞作は、英語版Wikipediaの「The Game Awards 2026」の記事と、AUTOMATON WEST、Game Rantの受賞作一覧で確認しました（2026年12月11日時点）。</p>
+    <h2>The Game Awards 2026の日程と選考方法</h2>
+    <ul>
+      <li>授賞式：2026年12月10日（現地時間）、ロサンゼルスのPeacock Theater。日本時間では12月11日です。</li>
+      <li>ノミネート発表：2026年11月17日</li>
+      <li>対象作品：2026年11月20日までにリリースされたゲーム（早期アクセス・DLC・リメイクなども含む）</li>
+      <li>選考方法：世界約160メディアの審査員投票が90%、公式サイトなどでの一般投票が10%。一般投票は12月9日まででした。</li>
+      <li>配信：YouTube、Twitch、Steam、TikTokなどでライブ配信。2026年はDisney+、PS5のライブTV、Robloxでも配信されました。</li>
+    </ul>
+    <p>英語版Wikipediaの「The Game Awards 2026」の記事（Variety、公式サイトのFAQなどを出典としています）で確認した情報です。</p>
+    <h2>Best Independent Game（最優秀インディーゲーム）ノミネート5作</h2>
+    <h3>『Big Walk』</h3>
+    <p>開発：House House／パブリッシャー：Panic／Steam発売日：2026年8月4日／日本語対応</p>
+    <p>『Untitled Goose Game』のHouse Houseによる、友人と広い世界を歩き回る協力型オンラインゲームです。Games for Impactにもノミネートされ、こちらは受賞しました。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1478500/Big_Walk/">『Big Walk』のSteamストアページ</a></p>
+    <h3>『Cairn』</h3>
+    <p>開発：The Game Bakers／パブリッシャー：The Game Bakers／Steam発売日：2026年1月29日／日本語対応</p>
+    <p>『Furi』『Haven』のThe Game Bakersによるサバイバルクライミングです。ルートを考えながら崖を登り、限られた装備と物資で山頂を目指します。Games for Impactにもノミネートされていました。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1588550/Cairn/">『Cairn』のSteamストアページ</a></p>
+    <h3>『Denshattack!（電車アタック）』</h3>
+    <p>開発：Undercoders／パブリッシャー：Fireshine Games（Steamストアページのパブリッシャー表記はFireshine Games、Boltray Games）／Steam発売日：2026年7月15日／日本語対応</p>
+    <p>カラフルな日本風のディストピアを舞台に、電車でトリックやスライディングを決めるアーケードアクションです。日本語はフルボイスに対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/2524850/Denshattack/">『Denshattack!（電車アタック）』のSteamストアページ</a></p>
+    <h3>『Mewgenics』</h3>
+    <p>開発：Edmund McMillen, Tyler Glaiel／パブリッシャー：Edmund McMillen, Tyler Glaiel／Steam発売日：2026年2月10日／日本語対応</p>
+    <p>『The Binding of Isaac』のEdmund McMillenとTyler Glaielによる、猫を繁殖させて戦わせるターン制戦術ローグライクです。Best Sim / Strategy Gameにもノミネートされていました。</p>
+    <p>→ <a href="https://store.steampowered.com/app/686060/Mewgenics/">『Mewgenics』のSteamストアページ</a></p>
+    <h3>『Mina the Hollower』（受賞）</h3>
+    <p>開発：Yacht Club Games／パブリッシャー：Yacht Club Games／Steam発売日：2026年5月28日／日本語対応</p>
+    <p>『ショベルナイト』のYacht Club Gamesによるドット絵のアクションアドベンチャーです。ムチで戦い、地面に潜りながら島の呪いを解きます。The Game Awards 2026でBest Independent Gameを受賞しました。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1875580/Mina_the_Hollower/">『Mina the Hollower』のSteamストアページ</a></p>
+    <h2>Best Debut Indie Game（最優秀デビューインディーゲーム）ノミネート5作</h2>
+    <p>開発スタジオにとって初めての作品が対象の部門です。</p>
+    <h3>『Dressmaker』</h3>
+    <p>開発：Cozy Lives／パブリッシャー：Free Lives／Steam発売日：2026年9月21日／日本語対応</p>
+    <p>生地を選び、型紙に合わせて裁断し、縫い合わせてドレスを作るクラフトゲームです。実際の洋裁がもとになっています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/4019220/Dressmaker/">『Dressmaker』のSteamストアページ</a></p>
+    <h3>『Esoteric Ebb』</h3>
+    <p>開発：Christoffer Bodegård／パブリッシャー：Raw Fury／Steam発売日：2026年3月3日／日本語非対応・英語など</p>
+    <p>ゴブリンの相棒と政治的陰謀を解き明かす、アイソメトリック視点のRPGです。サイコロを振りながら、初めての選挙を控えた街を探索します。</p>
+    <p>→ <a href="https://store.steampowered.com/app/2057760/Esoteric_Ebb/">『Esoteric Ebb』のSteamストアページ</a></p>
+    <h3>『Orbitals（オービタルズ）』（受賞）</h3>
+    <p>開発：Shapefarm／パブリッシャー：Kepler Interactive／機種：Nintendo Switch 2専用／発売日：2026年9月3日／日本語対応</p>
+    <p>1980〜90年代のアニメを思わせる絵柄の、2人協力のSFアドベンチャーです。2人の探索者マキとオムラを操作し、それぞれ違う役割で力を合わせて、崩壊しつつある故郷の宇宙ステーションを救います。The Game Awards 2026でBest Debut Indie Gameを受賞しました。Nintendo Switch 2専用のため、Steamストアページはありません。</p>
+    <p>→ <a href="https://www.famitsu.com/article/202609/86436">『オービタルズ Orbitals』発売のお知らせ（ファミ通.com）</a></p>
+    <h3>『REPLACED』</h3>
+    <p>開発：Sad Cat Studios／パブリッシャー：Thunderful Publishing／Steam発売日：2026年4月14日／日本語対応</p>
+    <p>人間の体に閉じ込められたAI「R.E.A.C.H.」として、架空の1980年代アメリカを進む2.5Dドット絵のアクションアドベンチャーです。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1663850/REPLACED/">『REPLACED』のSteamストアページ</a></p>
+    <h3>『Silver Pines』</h3>
+    <p>開発：Wych Elm／パブリッシャー：Team17／Steam発売日：2026年10月8日／日本語対応</p>
+    <p>アメリカの小さな町を舞台にした、メトロイドヴァニア風のサバイバルホラーです。限られたアイテムで恐怖に立ち向かい、謎を解きます。</p>
+    <p>→ <a href="https://store.steampowered.com/app/2333000/Silver_Pines/">『Silver Pines』のSteamストアページ</a></p>
+    <h2>インディー作品のほかの部門の結果</h2>
+    <ul>
+      <li>Games for Impact：『Big Walk』が受賞しました（『Cairn』もノミネート）。</li>
+      <li>Best Sim / Strategy Game：『Mewgenics』がノミネートされましたが、受賞はなりませんでした。</li>
+    </ul>
+    <p>一方で、2026年は2023年以来初めて、Game of the Yearにインディー作品がノミネートされませんでした。『Big Walk』『Cairn』『Mewgenics』『Mina the Hollower』は、Game of the Year候補になれなかった有力作として海外メディアで話題になりました。</p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>猫のインディーゲームおすすめ5選（『Mewgenics』の紹介あり）</li>
+      <li>Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法</li>
+      <li>Steamのインディーゲーム新作2026｜今年発売の注目作5選</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://thegameawards.com/">The Game Awards 公式サイト</a><br>
+    <a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026">The Game Awards 2026（Wikipedia英語版）</a><br>
+    <a href="https://automaton-media.com/en/news/the-game-awards-2026-all-winners-updated-in-real-time/">The Game Awards 2026: All Winners（AUTOMATON WEST）</a><br>
+    Game Awards 2026 Full Winners List（Game Rant）<br>
+    『オービタルズ Orbitals』Switch2にて発売（ファミ通.com）<br>
+    Big Walk on Steam<br>
+    Cairn on Steam<br>
+    Denshattack! on Steam<br>
+    Mewgenics on Steam<br>
+    Mina the Hollower on Steam<br>
+    Dressmaker on Steam<br>
+    Esoteric Ebb on Steam<br>
+    REPLACED on Steam<br>
+    Silver Pines on Steam</p>
+    <h2>よくある質問</h2>
+    <h3>The Game Awards 2026のインディー部門の受賞作は？</h3>
+    <p>Best Independent Gameは『Mina the Hollower』（Yacht Club Games）、Best Debut Indie Gameは『Orbitals（オービタルズ）』（Shapefarm／Kepler Interactive）が受賞しました。</p>
+    <h3>The Game Awards 2026の授賞式はいつでしたか？</h3>
+    <p>現地時間2026年12月10日に、ロサンゼルスのPeacock Theaterで行われました。日本時間では12月11日です。YouTube、Twitch、Steamなどでライブ配信されました。</p>
+    <h3>インディー部門のノミネート作は何本ですか？</h3>
+    <p>Best Independent GameとBest Debut Indie Gameの2部門に5作ずつ、計10作です。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/the-game-awards-2026-indie-nominees', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamの審査は厳しい？落ちる理由と対策｜2026年の実例</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-review-rejection-reasons</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-review-rejection-reasons</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-review-rejection-reasons.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-review-rejection-reasons.jpg" alt="Steamの審査は厳しい？落ちる理由と対策｜2026年の実例" width="1200" height="630" /></p>
+<p>初めてSteamにゲームを出す個人開発者で、「審査が厳しい」と聞いて不安な方は、まず落ちる理由を知ってください。Steamの審査が見るのは面白さではありません。<strong>起動するか、ストアページと中身が一致するか、ルールに反していないか</strong>の3点です。</p>
+    <p>この記事は、Steamでの発売に向けて準備を始めたものの、「審査に落とされた」「発売が延期になった」という話を見て、自分の作品が通るか心配になっている個人開発者に向けた記事です。Steamworksの公式ドキュメント（2026年12月9日に確認）と、2025〜2026年に報じられた実例をもとに、落ちる理由と、1回で通すための対策をまとめました。</p>
+    <p>結論から書くと、審査の基準そのものは「厳しい」というより「細かい」ものです。ただし2026年秋からは審査の待ち時間が長くなっており、性的に見えるかどうかの判断は担当者によってぶれることがあります。この2点では、今のSteamの審査ははっきり厳しくなっています。</p>
+    <h2>Steamの審査は「面白さ」ではなく「約束どおりに動くか」を見る</h2>
+    <p>Steamworksのオンボーディング資料では、審査を「ゲームを動かし、ストアページを見て、正しく設定され、期待どおりに動き、有害なことをしていないかを確かめる、短い審査」と説明しています。審査ドキュメント「レビュープロセス」にも、「ゲームは完璧でなくてもよいが、起動時にクラッシュしたり、プレイ中に頻繁にクラッシュしたりしてはいけない」と書かれています。作品の出来や面白さで選ぶ審査ではありません。</p>
+    <p>審査されるものは、次の3つです。</p>
+    <ul>
+      <li><strong>ストアページ</strong>：ゲーム名、説明文、画像、タグ、動作環境など。ビルドより先に審査に出します</li>
+      <li><strong>ビルド</strong>：デフォルトブランチに置いた製品版です。体験版ではなく、ゲーム本編そのものを審査します</li>
+      <li><strong>コンテンツアンケート</strong>：暴力・性的表現・生成AIの使用などの申告です。審査では、回答とビルドの中身が照らし合わされます</li>
+    </ul>
+    <p>手続き全体の流れは「Steam Directで個人開発ゲームを出す方法」、2026年11月に追加されたチェック項目は「Steamのリリース審査の変更点」にまとめています。この記事では、その手前の「何が理由で落ちるのか」を扱います。</p>
+    <h2>Steamの審査が厳しいと言われる3つの理由</h2>
+    <h3>1. 細かい決まりが多く、1つ抜けると差し戻しになる</h3>
+    <p>審査では、ストアページに書いたことがビルドで本当にできるかを1つずつ確かめます。対応言語、コントローラー、実績、Steam Cloud、マルチプレイなど、書いてあるのに動かないものや見つからないものがあれば差し戻しです。直して再提出すると、また審査の順番待ちに並び直すことになります。Valveは2026年11月3日の発表で、ビルド審査は通常3〜5日以内を目指しているものの、現在は最大12営業日かかっており、「遅れの多くは再審査によるもの」と説明しました。</p>
+    <h3>2. 性的に見えるかどうかの判断が、担当者によってぶれる</h3>
+    <p>性的な表現かどうかの判断が、担当者によって変わったという報告が続いています。2025年11月には、ホラーゲーム『Aftermath Z: Red Pine Lake』のキーアート（水着の女性の後ろ姿）が成人向けすぎるとして差し戻され、担当者が代わったあとで承認されたと開発者が報告しました。2026年6月には、『シロナガス島への帰還』の作者の鬼虫兵庫氏が、新作の体験版で、真っ暗な画像に差し替えたシーンまで「性的すぎる」と扱われたとして、「ラインが現場でブレブレすぎてマジで誰も読めない」と投稿しています。</p>
+    <h3>3. 2025年から、成人向けと決済まわりのルールが強くなった</h3>
+    <p>2025年7月、Steamの「Steamで公開すべきでないもの」の一覧に、「Steamの決済代行会社や、関連するカード会社・銀行などの基準に違反するおそれのあるコンテンツ。特に、特定の種類の成人向けコンテンツ」が加わりました。直後に成人向け作品の削除が相次ぎ、Valveは決済会社などから指摘を受けたことを認めています。同じ年の8月末からは、成人向けゲームの早期アクセスでの申請が却下されたという開発者の報告も続きました。さらに2026年には、成人向けではない作品が誤って成人向け扱いになる例も起きています（後半の実例を参照）。</p>
+    <h2>ストアページの審査で落ちる主な理由</h2>
+    <p>ストアページの審査で指摘されやすいのは、次のような点です（Steamworksの「レビュープロセス」と「グラフィックアセットのルール」より）。</p>
+    <ul>
+      <li>英語のゲーム名が入っていない（Steamは英語が既定の言語です。英語名がない場合は、日本語の名前を英語の欄に入れます）</li>
+      <li>仮の名前やコードネームが残っていて、画像や説明文と名前が食い違っている</li>
+      <li>説明文でほかのゲームの話をしている、外部へのリンクを入れている、価格や日付を書いている</li>
+      <li>受賞歴やレビューの点数を「About This Game」に書いている（それぞれ専用の欄に入れます）</li>
+      <li>カプセル画像に、作品名・副題・アート以外の文字が入っている。レビューの点数、受賞、「セール中」「ウィッシュリストに追加しよう」などの文言は使えません（2022年9月1日からのルール）</li>
+      <li>カプセル画像や実績アイコンが全年齢向けになっていない。裸や過度な暴力、流血などは、成人向けの作品でも使えません</li>
+      <li>「ゲームプレイ」としてタグ付けしたスクリーンショットが5枚に満たない、またはコンセプトアートをゲームプレイとしてタグ付けしている</li>
+      <li>対応する各プラットフォームの最低動作環境が書かれていない</li>
+      <li>成人向けの画像に「全年齢向け」の印を付けている</li>
+      <li>コンテンツアンケート（暴力・性的表現・生成AI）の回答が、実際の内容と合っていない</li>
+    </ul>
+    <p>画像の作り方は「Steamのカプセルアートの作り方」、ストアページ全体の作り方は「Steamストアページの作り方」で詳しく説明しています。</p>
+    <h2>ビルドの審査で落ちる主な理由</h2>
+    <p>ビルドの審査では、担当者がSteamクライアントからゲームをインストールし、「プレイ」ボタンで起動します。インストールのたびにテスト用のマシンは初期化されるので、開発者のPCでは動くのに審査では起動しない、ということが起こります。指摘されやすいのは、次の点です。</p>
+    <ul>
+      <li><strong>起動しない</strong>：DirectXやVisual C++などの共通再頒布可能コンポーネントを選んでいない。デバッグ版でビルドしている。Unityのデータフォルダと実行ファイルの名前が合っていない。デフォルトブランチにビルドを置いていない</li>
+      <li>起動に必要なデータをSteamの外からダウンロードする、または別のインストーラーが開く</li>
+      <li>起動時や遊んでいる途中に、たびたびクラッシュする。メニューから終了できない</li>
+      <li><strong>ストアページに書いた機能が動かない</strong>：実績が解除できない、Steam Cloudでセーブが同期しない、書いた言語に切り替えられない、オンライン対戦の相手やサーバーが見つからない</li>
+      <li><strong>機能の場所がわからない</strong>：遊び方が伝わらず、担当者が目的の機能や場面にたどり着けない</li>
+      <li>製品版として出すのに、ビルドが未完成である（未完成のまま出すなら、早期アクセスを選びます）</li>
+      <li>ゲームの中でSteamレビューを書くよう頼んでいる。ゲームやストアページに広告が入っている</li>
+      <li>Steam以外のアカウント、利用規約（EULA）、他社のDRMやアンチチートを申告していない</li>
+      <li>アプリ内課金がSteamウォレットで払えない、またはテスト用のサンドボックスのままになっている</li>
+    </ul>
+    <p>「機能の場所がわからない」は軽く見られがちですが、実際に発売が遅れた例があります。2026年10月、協力ゲーム『Wheel Make It』は、審査の担当者がローカル協力プレイの始め方（1つのキーボードを2人で使う）がわからず却下され、再審査を待つ間に発売が約3週間遅れたと、パブリッシャーが報告しています。こうした差し戻しは、審査に出すときのメモ欄に、遊び方、テスト用のアカウント、たどり着くまでに時間がかかる場面への行き方を書いておけば防げます。公式ドキュメントも、セーブデータやパスワード付きのベータブランチを用意して、担当者が目的の場面へすぐ行けるようにすることを勧めています。</p>
+    <h2>そもそもSteamで出せない内容</h2>
+    <p>審査の前提として、Steamには「公開すべきでないもの」が15項目決められています（Steamworks「オンボーディング」）。個人開発で特に気をつけたいのは、次の5つです。</p>
+    <ul>
+      <li><strong>権利を持っていない内容</strong>：他人のキャラクター、音楽、素材など。自作の素材でも、出どころを説明できるようにしておきます</li>
+      <li><strong>ブロックチェーンを使い、暗号資産やNFTを発行・交換できるもの</strong></li>
+      <li><strong>広告で収益を得る仕組み</strong>：広告を見ないと遊べない、広告を見ると報酬がもらえる、など。スマホ版から移植するときは、広告の要素を外す必要があります</li>
+      <li><strong>決済会社やカード会社などの基準に違反するおそれのある内容</strong>：特に、特定の種類の成人向けの内容（2025年7月に追加）</li>
+      <li><strong>適切な表示や年齢確認がされていない成人向けの内容</strong></li>
+    </ul>
+    <p>このほか、ヘイトスピーチ、実在の人物の性的な画像、名誉毀損、子どもを搾取する内容、マルウェア、Steamのログイン情報やカード情報をだまし取るアプリなども禁止されています。</p>
+    <p>権利の確認は、自作の素材でも求められることがあります。2026年4月には、個人開発の『WIRED TOKYO 2007』で、作者自身が作ったボードゲームをゲーム内に置いたところ、第三者の知的財産の可能性があるとして、ライセンス契約の提示か弁護士の意見書を求められ、体験版の審査が長引いたと報じられました。使った素材のライセンスや自作素材の制作記録は、提出前にすぐ出せるようにしておくと安心です。</p>
+    <h3>生成AIは禁止ではないが、申告が必要</h3>
+    <p>生成AIで作った素材を使うこと自体は、禁止されていません。ただし、コンテンツアンケートでの申告が必要です。ゲームに含まれる生成物は、ほかの素材と同じ基準（違法な内容や権利の侵害がないか、宣伝と中身が一致しているか）で審査されます。ゲームの実行中にAIで内容を作る「ライブ生成」の場合は、違法な内容を出さないための対策（ガードレール）の説明も求められます。成人向けの性的な内容をライブ生成するゲームは、現時点では出せません。</p>
+    <p>2026年1月には申告フォームの説明が書き直され、開発を効率化するためのAIツール（コード補助など）の使用は申告の対象ではなく、アート、音声、物語、翻訳など、プレイヤーが触れる内容が対象だとはっきりしました。AIの使い方そのものは「AIを使った個人ゲーム開発」にまとめています。</p>
+    <h2>2025〜2026年のSteam審査の実例</h2>
+    <p>報道や開発者の投稿から、審査をめぐる主な出来事を時系列でまとめました。各メディアの報道と開発者の説明にもとづいており、Valveが理由を公表していない例も含みます。</p>
+    <table class="rank-table">
+      <tr><th>時期</th><th>作品・出来事</th><th>何があったか・その後</th></tr>
+      <tr><td>2025年7月</td><td>ルールの追加</td><td>決済会社などの基準に違反するおそれのある成人向けの内容が、禁止項目に加わる。成人向け作品の削除が相次ぐ</td></tr>
+      <tr><td>2025年8〜9月</td><td>成人向けゲームの早期アクセス</td><td>早期アクセスでの申請が却下されたという報告が相次ぐ。正式版が完成してからの再申請を案内されたという</td></tr>
+      <tr><td>2025年11月</td><td>『Aftermath Z: Red Pine Lake』</td><td>水着の女性の後ろ姿のキーアートが、成人向けすぎるとして差し戻し。担当者が代わったあとで承認された</td></tr>
+      <tr><td>2026年4月</td><td>『WIRED TOKYO 2007』</td><td>作者自身が作ったボードゲームに、権利侵害の可能性を指摘される。ライセンスの証明を求められ、体験版の審査が長引いた</td></tr>
+      <tr><td>2026年6月</td><td>鬼虫兵庫氏の新作体験版</td><td>真っ暗な画像に差し替えたシーンが「性的すぎる」と判断され、Steam Nextフェスに体験版を出せない見込みになったと投稿</td></tr>
+      <tr><td>2026年9月</td><td>『Nighthawks』</td><td>発売の約10日前に成人指定され、検索に出なくなり、ドイツなど一部の国で販売対象外に。異議を申し立て、2日後に解除された</td></tr>
+      <tr><td>2026年10月</td><td>『Wheel Make It』</td><td>ローカル協力プレイの始め方が伝わらず却下。発売が約3週間遅れた</td></tr>
+      <tr><td>2026年10〜11月</td><td>『Food Devils』</td><td>提出から承認まで約1か月かかり、発売日を延期。延期によってSteamのパーソナルカレンダーから外れ、発売時には誤って成人向け扱いになっていた。発売初日のトップページでの表示は、見込みの約1.2％だったという（開発者の説明）</td></tr>
+      <tr><td>2026年11月3日</td><td>Valveの発表</td><td>ビルド審査は現在最大12営業日。遅れの多くは再審査によるものとして、提出前のチェック項目を追加</td></tr>
+      <tr><td>2026年11月30日</td><td>Valveの発表</td><td>審査の大幅な遅れなどを理由に、2027年2月のSteam Nextフェスを中止。次回は2027年6月の予定</td></tr>
+    </table>
+    <p>背景には、Steamの新作の急増があります。SteamDBの集計を伝えたGameBusiness.jpによると、2026年11月の新作は5,551本で月間の最多になり、そのうち約53％がストアページで生成AIの使用を開示していました。審査に出される作品が増えた分、1回の差し戻しで失う時間も長くなっています。Steam Nextフェスの中止を受けた選択肢としては、itch.ioのフェスティバルもあります（「itch.ioとは？新作・デモ特集フェスティバル」）。</p>
+    <h2>Steamの審査を1回で通すための対策</h2>
+    <p>公式ドキュメントと実例から、個人開発者が提出前にできることをまとめます。</p>
+    <ol>
+      <li><strong>日程に余裕を持つ</strong>：ストアページは、公開したい日の7営業日前までに審査に出すのが公式の推奨です。ただ、2026年秋からは数週間かかった例が多く報告されています。ビルドは発売予定日の1か月以上前に出し、承認されてから発売日を告知するのが安全です。発売の2週間前を切ってから発売日を24時間以上延期すると、パーソナルカレンダーから外れ、発売まで戻りません（Steamworks「パーソナルカレンダー」）。</li>
+      <li><strong>まっさらな環境で確かめる</strong>：ゲームを一度も入れたことのないPCで、Steamからインストールし、「プレイ」ボタンから5分以上遊びます。メニューから終了できるかも確かめます。</li>
+      <li><strong>ストアページとビルドを照らし合わせる</strong>：説明文、スクリーンショット、トレーラー、対応言語、機能の一覧を見ながら、書いてあることがすべてビルドでできるかを確かめます。まだ入っていないものは消すか、「今後のアップデートで追加予定」と明記します。</li>
+      <li><strong>審査のメモ欄を書く</strong>：遊び方、ローカル協力やマルチプレイの始め方、テスト用のアカウント、成人向けや刺激の強い場面への行き方を書きます。たどり着くまでに時間がかかる場面には、セーブデータかパスワード付きのベータブランチを用意します。</li>
+      <li><strong>画像は全年齢向けで、文字を入れない</strong>：カプセル画像は、作品名とアートだけにします。肌の露出が多い絵は、成人向けの作品でなくても判断が分かれることがあるので、キーアートでは避けたほうが無難です。</li>
+      <li><strong>権利の証拠を手元に置く</strong>：使った素材のライセンス、自作素材の制作データ、公開日がわかるページなどをまとめておきます。</li>
+      <li><strong>落ちたら、指摘された点だけを直して再提出する</strong>：判断に納得できない場合は、Steamworksのサポートから、該当する箇所と理由を具体的に説明して見直しを依頼します。『Nighthawks』は異議を申し立てて、2日後に成人指定が解除されました。</li>
+    </ol>
+    <h2>よくある質問</h2>
+    <h3>Steamの審査は何日かかりますか？</h3>
+    <p>Valveはビルドの審査を通常3〜5日以内に終えることを目指していますが、2026年11月3日の発表では、現在は最大12営業日かかるとしています。開発者からは、承認まで約1か月かかったという報告もあります。ストアページは、公開したい日の7営業日前までに出すのが公式の推奨です。</p>
+    <h3>ゲームがつまらないと、審査に落ちますか？</h3>
+    <p>落ちません。公式ドキュメントでは、審査はゲームを動かし、正しく設定され、期待どおりに動き、有害なことをしていないかを確かめるものと説明されています。落ちる理由は、起動しない、ストアページと中身が違う、ルールに反している、のどれかです。</p>
+    <h3>生成AIを使ったゲームは、審査に通りますか？</h3>
+    <p>使うこと自体は禁止されていません。コンテンツアンケートで申告し、生成物がほかの素材と同じ基準（違法な内容や権利の侵害がないかなど）を満たしていれば出せます。成人向けの性的な内容をゲームの実行中にAIで生成するゲームは、現時点では出せません。</p>
+    <h3>審査に落ちたら、登録料はどうなりますか？</h3>
+    <p>登録料（1作品100ドル）は返金されない決まりですが、作品の売上が1,000ドルに達すると返還されます。審査での差し戻しは修正の依頼なので、直して再提出できます。</p>
+    <h2>出典</h2>
+    <p><a href="https://partner.steamgames.com/doc/store/review_process">Steamworksドキュメント「レビュープロセス」</a><br>
+    <a href="https://partner.steamgames.com/doc/gettingstarted/onboarding">Steamworksドキュメント「オンボーディング」（Steamで公開すべきでないもの）</a><br>
+    <a href="https://partner.steamgames.com/doc/gettingstarted/contentsurvey">Steamworksドキュメント「コンテンツアンケート」</a><br>
+    Steamworksドキュメント「グラフィックアセットのルール」<br>
+    Steamworksドキュメント「Steamでの広告」<br>
+    Steamworksドキュメント「パーソナルカレンダー」<br>
+    Steam says it's 'running behind' when reviewing pre-release games（VGC、2026年11月4日）<br>
+    Devs Are Blaming A Flood Of AI Slop On Steam For Delaying Their Games（Kotaku、2026年11月3日）<br>
+    Steamのミスで「R18扱い」された新作ゲーム開発者、初動売上が想定の30％しかないと悲鳴（AUTOMATON、2026年12月3日）<br>
+    Steamで発売直前に「成人指定」されたゲームの開発者が“そんなにエッチじゃない”と困惑（AUTOMATON、2026年9月16日）<br>
+    すべて真っ黒な画像がSteamにリジェクトされた？『シロナガス島への帰還』開発者がSteamの審査基準について苦言（GameBusiness.jp、2026年6月18日）<br>
+    自分の著作権を自分で侵害するかもって…融通の利かないSteam審査に困り果てる個人開発者の嘆き（Game*Spark、2026年4月30日）<br>
+    Steamストア“水着の後ろ姿はセンシティブ”問題にひと区切り（Game*Spark、2025年11月6日）<br>
+    Steamにて「成人向けゲームの早期アクセス配信」の審査が却下されたとの報告相次ぐ（AUTOMATON、2025年9月2日）<br>
+    Valve confirms credit card companies pressured it to delist certain adult games from Steam（PC Gamer、2025年7月）<br>
+    Steamで“生成AI利用”の開示基準が明確化（AUTOMATON、2026年1月17日）<br>
+    Steam、11月の新作は5,500本以上で半数超がAI使用を開示（GameBusiness.jp、2026年12月7日）</p>
+    <p class="dim">最終更新日：2026年12月9日。Steamのルールや審査の状況は変わることがあります。提出前には、出典の公式ドキュメントで最新の内容を確かめてください。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-review-rejection-reasons', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steam Deck インディーゲームおすすめ5選｜全作「確認済み」</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-deck-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-deck-indie-games</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-deck-indie-games.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-deck-indie-games.jpg" alt="Steam Deck インディーゲームおすすめ5選｜全作「確認済み」" width="1200" height="630" /></p>
+<p>結論から言うと、Steam Deckで遊ぶインディーゲームなら、<strong>『Vampire Survivors』『Balatro』『Brotato』『Peglin』『Dome Keeper』</strong>の5本がおすすめです。5本ともValveのSteam Deck互換性が<strong>「確認済み（Verified）」</strong>で、日本語にも対応しています（2026年12月9日確認）。1回のプレイが短く、寝る前や移動中に少しずつ遊べる作品を選びました。この記事は公開情報をもとにした紹介です。運営は各作品をまだSteam Deckで試していません。</p>
+    <h2>Steam Deckの「確認済み」とは</h2>
+    <p>Valveは、Steamのゲームを実際にSteam Deckで検証し、互換性を次の4つに分けて表示しています。</p>
+    <ul>
+      <li>確認済み（Verified）：標準のコントロール・表示のまま問題なく遊べる</li>
+      <li>プレイ可能（Playable）：遊べるが、設定の変更などが必要な場合がある</li>
+      <li>非対応（Unsupported）：Steam Deckでは動作しない</li>
+      <li>不明（Unknown）：まだ検証されていない</li>
+    </ul>
+    <p>今回の5本は、Steamの互換性情報で「コントローラーの初期設定で完全に操作できる」「画面の文字が読みやすい」「初期設定で快適に動く」などの項目を満たし、「確認済み」になっています。互換性はアップデートで変わることがあるため、購入前にSteamストアページの「Steam Deck互換性」欄も確認してください。</p>
+    <h2>5選の一覧</h2>
+    <ul>
+      <li><a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">『Vampire Survivors』</a>（poncle、2022年10月20日発売、日本語対応、Steam Deck「確認済み」）</li>
+      <li><a href="https://store.steampowered.com/app/2379780/Balatro/">『Balatro』</a>（LocalThunk、2024年2月20日発売、日本語対応、Steam Deck「確認済み」）</li>
+      <li><a href="https://store.steampowered.com/app/1942280/Brotato/">『Brotato』</a>（Blobfish、2023年6月23日発売、日本語対応、Steam Deck「確認済み」）</li>
+      <li><a href="https://store.steampowered.com/app/1296610/Peglin/">『Peglin』</a>（Red Nexus Games Inc.、2024年8月27日発売、日本語対応、Steam Deck「確認済み」）</li>
+      <li><a href="https://store.steampowered.com/app/1637320/Dome_Keeper/">『Dome Keeper』</a>（Bippinbits、2022年9月27日発売、日本語対応、Steam Deck「確認済み」）</li>
+    </ul>
+    <h2>『Vampire Survivors』（poncle）</h2>
+    <p>押し寄せる数百体のモンスターを、自動で攻撃する武器を選んで倒しながら夜明けまで生き延びるローグライト系アクションです。2022年10月20日に発売され、日本語に対応しています。</p>
+    <p>Steam Deck互換性：<strong>確認済み（Verified）</strong>（2026年12月9日確認）。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">『Vampire Survivors』のSteamストアページ</a></p>
+    <h2>『Balatro』（LocalThunk）</h2>
+    <p>ポーカーの役とジョーカーカードの組み合わせで大きな得点を狙う、ポーカー×ローグライクのデッキ構築ゲームです。必要メモリー1 GB、ストレージ150 MBと非常に軽量です。2024年2月20日に発売され、日本語に対応しています。</p>
+    <p>Steam Deck互換性：<strong>確認済み（Verified）</strong>（2026年12月9日確認）。</p>
+    <p>→ <a href="https://store.steampowered.com/app/2379780/Balatro/">『Balatro』のSteamストアページ</a></p>
+    <h2>『Brotato』（Blobfish）</h2>
+    <p>最大6つの武器を持ったジャガイモを操作し、エイリアンの大群を撃退する見下ろし型アリーナシューターのローグライトです。2023年6月23日に発売され、日本語に対応しています。</p>
+    <p>Steam Deck互換性：<strong>確認済み（Verified）</strong>（2026年12月9日確認）。Steamの互換性情報には、外部コントローラーをメインプレイヤーとして使うことは非対応との注記があります。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1942280/Brotato/">『Brotato』のSteamストアページ</a></p>
+    <h2>『Peglin』（Red Nexus Games Inc.）</h2>
+    <p>オーブを撃ってペグに当て、ダメージを与えるパチンコ×ローグライクのターン制RPGです。1回ずつじっくり狙えるので、携帯機で少しずつ遊ぶのに向いています。2024年8月27日に発売され、日本語に対応しています。</p>
+    <p>Steam Deck互換性：<strong>確認済み（Verified）</strong>（2026年12月9日確認）。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1296610/Peglin/">『Peglin』のSteamストアページ</a></p>
+    <h2>『Dome Keeper』（Bippinbits）</h2>
+    <p>地中を掘って資源を集め、ドームを強化しながら押し寄せるエイリアンから守るローグライク採掘アクションです。2022年9月27日に発売され、日本語に対応しています。</p>
+    <p>Steam Deck互換性：<strong>確認済み（Verified）</strong>（2026年12月9日確認）。Steamの互換性情報には、外部コントローラーをメインプレイヤーとして使うことは非対応との注記があります。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1637320/Dome_Keeper/">『Dome Keeper』のSteamストアページ</a></p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>インディーゲームのローグライクおすすめ5選</li>
+      <li>Steam ウィンターセール2026 インディー注目作5選</li>
+      <li>短時間で遊べるインディーゲームおすすめ5選</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://www.steamdeck.com/ja/verified">Steam Deck 確認済みプログラム（Valve）</a><br>
+    <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">Vampire Survivors on Steam</a><br>
+    <a href="https://store.steampowered.com/app/2379780/Balatro/">Balatro on Steam</a><br>
+    Brotato on Steam<br>
+    Peglin on Steam<br>
+    Dome Keeper on Steam</p>
+    <h2>よくある質問</h2>
+    <h3>Steam Deckの「確認済み」と「プレイ可能」の違いは何ですか？</h3>
+    <p>「確認済み」は標準設定のまま問題なく遊べる作品、「プレイ可能」は遊べるものの設定変更などが必要な場合がある作品です。Valveが実機で検証して表示しています。</p>
+    <h3>5本は日本語に対応していますか？</h3>
+    <p>はい。『Vampire Survivors』『Balatro』『Brotato』『Peglin』『Dome Keeper』の5本とも、Steamストアページで日本語に対応しています（2026年12月9日確認）。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-deck-indie-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>INDIE Live Expo 2026.12.1まとめ｜大賞は『Titanium Court』、声だけで運転を教える妹シムも</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-live-expo-2026-12-1</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-live-expo-2026-12-1</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-live-expo-2026-12-1.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-live-expo-2026-12-1.jpg" alt="INDIE Live Expo 2026.12.1まとめ｜大賞は『Titanium Court』、声だけで運転を教える妹シムも" width="1200" height="630" /></p>
+<p>結論から言うと、<strong>INDIE Live Expo 2026.12.1は2026年12月1日に放送され、世界初公開6タイトルを含む150タイトル以上のインディーゲームが紹介されました。大賞はマッチ3×タワーディフェンス×ローグライトのシュールなストラテジー『Titanium Court』</strong>です。次回は2027年春を予定しています。放送に合わせたSteamセールは、日本時間12月8日午前3時に終了しました。この記事は公開情報をもとにしたニュース紹介です。運営は各作品をまだプレイしていません。</p>
+    <h2>大賞は『Titanium Court』</h2>
+    <p>INDIE Live Expo Awardsの大賞に選ばれたのは、AP Thomson開発／Fellow Traveller販売の『Titanium Court』です。マッチ3とタワーディフェンス、ローグライトを組み合わせたシュールなストラテジーで、2026年4月23日に発売されました。なお、日本語には対応しておらず英語のみとの情報があります。プレイヤーズチョイス賞には『Chill with You : Lo-Fi Story』が選ばれました。</p>
+    <h2>各賞の受賞作一覧</h2>
+    <ul>
+      <li>大賞：『Titanium Court』</li>
+      <li>プレイヤーズチョイス賞：『Chill with You : Lo-Fi Story』</li>
+      <li>坂田悠人賞：『D1AL-ogue』</li>
+      <li>外山圭一郎賞：『司書のお仕事：魔導図書館を片付けろ！』</li>
+      <li>やみえん賞：『Theta and Paralldox on Worldlines』</li>
+      <li>宇多丸賞：『MOUSE：やとわれの探偵』</li>
+      <li>のばまん賞：『Cursed Words』</li>
+      <li>岡本基賞：『Log.in』</li>
+      <li>ヨコオタロウ賞：『REPLACED』</li>
+      <li>わいわい賞：『Big Walk』</li>
+      <li>吉田修平賞：『シュレディンガーズ・コール』</li>
+    </ul>
+    <p>ヨコオタロウ賞の『REPLACED』とわいわい賞の『Big Walk』は、The Game Awards 2026のデビュー部門・インディー部門にもノミネートされています。詳しくはTGAインディー部門ノミネート全10作まとめをご覧ください。</p>
+    <h2>世界初公開・注目の新発表10作</h2>
+    <p>今回の放送で発表された新作のうち、特に注目したい10作を挙げます。発売日が決まっているものから、まずチェックしておきたいタイトルです。</p>
+    <h3>『妹に運転を教える』は2027年1月19日発売</h3>
+    <p>AIの妹に声だけで運転を教えるドライブ指導シムです。教える側のプレイヤーが声で指示を出し、妹が運転するという、ほかにない企画がSNSでも話題になりそうです。2027年1月19日発売です。</p>
+    <h3>『Dead Ride』は協力型ドライブホラー</h3>
+    <p>1人が運転、1人がナビを担当する協力型のドライブホラーで、最大4人まで遊べます。運転手は地図を見られず、ナビはハンドルを握れません。役割分担のすれ違いがホラーと絡む作りです。ウィッシュリストの受付が始まっています。</p>
+    <h3>『魔法少女ノ因習村』は2027年4月27日発売</h3>
+    <p>Steam版の発売日が2027年4月27日に決まりました。日本ゲーム大賞2026のフューチャー部門を受賞した作品です。</p>
+    <ul>
+      <li><strong>『Holy_Denpa_Girl.cult』</strong>— にゃるら氏による原作・企画・ストーリー。2028年発売予定です。</li>
+      <li><strong>『D1AL+ogue : Hardwire』</strong>— アンドロイド修理屋のパズル・アドベンチャー。2027年発売予定です。</li>
+      <li><strong>『アスターコード／ASTERCORD』</strong>— 銃パリィ×ソウルライク。2027年発売予定です。</li>
+      <li><strong>『Ember and Blade』</strong>— 早期アクセスを2027年1月8日に開始予定です。</li>
+      <li><strong>『キルミネイト／KILLUMINATE』</strong>— 2027年秋にSteamで発売予定で、アニプレックスがパブリッシャーとして参加しています。</li>
+      <li><strong>『Dressmaker』</strong>— 「透ける生地」を追加する無料アップデートを12月5日に配信しました。The Game Awards 2026のデビュー部門ノミネート作でもあります。</li>
+      <li><strong>『PUKEY GODDESS SHOT TRICK』</strong>— 12月8日21時30分に発売されました。</li>
+    </ul>
+    <p>日本語対応の有無はタイトルごとに異なるため、気になる作品はSteamのストアページで確認してください。</p>
+    <h2>放送に合わせたSteamセールは終了しました</h2>
+    <p>放送に合わせたSteamセールは、日本時間12月8日午前3時に終了しました。セールが終わったあとも、ウィッシュリストに入れておけば、次回のセールや発売日の通知を受け取れます。12月17日からはSteamウィンターセール2026が始まる予定です。詳しくはSteamウィンターセール2026 インディーゲーム注目作をご覧ください。</p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>The Game Awards 2026は日本時間12月11日午前9時30分から｜インディー部門の見どころと視聴ガイド</li>
+      <li>The Game Awards 2026 インディー部門の受賞作は『Mina the Hollower』と『Orbitals』｜ノミネート全10作まとめ</li>
+      <li>Steamウィンターセール2026 インディーゲーム注目作｜12月17日開始</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://www.4gamer.net/games/040/G104085/20261201001/">INDIE Live Expo 2026.12.1まとめ（4Gamer）</a><br>
+    <a href="https://game.watch.impress.co.jp/docs/news/2161008.html">INDIE Live Expo 2026.12.1新情報（GAME Watch）</a><br>
+    The Game Awards 2026 インディー部門ノミネート全10作まとめ</p>
+    <h2>よくある質問</h2>
+    <h3>INDIE Live Expo 2026.12.1の大賞は何ですか？</h3>
+    <p>『Titanium Court』（AP Thomson開発／Fellow Traveller販売）です。マッチ3×タワーディフェンス×ローグライトのストラテジーで、2026年4月23日に発売されました。</p>
+    <h3>次回のINDIE Live Expoはいつですか？</h3>
+    <p>2027年春を予定しています。詳しい日程はまだ発表されていません。</p>
+    <h3>放送に合わせたSteamセールはまだやっていますか？</h3>
+    <p>終わっています。日本時間12月8日午前3時に終了しました。次の大きなセールは、12月17日からのSteamウィンターセール2026です。</p>
+    <h3>『妹に運転を教える』はいつ発売されますか？</h3>
+    <p>2027年1月19日です。AIの妹に声だけで運転を教えるドライブ指導シムです。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-live-expo-2026-12-1', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>釣りのインディーゲームおすすめ5選｜のんびり派もやり込み派も</title>
+<link>https://indie-games-kakurega.pages.dev/articles/fishing-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/fishing-indie-games</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/fishing-indie-games.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/fishing-indie-games.jpg" alt="釣りのインディーゲームおすすめ5選｜のんびり派もやり込み派も" width="1200" height="630" /></p>
+<p>結論から言うと、釣りがテーマのインディーゲームなら<strong>『Cast n Chill』『Scale the Depths』『Fishing Inc』『Moonglow Bay』『WEBFISHING』</strong>の5本がおすすめです。作業の合間にのんびり遊ぶなら『Cast n Chill』、数字が増えていく快感を楽しむなら『Fishing Inc』、物語を楽しむなら『Moonglow Bay』と、遊び方がそれぞれ違います。5本中4本が日本語に対応しています（2026年12月9日確認）。この記事は公開情報をもとにした紹介です。運営は各作品をまだプレイしていません。</p>
+    <h2>遊び方別の選び方</h2>
+    <ul>
+      <li>作業しながら、のんびり眺めて遊びたい：『Cast n Chill』</li>
+      <li>釣って、さばいて、売るループを楽しみたい：『Scale the Depths』</li>
+      <li>クリッカー（放置・インクリメンタル）系が好き：『Fishing Inc』</li>
+      <li>町づくりと物語を楽しみたい：『Moonglow Bay』</li>
+      <li>ほかのプレイヤーと話しながら釣りたい：『WEBFISHING』</li>
+    </ul>
+    <p>『DREDGE』『DAVE THE DIVER』はSteamのインディーゲームおすすめ記事で紹介しているため、この記事では別の5本を選びました。</p>
+    <h2>5選の一覧</h2>
+    <ul>
+      <li><a href="https://store.steampowered.com/app/3483740/Cast_n_Chill/">『Cast n Chill』</a>（Wombat Brawler、2025年6月16日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/3198890/Scale_the_Depths/">『Scale the Depths』</a>（Glass Gecko Games、2026年5月28日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/4126480/Fishing_Inc/">『Fishing Inc』</a>（BigBonk Studio、2026年4月14日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1361400/Moonglow_Bay/">『Moonglow Bay』</a>（Bunnyhug、2021年10月26日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/3146520/WEBFISHING/">『WEBFISHING』</a>（lamedeveloper、2024年10月11日発売、日本語非対応・英語など）</li>
+    </ul>
+    <h2>『Cast n Chill』（Wombat Brawler）</h2>
+    <p>湖や川、海を自分のペースで巡り、レアな魚を釣って道具を強化していくドット絵の釣りゲームです。愛犬がいつも隣にいます。Steamのタグには「放置」「デスクトップコンパニオン」が付いていて、作業の合間に遊ぶ人にも向いています。2025年6月16日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/3483740/Cast_n_Chill/">『Cast n Chill』のSteamストアページ</a></p>
+    <h2>『Scale the Depths』（Glass Gecko Games）</h2>
+    <p>魚を釣り、うろこを取って、売る。このループを軸に、お客さんに料理を出したり装備を強化したりしながら、水面下の秘密を解き明かす釣りゲームです。2026年5月28日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/3198890/Scale_the_Depths/">『Scale the Depths』のSteamストアページ</a></p>
+    <h2>『Fishing Inc』（BigBonk Studio）</h2>
+    <p>魚を釣ってお金を稼ぎ、スキルを解放して新しい釣り場へ進むインクリメンタル（クリッカー）型の釣りゲームです。図鑑をレジェンダリーの魚で埋めることを目指します。2026年4月14日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/4126480/Fishing_Inc/">『Fishing Inc』のSteamストアページ</a></p>
+    <h2>『Moonglow Bay』（Bunnyhug）</h2>
+    <p>見習い釣り師として、亡きパートナーの願いを叶えるために海辺の町を立て直していく釣りRPGです。釣った魚を料理する要素や、ローカル協力プレイもあります。2021年10月26日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1361400/Moonglow_Bay/">『Moonglow Bay』のSteamストアページ</a></p>
+    <h2>『WEBFISHING』（lamedeveloper）</h2>
+    <p>チャットルームのように、ほかのプレイヤーと会話しながらのんびり釣りを楽しむマルチプレイヤーの釣りゲームです。2024年10月11日に発売され、Steamストアページの対応言語に日本語はありません（2026年12月9日確認）。</p>
+    <p>→ <a href="https://store.steampowered.com/app/3146520/WEBFISHING/">『WEBFISHING』のSteamストアページ</a></p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>インディー放置ゲームおすすめ5選</li>
+      <li>インディーゲームのシミュレーションおすすめ5選</li>
+      <li>Steamのインディーゲームおすすめ5選</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://store.steampowered.com/app/3483740/Cast_n_Chill/">Cast n Chill on Steam</a><br>
+    <a href="https://store.steampowered.com/app/3198890/Scale_the_Depths/">Scale the Depths on Steam</a><br>
+    <a href="https://store.steampowered.com/app/4126480/Fishing_Inc/">Fishing Inc on Steam</a><br>
+    Moonglow Bay on Steam<br>
+    WEBFISHING on Steam</p>
+    <h2>よくある質問</h2>
+    <h3>5本は日本語に対応していますか？</h3>
+    <p>『Cast n Chill』『Scale the Depths』『Fishing Inc』『Moonglow Bay』の4本は日本語に対応しています。『WEBFISHING』はSteamストアページの対応言語が英語のみです（2026年12月9日確認）。</p>
+    <h3>友だちと一緒に遊べる釣りゲームはありますか？</h3>
+    <p>『WEBFISHING』はオンラインで、ほかのプレイヤーと会話しながら釣りを楽しむマルチプレイヤーゲームです。『Moonglow Bay』はローカル協力プレイに対応しています。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/fishing-indie-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>猫のインディーゲームおすすめ5選｜Mewgenicsから癒やし系まで</title>
+<link>https://indie-games-kakurega.pages.dev/articles/cat-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/cat-indie-games</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/cat-indie-games.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/cat-indie-games.jpg" alt="猫のインディーゲームおすすめ5選｜Mewgenicsから癒やし系まで" width="1200" height="630" /></p>
+<p>結論から言うと、猫が主役のインディーゲームなら<strong>『Mewgenics』『Stray』『リトルキティ・ビッグシティ』『キャットクエスト3』『Cats are Liquid - A Better Place』</strong>の5本がおすすめです。歯ごたえのある戦術ゲームを遊びたいなら『Mewgenics』、猫になって街を歩きたいなら『Stray』か『リトルキティ・ビッグシティ』と、遊び方で選べるように並べました。5本中4本が日本語に対応しています（2026年12月9日確認）。この記事は公開情報をもとにした紹介です。運営は各作品をまだプレイしていません。</p>
+    <h2>遊び方別の選び方</h2>
+    <ul>
+      <li>じっくり考える戦術・ローグライクが好き：『Mewgenics』</li>
+      <li>猫になって街を探索したい（物語重視）：『Stray』</li>
+      <li>猫になって気ままにいたずらしたい（のんびり）：『リトルキティ・ビッグシティ』</li>
+      <li>猫の世界でアクションRPGの冒険をしたい：『キャットクエスト3』</li>
+      <li>短めの2Dアクションを遊びたい：『Cats are Liquid - A Better Place』</li>
+    </ul>
+    <h2>5選の一覧</h2>
+    <ul>
+      <li><a href="https://store.steampowered.com/app/686060/Mewgenics/">『Mewgenics』</a>（Edmund McMillen, Tyler Glaiel、2026年2月10日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1332010/Stray/">『Stray』</a>（BlueTwelve Studio、2022年7月19日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1177980/Little_Kitty_Big_City/">『リトルキティ・ビッグシティ』</a>（Double Dagger Studio、2024年5月9日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/2305840/Cat_Quest_III/">『キャットクエスト3』</a>（The Gentlebros、2024年8月8日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1188080/Cats_are_Liquid__A_Better_Place/">『Cats are Liquid - A Better Place』</a>（Last Quarter Studios、2019年12月12日発売、日本語非対応・英語など）</li>
+    </ul>
+    <h2>『Mewgenics』（Edmund McMillen, Tyler Glaiel）</h2>
+    <p>『The Binding of Isaac』のEdmund McMillenとTyler Glaielによる、猫を繁殖させて戦わせるターン制戦術ローグライクです。Best Sim / Strategy Gameにもノミネートされています。2026年2月10日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/686060/Mewgenics/">『Mewgenics』のSteamストアページ</a></p>
+    <h2>『Stray』（BlueTwelve Studio）</h2>
+    <p>家族からはぐれた一匹の野良猫になって、忘れ去られたサイバーシティから脱出を目指すアドベンチャーです。猫らしい動きで街を探索し、謎を解いていきます。2022年7月19日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1332010/Stray/">『Stray』のSteamストアページ</a></p>
+    <h2>『リトルキティ・ビッグシティ』（Double Dagger Studio）</h2>
+    <p>好奇心旺盛な子猫が家への帰り道を探しながら、街の動物と友だちになったり帽子をかぶったり、ちょっとした騒ぎを起こしたりする探索ゲームです。2024年5月9日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1177980/Little_Kitty_Big_City/">『リトルキティ・ビッグシティ』のSteamストアページ</a></p>
+    <h2>『キャットクエスト3』（The Gentlebros）</h2>
+    <p>海賊船の長ネコとして、2.5Dのオープンワールドの海を冒険するアクションRPGです。ローカル協力プレイにも対応しています。2024年8月8日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/2305840/Cat_Quest_III/">『キャットクエスト3』のSteamストアページ</a></p>
+    <h2>『Cats are Liquid - A Better Place』（Last Quarter Studios）</h2>
+    <p>液体の猫と、その仲間たちを描いた2Dプラットフォーマーです。2019年12月12日に発売され、Steamストアページの対応言語に日本語はありません（2026年12月9日確認）。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1188080/Cats_are_Liquid__A_Better_Place/">『Cats are Liquid - A Better Place』のSteamストアページ</a></p>
+    <p>『Mewgenics』は、The Game Awards 2026のBest Independent GameとBest Sim / Strategy Gameにノミネートされています。ノミネート作の一覧はThe Game Awards 2026 インディー部門ノミネート全10作まとめで紹介しています。</p>
+    <h2>あわせて読みたい</h2>
+    <ul>
+      <li>The Game Awards 2026 インディー部門ノミネート全10作まとめ</li>
+      <li>インディーゲームのアドベンチャーおすすめ5選</li>
+      <li>インディーゲームの戦略おすすめ5選｜頭脳戦が楽しい名作</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://store.steampowered.com/app/686060/Mewgenics/">Mewgenics on Steam</a><br>
+    <a href="https://store.steampowered.com/app/1332010/Stray/">Stray on Steam</a><br>
+    <a href="https://store.steampowered.com/app/1177980/Little_Kitty_Big_City/">Little Kitty, Big City on Steam</a><br>
+    Cat Quest III on Steam<br>
+    Cats are Liquid - A Better Place on Steam</p>
+    <h2>よくある質問</h2>
+    <h3>5本は日本語に対応していますか？</h3>
+    <p>『Mewgenics』『Stray』『リトルキティ・ビッグシティ』『キャットクエスト3』の4本は日本語に対応しています。『Cats are Liquid - A Better Place』はSteamストアページの対応言語に日本語がありません（2026年12月9日確認）。</p>
+    <h3>のんびり遊べる猫のゲームはどれですか？</h3>
+    <p>Steamのタグに「健全」「心地よい」が付いている『リトルキティ・ビッグシティ』が向いています。子猫になって街を歩き回り、家への帰り道を探す探索ゲームです。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/cat-indie-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steam ウィンターセール2026 インディー注目作5選｜セールで買いたい名作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-indie-picks</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-indie-picks</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-winter-sale-2026-indie-picks.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-winter-sale-2026-indie-picks.jpg" alt="Steam ウィンターセール2026 インディー注目作5選｜セールで買いたい名作" width="1200" height="630" /></p>
+<p>結論から言うと、<strong>Steam ウィンターセール2026は2026年12月17日から2027年1月4日まで</strong>開催されます（開始・終了とも太平洋時間の午前10時）。この記事では、セールで買いたいインディーゲーム5本として、<strong>『Hollow Knight: Silksong』『Hades II』『Blue Prince』『ANIMAL WELL』『Cult of the Lamb』</strong>を紹介します。割引率はセール開始前には確認できないため、この記事には価格や割引率を載せていません。各タイトルの割引率は、セール開始後にSteamストアページで確認してください。この記事は公開情報をもとにしたニュース紹介です。運営はまだプレイしていません。</p>
+    <h2>Steam ウィンターセール2026の期間と買い方のコツ</h2>
+    <p>ValveのSteamworks「Upcoming Steam Events」によると、ウィンターセール2026は2026年12月17日から2027年1月4日までで、開始・終了とも太平洋時間の午前10時（日本時間では12月18日午前3時ごろの開始）です。セール期間中は2026年のSteamアワードの投票も行われます。</p>
+    <p>買い逃しを防ぐコツは、気になるタイトルをあらかじめSteamのウィッシュリストに入れておくことです。ValveのSteamworksドキュメントによると、ウィッシュリストに入れたゲームが割引されると、通知が自動で届く仕組みです。通知を受け取るには、メールアドレスの認証と通知設定の有効化が必要です。セールは期間終了と同時に終わるため、気になるタイトルは早めにウィッシュリストへ入れておくのがおすすめです。</p>
+    <h2>5選の一覧</h2>
+    <ul>
+      <li><a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/">『Hollow Knight: Silksong』</a>（Team Cherry、2025年9月4日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1145350/Hades_II/">『Hades II』</a>（Supergiant Games、2025年9月25日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1569580/Blue_Prince/">『Blue Prince』</a>（Dogubomb、2025年4月10日発売、日本語非対応・英語のみ）</li>
+      <li><a href="https://store.steampowered.com/app/813230/ANIMAL_WELL/">『ANIMAL WELL』</a>（Billy Basso、2024年5月9日発売、日本語対応）</li>
+      <li><a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/">『Cult of the Lamb』</a>（Massive Monster、2022年8月11日発売、日本語対応）</li>
+    </ul>
+    <h2>『Hollow Knight: Silksong』（Team Cherry）</h2>
+    <p>呪いに侵された広大な王国を舞台に、主人公ホーネットがシルクと歌に支配された土地の頂を目指すアクションアドベンチャーです。2017年の『Hollow Knight』の続編で、2025年9月4日に発売されました。探索・戦闘・生き延びることが遊びの核で、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/">『Hollow Knight: Silksong』のSteamストアページ</a></p>
+    <h3>システム要件（2026年12月8日確認）</h3>
+    <h3>最低</h3>
+    <ul>
+      <li>OS：Windows 10 version 21H1 (build 19043) or newer</li>
+      <li>プロセッサー：Intel Core i3-3240, AMD FX-4300</li>
+      <li>メモリー：4 GB RAM</li>
+      <li>グラフィック：GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB)</li>
+      <li>DirectX：Version 10</li>
+      <li>ストレージ：8 GBの空き容量</li>
+    </ul>
+    <h3>推奨</h3>
+    <ul>
+      <li>OS：Windows 10 version 21H1 (build 19043) or newer</li>
+      <li>プロセッサー：Intel Core i5-3470</li>
+      <li>メモリー：8 GB RAM</li>
+      <li>グラフィック：GeForce GTX 1050 (2GB), Radeon R9 380 (2GB)</li>
+      <li>DirectX：Version 10</li>
+      <li>ストレージ：8 GBの空き容量</li>
+    </ul>
+    <h2>『Hades II』（Supergiant Games）</h2>
+    <p>数々の賞に輝いたローグライク・ダンジョンアドベンチャーの続編です。主人公メリノエが黒魔術を駆使して冥界を脱し、時の巨神クロノス打倒を目指します。2025年9月25日に正式リリースされ、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1145350/Hades_II/">『Hades II』のSteamストアページ</a></p>
+    <h3>システム要件（2026年12月8日確認）</h3>
+    <h3>最低</h3>
+    <ul>
+      <li>OS：Windows 10 64-bit</li>
+      <li>プロセッサー：Dual Core 2.4 GHz</li>
+      <li>メモリー：8 GB RAM</li>
+      <li>グラフィック：GeForce GTX 950, Radeon R7 360, or Intel HD Graphics 630</li>
+      <li>ストレージ：11 GBの空き容量</li>
+    </ul>
+    <h3>推奨</h3>
+    <ul>
+      <li>OS：Windows 10 64-bit</li>
+      <li>プロセッサー：Quad Core 2.4ghz</li>
+      <li>メモリー：16 GB RAM</li>
+      <li>グラフィック：GeForce RTX 2060, Radeon RX 5600 XT, or Intel Arc A580</li>
+      <li>ストレージ：11 GBの空き容量</li>
+    </ul>
+    <h2>『Blue Prince』（Dogubomb）</h2>
+    <p>夜が明けるたびに姿を変える屋敷「ホリィ山」を歩き回り、謎の部屋「ルーム46」を目指すストラテジーパズルアドベンチャーです。2025年4月10日に発売されました。なお、Steamストアページの対応言語は英語のみで、日本語には対応していません（2026年12月8日確認）。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1569580/Blue_Prince/">『Blue Prince』のSteamストアページ</a></p>
+    <h3>システム要件（2026年12月8日確認）</h3>
+    <h3>最低</h3>
+    <ul>
+      <li>OS：Windows 10/11, 64-bits</li>
+      <li>プロセッサー：i5-2300/Ryzen 3 1200</li>
+      <li>メモリー：16 GB RAM</li>
+      <li>グラフィック：NVIDIA GeForce GTX 1060/AMD RX580</li>
+      <li>DirectX：Version 11</li>
+      <li>ストレージ：6 GBの空き容量</li>
+    </ul>
+    <h3>推奨</h3>
+    <ul>
+      <li>OS：Windows 10/11, 64-bits</li>
+      <li>プロセッサー：Intel Core i5 4690K / AMD Ryzen 5 1500x</li>
+      <li>メモリー：16 GB RAM</li>
+      <li>グラフィック：NVidia GeForce 1080 GTX /AMD RX 5700</li>
+      <li>DirectX：Version 11</li>
+      <li>ストレージ：6 GBの空き容量</li>
+    </ul>
+    <h2>『ANIMAL WELL』（Billy Basso）</h2>
+    <p>入り組んだ迷宮を探索し、多くの秘密を解き明かすアクションアドベンチャーです。アイテムを集めて環境を巧みに利用しながら、暗闇に潜むものから生き延びます。2024年5月9日に発売され、日本語に対応しています。最低スペックが非常に軽く、ストレージも35 MBと小さいのが特徴です。</p>
+    <p>→ <a href="https://store.steampowered.com/app/813230/ANIMAL_WELL/">『ANIMAL WELL』のSteamストアページ</a></p>
+    <h3>システム要件（2026年12月8日確認）</h3>
+    <h3>最低</h3>
+    <ul>
+      <li>OS：Windows 10</li>
+      <li>プロセッサー：1 GHz</li>
+      <li>メモリー：1 GB RAM</li>
+      <li>グラフィック：Integrated</li>
+      <li>DirectX：Version 12</li>
+      <li>ストレージ：35 MBの空き容量</li>
+    </ul>
+    <h3>推奨</h3>
+    <ul>
+      <li>グラフィック：GeForce GTX 1060 or equivalent</li>
+    </ul>
+    <p>推奨欄には、Steamストアページにグラフィックのみが掲載されています。</p>
+    <h2>『Cult of the Lamb』（Massive Monster）</h2>
+    <p>偽りの司教の土地で教団を立ち上げ、信者たちのコミュニティを作りながら謎多き地域を探索するアクションアドベンチャーです。ダンジョン攻略と教団運営の2つの遊びが組み合わさっています。2022年8月11日に発売され、日本語に対応しています。</p>
+    <p>→ <a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/">『Cult of the Lamb』のSteamストアページ</a></p>
+    <h3>システム要件（2026年12月8日確認）</h3>
+    <h3>最低</h3>
+    <ul>
+      <li>OS：Windows 7 or later</li>
+      <li>プロセッサー：Intel Core i3-3240 (2 * 3400); AMD FX-4300 (4 * 3800)</li>
+      <li>メモリー：4 GB RAM</li>
+      <li>グラフィック：GeForce GTX 560 Ti (1024 VRAM); Radeon HD 7750 (1024 VRAM)</li>
+      <li>ストレージ：4 GBの空き容量</li>
+    </ul>
+    <h3>推奨</h3>
+    <ul>
+      <li>OS：Windows 10</li>
+      <li>プロセッサー：Intel Core i5-3470</li>
+      <li>メモリー：8 GB RAM</li>
+      <li>グラフィック：GeForce GTX 1050 (2048 VRAM); Radeon R9 380 (2048 VRAM)</li>
+      <li>ストレージ：4 GBの空き容量</li>
+    </ul>
+    <h2>出典</h2>
+    <p><a href="https://partner.steamgames.com/doc/store/getstarted/events">Upcoming Steam Events（Valve Steamworks）</a><br>
+    <a href="https://partner.steamgames.com/doc/marketing/wishlist">Wishlists（Valve Steamworks）</a><br>
+    <a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/">Hollow Knight: Silksong on Steam</a><br>
+    Hades II on Steam<br>
+    Blue Prince on Steam<br>
+    ANIMAL WELL on Steam<br>
+    Cult of the Lamb on Steam</p>
+    <h2>よくある質問</h2>
+    <h3>Steam ウィンターセール2026はいつからいつまでですか？</h3>
+    <p>2026年12月17日から2027年1月4日までで、開始・終了とも太平洋時間の午前10時です。ValveのSteamworks「Upcoming Steam Events」に掲載されている日程です。</p>
+    <h3>割引率はいつ、どこで確認できますか？</h3>
+    <p>割引率はセール開始前には確認できません。各タイトルの割引率は、セール開始後にSteamストアページで確認してください。この記事には価格や割引率を載せていません。</p>
+    <h3>5本は日本語に対応していますか？</h3>
+    <p>『Hollow Knight: Silksong』『Hades II』『ANIMAL WELL』『Cult of the Lamb』の4本は日本語に対応しています。『Blue Prince』はSteamストアページの対応言語に日本語がなく、英語のみです（2026年12月8日確認）。</p>
+    <h3>セールで買い逃さないコツはありますか？</h3>
+    <p>気になるタイトルをあらかじめSteamのウィッシュリストに入れておくことです。ValveのSteamworksドキュメントによると、ウィッシュリストに入れたゲームが割引されると、通知が自動で届く仕組みです。通知を受け取るにはメールアドレスの認証と通知設定の有効化が必要です。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-winter-sale-2026-indie-picks', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-voting-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-voting-guide.jpg" alt="Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説" width="1200" height="630" /></p>
+<p>結論から言うと、<strong>Steamアワード2026の決勝投票は2026年12月17日から2027年1月2日まで</strong>行われます（開始・終了とも太平洋時間の午前10時）。ノミネート受付は2026年11月30日に終了済みで、決勝投票では各カテゴリの決勝進出作5本の中から1本を選んで投票します。今年は10周年記念で、歴代のゲームオブザイヤー受賞作が競う新設の「殿堂入り賞」を含む全14カテゴリです。この記事は公開情報をもとにしたニュース紹介です。</p>
+    <h2>Steamアワード2026のスケジュール</h2>
+    <ul>
+      <li>ノミネート受付：2026年11月23日〜11月30日午前10時（太平洋時間）※終了済み</li>
+      <li>決勝投票：2026年12月17日午前10時（太平洋時間）〜2027年1月2日午前10時（太平洋時間）</li>
+      <li>受賞発表：2027年1月2日、投票終了直後</li>
+      <li>Steamウィンターセール：2026年12月17日〜2027年1月4日（決勝投票と同時開催）</li>
+    </ul>
+    <p>日本時間では、決勝投票は12月18日午前3時ごろに始まり、2027年1月3日午前3時ごろに終わります。Steamの公式ページによると、決勝投票はSteamウィンターセール中にSteamアワードのページで行われ、投票終了直後に受賞作品が発表されます。ウィンターセールの日程は、ValveのSteamworks「Upcoming Steam Events」にも掲載されています。</p>
+    <h2>投票方法（決勝投票の手順）</h2>
+    <p>決勝投票は、SteamストアのSteamアワードのページで行います。手順は次のとおりです。</p>
+    <ol>
+      <li>Steamにサインインする（投票には制限なしのSteamアカウントが必要です）。</li>
+      <li>Steamアワードのページを開く。</li>
+      <li>各カテゴリに並んだ決勝進出作5本の中から、1本を選んで投票する。</li>
+      <li>全14カテゴリすべてに投票する必要はなく、投票したいカテゴリだけ投票できます。</li>
+    </ol>
+    <p>ノミネート受付は2026年11月30日午前10時（太平洋時間）で終了したため、ノミネートの追加や変更はもうできません。決勝投票では、ノミネートで票を集めた上位5本が決勝進出作として並びます。Steamの公式ページによると、ノミネーションの不正利用やボット投票を防ぐため、制限なしのSteamアカウントを持つユーザーがノミネートと投票を実行できます。</p>
+    <h2>全14カテゴリ一覧</h2>
+    <p>2026年のSteamアワードは全14カテゴリです。カテゴリ名と内容は、Steamの公式ページに掲載されているとおりです。</p>
+    <ol>
+      <li><strong>殿堂入り賞</strong>（新設）：過去10年間で第1位のゲームという称号をかけて、過去のゲームオブザイヤー受賞作品が競い合います。</li>
+      <li><strong>ゲームオブザイヤー賞</strong>：今年のゲームオブザイヤー受賞作品は瞬時に名作の仲間入り間違いなし、とされる最も注目の賞です。</li>
+      <li><strong>VRゲームオブザイヤー賞</strong>：VRという媒体を最大限に活かし、仮想世界の限界に挑むゲームを選びます。</li>
+      <li><strong>愛の為せる業賞</strong>：発売から長い年月が経った今も、新しいコンテンツが追加され続けているゲームを選びます。</li>
+      <li><strong>携帯型のベストゲーム賞</strong>：どこにでも持っていきたくなるほど楽しく、外出先でもっと楽しくなるゲームを選びます。</li>
+      <li><strong>あと5分だけのつもりだったで賞</strong>：プレイ時間がついつい長くなってしまうゲームを選びます。</li>
+      <li><strong>言語に絶するで賞</strong>：既存の枠に収まらない、ジャンル名すら存在しないような新奇なゲームを選びます。</li>
+      <li><strong>これが私の仕事と言ってもいいで賞</strong>：店舗の経営や芝刈りなど、現実の仕事をシミュレートするゲームを選びます。</li>
+      <li><strong>フレンドとプレイしたい賞</strong>：フレンドと一緒に遊ぶと最高のゲームを選びます。</li>
+      <li><strong>優れたビジュアルスタイル賞</strong>：現実の再現度ではなく、独創性のある外観と感覚を表現したビジュアルスタイルを持つゲームを選びます。</li>
+      <li><strong>高難易度のベストゲーム賞</strong>：強靭な精神を持つプレイヤーの忍耐が報われる、最も難易度の高い愛すべきゲームを選びます。</li>
+      <li><strong>ベストサウンドトラック賞</strong>：最も素晴らしいオリジナルサウンドトラックを持つゲームを選びます。</li>
+      <li><strong>優れた物語ゲーム賞</strong>：物語重視で、どんなメロドラマよりも惹き込むゲームを選びます。</li>
+      <li><strong>ゆったり座ってリラックス賞</strong>：忙しい日常の一服の清涼剤になる、まったりとリラックスできるゲームを選びます。</li>
+    </ol>
+    <h2>新設「殿堂入り賞」とは</h2>
+    <p>殿堂入り賞は、Steamアワード10周年を記念して新設されたカテゴリです。2016年から2025年までの10年間にゲームオブザイヤーを受賞した10本が、過去10年間で第1位のゲームという称号をかけて競い合います。候補の10本は次のとおりです。</p>
+    <ul>
+      <li>2016年：『グランド・セフト・オートV』</li>
+      <li>2017年：『ウィッチャー3 ワイルドハント』</li>
+      <li>2018年：『PUBG: BATTLEGROUNDS』</li>
+      <li>2019年：『SEKIRO: SHADOWS DIE TWICE』</li>
+      <li>2020年：『レッド・デッド・リデンプション2』</li>
+      <li>2021年：『バイオハザード ヴィレッジ』</li>
+      <li>2022年：『エルデンリング』</li>
+      <li>2023年：『バルダーズゲート3』</li>
+      <li>2024年：『黒神話：悟空』</li>
+      <li>2025年：『Hollow Knight: Silksong』</li>
+    </ul>
+    <p>なお、2016年と2017年は当時ゲームオブザイヤー賞がなかったため、Steamの公式ページによると、2016年は「うぉぉぉぁぁぁぁ、マジか！で賞」、2017年は「選択がすべてで賞」の受賞作がゲームオブザイヤーの代替として扱われています。</p>
+    <h2>決勝進出作について（2026年12月8日時点）</h2>
+    <p>殿堂入り賞を除く13カテゴリの決勝進出作（各カテゴリ5本）は、2026年12月8日時点ではまだ発表されていません。決勝進出作は2026年12月17日の投票開始と同時に、Steamアワードのページで公開されます。<strong>決勝進出作は発表後に追記します。</strong></p>
+    <p>殿堂入り賞の候補10本はすでに発表されており、上の「新設「殿堂入り賞」とは」に掲載しています。</p>
+    <h2>インディーゲームが狙えるカテゴリ</h2>
+    <p>Steamアワードは大作だけの賞ではありません。個人開発や小規模チームの作品が決勝進出作に並ぶことも多く、特に次のカテゴリはインディーゲームと相性がよいカテゴリです。</p>
+    <ul>
+      <li><strong>携帯型のベストゲーム賞</strong>：Steam Deckで遊びやすい作品が評価されやすいカテゴリです。</li>
+      <li><strong>言語に絶するで賞</strong>：既存のジャンルに収まらない、変わった発想の作品が選ばれるカテゴリです。</li>
+      <li><strong>優れたビジュアルスタイル賞</strong>：ドット絵や手描きなど、独特の見た目を持つ作品が評価されるカテゴリです。</li>
+      <li><strong>ベストサウンドトラック賞</strong>：音楽のよさが光る作品が選ばれるカテゴリです。</li>
+      <li><strong>優れた物語ゲーム賞</strong>：ストーリー重視の作品が選ばれるカテゴリです。</li>
+      <li><strong>ゆったり座ってリラックス賞</strong>：短時間でまったり遊べる作品が選ばれるカテゴリです。</li>
+      <li><strong>愛の為せる業賞</strong>：発売から1年以上が経ち、今もアップデートが続く作品が対象のカテゴリです。</li>
+    </ul>
+    <p>決勝進出作が発表されたら、インディー関連の決勝進出作をこの記事に追記します。</p>
+    <h2>出典</h2>
+    <p><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a><br>
+    <a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events（Valve Steamworks）</a><br>
+    <a href="https://www.dexerto.com/gaming/steam-is-pitting-10-years-of-game-of-the-year-winners-against-each-other-3431243/">Steam is pitting 10 years of Game of the Year winners against each other（Dexerto）</a></p>
+    <h2>よくある質問</h2>
+    <h3>Steamアワード2026の決勝投票はいつからいつまでですか？</h3>
+    <p>2026年12月17日午前10時（太平洋時間）から2027年1月2日午前10時（太平洋時間）までです。日本時間では12月18日午前3時ごろに始まり、2027年1月3日午前3時ごろに終わります。投票終了直後に受賞作品が発表されます。</p>
+    <h3>ノミネート投票はまだできますか？</h3>
+    <p>できません。ノミネート受付は2026年11月30日午前10時（太平洋時間）で終了しました。12月17日から始まる決勝投票では、各カテゴリの決勝進出作5本の中から1本を選んで投票します。</p>
+    <h3>投票するには何が必要ですか？</h3>
+    <p>制限なしのSteamアカウントが必要です。Steamにサインインし、Steamアワードのページから各カテゴリの決勝進出作を選んで投票します。Steamの公式ページによると、ノミネーションの不正利用やボット投票を防ぐため、制限なしのアカウントを持つユーザーがノミネートと投票を実行できます。</p>
+    <h3>決勝進出作はいつ発表されますか？</h3>
+    <p>2026年12月17日の投票開始と同時に、Steamアワードのページで公開されます。この記事では発表後に追記します。殿堂入り賞の候補10本はすでに発表されています。</p>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-voting-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+</channel>
+</rss>
