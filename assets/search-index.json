@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "ポケオク│ポケットオートクエスト：ドット絵オートバトラー",
+   "u": "/games/pocket-auto-quest",
+   "i": "/assets/capsules/small/pocket-auto-quest.jpg",
+   "k": "ローグライク オートバトラー ドット絵 放置ゲーム スマホ対応"
+  },
+  {
+   "t": "Pushup RPG: 腕立て伏せ・筋トレ冒険",
+   "u": "/games/pushup-rpg",
+   "i": "/assets/capsules/small/pushup-rpg.jpg",
+   "k": "RPG フィットネス 筋トレ スマホ対応"
+  },
+  {
    "t": "スピマテオンラインプラス",
    "u": "/games/spimate-online-plus",
    "i": "/assets/capsules/small/spimate-online-plus.jpg",
@@ -746,6 +758,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Pocket Auto Quest",
+   "u": "/en/games/pocket-auto-quest",
+   "i": "/assets/capsules/small/pocket-auto-quest.jpg",
+   "k": "Roguelike Auto-battler Pixel art Idle game Mobile OK"
+  },
+  {
+   "t": "Pushup RPG: Fitness Quest",
+   "u": "/en/games/pushup-rpg",
+   "i": "/assets/capsules/small/pushup-rpg.jpg",
+   "k": "RPG Fitness Workout Mobile OK"
+  },
   {
    "t": "Spimate Online Plus",
    "u": "/en/games/spimate-online-plus",
