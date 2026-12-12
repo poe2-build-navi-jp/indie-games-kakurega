@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "Fillionaire",
+   "u": "/games/fillionaire",
+   "i": "/assets/capsules/small/fillionaire.jpg",
+   "k": "パズル デイリー 推測ゲーム スマホ対応"
+  },
+  {
    "t": "ポケオク│ポケットオートクエスト：ドット絵オートバトラー",
    "u": "/games/pocket-auto-quest",
    "i": "/assets/capsules/small/pocket-auto-quest.jpg",
@@ -758,6 +764,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Fillionaire",
+   "u": "/en/games/fillionaire",
+   "i": "/assets/capsules/small/fillionaire.jpg",
+   "k": "Puzzle Daily Guessing game Mobile OK"
+  },
   {
    "t": "Pocket Auto Quest",
    "u": "/en/games/pocket-auto-quest",
