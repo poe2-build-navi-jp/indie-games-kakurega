@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発者のたむたむ氏が、Xで発信してきたゲーム開発の図解50本をまとめた「ゲーム開発図解ライブラリ」を公開。設計14本、バランス14本、UI・演出12本、考え方10本。図解と3つの手順で、作るときに迷わないための内容です。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/tamutamu-game-dev-diagrams">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で｜インディーズゲームの隠れ家">
+<meta property="og:description" content="個人開発者のたむたむ氏が、Xで発信してきたゲーム開発の図解50本をまとめた「ゲーム開発図解ライブラリ」を公開。設計14本、バランス14本、UI・演出12本、考え方10本。図解と3つの手順で、作るときに迷わないための内容です。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/tamutamu-game-dev-diagrams.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ゲーム開発の図解50本",
+     "item": "https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で",
+   "description": "個人開発者のたむたむ氏が、Xで発信してきたゲーム開発の図解50本をまとめた「ゲーム開発図解ライブラリ」を公開。設計14本、バランス14本、UI・演出12本、考え方10本。図解と3つの手順で、作るときに迷わないための内容です。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/tamutamu-game-dev-diagrams.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12"
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/tamutamu-game-dev-diagrams">日本語</a> / <a href="/en/articles/tamutamu-game-dev-diagrams">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ ゲーム開発の図解50本</p>
+
+  <article class="prose">
+    <h1>個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で</h1>
+    <p class="article-date"><time datetime="2026-12-12">2026年12月12日</time></p>
+
+    <p>個人ゲーム開発者のたむたむ氏が、Xで発信してきたゲーム開発の図解をまとめた「ゲーム開発図解ライブラリ」を公開しています。図解は全部で50本で、画像はそのまま保存できます。</p>
+    <p>図解の内訳は、設計14本、バランス14本、UI・演出12本、考え方10本です。どれも図解と3つの手順で書かれていて、作るときに迷わないための内容になっています。</p>
+
+    <h2>図解50本の内容</h2>
+    <p>設計ではコアループ設計、ダンジョンの作り方、ボスの作り方、チュートリアル設計、敵の配置、セーブの設計などを扱っています。バランスでは経験値カーブ、通貨のバランス、難易度の調整、ダメージ計算式、レアドロップ率などを扱っています。UI・演出では予兆の作り方、HPバーの見せ方、ヒットストップと画面揺れ、BGMの切り替えなど、考え方ではスコープの決め方、テストプレイのやり方、完成させる習慣、公開前チェックリストなどを扱っています。</p>
+
+    <h2>数字の検算と、使うときの注意点</h2>
+    <p>図解の数字を確認したところ、ボスHP300を攻撃力20で割ると15回、ポーション50ゴールドを5回買うと250ゴールドなど、例の計算は合っています。ただし経験値カーブの例と「前の1.2〜1.5倍」というルールが食い違っている点と、ドロップ率1%の「100回に1回」は期待値の話で100回やれば必ず出るわけではない点には注意が必要です。図解を使うときは、この2点だけ正しい形で使うのがよさそうです。</p>
+
+    <h2>note『はじめてのゲーム作り』も公開中</h2>
+    <p>たむたむ氏は、ゲーム作りの全体像と作る順番を図解で説明したnote『はじめてのゲーム作り』も公開しています。図解ライブラリとあわせてどうぞ、とのことです。</p>
+    <ul>
+      <li><a href="https://tamutamu-zukai.surge.sh/#library">図解ライブラリ</a></li>
+      <li><a href="https://x.com/tamutamu_dev">X</a></li>
+      <li><a href="https://note.com/tamutamu_dev/n/n1b9f6f0ee1d9">note『はじめてのゲーム作り』</a></li>
+    </ul>
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/tamutamu-game-dev-diagrams">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

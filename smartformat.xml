@@ -6,11 +6,40 @@
 <description>個人開発ゲームの紹介メディア</description>
 <language>ja</language>
 <copyright>© オカピ研究所</copyright>
-<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
-<lastBuildDate>Sat, 12 Dec 2026 21:26:55 +0900</lastBuildDate>
+<pubDate>Sat, 12 Dec 2026 12:00:00 +0900</pubDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:18:42 +0900</lastBuildDate>
 <ttl>60</ttl>
 <snf:logo>https://indie-games-kakurega.pages.dev/assets/snf-logo.png</snf:logo>
 <snf:darkModeLogo>https://indie-games-kakurega.pages.dev/assets/snf-logo-dark.png</snf:darkModeLogo>
+<item>
+<title>個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で</title>
+<link>https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/tamutamu-game-dev-diagrams.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/tamutamu-game-dev-diagrams.jpg" alt="個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で" width="1200" height="630" /></p>
+<p>個人ゲーム開発者のたむたむ氏が、Xで発信してきたゲーム開発の図解をまとめた「ゲーム開発図解ライブラリ」を公開しています。図解は全部で50本で、画像はそのまま保存できます。</p>
+    <p>図解の内訳は、設計14本、バランス14本、UI・演出12本、考え方10本です。どれも図解と3つの手順で書かれていて、作るときに迷わないための内容になっています。</p>
+    <h2>図解50本の内容</h2>
+    <p>設計ではコアループ設計、ダンジョンの作り方、ボスの作り方、チュートリアル設計、敵の配置、セーブの設計などを扱っています。バランスでは経験値カーブ、通貨のバランス、難易度の調整、ダメージ計算式、レアドロップ率などを扱っています。UI・演出では予兆の作り方、HPバーの見せ方、ヒットストップと画面揺れ、BGMの切り替えなど、考え方ではスコープの決め方、テストプレイのやり方、完成させる習慣、公開前チェックリストなどを扱っています。</p>
+    <h2>数字の検算と、使うときの注意点</h2>
+    <p>図解の数字を確認したところ、ボスHP300を攻撃力20で割ると15回、ポーション50ゴールドを5回買うと250ゴールドなど、例の計算は合っています。ただし経験値カーブの例と「前の1.2〜1.5倍」というルールが食い違っている点と、ドロップ率1%の「100回に1回」は期待値の話で100回やれば必ず出るわけではない点には注意が必要です。図解を使うときは、この2点だけ正しい形で使うのがよさそうです。</p>
+    <h2>note『はじめてのゲーム作り』も公開中</h2>
+    <p>たむたむ氏は、ゲーム作りの全体像と作る順番を図解で説明したnote『はじめてのゲーム作り』も公開しています。図解ライブラリとあわせてどうぞ、とのことです。</p>
+    <ul>
+      <li><a href="https://tamutamu-zukai.surge.sh/#library">図解ライブラリ</a></li>
+      <li><a href="https://x.com/tamutamu_dev">X</a></li>
+      <li><a href="https://note.com/tamutamu_dev/n/n1b9f6f0ee1d9">note『はじめてのゲーム作り』</a></li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/tamutamu-game-dev-diagrams', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
 <item>
 <title>The Game Awards 2026 インディー部門の結果｜受賞作とノミネート全10作</title>
 <link>https://indie-games-kakurega.pages.dev/articles/tga-2026-indie-awards</link>
@@ -1748,101 +1777,6 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-winter-sale-2026-indie-picks', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-voting-guide.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-voting-guide.jpg" alt="Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説" width="1200" height="630" /></p>
-<p>結論から言うと、<strong>Steamアワード2026の決勝投票は2026年12月17日から2027年1月2日まで</strong>行われます（開始・終了とも太平洋時間の午前10時）。ノミネート受付は2026年11月30日に終了済みで、決勝投票では各カテゴリの決勝進出作5本の中から1本を選んで投票します。今年は10周年記念で、歴代のゲームオブザイヤー受賞作が競う新設の「殿堂入り賞」を含む全14カテゴリです。この記事は公開情報をもとにしたニュース紹介です。</p>
-    <h2>Steamアワード2026のスケジュール</h2>
-    <ul>
-      <li>ノミネート受付：2026年11月23日〜11月30日午前10時（太平洋時間）※終了済み</li>
-      <li>決勝投票：2026年12月17日午前10時（太平洋時間）〜2027年1月2日午前10時（太平洋時間）</li>
-      <li>受賞発表：2027年1月2日、投票終了直後</li>
-      <li>Steamウィンターセール：2026年12月17日〜2027年1月4日（決勝投票と同時開催）</li>
-    </ul>
-    <p>日本時間では、決勝投票は12月18日午前3時ごろに始まり、2027年1月3日午前3時ごろに終わります。Steamの公式ページによると、決勝投票はSteamウィンターセール中にSteamアワードのページで行われ、投票終了直後に受賞作品が発表されます。ウィンターセールの日程は、ValveのSteamworks「Upcoming Steam Events」にも掲載されています。</p>
-    <h2>投票方法（決勝投票の手順）</h2>
-    <p>決勝投票は、SteamストアのSteamアワードのページで行います。手順は次のとおりです。</p>
-    <ol>
-      <li>Steamにサインインする（投票には制限なしのSteamアカウントが必要です）。</li>
-      <li>Steamアワードのページを開く。</li>
-      <li>各カテゴリに並んだ決勝進出作5本の中から、1本を選んで投票する。</li>
-      <li>全14カテゴリすべてに投票する必要はなく、投票したいカテゴリだけ投票できます。</li>
-    </ol>
-    <p>ノミネート受付は2026年11月30日午前10時（太平洋時間）で終了したため、ノミネートの追加や変更はもうできません。決勝投票では、ノミネートで票を集めた上位5本が決勝進出作として並びます。Steamの公式ページによると、ノミネーションの不正利用やボット投票を防ぐため、制限なしのSteamアカウントを持つユーザーがノミネートと投票を実行できます。</p>
-    <h2>全14カテゴリ一覧</h2>
-    <p>2026年のSteamアワードは全14カテゴリです。カテゴリ名と内容は、Steamの公式ページに掲載されているとおりです。</p>
-    <ol>
-      <li><strong>殿堂入り賞</strong>（新設）：過去10年間で第1位のゲームという称号をかけて、過去のゲームオブザイヤー受賞作品が競い合います。</li>
-      <li><strong>ゲームオブザイヤー賞</strong>：今年のゲームオブザイヤー受賞作品は瞬時に名作の仲間入り間違いなし、とされる最も注目の賞です。</li>
-      <li><strong>VRゲームオブザイヤー賞</strong>：VRという媒体を最大限に活かし、仮想世界の限界に挑むゲームを選びます。</li>
-      <li><strong>愛の為せる業賞</strong>：発売から長い年月が経った今も、新しいコンテンツが追加され続けているゲームを選びます。</li>
-      <li><strong>携帯型のベストゲーム賞</strong>：どこにでも持っていきたくなるほど楽しく、外出先でもっと楽しくなるゲームを選びます。</li>
-      <li><strong>あと5分だけのつもりだったで賞</strong>：プレイ時間がついつい長くなってしまうゲームを選びます。</li>
-      <li><strong>言語に絶するで賞</strong>：既存の枠に収まらない、ジャンル名すら存在しないような新奇なゲームを選びます。</li>
-      <li><strong>これが私の仕事と言ってもいいで賞</strong>：店舗の経営や芝刈りなど、現実の仕事をシミュレートするゲームを選びます。</li>
-      <li><strong>フレンドとプレイしたい賞</strong>：フレンドと一緒に遊ぶと最高のゲームを選びます。</li>
-      <li><strong>優れたビジュアルスタイル賞</strong>：現実の再現度ではなく、独創性のある外観と感覚を表現したビジュアルスタイルを持つゲームを選びます。</li>
-      <li><strong>高難易度のベストゲーム賞</strong>：強靭な精神を持つプレイヤーの忍耐が報われる、最も難易度の高い愛すべきゲームを選びます。</li>
-      <li><strong>ベストサウンドトラック賞</strong>：最も素晴らしいオリジナルサウンドトラックを持つゲームを選びます。</li>
-      <li><strong>優れた物語ゲーム賞</strong>：物語重視で、どんなメロドラマよりも惹き込むゲームを選びます。</li>
-      <li><strong>ゆったり座ってリラックス賞</strong>：忙しい日常の一服の清涼剤になる、まったりとリラックスできるゲームを選びます。</li>
-    </ol>
-    <h2>新設「殿堂入り賞」とは</h2>
-    <p>殿堂入り賞は、Steamアワード10周年を記念して新設されたカテゴリです。2016年から2025年までの10年間にゲームオブザイヤーを受賞した10本が、過去10年間で第1位のゲームという称号をかけて競い合います。候補の10本は次のとおりです。</p>
-    <ul>
-      <li>2016年：『グランド・セフト・オートV』</li>
-      <li>2017年：『ウィッチャー3 ワイルドハント』</li>
-      <li>2018年：『PUBG: BATTLEGROUNDS』</li>
-      <li>2019年：『SEKIRO: SHADOWS DIE TWICE』</li>
-      <li>2020年：『レッド・デッド・リデンプション2』</li>
-      <li>2021年：『バイオハザード ヴィレッジ』</li>
-      <li>2022年：『エルデンリング』</li>
-      <li>2023年：『バルダーズゲート3』</li>
-      <li>2024年：『黒神話：悟空』</li>
-      <li>2025年：『Hollow Knight: Silksong』</li>
-    </ul>
-    <p>なお、2016年と2017年は当時ゲームオブザイヤー賞がなかったため、Steamの公式ページによると、2016年は「うぉぉぉぁぁぁぁ、マジか！で賞」、2017年は「選択がすべてで賞」の受賞作がゲームオブザイヤーの代替として扱われています。</p>
-    <h2>決勝進出作について（2026年12月8日時点）</h2>
-    <p>殿堂入り賞を除く13カテゴリの決勝進出作（各カテゴリ5本）は、2026年12月8日時点ではまだ発表されていません。決勝進出作は2026年12月17日の投票開始と同時に、Steamアワードのページで公開されます。<strong>決勝進出作は発表後に追記します。</strong></p>
-    <p>殿堂入り賞の候補10本はすでに発表されており、上の「新設「殿堂入り賞」とは」に掲載しています。</p>
-    <h2>インディーゲームが狙えるカテゴリ</h2>
-    <p>Steamアワードは大作だけの賞ではありません。個人開発や小規模チームの作品が決勝進出作に並ぶことも多く、特に次のカテゴリはインディーゲームと相性がよいカテゴリです。</p>
-    <ul>
-      <li><strong>携帯型のベストゲーム賞</strong>：Steam Deckで遊びやすい作品が評価されやすいカテゴリです。</li>
-      <li><strong>言語に絶するで賞</strong>：既存のジャンルに収まらない、変わった発想の作品が選ばれるカテゴリです。</li>
-      <li><strong>優れたビジュアルスタイル賞</strong>：ドット絵や手描きなど、独特の見た目を持つ作品が評価されるカテゴリです。</li>
-      <li><strong>ベストサウンドトラック賞</strong>：音楽のよさが光る作品が選ばれるカテゴリです。</li>
-      <li><strong>優れた物語ゲーム賞</strong>：ストーリー重視の作品が選ばれるカテゴリです。</li>
-      <li><strong>ゆったり座ってリラックス賞</strong>：短時間でまったり遊べる作品が選ばれるカテゴリです。</li>
-      <li><strong>愛の為せる業賞</strong>：発売から1年以上が経ち、今もアップデートが続く作品が対象のカテゴリです。</li>
-    </ul>
-    <p>決勝進出作が発表されたら、インディー関連の決勝進出作をこの記事に追記します。</p>
-    <h2>出典</h2>
-    <p><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a><br>
-    <a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events（Valve Steamworks）</a><br>
-    <a href="https://www.dexerto.com/gaming/steam-is-pitting-10-years-of-game-of-the-year-winners-against-each-other-3431243/">Steam is pitting 10 years of Game of the Year winners against each other（Dexerto）</a></p>
-    <h2>よくある質問</h2>
-    <h3>Steamアワード2026の決勝投票はいつからいつまでですか？</h3>
-    <p>2026年12月17日午前10時（太平洋時間）から2027年1月2日午前10時（太平洋時間）までです。日本時間では12月18日午前3時ごろに始まり、2027年1月3日午前3時ごろに終わります。投票終了直後に受賞作品が発表されます。</p>
-    <h3>ノミネート投票はまだできますか？</h3>
-    <p>できません。ノミネート受付は2026年11月30日午前10時（太平洋時間）で終了しました。12月17日から始まる決勝投票では、各カテゴリの決勝進出作5本の中から1本を選んで投票します。</p>
-    <h3>投票するには何が必要ですか？</h3>
-    <p>制限なしのSteamアカウントが必要です。Steamにサインインし、Steamアワードのページから各カテゴリの決勝進出作を選んで投票します。Steamの公式ページによると、ノミネーションの不正利用やボット投票を防ぐため、制限なしのアカウントを持つユーザーがノミネートと投票を実行できます。</p>
-    <h3>決勝進出作はいつ発表されますか？</h3>
-    <p>2026年12月17日の投票開始と同時に、Steamアワードのページで公開されます。この記事では発表後に追記します。殿堂入り賞の候補10本はすでに発表されています。</p>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-voting-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 </channel>
