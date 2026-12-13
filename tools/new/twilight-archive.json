@@ -1,1 +1,128 @@
-{"en":{"author":"Yuma Saeki","credit":"Images: created for this listing (not official screenshots)","details":[["Genre","Horror mystery"],["Developer","Yuma Saeki"],["Device","Browser"],["Languages","Japanese only"],["Content","4 cases · 24 endings"],["Streaming","Conditional"],["Platform","Official site"],["Price","Free"]],"genre":"Horror mystery","main_alt":"TWILIGHT ARCHIVE: Special Investigation Records artwork: evidence photos spread on a detective's desk, a pale hand appearing in one photo","meta":"Horror mystery · 4 cases · 24 endings","notes":"Runs in the browser — no download or account needed. Japanese text only. Streaming is allowed with conditions: free, non-commercial streams and videos are fine, but commercial use and monetization are generally prohibited. The final scenario and the commemorative photo must not be streamed or posted. Screenshots may be used only if they do not touch on the truth or the endings. When streaming, mark the title with (contains spoilers).","review":["A strange request arrives at the Kuze Detective Agency. A proof photo taken alone shows a stranger's hand. A missing husband, a hand that should not appear in the frame, and something that must never be photographed. You play the detective's assistant, following evidence photos, social media posts and witness testimonies to close in on the truth.","Set in the world of the horror mystery novel 'TWILIGHT ARCHIVE: Kuze Detective Agency Strange Records,' serialized on Kakuyomu, this is an original horror mystery game with 4 cases and 24 endings.","Generative AI was used in creating the official site and the game."],"short":"A proof photo taken alone shows a stranger's hand. As the detective's assistant, follow evidence photos, social media and testimonies to solve the mystery. A horror mystery in 4 cases with 24 endings.","shot_alts":["TWILIGHT ARCHIVE: Special Investigation Records artwork: a dark corridor in an old Japanese house, a pale hand reaching from behind a sliding door"],"tags":["Horror","Mystery","Visual Novel","Puzzle","Japanese"],"title":"TWILIGHT ARCHIVE: Special Investigation Records","title_alt":""},"ja":{"author":"佐伯悠真","credit":"画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）","details":[["ジャンル","ホラーミステリー"],["作者","佐伯悠真"],["対応機種","ブラウザ"],["対応言語","日本語のみ"],["内容","全4事件・24の結末"],["実況・配信","条件あり"],["配信","公式サイト"],["価格","無料"]],"genre":"ホラーミステリー","main_alt":"TWILIGHT ARCHIVE 特別調査記録 イメージ画：探偵事務所の机に広げられた証拠写真と、写真に写り込む白い手","meta":"ホラーミステリー ・ 全4事件 ・ 24の結末","notes":"ブラウザで遊ぶゲームで、ダウンロードやアカウント登録は不要です。日本語のみの表示です。実況・配信は条件付きで可能です。無料・非営利での実況や動画投稿はできますが、商用利用・収益化は原則禁止です。最終シナリオおよび記念写真は配信・掲載できません。スクリーンショットは真相や結末に触れない範囲で使えます。配信するときはタイトルにと明記してください。","review":["久世探偵事務所に寄せられた奇妙な依頼。ひとりで撮ったはずの証明写真には、見知らぬ男の手が写っていた。行方不明の夫、映り込むはずのない手、そして写ってはいけない「何か」。プレイヤーは探偵の助手となり、証拠写真、SNS、関係者の証言を手がかりに謎に迫ります。","カクヨムで連載中のホラーミステリー小説『TWILIGHT ARCHIVE ―久世探偵事務所怪異録―』の世界を舞台にした、ゲームオリジナルのホラーミステリーです。全4事件・24の結末があります。","なお、公式サイトおよびゲームの制作には生成AIが活用されています。"],"short":"ひとりで撮ったはずの証明写真に、見知らぬ男の手が写っていた。証拠写真とSNS、証言を手がかりに謎に迫るホラーミステリー。全4事件・24の結末。","shot_alts":["TWILIGHT ARCHIVE 特別調査記録 イメージ画：夜の古い日本家屋の廊下と、襖の陰から伸びる白い手"],"tags":["ホラー","ミステリー","ノベル","謎解き","日本語対応"],"title":"TWILIGHT ARCHIVE 特別調査記録","title_alt":""},"platform":"公式サイト","play_url":"https://twilight-archive-kuze.mysticrook513.chatgpt.site/#formal","shelves":["horror"],"slug":"twilight-archive"}
+{
+ "en": {
+  "author": "Yuma Saeki",
+  "credit": "Images: created for this listing (not official screenshots)",
+  "details": [
+   [
+    "Genre",
+    "Horror mystery"
+   ],
+   [
+    "Developer",
+    "Yuma Saeki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese only"
+   ],
+   [
+    "Content",
+    "4 cases · 24 endings"
+   ],
+   [
+    "Streaming",
+    "Conditional"
+   ],
+   [
+    "Platform",
+    "Official site"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "genre": "Horror mystery",
+  "main_alt": "TWILIGHT ARCHIVE: Special Investigation Records artwork: evidence photos spread on a detective's desk, a pale hand appearing in one photo",
+  "meta": "Horror mystery · 4 cases · 24 endings",
+  "notes": "Runs in the browser — no download or account needed. Japanese text only. Streaming is allowed with conditions: free, non-commercial streams and videos are fine, but commercial use and monetization are generally prohibited. The final scenario and the commemorative photo must not be streamed or posted. Screenshots may be used only if they do not touch on the truth or the endings. When streaming, mark the title with (contains spoilers).",
+  "review": [
+   "A strange request arrives at the Kuze Detective Agency. A proof photo taken alone shows a stranger's hand. A missing husband, a hand that should not appear in the frame, and something that must never be photographed. You play the detective's assistant, following evidence photos, social media posts and witness testimonies to close in on the truth.",
+   "Set in the world of the horror mystery novel 'TWILIGHT ARCHIVE: Kuze Detective Agency Strange Records,' serialized on Kakuyomu, this is an original horror mystery game with 4 cases and 24 endings.",
+   "Generative AI was used in creating the official site and the game."
+  ],
+  "short": "A proof photo taken alone shows a stranger's hand. As the detective's assistant, follow evidence photos, social media and testimonies to solve the mystery. A horror mystery in 4 cases with 24 endings.",
+  "shot_alts": [
+   "TWILIGHT ARCHIVE: Special Investigation Records artwork: a dark corridor in an old Japanese house, a pale hand reaching from behind a sliding door"
+  ],
+  "tags": [
+   "Horror",
+   "Mystery",
+   "Visual Novel",
+   "Puzzle",
+   "Japanese"
+  ],
+  "title": "TWILIGHT ARCHIVE: Special Investigation Records",
+  "title_alt": ""
+ },
+ "ja": {
+  "author": "佐伯悠真",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "details": [
+   [
+    "ジャンル",
+    "ホラーミステリー"
+   ],
+   [
+    "作者",
+    "佐伯悠真"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語のみ"
+   ],
+   [
+    "内容",
+    "全4事件・24の結末"
+   ],
+   [
+    "実況・配信",
+    "条件あり"
+   ],
+   [
+    "配信",
+    "公式サイト"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "genre": "ホラーミステリー",
+  "main_alt": "TWILIGHT ARCHIVE 特別調査記録 イメージ画：探偵事務所の机に広げられた証拠写真と、写真に写り込む白い手",
+  "meta": "ホラーミステリー ・ 全4事件 ・ 24の結末",
+  "notes": "ブラウザで遊ぶゲームで、ダウンロードやアカウント登録は不要です。日本語のみの表示です。実況・配信は条件付きで可能です。無料・非営利での実況や動画投稿はできますが、商用利用・収益化は原則禁止です。最終シナリオおよび記念写真は配信・掲載できません。スクリーンショットは真相や結末に触れない範囲で使えます。配信するときはタイトルに【ネタバレあり】と明記してください。",
+  "review": [
+   "久世探偵事務所に寄せられた奇妙な依頼。ひとりで撮ったはずの証明写真には、見知らぬ男の手が写っていた。行方不明の夫、映り込むはずのない手、そして写ってはいけない「何か」。プレイヤーは探偵の助手となり、証拠写真、SNS、関係者の証言を手がかりに謎に迫ります。",
+   "カクヨムで連載中のホラーミステリー小説『TWILIGHT ARCHIVE ―久世探偵事務所怪異録―』の世界を舞台にした、ゲームオリジナルのホラーミステリーです。全4事件・24の結末があります。",
+   "なお、公式サイトおよびゲームの制作には生成AIが活用されています。"
+  ],
+  "short": "ひとりで撮ったはずの証明写真に、見知らぬ男の手が写っていた。証拠写真とSNS、証言を手がかりに謎に迫るホラーミステリー。全4事件・24の結末。",
+  "shot_alts": [
+   "TWILIGHT ARCHIVE 特別調査記録 イメージ画：夜の古い日本家屋の廊下と、襖の陰から伸びる白い手"
+  ],
+  "tags": [
+   "ホラー",
+   "ミステリー",
+   "ノベル",
+   "謎解き",
+   "日本語対応"
+  ],
+  "title": "TWILIGHT ARCHIVE 特別調査記録",
+  "title_alt": ""
+ },
+ "platform": "公式サイト",
+ "play_url": "https://twilight-archive-kuze.mysticrook513.chatgpt.site/#formal",
+ "shelves": [
+  "horror"
+ ],
+ "slug": "twilight-archive"
+}
