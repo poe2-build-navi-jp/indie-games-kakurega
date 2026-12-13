@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "Mannequin Mall: Escape Before Dawn",
+   "u": "/games/mannequin-mall-escape-before-dawn",
+   "i": "/assets/capsules/small/mannequin-mall-escape-before-dawn.jpg",
+   "k": "ホラー 脱出 謎解き スマホ対応"
+  },
+  {
    "t": "Fillionaire",
    "u": "/games/fillionaire",
    "i": "/assets/capsules/small/fillionaire.jpg",
@@ -764,6 +770,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Mannequin Mall: Escape Before Dawn",
+   "u": "/en/games/mannequin-mall-escape-before-dawn",
+   "i": "/assets/capsules/small/mannequin-mall-escape-before-dawn.jpg",
+   "k": "Horror Escape Mystery Mobile OK"
+  },
   {
    "t": "Fillionaire",
    "u": "/en/games/fillionaire",
