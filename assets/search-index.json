@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "TWILIGHT ARCHIVE 特別調査記録",
+   "u": "/games/twilight-archive",
+   "i": "/assets/capsules/small/twilight-archive.jpg",
+   "k": "ホラー ミステリー ノベル 謎解き 日本語対応"
+  },
+  {
    "t": "Krillion auf Deutsch",
    "u": "/games/krillion-auf-deutsch",
    "i": "/assets/capsules/small/krillion-auf-deutsch.jpg",
@@ -776,6 +782,12 @@
   }
  ],
  "en": [
+  {
+   "t": "TWILIGHT ARCHIVE: Special Investigation Records",
+   "u": "/en/games/twilight-archive",
+   "i": "/assets/capsules/small/twilight-archive.jpg",
+   "k": "Horror Mystery Visual Novel Puzzle Japanese"
+  },
   {
    "t": "Krillion auf Deutsch",
    "u": "/en/games/krillion-auf-deutsch",
