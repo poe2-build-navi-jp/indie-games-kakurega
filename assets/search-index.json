@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "朝市、いくらで買う？",
+   "u": "/games/asaichi-ikura-de-kau",
+   "i": "/assets/capsules/small/asaichi-ikura-de-kau.jpg",
+   "k": "シミュレーション 経営 スマホ対応"
+  },
+  {
    "t": "TWILIGHT ARCHIVE 特別調査記録",
    "u": "/games/twilight-archive",
    "i": "/assets/capsules/small/twilight-archive.jpg",
@@ -782,6 +788,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Asaichi, Ikura de Kau?",
+   "u": "/en/games/asaichi-ikura-de-kau",
+   "i": "/assets/capsules/small/asaichi-ikura-de-kau.jpg",
+   "k": "Simulation Business Mobile OK"
+  },
   {
    "t": "TWILIGHT ARCHIVE: Special Investigation Records",
    "u": "/en/games/twilight-archive",
