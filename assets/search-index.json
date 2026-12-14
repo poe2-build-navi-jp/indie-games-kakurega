@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "Bopple Pop 6投チャレンジ",
+   "u": "/games/bopple-pop",
+   "i": "/assets/capsules/small/bopple-pop.jpg",
+   "k": "パズル マージ 風船 スマホ対応"
+  },
+  {
+   "t": "泡の灯台",
+   "u": "/games/awa-todai",
+   "i": "/assets/capsules/small/awa-todai.jpg",
+   "k": "ローグライク オートバトル クラゲ スマホ対応"
+  },
+  {
    "t": "朝市、いくらで買う？",
    "u": "/games/asaichi-ikura-de-kau",
    "i": "/assets/capsules/small/asaichi-ikura-de-kau.jpg",
@@ -788,6 +800,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Bopple Pop: 6-Throw Challenge",
+   "u": "/en/games/bopple-pop",
+   "i": "/assets/capsules/small/bopple-pop.jpg",
+   "k": "Puzzle Merge Balloons Mobile OK"
+  },
+  {
+   "t": "Awa no Todai",
+   "u": "/en/games/awa-todai",
+   "i": "/assets/capsules/small/awa-todai.jpg",
+   "k": "Roguelike Auto-battler Jellyfish Mobile OK"
+  },
   {
    "t": "Asaichi, Ikura de Kau?",
    "u": "/en/games/asaichi-ikura-de-kau",
