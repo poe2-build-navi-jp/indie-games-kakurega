@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "ミオとグミのアトリエ",
+   "u": "/games/mio-to-gumi-no-atelier",
+   "i": "/assets/capsules/small/mio-to-gumi-no-atelier.jpg",
+   "k": "RPG 育成 グミ オンライン対戦 スマホ対応"
+  },
+  {
+   "t": "みんなでマージ",
+   "u": "/games/minna-de-merge",
+   "i": "/assets/capsules/small/minna-de-merge.jpg",
+   "k": "パズル マージ オンライン協力 商店街 スマホ対応"
+  },
+  {
    "t": "Bopple Pop 6投チャレンジ",
    "u": "/games/bopple-pop",
    "i": "/assets/capsules/small/bopple-pop.jpg",
@@ -800,6 +812,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Mio to Gumi no Atelier",
+   "u": "/en/games/mio-to-gumi-no-atelier",
+   "i": "/assets/capsules/small/mio-to-gumi-no-atelier.jpg",
+   "k": "RPG Raising Online battles Mobile OK"
+  },
+  {
+   "t": "Minna de Merge",
+   "u": "/en/games/minna-de-merge",
+   "i": "/assets/capsules/small/minna-de-merge.jpg",
+   "k": "Puzzle Merge Online co-op Mobile OK"
+  },
   {
    "t": "Bopple Pop: 6-Throw Challenge",
    "u": "/en/games/bopple-pop",
