@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>インディーズゲームの隠れ家</title>
+<link>https://indie-games-kakurega.pages.dev/</link>
+<description>個人開発ゲームの紹介メディア。新着記事フィード</description>
+<language>ja</language>
+<atom:link href="https://indie-games-kakurega.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+<lastBuildDate>Mon, 14 Dec 2026 17:42:26 +0900</lastBuildDate>
+<item>
+<title>タカラトミーがインディーゲームに参入――新ブランド「ENJOYN GAMES」始動、第1弾は『人狼バーガー』など3作品</title>
+<link>https://indie-games-kakurega.pages.dev/articles/takaratomy-enjoyn-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/takaratomy-enjoyn-games</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0900</pubDate>
+<description>タカラトミーが2026年11月、インディーゲームのパブリッシングブランド「ENJOYN GAMES」を立ち上げました。第1弾は『人狼バーガー』『Little Cheese Works』『Sloppy Forgeries 名画のつもり！』の3作品。作品の選び方、開発者への支援、相談窓口をまとめます。</description>
+</item>
+<item>
+<title>個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で</title>
+<link>https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/tamutamu-game-dev-diagrams</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 +0900</pubDate>
+<description>個人開発者のたむたむ氏が、Xで発信してきたゲーム開発の図解50本をまとめた「ゲーム開発図解ライブラリ」を公開。設計14本、バランス14本、UI・演出12本、考え方10本。図解と3つの手順で、作るときに迷わないための内容です。</description>
+</item>
+<item>
+<title>The Game Awards 2026 インディー部門の結果｜受賞作とノミネート全10作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/tga-2026-indie-awards</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/tga-2026-indie-awards</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>The Game Awards 2026のインディー部門（Best Independent Game／Best Debut Indie Game）の結果と、ノミネート全10作をSteamの発売日・日本語対応・スペック付きで紹介します。授賞式は2026年12月10日開催。</description>
+</item>
+<item>
+<title>Steamウィンターセール2026直前特集｜始まる前にやるべき3つの準備</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-guide</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamウィンターセール2026は12月17日〜2027年1月4日。始まる前にやっておきたい3つの準備を、買い手向け・開発者向けに分けて解説します。30日ルールとSteam Awardsの投票も整理します。</description>
+</item>
+<item>
+<title>Steamタグの選び方｜20枠の順番と「最初の5つ」の決め方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-tags-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-tags-guide</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamタグは発売前に最低5個、最大20個まで。最初の5つが最も重く、最初の15個がフィルターに使われます。Steamworks公式ドキュメントと2026年5月のタグ更新をもとに、タグの選び方と順番の決め方を解説します。</description>
+</item>
+<item>
+<title>Steam Next Fest 2027年2月版が中止｜理由と開発者への影響、次回6月の動き</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-next-fest-february-2027-cancelled</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-next-fest-february-2027-cancelled</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>ValveがSteam Next Fest 2027年2月版の中止を発表しました。審査の遅延など公式が挙げた3つの理由、登録済みタイトルの扱い、次回6月版の見通しを公式情報で整理します。</description>
+</item>
+<item>
+<title>2026年のSteamは「店番・放置・コージー」が急増｜タグ集計で見る潮流</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-2026-cozy-shop-idler-trend</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-2026-cozy-shop-idler-trend</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steam Page Analyzerの集計では、2026年に店舗経営タグの新作が前年比+634%など「店番・放置・コージー」が急増。ソウルライクやメトロイドヴァニアは全体の伸びを下回りました。タグ集計の限界も含めて読み解きます。</description>
+</item>
+<item>
+<title>『Sandcastle』12月15日発売｜ソロ開発のコージーな砂浜サンドボックス</title>
+<link>https://indie-games-kakurega.pages.dev/articles/sandcastle-release</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/sandcastle-release</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>ソロ開発者Fabien Weibel氏の『Sandcastle』が12月15日にSteamで発売。波と砂の物理シミュレーションで砂浜に城を築くコージーなサンドボックスです。日本語対応あり。</description>
+</item>
+<item>
+<title>Switchに個人開発のゲームを出す方法｜登録から審査・発売まで</title>
+<link>https://indie-games-kakurega.pages.dev/articles/publish-game-on-switch-indie</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/publish-game-on-switch-indie</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>Switchへの個人開発ゲームの出し方を、Nintendo Developer Portalの公式情報で解説。登録は数分で完了し、個人でも登録可能。6つのステップ、登録条件、Switch 2の案内までまとめました。</description>
+</item>
+<item>
+<title>インディーゲームのパブリッシャーとは？探し方・契約・一覧まとめ</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-publishers</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-publishers</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0900</pubDate>
+<description>インディーゲームのパブリッシャーとは何か、PLAYISM・Phoenixx・Kakehashi Games・わくわくゲームズ・講談社ゲームラボなど日本の主要パブリッシャーの一覧と、契約前に確認すべき収益分配・IP・期間をまとめました。</description>
+</item>
+<item>
+<title>Steamの価格はいくらにすべき？インディーゲームの値付けの決め方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-pricing-guide</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamでインディーゲームを出すときの価格の決め方を、Steamworks公式の考え方と実例で解説します。地域別価格と最低価格、ローンチ割引と30日ルール、手取りの計算まで。</description>
+</item>
+<item>
+<title>『めっちゃカメレオン』がGolden Joystick Awards 2026で4冠｜日本発2人組インディーの快挙</title>
+<link>https://indie-games-kakurega.pages.dev/articles/meccha-chameleon-golden-joystick-4-crowns</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/meccha-chameleon-golden-joystick-4-crowns</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
+<description>日本の2人組が作った『めっちゃカメレオン』が、Golden Joystick Awards 2026で4冠を達成しました。『バイオハザード レクイエム』と並ぶ最多受賞。4つの賞の内訳、2人・約2か月・広告費ゼロの開発秘話、TGAノミネートとSteamでの遊び方をまとめました。</description>
+</item>
+<item>
+<title>インディーゲームの平均売上は？中央値・本数・分布をデータで見る</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-average-sales</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
+<description>2025年にSteamでリリースされた新作の売上を、Gamalyticの推計データで見ます。売上中央値は249ドル、約半数の作品が100本未満しか売れていません。平均売上358,900ドルとの違いも解説します。</description>
+</item>
+<item>
+<title>The Game Awards 2026の視聴ガイド｜日本時間12月11日9時30分から</title>
+<link>https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-watch-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-watch-guide</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>The Game Awards 2026の授賞式は現地時間12月10日、日本時間12月11日午前9時30分から配信されます。インディー部門の見どころと視聴方法をまとめました。インディー部門の受賞作は『Mina the Hollower』と『Orbitals』です。</description>
+</item>
+<item>
+<title>TGA 2026 インディー部門の受賞作とノミネート全10作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-indie-nominees</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/the-game-awards-2026-indie-nominees</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>The Game Awards 2026のインディー2部門は、Best Independent Gameを『Mina the Hollower』、Best Debut Indie Gameを『Orbitals（オービタルズ）』が受賞しました。ノミネート全10作も、開発元・発売日・日本語対応つきで一覧にしています。</description>
+</item>
+<item>
+<title>Steamの審査は厳しい？落ちる理由と対策｜2026年の実例</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-review-rejection-reasons</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-review-rejection-reasons</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamの審査は厳しいのか。落ちる理由は面白さではなく、起動しない・ストアページと中身が違う・ルール違反の3つです。Steamworks公式の基準と2025〜2026年の実例をもとに、個人開発者が1回で通すための対策をまとめました。</description>
+</item>
+<item>
+<title>Steam Deck インディーゲームおすすめ5選｜全作「確認済み」</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-deck-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-deck-indie-games</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steam Deckで遊びたいインディーゲーム5選。Vampire Survivors・Balatro・Brotato・Peglin・Dome Keeperは、すべてSteam Deck互換性「確認済み」（Verified）で日本語にも対応しています。互換性はSteam公式の互換性情報で確認しています。</description>
+</item>
+<item>
+<title>INDIE Live Expo 2026.12.1まとめ｜大賞は『Titanium Court』、声だけで運転を教える妹シムも</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-live-expo-2026-12-1</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-live-expo-2026-12-1</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>INDIE Live Expo 2026.12.1が12月1日に放送されました。第15回、世界初公開6作を含む150作以上。大賞『Titanium Court』、各賞、注目の新発表10作をまとめました。</description>
+</item>
+<item>
+<title>釣りのインディーゲームおすすめ5選｜のんびり派もやり込み派も</title>
+<link>https://indie-games-kakurega.pages.dev/articles/fishing-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/fishing-indie-games</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>釣りがテーマのインディーゲーム5選。Cast n Chill・Scale the Depths・Fishing Inc・Moonglow Bay・WEBFISHINGの発売日・日本語対応・遊び方の違いをSteam公式情報で確認しています。</description>
+</item>
+<item>
+<title>猫のインディーゲームおすすめ5選｜Mewgenicsから癒やし系まで</title>
+<link>https://indie-games-kakurega.pages.dev/articles/cat-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/cat-indie-games</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0900</pubDate>
+<description>猫が主役のインディーゲーム5選。The Game Awards 2026ノミネートの『Mewgenics』、『Stray』『リトルキティ・ビッグシティ』『キャットクエスト3』『Cats are Liquid - A Better Place』の発売日・日本語対応をSteam公式情報で確認しています。</description>
+</item>
+<item>
+<title>Steam ウィンターセール2026 インディー注目作5選｜セールで買いたい名作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-indie-picks</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-winter-sale-2026-indie-picks</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steam ウィンターセール2026（12月17日〜2027年1月4日）で買いたいインディー5選。『Hollow Knight: Silksong』『Hades II』『Blue Prince』『ANIMAL WELL』『Cult of the Lamb』の発売日・日本語対応・システム要件をSteam公式情報で確認しています。</description>
+</item>
+<item>
+<title>Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamアワード2026の決勝投票は2026年12月17日から2027年1月2日まで。投票方法、全14カテゴリ、新設の殿堂入り賞、決勝進出作の発表時期まで、Steam公式情報で解説します。</description>
+</item>
+<item>
+<title>Steam セール・フェス 2027 日程一覧｜上半期（1〜7月）の確定スケジュール</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-2027-schedule</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-2027-schedule</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
+<description>2027年上半期（1〜7月）のSteamセール・フェス日程を一覧で紹介。スプリングセールは3月18〜25日、サマーセールは6月24日〜7月8日、テーマ別フェス11件とSteam Next Fest 6月回（6月14〜21日）をValveのSteamworks公式情報で確認しています。2月回のNext Fest中止についても解説します。</description>
+</item>
+<item>
+<title>インディーゲーム 2027 新作5選｜Steamで発売予定の注目作</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-games-2027-new-releases</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-games-2027-new-releases</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
+<description>インディーゲーム 2027 新作5選。Witchbrook・Emberville・Grave Seasons・Mariachi Legends・『妹に運転を教える』の発売日・日本語対応・システム要件をSteam公式情報で確認しています。Steam インディーゲーム 新作 2027の注目作を紹介します。</description>
+</item>
+<item>
+<title>Xで自作ゲームを宣伝する方法｜フォロワーを増やす投稿の型</title>
+<link>https://indie-games-kakurega.pages.dev/articles/x-promote-indie-game</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/x-promote-indie-game</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>個人開発者がXで自作ゲームを宣伝し、フォロワーを増やす方法をまとめます。GIF・短い動画中心の投稿、固定ポスト、ハッシュタグ、Steamウィッシュリストへの導線まで。仕組みの部分はXヘルプセンターとSteamworksの公式説明だけで整理します。</description>
+</item>
+<item>
+<title>X広告でインディーゲームを宣伝する方法｜種類・予算・ターゲティング・効果測定の実践ガイド</title>
+<link>https://indie-games-kakurega.pages.dev/articles/x-ads-game-promotion-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/x-ads-game-promotion-guide</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>X広告でインディーゲームを宣伝する実践ガイド。目的別の種類、予算・入札の考え方、ターゲティング、GIF・動画クリエイティブ、UTMとXピクセルでの効果測定、少額で始める手順と失敗の回避策を整理します。</description>
+</item>
+<item>
+<title>冬休み・年末年始に遊びたい無料ブラウザホラーゲーム｜時間の長さで選ぶ</title>
+<link>https://indie-games-kakurega.pages.dev/articles/winter-horror-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/winter-horror-games</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>冬休みや年末年始のまとまった時間に遊びたい、無料・登録不要のブラウザホラーゲームを、「時間の長さ」で選ぶポイントとあわせて紹介します。短時間で読める短編から、約1時間かけて遊ぶ長めの作品まで。</description>
+</item>
+<item>
+<title>個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</title>
+<link>https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/why-indie-games-dont-sell</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>個人開発ゲームが売れない原因は、多くの場合「知られていないこと」にあります。Steamの表示の仕組み（Valve公式ドキュメント）を起点に、タグ、ストアページ、ウィッシュリスト、発売後の更新まで、よくある原因と直し方を整理しました。</description>
+</item>
+<item>
+<title>個人開発ゲームの公開先の選び方｜ブラウザ公開の3サイトと、掲載の出し方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/where-to-publish-indie-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/where-to-publish-indie-games</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>作ったゲームをどこに出すかで、遊んでもらえるかどうかは大きく変わります。itch.io・unityroom・ノベルゲームコレクションの特徴と、Steamとの違い、そして紹介サイトへ掲載を出す意味を、開発者向けに整理しました。</description>
+</item>
+<item>
+<title>Steamウィッシュリストとは｜仕組み・通知・表示への影響を公式情報だけで解説</title>
+<link>https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/what-is-steam-wishlist</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamウィッシュリストとは、気になるゲームをSteamに覚えさせておく無料の仕組みです。発売・セール・デモのときに届く通知の条件、2週間のクールダウン、表示への影響、開発者側から見える数字まで、Steamworksの公式ドキュメントだけで解説します。</description>
+</item>
+<item>
+<title>itch.ioとは｜無料で遊べる・公開できるインディーゲームの場の使い方と安全性</title>
+<link>https://indie-games-kakurega.pages.dev/articles/what-is-itch-io</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/what-is-itch-io</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>itch.ioとは、個人開発ゲームを中心とした、独立した作り手のための公開マーケットです。無料ゲームの遊び方、ブラウザプレイ、アカウントなしの購入、作者が割合を選ぶ収益分配、Steamとの違いと安全性を公式情報だけで整理します。</description>
+</item>
+<item>
+<title>インディーズゲームとは｜定義・特徴・歴史・代表作と探し方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/what-is-indie-game</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/what-is-indie-game</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>インディーズゲームとは、個人や小さなチームが大手パブリッシャーの支援なしに作るゲームのこと。定義の考え方、特徴、1970年代からの歴史、代表作、Steam・itch.ioでの探し方を解説します。</description>
+</item>
+<item>
+<title>Unity vs Godot 個人開発｜料金・2D/3D・学習コストで比較</title>
+<link>https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/unity-vs-godot-indie-dev</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>UnityとGodotを個人開発の視点で比較します。料金・ライセンス、2Dと3Dの得意分野、学習コスト、コミュニティとアセット、公開先の5つの軸で違いを整理し、どんな開発者にどちらが向くかを示します。</description>
+</item>
+<item>
+<title>Unityで1週間ゲームジャムに参加する方法｜7日間の進め方と提出まで</title>
+<link>https://indie-games-kakurega.pages.dev/articles/unity-one-week-game-jam</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/unity-one-week-game-jam</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Unityで1週間のゲームジャムに参加する進め方を解説。Unity1週間ゲームジャム（Unity1Week）の仕組み、7日間のスケジュール、WebGLビルドでの提出、itch.ioへの提出手順と提出後の流れをまとめます。</description>
+</item>
+<item>
+<title>Unityで個人開発を始める方法｜無料で始める手順と最初の1本</title>
+<link>https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/unity-indie-dev-beginners</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Unityで個人開発を始める手順を解説。Unity Personalの無料条件、Unity Hubのインストール、Unity Learnの無料教材、最初のプロジェクトの作り方、2Dと3Dの選び方、アセットストアの使い方、公開までの流れをまとめます。</description>
+</item>
+<item>
+<title>ホラーゲームの怖さは5種類｜驚かし・違和感・雰囲気・緊張感・後味</title>
+<link>https://indie-games-kakurega.pages.dev/articles/types-of-horror-fear</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/types-of-horror-fear</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>ホラーゲームの「怖さ」は一種類ではありません。突然の驚かし、視覚の違和感、雰囲気、ルールが作る緊張感、読み終わった後の後味——怖さの種類を5つに整理して解説します。自分の苦手を知ると、作品選びで失敗しなくなります。</description>
+</item>
+<item>
+<title>透明麻雀とは｜相手の手牌が見える麻雀を、運営の作品として紹介します</title>
+<link>https://indie-games-kakurega.pages.dev/articles/toumei-mahjong-intro</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/toumei-mahjong-intro</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>この記事で紹介するのは、当サイト運営の作品『透明麻雀』です。全員の手牌が見える「透明な牌」の麻雀で、隠し合いではなく読み合いになる、普通の麻雀とは別の面白さがあります。ブラウザで無料、オンライン対戦もあります。</description>
+</item>
+<item>
+<title>『Terra Machina』12月14日に正式リリース｜掘るほど工場が育つ2D採掘＆工場建設</title>
+<link>https://indie-games-kakurega.pages.dev/articles/terra-machina-release</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/terra-machina-release</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>2D採掘＆工場建設ゲーム『Terra Machina』の正式版が2026年12月14日にSteamでリリース予定です。通常価格790円（税込）で、正式リリースにあわせてセールも実施。掘るほど工場が育つ循環の仕組みを、公開情報をもとに紹介します。</description>
+</item>
+<item>
+<title>『タスクバー＆ドラゴンズ』12月23日早期アクセス開始｜デスクトップ常駐型・放置ディフェンス</title>
+<link>https://indie-games-kakurega.pages.dev/articles/taskbar-dragons-early-access</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/taskbar-dragons-early-access</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>『パズドラ』シリーズ最新作『タスクバー＆ドラゴンズ』が2026年12月23日にSteamで早期アクセス開始。基本プレイ無料、デスクトップに常駐してモンスターが自動で戦う放置ディフェンスです。</description>
+</item>
+<item>
+<title>Steamウィッシュリストを増やす方法｜Coming SoonからNext Festまでの手順</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-wishlist-grow</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-wishlist-grow</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamウィッシュリストを増やす手順を、公式のSteamworksドキュメントだけで整理します。Coming Soonページの公開、ストアページの整え方、デモ、Steam Next Festへの参加まで。ウィッシュリスト数の目標や売上予測について、公式に分からないことも正直に書きます。</description>
+</item>
+<item>
+<title>Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-store-page-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-store-page-guide</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamストアページの作り方を、公式のSteamworksドキュメントだけで整理します。基本情報・説明文・カプセル画像・スクリーンショット・タグの必須項目、審査の提出期限、Coming Soonページの公開手順まで。</description>
+</item>
+<item>
+<title>Steamのリリース審査が変更｜最低動作環境の申告が必須に、ビルド審査は最大12営業日</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-release-review-changes</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Valveが2026年11月3日にSteamのリリース前審査プロセスの変更を発表。ビルド審査は通常3〜5営業日のところ最大12営業日に。審査を1回で通すためのチェック項目と、対応プラットフォームごとの最低動作環境の記載について、Steamworksの公式ドキュメントをもとに整理します。</description>
+</item>
+<item>
+<title>Steamでゲームを宣伝する方法｜Steam内とSteam外の宣伝を整理する</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-promotion-methods</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-promotion-methods</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamでゲームを宣伝する方法は「Steam内」と「Steam外」の2系統に分かれます。Steam内は見つけてもらう・知らせる仕組み、Steam外はSteamへ人を連れてくる役割です。ウィッシュリスト、タグ、Next Fest、アップデート可視性、カプセルアート、キュレーター、X・実況者・プレスの役割分担を、Steamworksの公式ドキュメントだけで整理しました。</description>
+</item>
+<item>
+<title>Steam Next Festでウィッシュリストを増やす方法｜参加前後の準備と手順</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-next-fest-wishlist</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-next-fest-wishlist</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steam Next Festをウィッシュリスト増加に使う手順を、公式のSteamworksドキュメントだけで整理します。参加条件と登録の締め切り、参加前に用意するデモとストアページ、フェス期間中の導線、終了後のフォローまで。次回は2027年6月14日〜21日（Valve発表）。</description>
+</item>
+<item>
+<title>Steam Next Festとは？デモの探し方と参加方法｜おすすめの見つけ方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-next-fest</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-next-fest</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>次回は2027年6月14日〜21日に開催予定（登録締切は4月25日）。Steam Next Festは、未発売ゲームの無料デモが集まる1週間のイベントです。デモの探し方・おすすめの見つけ方、開発者の参加条件と手順を公式のSteamworksドキュメントだけで整理します。</description>
+</item>
+<item>
+<title>Steamのインディーゲーム新作2026｜今年発売の注目作5選</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-indie-new-releases-2026</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-indie-new-releases-2026</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>2026年にSteamで発売されたインディーゲームの注目作5選。Cairn・Mewgenics・Lost and Found Co.・MOUSE: P.I. For Hire・Mina the Hollowerを紹介し、Steamのシステム要件（最低・推奨）も掲載しています。</description>
+</item>
+<item>
+<title>Steamのセールでインディーゲームを売る方法｜割引・露出・タイミングの考え方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-indie-game-sales</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-indie-game-sales</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamのセールでインディーゲームを売る方法を解説。シーズンセールとテーマセールの種類・参加方法、割引率の決め方と30日ルール、セール前後のウィッシュリスト施策、セール中の露出の仕組みまで。</description>
+</item>
+<item>
+<title>Steam Directで個人開発ゲームを出す方法｜登録料・審査・公開までの手順</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-direct-indie-dev</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-direct-indie-dev</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steam Directで個人開発ゲームをSteamに出す手順を解説。Steamworksへの登録、登録料100ドルと売上1,000ドル到達後の返還、税務書類、Coming Soonページの公開、ストアページとビルドの審査、公開までの流れを公式ドキュメントにもとづいてまとめました。</description>
+</item>
+<item>
+<title>Steamのカプセルアートの作り方｜サイズ・ルール・目立たせるコツ</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-capsule-art-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-capsule-art-guide</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>Steamのカプセルアートの作り方を、公式のSteamworksドキュメントで確認したサイズとルールだけで整理します。ヘッダー・スモール・メイン・縦カプセルとライブラリ用4種のサイズ、入れてはいけない文言、目立たせるコツとよくある失敗まで。</description>
+</item>
+<item>
+<title>1人でゲームを作る方法｜個人開発の進め方と外注・時間の使い方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/solo-indie-game-dev</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/solo-indie-game-dev</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+<description>1人でゲームを作る進め方を解説。企画・プログラミング・絵・音・宣伝まで1人で担うときの役割の優先順位、自分でやる／外注する／無料素材で済ませる判断、1人ならではの時間とスコープの管理までまとめます。</description>
+</item>
+</channel>
+</rss>
