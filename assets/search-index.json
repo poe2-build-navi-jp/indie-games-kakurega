@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "万来！おおばけ旅絵巻",
+   "u": "/games/banrai-obake-scrolls",
+   "i": "/assets/capsules/small/banrai-obake-scrolls.jpg",
+   "k": "RPG 放置 妖怪 スマホ対応 無料"
+  },
+  {
    "t": "Tower Blast",
    "u": "/games/tower-blast",
    "i": "/assets/capsules/small/tower-blast.jpg",
@@ -1466,6 +1472,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Banrai! Obake Scrolls",
+   "u": "/en/games/banrai-obake-scrolls",
+   "i": "/assets/capsules/small/banrai-obake-scrolls.jpg",
+   "k": "RPG Idle Yokai Mobile OK Free"
+  },
   {
    "t": "Tower Blast",
    "u": "/en/games/tower-blast",

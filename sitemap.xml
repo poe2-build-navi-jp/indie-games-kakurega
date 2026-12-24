@@ -3496,4 +3496,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/tower-blast"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/tower-blast"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/banrai-obake-scrolls</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/banrai-obake-scrolls"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/banrai-obake-scrolls"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/banrai-obake-scrolls</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/banrai-obake-scrolls"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/banrai-obake-scrolls"/>
+  </url>
 </urlset>
