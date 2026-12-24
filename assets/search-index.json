@@ -1,6 +1,30 @@
 {
  "ja": [
   {
+   "t": "Tower Blast",
+   "u": "/games/tower-blast",
+   "i": "/assets/capsules/small/tower-blast.jpg",
+   "k": "パズル 物理演算 短編 スマホ対応 無料"
+  },
+  {
+   "t": "RattleCan",
+   "u": "/games/rattlecan",
+   "i": "/assets/capsules/small/rattlecan.jpg",
+   "k": "パズル 短編 スマホ対応 無料"
+  },
+  {
+   "t": "Echo Chain Rhythm",
+   "u": "/games/echo-chain-rhythm",
+   "i": "/assets/capsules/small/echo-chain-rhythm.jpg",
+   "k": "リズム パズル 短編 スマホ対応 無料"
+  },
+  {
+   "t": "ジンラミー / Gin Rummy",
+   "u": "/games/gin-rummy",
+   "i": "/assets/capsules/small/gin-rummy.jpg",
+   "k": "カード 対戦 短編 スマホ対応 無料"
+  },
+  {
    "t": "Smartest Country Game（国クイズ対戦）",
    "u": "/games/smartest-country-game",
    "i": "/assets/capsules/small/smartest-country-game.jpg",
@@ -1442,6 +1466,30 @@
   }
  ],
  "en": [
+  {
+   "t": "Tower Blast",
+   "u": "/en/games/tower-blast",
+   "i": "/assets/capsules/small/tower-blast.jpg",
+   "k": "Puzzle Physics Short Mobile OK Free"
+  },
+  {
+   "t": "RattleCan",
+   "u": "/en/games/rattlecan",
+   "i": "/assets/capsules/small/rattlecan.jpg",
+   "k": "Puzzle Short Mobile OK Free"
+  },
+  {
+   "t": "Echo Chain Rhythm",
+   "u": "/en/games/echo-chain-rhythm",
+   "i": "/assets/capsules/small/echo-chain-rhythm.jpg",
+   "k": "Rhythm Puzzle Short Mobile OK Free"
+  },
+  {
+   "t": "Gin Rummy",
+   "u": "/en/games/gin-rummy",
+   "i": "/assets/capsules/small/gin-rummy.jpg",
+   "k": "Cards Versus Short Mobile OK Free"
+  },
   {
    "t": "Smartest Country Game",
    "u": "/en/games/smartest-country-game",
