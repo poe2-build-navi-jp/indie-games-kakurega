@@ -1,0 +1,114 @@
+{
+ "slug": "xmasclash",
+ "play_url": "https://xmasclash.com/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "XmasClash（决战圣诞夜）",
+  "author": "XmasClash",
+  "short": "雪の街で物資を探し、ロボットの仲間を集めて任務を進めるクリスマスアクション。",
+  "meta": "ブラウザ ・ アクション",
+  "tags": [
+   "アクション",
+   "無料"
+  ],
+  "genre": "アクション",
+  "review": [
+   "雪の降る街で物資を探し、ロボットの仲間を集めながら、山やトンネルを探索して任務を進めます。",
+   "招待リンクを共有する仕組みや、ランキング表示もあります。ブラウザで遊べます。"
+  ],
+  "notes": "ブラウザでプレイ可能（公式ページ、2026-12-23確認）。実況・配信は収益化も含めて可と申請にあります。",
+  "title_alt": "",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "XmasClash（决战圣诞夜） イメージ画",
+  "shot_alts": [
+   "XmasClash（决战圣诞夜） イメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "アクション"
+   ],
+   [
+    "作者",
+    "XmasClash"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ]
+ },
+ "en": {
+  "title": "XmasClash",
+  "author": "XmasClash",
+  "short": "Find supplies in a snowy street, recruit robot teammates, and clear every mission.",
+  "meta": "Browser · Action",
+  "tags": [
+   "Action",
+   "Free"
+  ],
+  "genre": "Action",
+  "review": [
+   "Search a snowy street for supplies, recruit robot teammates, and explore mountains and tunnels to complete missions.",
+   "Invite links and a leaderboard are included. It plays in a browser."
+  ],
+  "notes": "Playable in a browser (official page, checked 2026-12-23). Streaming, including monetized streams, is allowed per the application.",
+  "title_alt": "",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "XmasClash key art",
+  "shot_alts": [
+   "XmasClash key art"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Action"
+   ],
+   [
+    "Developer",
+    "XmasClash"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "OK (monetization OK)"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ]
+ }
+}

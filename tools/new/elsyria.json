@@ -1,0 +1,38 @@
+{
+ "slug":"elsyria",
+ "play_url":"https://elsyria.com/play/",
+ "platform":"ブラウザ",
+ "shelves":["rpg"],
+ "stat_ja":"ブラウザ",
+ "stat_en":"Browser",
+ "ja":{
+  "title":"エルシリア（Elsyria）",
+  "title_alt":"",
+  "author":"エルシリア AI冒険者ギルド",
+  "short":"ブラウザで遊べる継続プレイ型の冒険RPG。体験版では街歩き・会話・戦闘が自由に遊べ、冒険者登録で依頼受注や買い物が開きます。",
+  "meta":"ブラウザ ・ 体験版あり ・ 登録無料",
+  "tags":["RPG","ブラウザ","冒険","継続プレイ"],
+  "genre":"冒険RPG",
+  "credit":"画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt":"エルシリア（Elsyria）イメージ画",
+  "shot_alts":["エルシリア（Elsyria）イメージ画（冒険者の街）"],
+  "details":[["ジャンル","RPG（継続プレイ型）"],["作者","エルシリア AI冒険者ギルド"],["対応機種","ブラウザ"],["対応言語","日本語"],["実況・配信","条件あり（実況・配信OK、収益化は事前に連絡）"],["配信","公式サイト"],["価格","体験版無料・冒険者登録無料"]],
+  "review":["冒険者ギルドで依頼を受け、街を探索し、仲間と出会うブラウザ向け冒険RPGです。プレイ画面は「エルシリア冒険者ワールド α」として公開されています。","体験版では街歩き・会話・戦闘が自由に遊べます。依頼受注・GP保存・買い物は、無料の冒険者登録後に利用できます。"],
+  "notes":"実況・配信はOKですが、収益化の可否は事前に連絡するよう申請に記載されています。現在はα版・体験版として公開されています。"
+ },
+ "en":{
+  "title":"Elsyria",
+  "title_alt":"エルシリア",
+  "author":"Elsyria AI Adventurers Guild",
+  "short":"A browser adventure RPG built for ongoing play. Walk the town, talk and fight freely in the trial; register free to take quests and shop.",
+  "meta":"Browser · Free trial · Free registration",
+  "tags":["RPG","Browser","Adventure","Ongoing"],
+  "genre":"Adventure RPG",
+  "credit":"Images: key art created for this listing (not official screenshots)",
+  "main_alt":"Elsyria key art",
+  "shot_alts":["Elsyria key art (adventurers town)"],
+  "details":[["Genre","RPG (ongoing play)"],["Developer","Elsyria AI Adventurers Guild"],["Device","Browser"],["Languages","Japanese"],["Streaming","Allowed with conditions (streaming OK; ask before monetizing)"],["Platform","Official site"],["Price","Free trial, free registration"]],
+  "review":["A browser adventure RPG where you take quests at the adventurers guild, explore the town and meet companions. The play page is published as Elsyria Adventurer World alpha.","In the trial you can walk the town, talk and fight freely. Taking quests, saving GP and shopping unlock after free adventurer registration."],
+  "notes":"Streaming is allowed, but the submission asks you to contact the developer before monetizing. Currently published as an alpha trial."
+ }
+}

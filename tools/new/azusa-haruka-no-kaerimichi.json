@@ -1,0 +1,118 @@
+{
+ "slug": "azusa-haruka-no-kaerimichi",
+ "play_url": "https://kaerimichi-free.pages.dev/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "梓と遥の帰り道 ― 帰り道パズル ―",
+  "title_alt": "",
+  "author": "ゲーム山",
+  "short": "休日の帰り道をたどる物語と一筆書きパズル。物語モードとパズルのみモードを選べる。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "一筆書き",
+   "パズル",
+   "物語",
+   "ブラウザ"
+  ],
+  "genre": "物語＋一筆書きパズル",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "梓と遥の帰り道 ― 帰り道パズル ― イメージ画",
+  "shot_alts": [
+   "梓と遥の帰り道 ― 帰り道パズル ― イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "物語＋一筆書きパズル"
+   ],
+   [
+    "作者",
+    "ゲーム山"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "梓と遥と一緒に、夕方のおうちへ帰る道をたどる、物語と一筆書きパズルを合わせた作品です。",
+   "物語モードとパズルのみモードがあり、BGMも選べます。同じ世界のほかの無料作品への案内も用意されています。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Azusa and Haruka's Way Home",
+  "title_alt": "",
+  "author": "Gameyama",
+  "short": "A story and one-stroke drawing puzzle tracing the way home from a day out, with story and puzzle-only modes.",
+  "meta": "Browser · Free",
+  "tags": [
+   "One-stroke",
+   "Puzzle",
+   "Story",
+   "Browser"
+  ],
+  "genre": "Story and one-stroke puzzle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Azusa and Haruka's Way Home key art",
+  "shot_alts": [
+   "Azusa and Haruka's Way Home key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Story and one-stroke puzzle"
+   ],
+   [
+    "Developer",
+    "Gameyama"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Trace the evening route home with Azusa and Haruka in this blend of story and one-stroke puzzle.",
+   "Choose story mode or puzzle-only mode, pick the BGM, and browse other free works in the same world."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

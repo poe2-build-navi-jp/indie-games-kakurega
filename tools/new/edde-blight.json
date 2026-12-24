@@ -1,0 +1,121 @@
+{
+ "slug": "edde-blight",
+ "play_url": "https://apps.apple.com/jp/app/id6832149483",
+ "platform": "App Store",
+ "shelves": [
+  "rpg",
+  "roguelike"
+ ],
+ "stat_ja": "iOS",
+ "stat_en": "iOS",
+ "ja": {
+  "title": "エッデ島災禍 Edde Blight",
+  "title_alt": "",
+  "author": "エッデ島災禍 開発者",
+  "short": "敵の次の行動が見える高難度ターン制戦術RPG。避難民を救いながら、元王都を目指す。",
+  "meta": "iOS ・ 無料（本編解放¥500） ・ 戦術RPG",
+  "tags": [
+   "RPG",
+   "ローグライク",
+   "iOS",
+   "無料",
+   "スマホ対応"
+  ],
+  "genre": "ターン制戦術RPG",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "エッデ島災禍 Edde Blight イメージ画",
+  "shot_alts": [
+   "エッデ島災禍 Edde Blight イメージ画（森の避難路）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "ターン制戦術RPG"
+   ],
+   [
+    "作者",
+    "エッデ島災禍 開発者"
+   ],
+   [
+    "対応機種",
+    "iPhone／iPad（iOS 17.0以降）"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "App Store"
+   ],
+   [
+    "価格",
+    "無料（森ワールドまで。本編解放¥500）"
+   ]
+  ],
+  "review": [
+   "敵の攻撃範囲と行動順が盤面に見えているのに、全員を救うのは簡単ではありません。敵を一マス押し出す、盾をかける、自分が間に立つ。短いステージごとに、その一手の判断が問われます。",
+   "仲間は主人公を含めて最大3人で、槍・大剣・盾など役割が分かれます。森・山・密林・荒野・沼から次の土地を選んで進む構成で、無料範囲では森のボス戦まで遊べます。本編解放は¥500です。"
+  ],
+  "notes": "無料配信部では森ワールドが遊べ、本編解放はアプリ内購入¥500です（App Store表示、2026-12-22確認）。実況・配信の可否は申請で未選択でした。"
+ },
+ "en": {
+  "title": "Edde Blight",
+  "title_alt": "エッデ島災禍",
+  "author": "Edde Blight developer",
+  "short": "A demanding turn-based tactical RPG where enemy moves are telegraphed. Rescue evacuees on the road to the old capital.",
+  "meta": "iOS · Free (full game ¥500) · Tactical RPG",
+  "tags": [
+   "RPG",
+   "Roguelike",
+   "iOS",
+   "Free",
+   "Mobile OK"
+  ],
+  "genre": "Turn-based tactical RPG",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Edde Blight key art",
+  "shot_alts": [
+   "Edde Blight key art (forest escape route)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Turn-based tactical RPG"
+   ],
+   [
+    "Developer",
+    "Edde Blight developer"
+   ],
+   [
+    "Device",
+    "iPhone and iPad (iOS 17.0 or later)"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Not specified"
+   ],
+   [
+    "Platform",
+    "App Store"
+   ],
+   [
+    "Price",
+    "Free (forest world; full unlock ¥500)"
+   ]
+  ],
+  "review": [
+   "Enemy attack ranges and turn order are visible on the board, yet saving everyone is never simple. Push an enemy one tile, raise a shield, or stand in the way yourself — each short stage turns on that one decision.",
+   "Your party holds up to three members with distinct roles such as spear, greatsword and shield. Choose your route through forest, mountain, jungle, wasteland and swamp. The free portion covers the forest boss; the full unlock is ¥500."
+  ],
+  "notes": "The free portion includes the forest world; the full unlock is a ¥500 in-app purchase (App Store listing, checked 2026-12-22). Streaming permission was not specified in the submission."
+ }
+}

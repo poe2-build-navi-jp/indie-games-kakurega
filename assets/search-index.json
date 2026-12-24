@@ -1,6 +1,456 @@
 {
  "ja": [
   {
+   "t": "Smartest Country Game（国クイズ対戦）",
+   "u": "/games/smartest-country-game",
+   "i": "/assets/capsules/small/smartest-country-game.jpg",
+   "k": "クイズ パズル 対戦 短編 スマホ対応 無料"
+  },
+  {
+   "t": "Generations Inc.",
+   "u": "/games/generations-inc",
+   "i": "/assets/capsules/small/generations-inc.jpg",
+   "k": "シミュレーション 経営 スマホ対応"
+  },
+  {
+   "t": "プレゼントリボン結び",
+   "u": "/games/perfect-gift-ribbon",
+   "i": "/assets/capsules/small/perfect-gift-ribbon.jpg",
+   "k": "パズル 無料 スマホ対応 日本語対応"
+  },
+  {
+   "t": "クラフトハント（CraftHunt）",
+   "u": "/games/crafthunt",
+   "i": "/assets/capsules/small/crafthunt.jpg",
+   "k": "シミュレーション 無料 スマホ対応"
+  },
+  {
+   "t": "XmasClash（决战圣诞夜）",
+   "u": "/games/xmasclash",
+   "i": "/assets/capsules/small/xmasclash.jpg",
+   "k": "アクション 無料"
+  },
+  {
+   "t": "TALK ME INTO IT ― ムチャブリ交渉人",
+   "u": "/games/talk-me-into-it",
+   "i": "/assets/capsules/small/talk-me-into-it.jpg",
+   "k": "カード 無料 日本語対応"
+  },
+  {
+   "t": "永田町サバイバル",
+   "u": "/games/nagatacho-survival",
+   "i": "/assets/capsules/small/nagatacho-survival.jpg",
+   "k": "シミュレーション 無料 日本語対応"
+  },
+  {
+   "t": "WORLD LEADER 2039 — 世界情勢シミュレーター",
+   "u": "/games/world-leader-2039",
+   "i": "/assets/capsules/small/world-leader-2039.jpg",
+   "k": "シミュレーション 無料 日本語対応"
+  },
+  {
+   "t": "列島五十年記",
+   "u": "/games/retto-50",
+   "i": "/assets/capsules/small/retto-50.jpg",
+   "k": "シミュレーション 無料 スマホ対応 日本語対応"
+  },
+  {
+   "t": "Littoral·潛境（リトラル）",
+   "u": "/games/littoral",
+   "i": "/assets/capsules/small/littoral.jpg",
+   "k": "シミュレーション 3D 無料 スマホ対応"
+  },
+  {
+   "t": "Market Jam",
+   "u": "/games/market-jam",
+   "i": "/assets/capsules/small/market-jam.jpg",
+   "k": "パズル 無料 スマホ対応 日本語対応"
+  },
+  {
+   "t": "「ちゃんと半分こしたよ」はんぶんネコババ 3D",
+   "u": "/games/fair-steal",
+   "i": "/assets/capsules/small/fair-steal.jpg",
+   "k": "パズル 3D 無料 スマホ対応 日本語対応"
+  },
+  {
+   "t": "「散歩に行くだけだから」人間水切り 3D",
+   "u": "/games/shiba-skip",
+   "i": "/assets/capsules/small/shiba-skip.jpg",
+   "k": "アクション 3D 無料 スマホ対応 日本語対応"
+  },
+  {
+   "t": "エッデ島災禍 Edde Blight",
+   "u": "/games/edde-blight",
+   "i": "/assets/capsules/small/edde-blight.jpg",
+   "k": "RPG ローグライク iOS 無料 スマホ対応"
+  },
+  {
+   "t": "ランタン夜行 Lantern Yako",
+   "u": "/games/lantern-yako",
+   "i": "/assets/capsules/small/lantern-yako.jpg",
+   "k": "アクション iOS 無料 サバイバル スマホ対応"
+  },
+  {
+   "t": "Neighbour Farm",
+   "u": "/games/neighbour-farm",
+   "i": "/assets/capsules/small/neighbour-farm.jpg",
+   "k": "シミュレーション ブラウザ 無料 協力 スマホ対応"
+  },
+  {
+   "t": "Daily 360 Game",
+   "u": "/games/daily-360-game",
+   "i": "/assets/capsules/small/daily-360-game.jpg",
+   "k": "クイズ ブラウザ 無料 日替わり 英語"
+  },
+  {
+   "t": "ピンのある盤 Blocked Board",
+   "u": "/games/blocked-board",
+   "i": "/assets/capsules/small/blocked-board.jpg",
+   "k": "パズル ブラウザ 無料 日替わり スマホ対応"
+  },
+  {
+   "t": "エルシリア（Elsyria）",
+   "u": "/games/elsyria",
+   "i": "/assets/capsules/small/elsyria.jpg",
+   "k": "RPG ブラウザ 冒険 継続プレイ"
+  },
+  {
+   "t": "雪だるま作り Snowman Maker",
+   "u": "/games/snowman-maker",
+   "i": "/assets/capsules/small/snowman-maker.jpg",
+   "k": "飾りつけ ブラウザ 無料 短編 スマホ対応"
+  },
+  {
+   "t": "表面張力 Brimful",
+   "u": "/games/brimful",
+   "i": "/assets/capsules/small/brimful.jpg",
+   "k": "パズル 精密採点 ブラウザ 無料 短編"
+  },
+  {
+   "t": "Better Inning（ベターイニング）",
+   "u": "/games/better-inning",
+   "i": "/assets/capsules/small/better-inning.jpg",
+   "k": "シミュレーション 野球 育成 ブラウザ"
+  },
+  {
+   "t": "そこ、守ります？",
+   "u": "/games/soko-mamorimasu",
+   "i": "/assets/capsules/small/soko-mamorimasu.jpg",
+   "k": "読み合い 対戦 ブラウザ 無料"
+  },
+  {
+   "t": "そのカード、出します？",
+   "u": "/games/sono-card-dashimasu",
+   "i": "/assets/capsules/small/sono-card-dashimasu.jpg",
+   "k": "カードゲーム 読み合い ブラウザ 無料"
+  },
+  {
+   "t": "隣の店、また値下げ。",
+   "u": "/games/tonari-no-mise-neage",
+   "i": "/assets/capsules/small/tonari-no-mise-neage.jpg",
+   "k": "経営 価格競争 ブラウザ 無料"
+  },
+  {
+   "t": "下へまいります。",
+   "u": "/games/shita-e-mairimasu",
+   "i": "/assets/capsules/small/shita-e-mairimasu.jpg",
+   "k": "判断 シミュレーション ブラウザ 無料"
+  },
+  {
+   "t": "定時退社を目指せ！",
+   "u": "/games/teiji-taisha-wo-mezase",
+   "i": "/assets/capsules/small/teiji-taisha-wo-mezase.jpg",
+   "k": "回避 アクション ブラウザ 無料"
+  },
+  {
+   "t": "それ、どっちのゴミ？",
+   "u": "/games/sore-docchi-no-gomi",
+   "i": "/assets/capsules/small/sore-docchi-no-gomi.jpg",
+   "k": "分別 クイズ ブラウザ 無料"
+  },
+  {
+   "t": "半分だけ、入れて。",
+   "u": "/games/hanbun-dake-irete",
+   "i": "/assets/capsules/small/hanbun-dake-irete.jpg",
+   "k": "目分量 パズル ブラウザ 無料"
+  },
+  {
+   "t": "その数字、当てられる？",
+   "u": "/games/sono-suji-aterareru",
+   "i": "/assets/capsules/small/sono-suji-aterareru.jpg",
+   "k": "推理 数字 ブラウザ 無料"
+  },
+  {
+   "t": "待て！できるかな？",
+   "u": "/games/mate-dekirukana",
+   "i": "/assets/capsules/small/mate-dekirukana.jpg",
+   "k": "反射神経 犬 ブラウザ 無料"
+  },
+  {
+   "t": "ぴったり1000円。",
+   "u": "/games/pittari-1000yen",
+   "i": "/assets/capsules/small/pittari-1000yen.jpg",
+   "k": "計算 パズル ブラウザ 無料"
+  },
+  {
+   "t": "店長、今日も人が足りません",
+   "u": "/games/tencho-hito-ga-tarimasen",
+   "i": "/assets/capsules/small/tencho-hito-ga-tarimasen.jpg",
+   "k": "経営 シミュレーション ブラウザ 無料"
+  },
+  {
+   "t": "あてマス！",
+   "u": "/games/atemasu",
+   "i": "/assets/capsules/small/atemasu.jpg",
+   "k": "言葉 対戦 ブラウザ 無料"
+  },
+  {
+   "t": "ミオの爆裂盤",
+   "u": "/games/mio-no-bakuretsu-ban",
+   "i": "/assets/capsules/small/mio-no-bakuretsu-ban.jpg",
+   "k": "盤上対戦 爆弾 パズル ブラウザ"
+  },
+  {
+   "t": "梓と遥の帰り道 ― 帰り道パズル ―",
+   "u": "/games/azusa-haruka-no-kaerimichi",
+   "i": "/assets/capsules/small/azusa-haruka-no-kaerimichi.jpg",
+   "k": "一筆書き パズル 物語 ブラウザ"
+  },
+  {
+   "t": "負けず嫌いの休日マッチ｜梓と遥のテニス対戦ゲーム",
+   "u": "/games/makezugirai-no-kyujitsu-match",
+   "i": "/assets/capsules/small/makezugirai-no-kyujitsu-match.jpg",
+   "k": "テニス 対戦 心理戦 ブラウザ"
+  },
+  {
+   "t": "ハンコを押すな！ 〜即断力を磨け！契約＆法律相談チェック〜（無料版）",
+   "u": "/games/hanko-wo-osuna",
+   "i": "/assets/capsules/small/hanko-wo-osuna.jpg",
+   "k": "契約 法律 判断 ブラウザ"
+  },
+  {
+   "t": "湯けむりの休日旅 ― 梓と遥のたび日和",
+   "u": "/games/yukemuri-no-kyujitsu-tabi",
+   "i": "/assets/capsules/small/yukemuri-no-kyujitsu-tabi.jpg",
+   "k": "温泉 卓球 ゲームブック ブラウザ"
+  },
+  {
+   "t": "梓と遥の休日 Ep.01 はじめての横浜デート",
+   "u": "/games/azusa-haruka-holiday-ep01",
+   "i": "/assets/capsules/small/azusa-haruka-holiday-ep01.jpg",
+   "k": "ゲームブック 休日 横浜 ブラウザ"
+  },
+  {
+   "t": "山崎部長と許諾の外の一枚 ― 『弁護士・真行寺律の事件簿』外伝第4弾",
+   "u": "/games/yamazaki-kyodaku-gaiden-4",
+   "i": "/assets/capsules/small/yamazaki-kyodaku-gaiden-4.jpg",
+   "k": "推理 ゲームブック 法務 ブラウザ"
+  },
+  {
+   "t": "山崎部長ともう一枚の発注書 ― 『弁護士・真行寺律の事件簿』外伝第3弾",
+   "u": "/games/yamazaki-hacchusho-gaiden-3",
+   "i": "/assets/capsules/small/yamazaki-hacchusho-gaiden-3.jpg",
+   "k": "推理 ゲームブック 法務 ブラウザ"
+  },
+  {
+   "t": "山崎部長と持ってきた名簿 ― 『弁護士・真行寺律の事件簿』外伝第2弾",
+   "u": "/games/yamazaki-meibo-gaiden-2",
+   "i": "/assets/capsules/small/yamazaki-meibo-gaiden-2.jpg",
+   "k": "推理 ゲームブック 法務 ブラウザ"
+  },
+  {
+   "t": "山崎部長と押した覚えのないハンコ ― 『弁護士・真行寺律の事件簿』外伝第1弾",
+   "u": "/games/yamazaki-hanko-gaiden-1",
+   "i": "/assets/capsules/small/yamazaki-hanko-gaiden-1.jpg",
+   "k": "推理 ゲームブック 法務 ブラウザ"
+  },
+  {
+   "t": "雨夜の八咫館 ― 消えた遺言状 ―（体験版）",
+   "u": "/games/ameyo-no-yatagarasukan",
+   "i": "/assets/capsules/small/ameyo-no-yatagarasukan.jpg",
+   "k": "推理 ゲームブック ブラウザ 体験版"
+  },
+  {
+   "t": "Words at Rest",
+   "u": "/games/words-at-rest",
+   "i": "/assets/capsules/small/words-at-rest.jpg",
+   "k": "ワードサーチ パズル ブラウザ 無料"
+  },
+  {
+   "t": "Dicestory: Slingshot Dice",
+   "u": "/games/dicestory-slingshot-dice",
+   "i": "/assets/capsules/small/dicestory-slingshot-dice.jpg",
+   "k": "ダイス 物理 iOS 対戦"
+  },
+  {
+   "t": "トランプバトルアリーナ ― 革命都市のトランプ対戦 ―",
+   "u": "/games/trump-battle-arena",
+   "i": "/assets/capsules/small/trump-battle-arena.jpg",
+   "k": "カードゲーム オンライン対戦 ブラウザ トランプ"
+  },
+  {
+   "t": "スロプティカス・マキシマス",
+   "u": "/games/slopticus-maximus",
+   "i": "/assets/capsules/small/slopticus-maximus.jpg",
+   "k": "RPG ターン制 itch.io 無料"
+  },
+  {
+   "t": "ゲームクイズ",
+   "u": "/games/game-quiz",
+   "i": "/assets/capsules/small/game-quiz.jpg",
+   "k": "クイズ ブラウザ 無料 四択"
+  },
+  {
+   "t": "花火フィーバー",
+   "u": "/games/hanabi-fever",
+   "i": "/assets/capsules/small/hanabi-fever.jpg",
+   "k": "放置 ブラウザ 無料 花火"
+  },
+  {
+   "t": "あと1回だけ。",
+   "u": "/games/ato-ikkai-dake",
+   "i": "/assets/capsules/small/ato-ikkai-dake.jpg",
+   "k": "スコアアタック ブラウザ 無料 短時間"
+  },
+  {
+   "t": "Dragon Sword: Seven Seas",
+   "u": "/games/dragon-sword-seven-seas",
+   "i": "/assets/capsules/small/dragon-sword-seven-seas.jpg",
+   "k": "RPG タクティクス iOS ファンタジー"
+  },
+  {
+   "t": "Brixy",
+   "u": "/games/brixy",
+   "i": "/assets/capsules/small/brixy.jpg",
+   "k": "マッチ3 パズル Android 無料"
+  },
+  {
+   "t": "Pet the Cat",
+   "u": "/games/pet-the-cat",
+   "i": "/assets/capsules/small/pet-the-cat.jpg",
+   "k": "猫 癒し ブラウザ 無料"
+  },
+  {
+   "t": "ヨミチョイス",
+   "u": "/games/yomichoice",
+   "i": "/assets/capsules/small/yomichoice.jpg",
+   "k": "パーティー オンライン対戦 Steam 配信向け"
+  },
+  {
+   "t": "Puzzle Snip! — Block Puzzle Torture 3D",
+   "u": "/games/puzzle-snip",
+   "i": "/assets/capsules/small/puzzle-snip.jpg",
+   "k": "パズル ブラウザ 無料 3D"
+  },
+  {
+   "t": "ExoLab Blast",
+   "u": "/games/exolab-blast",
+   "i": "/assets/capsules/small/exolab-blast.jpg",
+   "k": "パズル iOS Android 無料 オフライン"
+  },
+  {
+   "t": "ねこだまし！ブラフカード",
+   "u": "/games/cat-bluff",
+   "i": "/assets/capsules/small/cat-bluff.jpg",
+   "k": "ローグライク カードゲーム 心理戦 ブラウザ 無料 日本語対応"
+  },
+  {
+   "t": "Dodge Racer レトロドライブゲーム",
+   "u": "/games/dodge-racer",
+   "i": "/assets/capsules/small/dodge-racer.jpg",
+   "k": "アクション ドライブ レトロ Android 無料 日本語対応"
+  },
+  {
+   "t": "GHOST TRAIL",
+   "u": "/games/ghost-trail",
+   "i": "/assets/capsules/small/ghost-trail.jpg",
+   "k": "シューティング Android 無料 スマホ対応 自動攻撃"
+  },
+  {
+   "t": "Attic Letters（屋根裏の手紙）",
+   "u": "/games/attic-letters",
+   "i": "/assets/capsules/small/attic-letters.jpg",
+   "k": "パズル 推理 マージ ブラウザ 無料 日本語対応"
+  },
+  {
+   "t": "客席のない映画館　切符売り場で",
+   "u": "/games/kyakuseki-no-nai-eigakan",
+   "i": "/assets/capsules/small/kyakuseki-no-nai-eigakan.jpg",
+   "k": "謎解き 協力 ブラウザ 無料 スマホ対応 短編"
+  },
+  {
+   "t": "ブロックブラスト風パズル",
+   "u": "/games/block-blast-style-puzzle",
+   "i": "/assets/capsules/small/block-blast-style-puzzle.jpg",
+   "k": "パズル ブラウザ 無料 スマホ対応 短編"
+  },
+  {
+   "t": "幽霊、また迷子！",
+   "u": "/games/lost-again-boo",
+   "i": "/assets/capsules/small/lost-again-boo.jpg",
+   "k": "パズル ブラウザ スマホ対応 スライドパズル"
+  },
+  {
+   "t": "CAGE mini",
+   "u": "/games/cage-mini",
+   "i": "/assets/capsules/small/cage-mini.jpg",
+   "k": "謎解き 推理 ブラウザ 無料 スマホ対応 短編"
+  },
+  {
+   "t": "Acinaces",
+   "u": "/games/acinaces",
+   "i": "/assets/capsules/small/acinaces.jpg",
+   "k": "シューティング アクション iOS スマホ対応 レトロ"
+  },
+  {
+   "t": "Cat Sudoku Online",
+   "u": "/games/cat-sudoku-online",
+   "i": "/assets/capsules/small/cat-sudoku-online.jpg",
+   "k": "パズル ブラウザ 無料 英語のみ 日替わり"
+  },
+  {
+   "t": "Vault of Numbers",
+   "u": "/games/vault-of-numbers",
+   "i": "/assets/capsules/small/vault-of-numbers.jpg",
+   "k": "パズル ブラウザ 無料 スマホ対応 日替わり"
+  },
+  {
+   "t": "ベルウォーター：最後の渡し",
+   "u": "/games/bellwater-last-crossing",
+   "i": "/assets/capsules/small/bellwater-last-crossing.jpg",
+   "k": "パズル ブラウザ 無料 スマホ対応 英語のみ"
+  },
+  {
+   "t": "Glow My Tree（3Dクリスマスツリーを飾ろう）",
+   "u": "/games/glow-my-tree",
+   "i": "/assets/capsules/small/glow-my-tree.jpg",
+   "k": "着せ替え クリスマス ブラウザ 無料 スマホ対応"
+  },
+  {
+   "t": "インポスターゲーム オンライン（PlayImposter）",
+   "u": "/games/playimposter",
+   "i": "/assets/capsules/small/playimposter.jpg",
+   "k": "パーティー 正体隠匿 オンライン対戦 ブラウザ 無料 スマホ対応"
+  },
+  {
+   "t": "Water Sort Puzzle",
+   "u": "/games/water-sort-puzzle",
+   "i": "/assets/capsules/small/water-sort-puzzle.jpg",
+   "k": "パズル ブラウザ 無料 スマホ対応"
+  },
+  {
+   "t": "フリクラ - フリック入力タイピング",
+   "u": "/games/furikura",
+   "i": "/assets/capsules/small/furikura.jpg",
+   "k": "タイピング 言葉ゲーム 対戦 スマホ対応"
+  },
+  {
+   "t": "カラールーム",
+   "u": "/games/colorloom",
+   "i": "/assets/capsules/small/colorloom.jpg",
+   "k": "パズル 色彩 日替わり スマホ対応"
+  },
+  {
    "t": "ミオとグミのアトリエ",
    "u": "/games/mio-to-gumi-no-atelier",
    "i": "/assets/capsules/small/mio-to-gumi-no-atelier.jpg",
@@ -91,6 +541,191 @@
    "k": "シミュレーション 放置ゲーム 発掘 恐竜 iPhone"
   },
   {
+   "t": "海を飛べ！『ドルフィンクルーズ！』",
+   "u": "/games/dolphin-cruise",
+   "i": "/assets/capsules/small/dolphin-cruise.jpg",
+   "k": "アクション イルカ 海 スピード 短編 スマホ対応"
+  },
+  {
+   "t": "ドレインシューティング",
+   "u": "/games/drain-shooting",
+   "i": "/assets/capsules/small/drain-shooting.jpg",
+   "k": "シューティング 吸い込み 弾幕 サバイバル 短編 ブラウザ"
+  },
+  {
+   "t": "Rope Rush 100",
+   "u": "/games/rope-rush-100",
+   "i": "/assets/capsules/small/rope-rush-100.jpg",
+   "k": "アクション ロープ スピード ランキング 短編 スマホ対応"
+  },
+  {
+   "t": "紙折りパーフェクト",
+   "u": "/games/paper-fold-perfect",
+   "i": "/assets/capsules/small/paper-fold-perfect.jpg",
+   "k": "パズル 折り紙 精密採点 デイリー スマホ対応 登録不要"
+  },
+  {
+   "t": "ビール注ぎ名人",
+   "u": "/games/beer-pour-master",
+   "i": "/assets/capsules/small/beer-pour-master.jpg",
+   "k": "パズル ビール 精密採点 デイリー 短編 登録不要"
+  },
+  {
+   "t": "均等取り分け名人",
+   "u": "/games/fair-share-slice",
+   "i": "/assets/capsules/small/fair-share-slice.jpg",
+   "k": "パズル ケーキ 精密採点 デイリー 短編 登録不要"
+  },
+  {
+   "t": "音声バトラー SHIRYU",
+   "u": "/games/voice-battler-shiryu",
+   "i": "/assets/capsules/small/voice-battler-shiryu.jpg",
+   "k": "アクション 音声操作 紙模型 マイク キーボード対応"
+  },
+  {
+   "t": "カルミ（Karmi）",
+   "u": "/games/karmi",
+   "i": "/assets/capsules/small/karmi.jpg",
+   "k": "シミュレーション RTS ファンタジー オンライン対戦 スマホ対応"
+  },
+  {
+   "t": "AI箱庭諸島ワールド",
+   "u": "/games/ai-hakoniwa-islands",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.jpg",
+   "k": "シミュレーション 箱庭 島育成 オンライン"
+  },
+  {
+   "t": "起動バベルタワー",
+   "u": "/games/kido-babel-tower",
+   "i": "/assets/capsules/small/kido-babel-tower.jpg",
+   "k": "RPG ロボット 育成 オートバトル 登録不要"
+  },
+  {
+   "t": "ゲーム開発のフリー素材おすすめ｜BGM・効果音・画像を商用利用できるサイトと規約の見方",
+   "u": "/articles/game-dev-free-assets",
+   "k": ""
+  },
+  {
+   "t": "ゲームのテストプレイ募集方法｜個人開発で遊んでもらい感想をもらう手順",
+   "u": "/articles/game-playtest-recruitment",
+   "k": ""
+  },
+  {
+   "t": "unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順",
+   "u": "/articles/unityroom-publish-guide",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点",
+   "u": "/articles/indie-game-tax-return",
+   "k": ""
+  },
+  {
+   "t": "個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順",
+   "u": "/articles/indie-game-localization",
+   "k": ""
+  },
+  {
+   "t": "クリスマスに遊べる無料ブラウザゲーム4選｜ツリー飾り・プレゼント・雪だるま",
+   "u": "/articles/christmas-free-browser-games",
+   "k": ""
+  },
+  {
+   "t": "2人で遊べる無料オンラインゲーム4選｜ブラウザで対戦できるクイズ・カード",
+   "u": "/articles/two-player-online-browser-games",
+   "k": ""
+  },
+  {
+   "t": "毎日遊べるデイリーパズル5選｜無料ブラウザで日替わり問題に挑戦",
+   "u": "/articles/daily-puzzle-browser-games",
+   "k": ""
+  },
+  {
+   "t": "1分で遊べる無料ブラウザゲーム5選｜暇つぶしにちょうどよい短時間ゲーム",
+   "u": "/articles/one-minute-browser-games",
+   "k": ""
+  },
+  {
+   "t": "無料で遊べる経営シミュレーション5選｜ブラウザで会社・店・ビルを育てる",
+   "u": "/articles/free-management-simulation-browser-games",
+   "k": ""
+  },
+  {
+   "t": "Steamウィンターセール2026おすすめインディーゲーム9選｜1月5日3時まで・価格付き",
+   "u": "/articles/steam-winter-sale-2026-indie-picks",
+   "k": ""
+  },
+  {
+   "t": "タカラトミーがインディーゲームに参入――新ブランド「ENJOYN GAMES」始動、第1弾は『人狼バーガー』など3作品",
+   "u": "/articles/takaratomy-enjoyn-games",
+   "k": ""
+  },
+  {
+   "t": "個人開発者たむたむ氏、ゲーム開発の図解50本を無料公開――設計・バランス・UI・演出・考え方を「3つの手順」で",
+   "u": "/articles/tamutamu-game-dev-diagrams",
+   "k": ""
+  },
+  {
+   "t": "The Game Awards 2026 インディー部門の結果｜受賞作とノミネート全10作",
+   "u": "/articles/tga-2026-indie-awards",
+   "k": ""
+  },
+  {
+   "t": "2026年のSteamは「店番・放置・コージー」が急増｜タグ集計で見る潮流",
+   "u": "/articles/steam-2026-cozy-shop-idler-trend",
+   "k": ""
+  },
+  {
+   "t": "『Sandcastle』12月15日発売｜ソロ開発のコージーな砂浜サンドボックス",
+   "u": "/articles/sandcastle-release",
+   "k": ""
+  },
+  {
+   "t": "Steamウィンターセール2026直前特集｜始まる前にやるべき3つの準備",
+   "u": "/articles/steam-winter-sale-2026-guide",
+   "k": ""
+  },
+  {
+   "t": "Steam Next Fest 2027年2月版が中止｜理由と開発者への影響、次回6月の動き",
+   "u": "/articles/steam-next-fest-february-2027-cancelled",
+   "k": ""
+  },
+  {
+   "t": "Switchに個人開発のゲームを出す方法｜登録から審査・発売まで",
+   "u": "/articles/publish-game-on-switch-indie",
+   "k": ""
+  },
+  {
+   "t": "Steamタグの選び方｜20枠の順番と「最初の5つ」の決め方",
+   "u": "/articles/steam-tags-guide",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームのパブリッシャーとは？探し方・契約・一覧まとめ",
+   "u": "/articles/indie-game-publishers",
+   "k": ""
+  },
+  {
+   "t": "Steamの価格はいくらにすべき？インディーゲームの値付けの決め方",
+   "u": "/articles/steam-pricing-guide",
+   "k": ""
+  },
+  {
+   "t": "『めっちゃカメレオン』がGolden Joystick Awards 2026で4冠｜日本発2人組インディーの快挙",
+   "u": "/articles/meccha-chameleon-golden-joystick-4-crowns",
+   "k": ""
+  },
+  {
+   "t": "インディーゲームの平均売上は？中央値・本数・分布をデータで見る",
+   "u": "/articles/indie-game-average-sales",
+   "k": ""
+  },
+  {
+   "t": "INDIE Live Expo 2026.12.1まとめ｜大賞は『Titanium Court』、声だけで運転を教える妹シムも",
+   "u": "/articles/indie-live-expo-2026-12-1",
+   "k": ""
+  },
+  {
    "t": "The Game Awards 2026は日本時間12月11日午前9時30分から｜インディー部門の見どころと視聴ガイド",
    "u": "/articles/the-game-awards-2026-watch-guide",
    "k": ""
@@ -128,11 +763,6 @@
   {
    "t": "インディーゲーム 2027 新作5選｜Steamで発売予定の注目作",
    "u": "/articles/indie-games-2027-new-releases",
-   "k": ""
-  },
-  {
-   "t": "Steam ウィンターセール2026 インディー注目作5選｜セールで買いたい名作",
-   "u": "/articles/steam-winter-sale-2026-indie-picks",
    "k": ""
   },
   {
@@ -813,6 +1443,456 @@
  ],
  "en": [
   {
+   "t": "Smartest Country Game",
+   "u": "/en/games/smartest-country-game",
+   "i": "/assets/capsules/small/smartest-country-game.jpg",
+   "k": "Quiz Puzzle Versus Short Mobile OK Free"
+  },
+  {
+   "t": "Generations Inc.",
+   "u": "/en/games/generations-inc",
+   "i": "/assets/capsules/small/generations-inc.jpg",
+   "k": "Simulation Management Mobile OK"
+  },
+  {
+   "t": "Perfect Gift Ribbon",
+   "u": "/en/games/perfect-gift-ribbon",
+   "i": "/assets/capsules/small/perfect-gift-ribbon.jpg",
+   "k": "Puzzle Free Mobile OK Japanese"
+  },
+  {
+   "t": "CraftHunt",
+   "u": "/en/games/crafthunt",
+   "i": "/assets/capsules/small/crafthunt.jpg",
+   "k": "Simulation Free Mobile OK"
+  },
+  {
+   "t": "XmasClash",
+   "u": "/en/games/xmasclash",
+   "i": "/assets/capsules/small/xmasclash.jpg",
+   "k": "Action Free"
+  },
+  {
+   "t": "TALK ME INTO IT",
+   "u": "/en/games/talk-me-into-it",
+   "i": "/assets/capsules/small/talk-me-into-it.jpg",
+   "k": "Card Free Japanese"
+  },
+  {
+   "t": "Nagatacho Survival",
+   "u": "/en/games/nagatacho-survival",
+   "i": "/assets/capsules/small/nagatacho-survival.jpg",
+   "k": "Simulation Free Japanese"
+  },
+  {
+   "t": "WORLD LEADER 2039",
+   "u": "/en/games/world-leader-2039",
+   "i": "/assets/capsules/small/world-leader-2039.jpg",
+   "k": "Simulation Free Japanese"
+  },
+  {
+   "t": "Retto 50-Year Chronicle",
+   "u": "/en/games/retto-50",
+   "i": "/assets/capsules/small/retto-50.jpg",
+   "k": "Simulation Free Mobile OK Japanese"
+  },
+  {
+   "t": "Littoral",
+   "u": "/en/games/littoral",
+   "i": "/assets/capsules/small/littoral.jpg",
+   "k": "Simulation 3D Free Mobile OK"
+  },
+  {
+   "t": "Market Jam",
+   "u": "/en/games/market-jam",
+   "i": "/assets/capsules/small/market-jam.jpg",
+   "k": "Puzzle Free Mobile OK Japanese"
+  },
+  {
+   "t": "Fair Steal 3D",
+   "u": "/en/games/fair-steal",
+   "i": "/assets/capsules/small/fair-steal.jpg",
+   "k": "Puzzle 3D Free Mobile OK Japanese"
+  },
+  {
+   "t": "Shiba Skip 3D",
+   "u": "/en/games/shiba-skip",
+   "i": "/assets/capsules/small/shiba-skip.jpg",
+   "k": "Action 3D Free Mobile OK Japanese"
+  },
+  {
+   "t": "Edde Blight",
+   "u": "/en/games/edde-blight",
+   "i": "/assets/capsules/small/edde-blight.jpg",
+   "k": "RPG Roguelike iOS Free Mobile OK"
+  },
+  {
+   "t": "Lantern Yako",
+   "u": "/en/games/lantern-yako",
+   "i": "/assets/capsules/small/lantern-yako.jpg",
+   "k": "Action iOS Free Survival Mobile OK"
+  },
+  {
+   "t": "Neighbour Farm",
+   "u": "/en/games/neighbour-farm",
+   "i": "/assets/capsules/small/neighbour-farm.jpg",
+   "k": "Simulation Browser Free Co-op Mobile OK"
+  },
+  {
+   "t": "Daily 360 Game",
+   "u": "/en/games/daily-360-game",
+   "i": "/assets/capsules/small/daily-360-game.jpg",
+   "k": "Trivia Browser Free Daily English"
+  },
+  {
+   "t": "Blocked Board",
+   "u": "/en/games/blocked-board",
+   "i": "/assets/capsules/small/blocked-board.jpg",
+   "k": "Puzzle Browser Free Daily Mobile OK"
+  },
+  {
+   "t": "Elsyria",
+   "u": "/en/games/elsyria",
+   "i": "/assets/capsules/small/elsyria.jpg",
+   "k": "RPG Browser Adventure Ongoing"
+  },
+  {
+   "t": "Snowman Maker",
+   "u": "/en/games/snowman-maker",
+   "i": "/assets/capsules/small/snowman-maker.jpg",
+   "k": "Decorating Browser Free Short Mobile OK"
+  },
+  {
+   "t": "Brimful",
+   "u": "/en/games/brimful",
+   "i": "/assets/capsules/small/brimful.jpg",
+   "k": "Puzzle Precision Browser Free Short"
+  },
+  {
+   "t": "Better Inning",
+   "u": "/en/games/better-inning",
+   "i": "/assets/capsules/small/better-inning.jpg",
+   "k": "Simulation Baseball Career Browser"
+  },
+  {
+   "t": "Will You Guard There?",
+   "u": "/en/games/soko-mamorimasu",
+   "i": "/assets/capsules/small/soko-mamorimasu.jpg",
+   "k": "Mind game Versus Browser Free"
+  },
+  {
+   "t": "Will You Play That Card?",
+   "u": "/en/games/sono-card-dashimasu",
+   "i": "/assets/capsules/small/sono-card-dashimasu.jpg",
+   "k": "Card game Mind game Browser Free"
+  },
+  {
+   "t": "The Shop Next Door Cut Prices Again.",
+   "u": "/en/games/tonari-no-mise-neage",
+   "i": "/assets/capsules/small/tonari-no-mise-neage.jpg",
+   "k": "Management Pricing Browser Free"
+  },
+  {
+   "t": "Going Down.",
+   "u": "/en/games/shita-e-mairimasu",
+   "i": "/assets/capsules/small/shita-e-mairimasu.jpg",
+   "k": "Judgment Simulation Browser Free"
+  },
+  {
+   "t": "Aim to Leave on Time!",
+   "u": "/en/games/teiji-taisha-wo-mezase",
+   "i": "/assets/capsules/small/teiji-taisha-wo-mezase.jpg",
+   "k": "Dodging Action Browser Free"
+  },
+  {
+   "t": "Which Bin Does It Go In?",
+   "u": "/en/games/sore-docchi-no-gomi",
+   "i": "/assets/capsules/small/sore-docchi-no-gomi.jpg",
+   "k": "Sorting Quiz Browser Free"
+  },
+  {
+   "t": "Just Fill It Halfway.",
+   "u": "/en/games/hanbun-dake-irete",
+   "i": "/assets/capsules/small/hanbun-dake-irete.jpg",
+   "k": "Eyeballing Puzzle Browser Free"
+  },
+  {
+   "t": "Can You Guess the Number?",
+   "u": "/en/games/sono-suji-aterareru",
+   "i": "/assets/capsules/small/sono-suji-aterareru.jpg",
+   "k": "Deduction Numbers Browser Free"
+  },
+  {
+   "t": "Wait! Can You Do It?",
+   "u": "/en/games/mate-dekirukana",
+   "i": "/assets/capsules/small/mate-dekirukana.jpg",
+   "k": "Reaction Dog Browser Free"
+  },
+  {
+   "t": "Exactly 1,000 Yen.",
+   "u": "/en/games/pittari-1000yen",
+   "i": "/assets/capsules/small/pittari-1000yen.jpg",
+   "k": "Math Puzzle Browser Free"
+  },
+  {
+   "t": "Manager, We're Short-Staffed Again",
+   "u": "/en/games/tencho-hito-ga-tarimasen",
+   "i": "/assets/capsules/small/tencho-hito-ga-tarimasen.jpg",
+   "k": "Management Simulation Browser Free"
+  },
+  {
+   "t": "Atemasu!",
+   "u": "/en/games/atemasu",
+   "i": "/assets/capsules/small/atemasu.jpg",
+   "k": "Words Versus Browser Free"
+  },
+  {
+   "t": "Mio's Explosive Board",
+   "u": "/en/games/mio-no-bakuretsu-ban",
+   "i": "/assets/capsules/small/mio-no-bakuretsu-ban.jpg",
+   "k": "Board battle Bombs Puzzle Browser"
+  },
+  {
+   "t": "Azusa and Haruka's Way Home",
+   "u": "/en/games/azusa-haruka-no-kaerimichi",
+   "i": "/assets/capsules/small/azusa-haruka-no-kaerimichi.jpg",
+   "k": "One-stroke Puzzle Story Browser"
+  },
+  {
+   "t": "Makezugirai Holiday Match",
+   "u": "/en/games/makezugirai-no-kyujitsu-match",
+   "i": "/assets/capsules/small/makezugirai-no-kyujitsu-match.jpg",
+   "k": "Tennis Versus Mind game Browser"
+  },
+  {
+   "t": "Don't Stamp It! (Free Version)",
+   "u": "/en/games/hanko-wo-osuna",
+   "i": "/assets/capsules/small/hanko-wo-osuna.jpg",
+   "k": "Contracts Law Judgment Browser"
+  },
+  {
+   "t": "Yukemuri Holiday Trip",
+   "u": "/en/games/yukemuri-no-kyujitsu-tabi",
+   "i": "/assets/capsules/small/yukemuri-no-kyujitsu-tabi.jpg",
+   "k": "Hot spring Table tennis Gamebook Browser"
+  },
+  {
+   "t": "Azusa and Haruka's Holiday Ep.01",
+   "u": "/en/games/azusa-haruka-holiday-ep01",
+   "i": "/assets/capsules/small/azusa-haruka-holiday-ep01.jpg",
+   "k": "Gamebook Slice of life Yokohama Browser"
+  },
+  {
+   "t": "Manager Yamazaki Gaiden 4",
+   "u": "/en/games/yamazaki-kyodaku-gaiden-4",
+   "i": "/assets/capsules/small/yamazaki-kyodaku-gaiden-4.jpg",
+   "k": "Mystery Gamebook Legal Browser"
+  },
+  {
+   "t": "Manager Yamazaki Gaiden 3",
+   "u": "/en/games/yamazaki-hacchusho-gaiden-3",
+   "i": "/assets/capsules/small/yamazaki-hacchusho-gaiden-3.jpg",
+   "k": "Mystery Gamebook Legal Browser"
+  },
+  {
+   "t": "Manager Yamazaki Gaiden 2",
+   "u": "/en/games/yamazaki-meibo-gaiden-2",
+   "i": "/assets/capsules/small/yamazaki-meibo-gaiden-2.jpg",
+   "k": "Mystery Gamebook Legal Browser"
+  },
+  {
+   "t": "Manager Yamazaki Gaiden 1",
+   "u": "/en/games/yamazaki-hanko-gaiden-1",
+   "i": "/assets/capsules/small/yamazaki-hanko-gaiden-1.jpg",
+   "k": "Mystery Gamebook Legal Browser"
+  },
+  {
+   "t": "Ameyo no Yatagarasukan (Trial)",
+   "u": "/en/games/ameyo-no-yatagarasukan",
+   "i": "/assets/capsules/small/ameyo-no-yatagarasukan.jpg",
+   "k": "Mystery Gamebook Browser Trial"
+  },
+  {
+   "t": "Words at Rest",
+   "u": "/en/games/words-at-rest",
+   "i": "/assets/capsules/small/words-at-rest.jpg",
+   "k": "Word search Puzzle Browser Free"
+  },
+  {
+   "t": "Dicestory: Slingshot Dice",
+   "u": "/en/games/dicestory-slingshot-dice",
+   "i": "/assets/capsules/small/dicestory-slingshot-dice.jpg",
+   "k": "Dice Physics iOS Multiplayer"
+  },
+  {
+   "t": "Trump Battle Arena",
+   "u": "/en/games/trump-battle-arena",
+   "i": "/assets/capsules/small/trump-battle-arena.jpg",
+   "k": "Card game Online multiplayer Browser Playing cards"
+  },
+  {
+   "t": "Slopticus Maximus",
+   "u": "/en/games/slopticus-maximus",
+   "i": "/assets/capsules/small/slopticus-maximus.jpg",
+   "k": "RPG Turn-based itch.io Free"
+  },
+  {
+   "t": "Game Quiz",
+   "u": "/en/games/game-quiz",
+   "i": "/assets/capsules/small/game-quiz.jpg",
+   "k": "Quiz Browser Free Trivia"
+  },
+  {
+   "t": "Hanabi Fever",
+   "u": "/en/games/hanabi-fever",
+   "i": "/assets/capsules/small/hanabi-fever.jpg",
+   "k": "Idle Browser Free Fireworks"
+  },
+  {
+   "t": "Ato Ikkai Dake. (Just One More)",
+   "u": "/en/games/ato-ikkai-dake",
+   "i": "/assets/capsules/small/ato-ikkai-dake.jpg",
+   "k": "Score attack Browser Free Short"
+  },
+  {
+   "t": "Dragon Sword: Seven Seas",
+   "u": "/en/games/dragon-sword-seven-seas",
+   "i": "/assets/capsules/small/dragon-sword-seven-seas.jpg",
+   "k": "RPG Tactics iOS Fantasy"
+  },
+  {
+   "t": "Brixy",
+   "u": "/en/games/brixy",
+   "i": "/assets/capsules/small/brixy.jpg",
+   "k": "Match-3 Puzzle Android Free"
+  },
+  {
+   "t": "Pet the Cat",
+   "u": "/en/games/pet-the-cat",
+   "i": "/assets/capsules/small/pet-the-cat.jpg",
+   "k": "Cat Relaxing Browser Free"
+  },
+  {
+   "t": "YomiChoice",
+   "u": "/en/games/yomichoice",
+   "i": "/assets/capsules/small/yomichoice.jpg",
+   "k": "Party Online multiplayer Steam Streaming"
+  },
+  {
+   "t": "Puzzle Snip! — Block Puzzle Torture 3D",
+   "u": "/en/games/puzzle-snip",
+   "i": "/assets/capsules/small/puzzle-snip.jpg",
+   "k": "Puzzle Browser Free 3D"
+  },
+  {
+   "t": "ExoLab Blast",
+   "u": "/en/games/exolab-blast",
+   "i": "/assets/capsules/small/exolab-blast.jpg",
+   "k": "Puzzle iOS Android Free Offline"
+  },
+  {
+   "t": "Cat Bluff",
+   "u": "/en/games/cat-bluff",
+   "i": "/assets/capsules/small/cat-bluff.jpg",
+   "k": "Roguelike Card game Bluffing Browser Free Japanese available"
+  },
+  {
+   "t": "Dodge Racer: Retro Drive Game",
+   "u": "/en/games/dodge-racer",
+   "i": "/assets/capsules/small/dodge-racer.jpg",
+   "k": "Action Driving Retro Android Free Japanese available"
+  },
+  {
+   "t": "GHOST TRAIL",
+   "u": "/en/games/ghost-trail",
+   "i": "/assets/capsules/small/ghost-trail.jpg",
+   "k": "Shooter Android Free Mobile OK Auto-attack"
+  },
+  {
+   "t": "Attic Letters",
+   "u": "/en/games/attic-letters",
+   "i": "/assets/capsules/small/attic-letters.jpg",
+   "k": "Puzzle Deduction Merge Browser Free Japanese available"
+  },
+  {
+   "t": "Kyakuseki no Nai Eigakan: At the Ticket Window",
+   "u": "/en/games/kyakuseki-no-nai-eigakan",
+   "i": "/assets/capsules/small/kyakuseki-no-nai-eigakan.jpg",
+   "k": "Mystery Co-op Browser Free Mobile OK Short"
+  },
+  {
+   "t": "Block Blast-style Puzzle",
+   "u": "/en/games/block-blast-style-puzzle",
+   "i": "/assets/capsules/small/block-blast-style-puzzle.jpg",
+   "k": "Puzzle Browser Free Mobile OK Short"
+  },
+  {
+   "t": "Lost Again, Boo!",
+   "u": "/en/games/lost-again-boo",
+   "i": "/assets/capsules/small/lost-again-boo.jpg",
+   "k": "Puzzle Browser Mobile OK Sliding Puzzle"
+  },
+  {
+   "t": "CAGE mini",
+   "u": "/en/games/cage-mini",
+   "i": "/assets/capsules/small/cage-mini.jpg",
+   "k": "Mystery Deduction Browser Free Mobile OK Short"
+  },
+  {
+   "t": "Acinaces",
+   "u": "/en/games/acinaces",
+   "i": "/assets/capsules/small/acinaces.jpg",
+   "k": "Shooter Action iOS Mobile OK Retro"
+  },
+  {
+   "t": "Cat Sudoku Online",
+   "u": "/en/games/cat-sudoku-online",
+   "i": "/assets/capsules/small/cat-sudoku-online.jpg",
+   "k": "Puzzle Browser Free Daily"
+  },
+  {
+   "t": "Vault of Numbers",
+   "u": "/en/games/vault-of-numbers",
+   "i": "/assets/capsules/small/vault-of-numbers.jpg",
+   "k": "Puzzle Browser Free Mobile OK Daily"
+  },
+  {
+   "t": "Bellwater: Last Crossing",
+   "u": "/en/games/bellwater-last-crossing",
+   "i": "/assets/capsules/small/bellwater-last-crossing.jpg",
+   "k": "Puzzle Browser Free Mobile OK"
+  },
+  {
+   "t": "Glow My Tree",
+   "u": "/en/games/glow-my-tree",
+   "i": "/assets/capsules/small/glow-my-tree.jpg",
+   "k": "Dress-up Christmas Browser Free Mobile OK"
+  },
+  {
+   "t": "Imposter by PlayImposter",
+   "u": "/en/games/playimposter",
+   "i": "/assets/capsules/small/playimposter.jpg",
+   "k": "Party Social deduction Online multiplayer Browser Free Mobile OK"
+  },
+  {
+   "t": "Water Sort Puzzle",
+   "u": "/en/games/water-sort-puzzle",
+   "i": "/assets/capsules/small/water-sort-puzzle.jpg",
+   "k": "Puzzle Browser Free Mobile OK"
+  },
+  {
+   "t": "Furikura - Flick Input Typing",
+   "u": "/en/games/furikura",
+   "i": "/assets/capsules/small/furikura.jpg",
+   "k": "Typing Word game Versus Mobile OK"
+  },
+  {
+   "t": "Colorloom",
+   "u": "/en/games/colorloom",
+   "i": "/assets/capsules/small/colorloom.jpg",
+   "k": "Puzzle Color Daily Mobile OK"
+  },
+  {
    "t": "Mio to Gumi no Atelier",
    "u": "/en/games/mio-to-gumi-no-atelier",
    "i": "/assets/capsules/small/mio-to-gumi-no-atelier.jpg",
@@ -903,6 +1983,191 @@
    "k": "Simulation Idle game Digging Dinosaurs iPhone"
   },
   {
+   "t": "Dolphin Cruise!",
+   "u": "/en/games/dolphin-cruise",
+   "i": "/assets/capsules/small/dolphin-cruise.jpg",
+   "k": "Action Dolphin Ocean Speed Short Mobile OK"
+  },
+  {
+   "t": "Drain Shooting",
+   "u": "/en/games/drain-shooting",
+   "i": "/assets/capsules/small/drain-shooting.jpg",
+   "k": "Shooting Absorb Bullet hell Survival Short Browser"
+  },
+  {
+   "t": "Rope Rush 100",
+   "u": "/en/games/rope-rush-100",
+   "i": "/assets/capsules/small/rope-rush-100.jpg",
+   "k": "Action Rope Speed Ranking Short Mobile OK"
+  },
+  {
+   "t": "Paper Fold Perfect",
+   "u": "/en/games/paper-fold-perfect",
+   "i": "/assets/capsules/small/paper-fold-perfect.jpg",
+   "k": "Puzzle Origami Precision scoring Daily Mobile OK No sign-up"
+  },
+  {
+   "t": "Beer Pour Master",
+   "u": "/en/games/beer-pour-master",
+   "i": "/assets/capsules/small/beer-pour-master.jpg",
+   "k": "Puzzle Beer Precision scoring Daily Short No sign-up"
+  },
+  {
+   "t": "Fair Share Slice",
+   "u": "/en/games/fair-share-slice",
+   "i": "/assets/capsules/small/fair-share-slice.jpg",
+   "k": "Puzzle Cake Precision scoring Daily Short No sign-up"
+  },
+  {
+   "t": "VOICE BATTLER SHIRYU",
+   "u": "/en/games/voice-battler-shiryu",
+   "i": "/assets/capsules/small/voice-battler-shiryu.jpg",
+   "k": "Action Voice controls Papercraft Microphone Keyboard OK"
+  },
+  {
+   "t": "Karmi",
+   "u": "/en/games/karmi",
+   "i": "/assets/capsules/small/karmi.jpg",
+   "k": "Simulation RTS Fantasy Online multiplayer Mobile OK"
+  },
+  {
+   "t": "AI Hakoniwa Islands World",
+   "u": "/en/games/ai-hakoniwa-islands",
+   "i": "/assets/capsules/small/ai-hakoniwa-islands.jpg",
+   "k": "Simulation Sandbox Island building Online"
+  },
+  {
+   "t": "KIDO BABEL TOWER",
+   "u": "/en/games/kido-babel-tower",
+   "i": "/assets/capsules/small/kido-babel-tower.jpg",
+   "k": "RPG Robots Raising Auto battle No sign-up"
+  },
+  {
+   "t": "Free Game Assets for Indie Developers: BGM, Sound Effects and Art You Can Use Commercially",
+   "u": "/en/articles/game-dev-free-assets",
+   "k": ""
+  },
+  {
+   "t": "How to Recruit Playtesters for Your Indie Game",
+   "u": "/en/articles/game-playtest-recruitment",
+   "k": ""
+  },
+  {
+   "t": "How to Publish Your Game on unityroom: WebGL Build to Release",
+   "u": "/en/articles/unityroom-publish-guide",
+   "k": ""
+  },
+  {
+   "t": "Indie Game Revenue and Taxes in Japan: The 200,000 Yen Rule",
+   "u": "/en/articles/indie-game-tax-return",
+   "k": ""
+  },
+  {
+   "t": "How to Localize Your Indie Game: English Version Step by Step",
+   "u": "/en/articles/indie-game-localization",
+   "k": ""
+  },
+  {
+   "t": "4 Free Christmas Browser Games: Tree Decorating, Gifts and Snowmen",
+   "u": "/en/articles/christmas-free-browser-games",
+   "k": ""
+  },
+  {
+   "t": "4 Free Two-Player Online Games to Play in Your Browser",
+   "u": "/en/articles/two-player-online-browser-games",
+   "k": ""
+  },
+  {
+   "t": "5 Daily Puzzle Games to Play Free in Your Browser",
+   "u": "/en/articles/daily-puzzle-browser-games",
+   "k": ""
+  },
+  {
+   "t": "5 One-Minute Browser Games to Play Free in Short Breaks",
+   "u": "/en/articles/one-minute-browser-games",
+   "k": ""
+  },
+  {
+   "t": "5 Free Management Simulation Games to Play in Your Browser",
+   "u": "/en/articles/free-management-simulation-browser-games",
+   "k": ""
+  },
+  {
+   "t": "Steam Winter Sale 2026: 9 Indie Game Picks With Sale Prices",
+   "u": "/en/articles/steam-winter-sale-2026-indie-picks",
+   "k": ""
+  },
+  {
+   "t": "Takaratomy Enters Indie Games with New Publishing Label \"ENJOYN GAMES\" — First Three Titles Announced",
+   "u": "/en/articles/takaratomy-enjoyn-games",
+   "k": ""
+  },
+  {
+   "t": "Solo Dev Tamutamu Publishes 50 Free Game Development Diagrams — Design, Balance, UI, Presentation, and Mindset in \"3 Steps\"",
+   "u": "/en/articles/tamutamu-game-dev-diagrams",
+   "k": ""
+  },
+  {
+   "t": "The Game Awards 2026 Indie Winners: Best Independent & Best Debut Indie Games",
+   "u": "/en/articles/tga-2026-indie-awards",
+   "k": ""
+  },
+  {
+   "t": "Shopkeeping, Idle, and Cozy Games Surged on Steam in 2026",
+   "u": "/en/articles/steam-2026-cozy-shop-idler-trend",
+   "k": ""
+  },
+  {
+   "t": "Sandcastle Launches December 15: A Cozy Sandbox on a Sandy Beach by a Solo Dev",
+   "u": "/en/articles/sandcastle-release",
+   "k": ""
+  },
+  {
+   "t": "Steam Winter Sale 2026: Three Things to Do Before It Starts",
+   "u": "/en/articles/steam-winter-sale-2026-guide",
+   "k": ""
+  },
+  {
+   "t": "Steam Next Fest February 2027 Cancelled: Why, What It Means for Devs, and What's Next",
+   "u": "/en/articles/steam-next-fest-february-2027-cancelled",
+   "k": ""
+  },
+  {
+   "t": "How to Publish Your Indie Game on Nintendo Switch: From Registration to Release",
+   "u": "/en/articles/publish-game-on-switch-indie",
+   "k": ""
+  },
+  {
+   "t": "How to Choose Steam Tags: 20 Slots and the First Five",
+   "u": "/en/articles/steam-tags-guide",
+   "k": ""
+  },
+  {
+   "t": "What Is an Indie Game Publisher? How to Find One, Contracts, and a List",
+   "u": "/en/articles/indie-game-publishers",
+   "k": ""
+  },
+  {
+   "t": "How Much Should Your Indie Game Cost on Steam? A Pricing Guide",
+   "u": "/en/articles/steam-pricing-guide",
+   "k": ""
+  },
+  {
+   "t": "MECCHA CHAMELEON Wins 4 at the Golden Joystick Awards 2026 | A Two-Person Japanese Indie Triumph",
+   "u": "/en/articles/meccha-chameleon-golden-joystick-4-crowns",
+   "k": ""
+  },
+  {
+   "t": "How Much Do Indie Games Sell on Average? Median Revenue, Copies, and Distribution",
+   "u": "/en/articles/indie-game-average-sales",
+   "k": ""
+  },
+  {
+   "t": "INDIE Live Expo 2026.12.1 Recap: 'Titanium Court' Takes the Grand Prize, 150+ Indie Games Shown",
+   "u": "/en/articles/indie-live-expo-2026-12-1",
+   "k": ""
+  },
+  {
    "t": "The Game Awards 2026 starts December 11 at 9:30 AM JST | Indie highlights and how to watch",
    "u": "/en/articles/the-game-awards-2026-watch-guide",
    "k": ""
@@ -940,11 +2205,6 @@
   {
    "t": "Indie Games 2027 New Releases: 5 Upcoming Steam Picks",
    "u": "/en/articles/indie-games-2027-new-releases",
-   "k": ""
-  },
-  {
-   "t": "Best Indie Games to Grab in the Steam Winter Sale 2026: 5 Picks",
-   "u": "/en/articles/steam-winter-sale-2026-indie-picks",
    "k": ""
   },
   {

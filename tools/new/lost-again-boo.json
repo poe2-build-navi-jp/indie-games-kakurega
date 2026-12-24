@@ -1,0 +1,136 @@
+{
+ "en": {
+  "author": "Beta Again Studio",
+  "credit": "Images: generated illustrations (not actual gameplay screenshots)",
+  "details": [
+   [
+    "Genre",
+    "Puzzle (sliding puzzle)"
+   ],
+   [
+    "Developer",
+    "Beta Again Studio"
+   ],
+   [
+    "Device",
+    "Browser (demo) / mobile (full version)"
+   ],
+   [
+    "Languages",
+    "Japanese, English and more (browser demo in English and Chinese only)"
+   ],
+   [
+    "Play time",
+    "Not stated"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser demo"
+   ],
+   [
+    "Price",
+    "Free browser demo"
+   ]
+  ],
+  "genre": "Sliding puzzle",
+  "main_alt": "Lost Again, Boo! ghosts sliding at a midnight station illustration",
+  "meta": "Mobile OK · Browser demo in English/Chinese",
+  "notes": "Play time and streaming permission were not stated in the submission, so please check with the developer before streaming. Images are generated illustrations, not actual gameplay screenshots.",
+  "review": [
+   "A cozy sliding puzzle where one swipe moves every ghost together. Choose a direction and every ghost slides that way; line them up to reach the green Rifts.",
+   "There are over 100 stages, with a rainbow star for solving in the fewest moves. The official site offers a free browser demo with the prologue and one puzzle from each of the first five worlds.",
+   "The full mobile game can be switched to Japanese, while the browser demo is in English and Chinese only. The editor has not played it yet."
+  ],
+  "short": "A cozy sliding puzzle where one swipe moves every ghost together. Over 100 stages, aiming for a rainbow star in the fewest moves.",
+  "shot_alts": [
+   "Lost Again, Boo! ghosts heading to green rifts illustration"
+  ],
+  "tags": [
+   "Puzzle",
+   "Browser",
+   "Mobile OK",
+   "Sliding Puzzle"
+  ],
+  "title": "Lost Again, Boo!",
+  "title_alt": ""
+ },
+ "ja": {
+  "author": "Beta Again Studio",
+  "credit": "画像：生成イメージ画（実際のプレイ画面ではありません）",
+  "details": [
+   [
+    "ジャンル",
+    "パズル（スライドパズル）"
+   ],
+   [
+    "作者",
+    "Beta Again Studio"
+   ],
+   [
+    "対応機種",
+    "ブラウザ（体験版）／モバイル（正式版）"
+   ],
+   [
+    "対応言語",
+    "日本語・英語・その他（ブラウザ体験版は英語・中国語のみ）"
+   ],
+   [
+    "プレイ時間",
+    "未記入"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ体験版"
+   ],
+   [
+    "価格",
+    "ブラウザ体験版は無料"
+   ]
+  ],
+  "genre": "スライドパズル",
+  "main_alt": "幽霊、また迷子！ 真夜中の駅で滑る幽霊たちのイメージ画",
+  "meta": "スマホ対応 ・ ブラウザ体験版は英語・中国語",
+  "notes": "プレイ時間と実況・配信の可否は申請に未記入のため、配信前に作者へ確認してください。画像は生成イメージ画で、実際のプレイ画面ではありません。",
+  "review": [
+   "スワイプ1回で全ての幽霊が一緒に動く、ほのぼのスライドパズルです。方向を選ぶと全ての幽霊がその方向へ滑り、緑の裂け目へ導きます。",
+   "100以上のステージがあり、最小手数で虹星を目指せます。公式サイトでは、プロローグと最初の5ワールドから1問ずつ遊べる無料ブラウザ体験版が案内されています。",
+   "正式版モバイルゲームは日本語への切り替えに対応していますが、ブラウザ体験版は英語と中国語のみです。運営はまだプレイしていません。"
+  ],
+  "short": "スワイプ1回で全ての幽霊が一緒に動く、ほのぼのスライドパズル。100以上のステージ、最小手数で虹星を目指します。",
+  "shot_alts": [
+   "幽霊、また迷子！ 緑の裂け目へ向かう幽霊たちのイメージ画"
+  ],
+  "tags": [
+   "パズル",
+   "ブラウザ",
+   "スマホ対応",
+   "スライドパズル"
+  ],
+  "title": "幽霊、また迷子！",
+  "title_alt": "Lost Again, Boo!"
+ },
+ "platform": "Browser demo",
+ "play_url": "https://trial.lostagain.boo",
+ "shelves": [
+  "puzzle"
+ ],
+ "slug": "lost-again-boo",
+ "stat_en": "Browser",
+ "stat_ja": "ブラウザ"
+}

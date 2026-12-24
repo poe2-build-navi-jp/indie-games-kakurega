@@ -1,0 +1,118 @@
+{
+ "slug": "atemasu",
+ "play_url": "https://atemasu.app",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "あてマス！",
+  "title_alt": "",
+  "author": "kkr",
+  "short": "隠れた言葉を五十音表から1文字ずつ開けて当てる対戦ゲーム。22ジャンル・約18,000語、CPUとも友達とも無料で遊べる。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "言葉",
+   "対戦",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "ことば当て対戦",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "あてマス！ イメージ画",
+  "shot_alts": [
+   "あてマス！ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "ことば当て対戦"
+   ],
+   [
+    "作者",
+    "kkr"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "同じお題を相手より先に開けきる、ことば当て対戦ゲームです。五十音表から1文字ずつ開けていき、隠れた言葉を当てます。",
+   "22ジャンル・約18,000語を収録し、CPU対戦やタイムアタック、友達と2〜4人の対戦ができます。アカウント登録なし・無料で、スマホでもPCでも遊べます。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Atemasu!",
+  "title_alt": "",
+  "author": "kkr",
+  "short": "Open letters on a kana grid to guess the hidden word — 22 genres, about 18,000 words, free against CPU or friends.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Words",
+   "Versus",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Word-guessing battle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Atemasu! key art",
+  "shot_alts": [
+   "Atemasu! key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Word-guessing battle"
+   ],
+   [
+    "Developer",
+    "kkr"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Race to reveal the same hidden word first, opening letters one by one on a kana grid.",
+   "22 genres and about 18,000 words, with CPU battles, time attack and 2–4 player matches. No account needed, free on phone and PC."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

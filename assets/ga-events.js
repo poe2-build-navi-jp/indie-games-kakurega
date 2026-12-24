@@ -1,14 +1,8 @@
-// 「遊ぶ」クリック計測: 配信プラットフォームへの外部リンクのクリックで
+// 「遊ぶ」クリック計測: 作品ページの「遊ぶ」ボタン（.play-button）のクリックで
 // GA4 イベント play_click を送る（週間ランキング集計の土台）。
+// 配信先は Steam / App Store / Google Play / 作者サイト等さまざまなので、
+// ホスト名の許可リストではなくボタン自体で判定する。
 (function () {
-  var PLATFORM_HOSTS = ['itch.io', 'unityroom.com', 'novelgame.jp'];
-
-  function isPlatformHost(host) {
-    return PLATFORM_HOSTS.some(function (h) {
-      return host === h || host.slice(-(h.length + 1)) === '.' + h;
-    });
-  }
-
   // 作品スラッグはページのパス（/games/<slug>...）から取る。
   function pageGameSlug() {
     var m = location.pathname.match(/\/games\/([^\/.]+)/);
@@ -16,7 +10,7 @@
   }
 
   document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    var a = e.target && e.target.closest ? e.target.closest('a.play-button[href]') : null;
     if (!a) return;
     var url;
     try {
@@ -24,7 +18,6 @@
     } catch (err) {
       return;
     }
-    if (!isPlatformHost(url.hostname)) return;
     if (typeof window.gtag !== 'function') return;
     window.gtag('event', 'play_click', {
       link_url: url.href,

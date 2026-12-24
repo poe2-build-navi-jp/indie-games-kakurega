@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Publish Your Game on unityroom: WebGL Build to Release | Indie Games Kakurega</title>
+<meta name="description" content="Step-by-step guide to posting a Unity browser game on unityroom: WebGL build settings, game registration, upload, visibility options, and tips to get played.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="How to Publish Your Game on unityroom: WebGL Build to Release">
+<meta property="og:description" content="Step-by-step guide to posting a Unity browser game on unityroom: WebGL build settings, game registration, upload, visibility options, and tips to get played.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Publish Your Game on unityroom: WebGL Build to Release",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to Publish Your Game on unityroom: WebGL Build to Release",
+   "description": "Step-by-step guide to posting a Unity browser game on unityroom: WebGL build settings, game registration, upload, visibility options, and tips to get played.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-24"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is posting on unityroom free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Upload a WebGL build and publish without review."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can people play unityroom games on phones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They run in the browser, but controls depend on the game. Note touch support in the description."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="Indie Games Kakurega - New Articles" href="https://indie-games-kakurega.pages.dev/en/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/unityroom-publish-guide">日本語</a> / <a href="/en/articles/unityroom-publish-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/simulation/">Simulation</a>
+<a href="/en/rpg/">RPG</a><a href="/en/action/">Action</a><a href="/en/puzzle/">Puzzle</a><a href="/en/shooting/">Shooting</a><a href="/en/roguelike/">Roguelike</a><a href="/en/card/">Card Games</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games &amp; articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+  <p class="breadcrumb"><a href="/en/">Home</a> &gt; <a href="/en/articles/">Game Media</a> &gt; How to Publish Your Game on unityroom: WebGL Build to Release</p>
+  <article class="prose">
+    <h1>How to Publish Your Game on unityroom: WebGL Build to Release</h1>
+    <p class="article-date"><time datetime="2026-12-24">December 24, 2026</time></p>
+<p>unityroom is a free site for publishing Unity browser games. Prepare a WebGL build, fill in the basic and WebGL settings, upload, and you can publish without review. It also hosts the popular one-week game jam.</p>
+<h2>Steps to publish</h2>
+<h3>1. Build for WebGL in Unity</h3><p>Switch the platform to WebGL (called Web in newer Unity). If the module is missing, add it from Unity Hub. Gzip compression is a safe choice.</p>
+<h3>2. Register the game</h3><p>Log in and register the title, game ID, description and expected play time. The game ID becomes part of the URL, so keep it short.</p>
+<h3>3. Enter WebGL settings</h3><p>Set the Unity version, display size and controls. The version must match your project exactly or the game will not start. 960x540 is standard.</p>
+<h3>4. Upload the build</h3><p>Upload the build folder and confirm completion. Re-uploading to the same game ID updates the game.</p>
+<h3>5. Choose visibility</h3><p>Public listing appears in lists and search. Limited visibility, where only people with the URL can play, suits prototypes and class submissions.</p>
+<h2>Getting played</h2>
+<ul><li>Say what the game is in the first line</li><li>State the play time honestly; shorter gets more tries</li><li>Join events such as the one-week game jam</li><li>Share the link and turn it into <a href="/en/articles/game-playtest-recruitment">playtest recruitment</a></li></ul>
+<p>Compare options in <a href="/en/articles/choose-where-to-publish-game">choosing where to publish</a> and <a href="/en/articles/publish-game-on-itch-io">publishing on itch.io</a>.</p>
+<h2>FAQ</h2><h3>Is posting on unityroom free?</h3><p>Yes. Upload a WebGL build and publish without review.</p><h3>Can people play unityroom games on phones?</h3><p>They run in the browser, but controls depend on the game. Note touch support in the description.</p>
+        <!-- internal-links:start -->
+    <h2>Related articles</h2>
+    <ul>
+      <li><a href="/en/articles/godot-indie-dev">How to Make Indie Games with Godot: Build Small and Publish with a Free Engine</a></li>
+      <li><a href="/en/articles/publish-game-on-switch-indie">How to Publish Your Indie Game on Nintendo Switch: From Registration to Release</a></li>
+      <li><a href="/en/articles/where-to-publish-indie-games">Where to Publish Your Indie Game: Browser Platforms Compared</a></li>
+      <li><a href="/en/articles/steam-release-review-changes">Steam Changes Its Release Review: Minimum System Requirements Required, Build Reviews Take Up to 12 Business Days</a></li>
+      <li><a href="/en/articles/indie-sandbox-recommendations">Best Indie Sandbox Games: 5 Picks to Dig, Build and Grow</a></li>
+    </ul>
+    <h2>Keep exploring</h2>
+    <ul>
+      <li><a href="/en/games/sunahori">Sunahori: Beach Treasure Hunting Idle Game</a></li>
+      <li><a href="/en/games/dolphin-cruise">Dolphin Cruise!</a></li>
+      <li><a href="/en/games/drain-shooting">Drain Shooting</a></li>
+      <li><a href="/en/ranking/">Weekly Ranking</a></li>
+      <li><a href="/en/articles/">Game Media</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta"><p><a href="/en/">Find games (top page) →</a></p><p><a href="/en/submit">Made a game? Submit it for listing →</a></p></div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/articles/unityroom-publish-guide">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

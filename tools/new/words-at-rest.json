@@ -1,0 +1,118 @@
+{
+ "slug": "words-at-rest",
+ "play_url": "https://wordsatrest.com/daily/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "Words at Rest",
+  "title_alt": "",
+  "author": "Reggie Jia",
+  "short": "毎日更新の無料ワードサーチ。制限時間も登録もなく、ゆっくり言葉探しができるブラウザパズル。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "ワードサーチ",
+   "パズル",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "ワードサーチ",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "Words at Rest イメージ画",
+  "shot_alts": [
+   "Words at Rest イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "ワードサーチ"
+   ],
+   [
+    "作者",
+    "Reggie Jia"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "英語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "盤面に隠れた言葉を探すワードサーチで、毎日新しいお題が用意されます。制限時間はなく、自分のペースでゆっくり遊べます。",
+   "テーマ別のパズルや過去のお題のアーカイブ、大判表示や印刷用ページもあります。登録もダウンロードも不要です。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Words at Rest",
+  "title_alt": "",
+  "author": "Reggie Jia",
+  "short": "A free daily word search with no timer, download or sign-up — an unhurried browser puzzle.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Word search",
+   "Puzzle",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Word search",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Words at Rest key art",
+  "shot_alts": [
+   "Words at Rest key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Word search"
+   ],
+   [
+    "Developer",
+    "Reggie Jia"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "English"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Find hidden words in a daily word-search puzzle with no timer, so you can play at your own pace.",
+   "Themed puzzles, an archive of past dailies, large-print and printable pages are also available. No sign-up or download needed."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発ゲームで収益が出た時の確定申告をまとめました。副業20万円ルールの数え方、住民税の申告、雑所得と事業所得の違い、経費と記録の残し方を解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-tax-return">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点">
+<meta property="og:description" content="個人開発ゲームで収益が出た時の確定申告をまとめました。副業20万円ルールの数え方、住民税の申告、雑所得と事業所得の違い、経費と記録の残し方を解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-tax-return.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点",
+   "description": "個人開発ゲームで収益が出た時の確定申告をまとめました。副業20万円ルールの数え方、住民税の申告、雑所得と事業所得の違い、経費と記録の残し方を解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-tax-return.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-24"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ゲーム収益が20万円以下なら何もしなくてよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "所得税の確定申告は原則不要ですが、住民税の申告は必要です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Steamの売上はどう記録すればよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "月ごとの売上明細を保存し、経費の領収書とあわせて所得を計算できる形にしておくのが基本です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-tax-return">日本語</a> / <a href="/en/articles/indie-game-tax-return">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点</p>
+  <article class="prose">
+    <h1>個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点</h1>
+    <p class="article-date"><time datetime="2026-12-24">2026年12月24日</time></p>
+<p>会社員が個人開発ゲームで得た所得は、給与・退職所得以外の所得の合計が20万円を超えると、原則として所得税の確定申告が必要です。20万円以下でも住民税の申告は別に必要です。ここを混同するのが一番多い誤解です。</p>
+<h2>20万円ルールの正しい数え方</h2>
+<ul><li>20万円は売上ではなく、収入から経費を引いた「所得」で数える</li><li>ゲーム収益だけでなく、他の副業所得も合計する</li><li>医療費控除などで確定申告をする場合は、20万円以下の所得も申告書に含める</li><li>給与収入が2,000万円を超える場合など、例外もある</li></ul>
+<h2>住民税は20万円以下でも申告が必要</h2>
+<p>20万円ルールは所得税だけの話です。副業所得がある場合、所得税の確定申告をしない年でも、住んでいる市区町村へ住民税の申告が必要です。期限は原則3月15日です。</p>
+<h2>雑所得と事業所得の違い</h2>
+<p>個人開発の収益は、規模と継続性によって雑所得か事業所得かが分かれます。帳簿を付けていない場合は原則として雑所得と扱われます。事業所得になれば青色申告の控除など使える制度が増えますが、開業届や帳簿の保存が前提です。</p>
+<h2>経費にできるもの・記録の残し方</h2>
+<table><thead><tr><th>項目</th><th>例</th></tr></thead><tbody>
+<tr><td>手数料</td><td>Steam Direct登録料、ストア手数料</td></tr>
+<tr><td>素材・外注</td><td>有料素材、イラスト・音楽の依頼費</td></tr>
+<tr><td>ツール</td><td>エンジンやソフトの利用料</td></tr>
+<tr><td>通信・機材</td><td>開発に使った割合分のみ</td></tr>
+</tbody></table>
+<ul><li>売上明細（Steamやitch.ioのレポート）を月ごとに保存する</li><li>経費の領収書と、開発に使った割合のメモを残す</li><li>入金口座を分けると集計が楽になる</li></ul>
+<p>この記事は一般的な情報の整理です。個別の判断は税務署や税理士に確認してください。収益化の設計自体は<a href="/articles/indie-game-revenue">個人開発ゲームで稼ぐ方法</a>と<a href="/articles/indie-game-monetization-strategy">収益化の設計</a>をどうぞ。</p>
+<h2>よくある質問</h2><h3>ゲーム収益が20万円以下なら何もしなくてよいですか？</h3><p>所得税の確定申告は原則不要ですが、住民税の申告は必要です。</p><h3>Steamの売上はどう記録すればよいですか？</h3><p>月ごとの売上明細を保存し、経費の領収書とあわせて所得を計算できる形にしておくのが基本です。</p>
+        <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/ai-indie-game-dev">AIを使った個人ゲーム開発｜工程別の活用法と注意点まとめ</a></li>
+      <li><a href="/articles/steam-2027-schedule">Steam セール・フェス 2027 日程一覧｜上半期（1〜7月）の確定スケジュール</a></li>
+      <li><a href="/articles/game-crowdfunding-promotion">ゲームのクラウドファンディングで宣伝する方法｜支援を集める進め方と注意点</a></li>
+      <li><a href="/articles/indie-game-dev-timeline">個人開発ゲームの開発期間｜規模別の目安とスケジュールの立て方</a></li>
+      <li><a href="/articles/indie-game-dev-for-beginners">個人開発ゲーム初心者の最初の一本の選び方｜ジャンル・規模・ツールの判断軸</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/games/playimposter">インポスターゲーム オンライン（PlayImposter）（Imposter by PlayImposter）</a></li>
+      <li><a href="/games/water-sort-puzzle">Water Sort Puzzle</a></li>
+      <li><a href="/games/furikura">フリクラ - フリック入力タイピング</a></li>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta"><p><a href="/">ゲームを探す（トップページ）→</a></p><p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p></div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/indie-game-tax-return">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

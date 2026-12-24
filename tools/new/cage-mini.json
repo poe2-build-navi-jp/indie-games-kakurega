@@ -1,0 +1,140 @@
+{
+ "en": {
+  "author": "CAGE",
+  "credit": "Images: generated illustrations (not actual gameplay screenshots)",
+  "details": [
+   [
+    "Genre",
+    "Escape & mystery (deduction)"
+   ],
+   [
+    "Developer",
+    "CAGE"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Play time",
+    "10-20 minutes per case"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "genre": "Short mystery deduction game",
+  "main_alt": "CAGE mini evidence documents and phone illustration",
+  "meta": "Mobile OK · 10-20 min per case",
+  "notes": "Streaming permission was not stated in the submission, so please check with the developer before streaming. The game is in Japanese. Images are generated illustrations, not actual gameplay screenshots.",
+  "review": [
+   "A free short mystery game you can play in your phone browser. Read the evidence and cross-check the contradictions between times, records and testimonies to reach the truth yourself — there are no hints and no multiple-choice safety net.",
+   "Each case takes 10 to 20 minutes for one player. It is made as an entry point to CAGE, a full-scale print-and-play mystery game.",
+   "The editor has not played it yet."
+  ],
+  "short": "A free short mystery game in your phone browser. Cross-check evidence, times and testimonies to reach the truth with no hints.",
+  "shot_alts": [
+   "CAGE mini cross-checking documents illustration"
+  ],
+  "tags": [
+   "Mystery",
+   "Deduction",
+   "Browser",
+   "Free",
+   "Mobile OK",
+   "Short"
+  ],
+  "title": "CAGE mini",
+  "title_alt": ""
+ },
+ "ja": {
+  "author": "CAGE",
+  "credit": "画像：生成イメージ画（実際のプレイ画面ではありません）",
+  "details": [
+   [
+    "ジャンル",
+    "脱出・謎解き（推理）"
+   ],
+   [
+    "作者",
+    "CAGE"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "プレイ時間",
+    "1作10〜20分"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "genre": "短編推理ゲーム",
+  "main_alt": "CAGE mini 証拠資料とスマホのイメージ画",
+  "meta": "スマホ対応 ・ 1作10〜20分",
+  "notes": "実況・配信の可否は申請に未記入のため、配信前に作者へ確認してください。画像は生成イメージ画で、実際のプレイ画面ではありません。",
+  "review": [
+   "スマホのブラウザで遊べる無料の短編推理ゲームです。証拠資料を読み、時刻・記録・証言の食い違いを照合して、自分で真相にたどり着く設計で、ヒントや選択肢の救済はありません。",
+   "1作10〜20分、1人用です。印刷して遊ぶ本格推理ゲーム「CAGE」の入口として作られています。",
+   "運営はまだプレイしていません。"
+  ],
+  "short": "スマホのブラウザで遊べる無料の短編推理ゲーム。証拠資料の食い違いを照合し、ヒントなしで真相にたどり着きます。",
+  "shot_alts": [
+   "CAGE mini 資料を照合するイメージ画"
+  ],
+  "tags": [
+   "謎解き",
+   "推理",
+   "ブラウザ",
+   "無料",
+   "スマホ対応",
+   "短編"
+  ],
+  "title": "CAGE mini",
+  "title_alt": ""
+ },
+ "platform": "Browser",
+ "play_url": "https://cagemini.netlify.app/?utm_source=kakurega&utm_medium=referral&utm_campaign=mini_free",
+ "shelves": [
+  "escape"
+ ],
+ "slug": "cage-mini",
+ "stat_en": "Browser",
+ "stat_ja": "ブラウザ"
+}

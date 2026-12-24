@@ -1,0 +1,118 @@
+{
+ "slug": "brixy",
+ "play_url": "https://play.google.com/store/apps/details?id=com.aistudio.brixy.kwxyzq",
+ "platform": "Google Play",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "Google Play",
+ "stat_en": "Google Play",
+ "ja": {
+  "title": "Brixy",
+  "author": "MANOO TECH",
+  "short": "Android向けの無料マッチ3パズル。カラフルな盤面でコンボをつなぎ、ブースターで進めていく短時間向け作品。",
+  "meta": "Android ・ 無料",
+  "tags": [
+   "マッチ3",
+   "パズル",
+   "Android",
+   "無料"
+  ],
+  "genre": "マッチ3パズル",
+  "details": [
+   [
+    "ジャンル",
+    "マッチ3パズル"
+   ],
+   [
+    "作者",
+    "MANOO TECH"
+   ],
+   [
+    "対応機種",
+    "Android"
+   ],
+   [
+    "対応言語",
+    "英語・アラビア語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "Google Play"
+   ],
+   [
+    "価格",
+    "無料（広告・アプリ内購入あり）"
+   ]
+  ],
+  "review": [
+   "同じ色を3つ以上そろえて消していく、Android向けのマッチ3パズルです。暗めの画面で盤面が見やすく、短い時間で遊べる作りになっています。",
+   "ハンマーやロケットなどのブースターやデイリーのラッキーホイールがあり、レベルマップを進めていきます。無料で遊べますが、広告とアプリ内購入があります。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "title_alt": "",
+  "main_alt": "Brixy イメージ画",
+  "shot_alts": [
+   "Brixy イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Brixy",
+  "author": "MANOO TECH",
+  "short": "A free Android match-3 puzzle with colorful boards, combos and boosters, made for short sessions.",
+  "meta": "Android · Free",
+  "tags": [
+   "Match-3",
+   "Puzzle",
+   "Android",
+   "Free"
+  ],
+  "genre": "Match-3 puzzle",
+  "details": [
+   [
+    "Genre",
+    "Match-3 puzzle"
+   ],
+   [
+    "Developer",
+    "MANOO TECH"
+   ],
+   [
+    "Device",
+    "Android"
+   ],
+   [
+    "Languages",
+    "English, Arabic"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "Google Play"
+   ],
+   [
+    "Price",
+    "Free (ads and in-app purchases)"
+   ]
+  ],
+  "review": [
+   "Swap tiles to line up three or more of a kind in this Android match-3 puzzle, with readable boards on a dark interface.",
+   "Boosters such as hammers and rockets, a daily lucky wheel and a level map keep short sessions moving. Free with ads and in-app purchases."
+  ],
+  "notes": "Streaming permission: no answer given in the submission.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Brixy key art",
+  "shot_alts": [
+   "Brixy key art (subtitle)"
+  ]
+ }
+}

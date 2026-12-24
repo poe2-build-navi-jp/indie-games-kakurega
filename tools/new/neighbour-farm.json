@@ -1,0 +1,120 @@
+{
+ "slug": "neighbour-farm",
+ "play_url": "https://neighbourfarm.com",
+ "platform": "neighbourfarm.com",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "Neighbour Farm",
+  "title_alt": "",
+  "author": "Neighbour Farm チーム",
+  "short": "友だちとそれぞれ農場を持ち、作物や注文、共同プロジェクトで進める協力型の農場経営ゲーム。",
+  "meta": "ブラウザ ・ 無料（登録必要） ・ スマホ対応",
+  "tags": [
+   "シミュレーション",
+   "ブラウザ",
+   "無料",
+   "協力",
+   "スマホ対応"
+  ],
+  "genre": "農場経営シミュレーション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "Neighbour Farm イメージ画",
+  "shot_alts": [
+   "Neighbour Farm イメージ画（農場）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "農場経営シミュレーション"
+   ],
+   [
+    "作者",
+    "Neighbour Farm チーム"
+   ],
+   [
+    "対応機種",
+    "ブラウザ・スマホ／PC"
+   ],
+   [
+    "対応言語",
+    "日本語・英語ほか20言語"
+   ],
+   [
+    "実況・配信",
+    "不可"
+   ],
+   [
+    "配信",
+    "neighbourfarm.com"
+   ],
+   [
+    "価格",
+    "無料（アカウント登録必要、任意の有料パス／コイン購入あり）"
+   ]
+  ],
+  "review": [
+   "自分と友だちがそれぞれ農場を持ち、作物を育てて注文に応えたり、共同プロジェクトを進めたりする継続プレイ型の農場経営です。",
+   "無料で遊べますがアカウント登録が必要です。任意の有料パスやコイン購入もあります。日本語を含む20言語に対応し、スマホでも遊べます。"
+  ],
+  "notes": "実況・配信は不可です。紹介投稿でのメンションも不可と申請されています。"
+ },
+ "en": {
+  "title": "Neighbour Farm",
+  "title_alt": "",
+  "author": "Neighbour Farm team",
+  "short": "Run your own farm alongside a friend, growing crops, filling orders and tackling shared projects together.",
+  "meta": "Browser · Free (account required) · Mobile OK",
+  "tags": [
+   "Simulation",
+   "Browser",
+   "Free",
+   "Co-op",
+   "Mobile OK"
+  ],
+  "genre": "Farming simulation",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Neighbour Farm key art",
+  "shot_alts": [
+   "Neighbour Farm key art (farm)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Farming simulation"
+   ],
+   [
+    "Developer",
+    "Neighbour Farm team"
+   ],
+   [
+    "Device",
+    "Browser, mobile and desktop"
+   ],
+   [
+    "Languages",
+    "20 languages including Japanese and English"
+   ],
+   [
+    "Streaming",
+    "Not allowed"
+   ],
+   [
+    "Platform",
+    "neighbourfarm.com"
+   ],
+   [
+    "Price",
+    "Free (account required; optional paid pass and coins)"
+   ]
+  ],
+  "review": [
+   "You and a friend each run a farm, growing crops, filling orders and working on shared projects in this ongoing farming game.",
+   "It is free to play but requires an account, with an optional paid pass and coin purchases. The interface supports 20 languages including Japanese, on mobile and desktop."
+  ],
+  "notes": "Streaming is not allowed, and mentions in introduction posts were declined in the submission."
+ }
+}

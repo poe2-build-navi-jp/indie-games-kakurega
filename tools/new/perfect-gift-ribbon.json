@@ -1,0 +1,118 @@
+{
+ "slug": "perfect-gift-ribbon",
+ "play_url": "https://yuru-seimitsu.itch.io/perfect-gift-ribbon",
+ "platform": "itch.io",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "itch.io",
+ "stat_en": "itch.io",
+ "ja": {
+  "title": "プレゼントリボン結び",
+  "author": "yuru-seimitsu",
+  "short": "リボンの両端を引いて点線の輪に合わせる精密採点ゲーム。1回1分、3箱1セット。",
+  "meta": "itch.io ・ 無料 ・ パズル",
+  "tags": [
+   "パズル",
+   "無料",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "精密採点パズル",
+  "review": [
+   "プレゼント箱のリボンの両端を外へ引いて、点線の輪に合わせるだけのゲームです。引きが弱いと輪が垂れ、強すぎると箱が潰れます。",
+   "締まり50点・対称30点・箱の無事20点で採点され、称号を図鑑に集められます。今日のお題つき、1回1分です。"
+  ],
+  "notes": "itch.ioで無料・登録不要（2026-12-23確認）。スマホ・PC両対応、日英切替あり。実況・配信の可否は申請で未回答のため、配信前に公式案内をご確認ください。",
+  "title_alt": "",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "プレゼントリボン結び イメージ画",
+  "shot_alts": [
+   "プレゼントリボン結び イメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "精密採点パズル"
+   ],
+   [
+    "作者",
+    "yuru-seimitsu"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "申請で未回答"
+   ],
+   [
+    "配信",
+    "itch.io"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Perfect Gift Ribbon",
+  "author": "yuru-seimitsu",
+  "short": "Pull both ribbon ends to match the dashed loops. One minute, three boxes per game.",
+  "meta": "itch.io · Free · Puzzle",
+  "tags": [
+   "Puzzle",
+   "Free",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "Precision scoring puzzle",
+  "review": [
+   "Pull both ends of a gift ribbon outward and match the dashed loops. Too weak and they droop; too strong and the box crushes.",
+   "Scored on tightness, symmetry and box safety, with collectible titles and a daily theme. One minute per game."
+  ],
+  "notes": "Free on itch.io, no sign-up (checked 2026-12-23). Mobile and desktop, Japanese/English UI. Streaming permission was not stated; check official guidance first.",
+  "title_alt": "",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Perfect Gift Ribbon key art",
+  "shot_alts": [
+   "Perfect Gift Ribbon key art"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Precision scoring puzzle"
+   ],
+   [
+    "Developer",
+    "yuru-seimitsu"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated in application"
+   ],
+   [
+    "Platform",
+    "itch.io"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ]
+ }
+}

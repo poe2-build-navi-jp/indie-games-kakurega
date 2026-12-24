@@ -1,0 +1,118 @@
+{
+ "slug": "dicestory-slingshot-dice",
+ "play_url": "https://apps.apple.com/us/app/dicestory-slingshot-dice/id6821564561",
+ "platform": "App Store",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "App Store",
+ "stat_en": "App Store",
+ "ja": {
+  "title": "Dicestory: Slingshot Dice",
+  "title_alt": "",
+  "author": "Minjae Kim",
+  "short": "引いて狙って、相手の高得点ダイスを盤面から弾き落とすiPhone向け物理ダイスバトル。ストーリー、リーグ、最大4人の友達対戦あり。",
+  "meta": "iPhone ・ 無料",
+  "tags": [
+   "ダイス",
+   "物理",
+   "iOS",
+   "対戦"
+  ],
+  "genre": "物理ダイスバトル",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "Dicestory: Slingshot Dice イメージ画",
+  "shot_alts": [
+   "Dicestory: Slingshot Dice イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "物理ダイスバトル"
+   ],
+   [
+    "作者",
+    "Minjae Kim"
+   ],
+   [
+    "対応機種",
+    "iPhone"
+   ],
+   [
+    "対応言語",
+    "英語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "App Store"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "ダイスを引いて放ち、相手の高得点ダイスを盤面の外へ弾き落とす、物理演算を使ったiPhone向けダイスバトルです。狙いと力加減で盤面が大きく変わります。",
+   "ストーリーモードは4種、6段階のリーグやトーナメント、最大4人の友達対戦が用意されています。強制広告なしと案内されており、無料で始められます。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Dicestory: Slingshot Dice",
+  "title_alt": "",
+  "author": "Minjae Kim",
+  "short": "Pull, aim and knock rival high-scoring dice off the board in this iPhone physics dice battle, with story modes, leagues and up to 4-player friend matches.",
+  "meta": "iPhone · Free",
+  "tags": [
+   "Dice",
+   "Physics",
+   "iOS",
+   "Multiplayer"
+  ],
+  "genre": "Physics dice battle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Dicestory: Slingshot Dice key art",
+  "shot_alts": [
+   "Dicestory: Slingshot Dice key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Physics dice battle"
+   ],
+   [
+    "Developer",
+    "Minjae Kim"
+   ],
+   [
+    "Device",
+    "iPhone"
+   ],
+   [
+    "Languages",
+    "English"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "App Store"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Slingshot your dice to knock rival high-scoring dice off the board in this physics-based iPhone dice battle, where aim and power change everything.",
+   "Four story modes, six-tier leagues, tournaments and up to 4-player friend matches are included, with zero forced ads. Free to start."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "market-jam",
+ "play_url": "https://market-jam.ravideliyahu.com/?lang=ja&mj=kakurega&utm_source=kakurega&utm_medium=referral",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "Market Jam",
+  "title_alt": "",
+  "author": "Market Jam",
+  "short": "列の先頭の箱をタップして注文品をそろえる。待機トレイ3枠を埋めない順番が勝負の無料パズル。",
+  "meta": "ブラウザ ・ 無料 ・ パズル",
+  "tags": [
+   "パズル",
+   "無料",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "仕分けパズル",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "Market Jam イメージ画",
+  "shot_alts": [
+   "Market Jam イメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "仕分けパズル"
+   ],
+   [
+    "作者",
+    "Market Jam"
+   ],
+   [
+    "対応言語",
+    "日本語ほか"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "申請で未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "列の先頭にある箱をタップすると中身が現れ、注文に必要な品はそのまま届きます。注文外の品は待機トレイの3枠を埋めていくため、奥の品を取りに行く順番を先に考える必要があります。",
+   "空腹のブタや、コショウ好きのドラゴンがポップコーンを作る場面など、注文の終盤には短い仕掛けも用意されています。ダウンロードやアカウントなしでブラウザから遊べます。"
+  ],
+  "notes": "無料・ブラウザでプレイ可能（公式ページ、2026-12-23確認）。実況・配信の可否は申請で未回答のため、配信前に公式案内をご確認ください。"
+ },
+ "en": {
+  "title": "Market Jam",
+  "title_alt": "",
+  "author": "Market Jam",
+  "short": "Tap the front crate in a column to fill orders. Plan your moves so the three waiting slots never fill up.",
+  "meta": "Browser · Free · Puzzle",
+  "tags": [
+   "Puzzle",
+   "Free",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "Sorting puzzle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Market Jam key art",
+  "shot_alts": [
+   "Market Jam key art"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Sorting puzzle"
+   ],
+   [
+    "Developer",
+    "Market Jam"
+   ],
+   [
+    "Languages",
+    "Japanese and more"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated in application"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Tap the crate at the front of a column to reveal goods. Items the current order needs are delivered at once, while everything else takes one of three waiting slots, so the order of your moves matters.",
+   "Short set pieces near the end of an order include a hungry pig and a pepper-loving dragon making popcorn. It plays in a browser with no download or account."
+  ],
+  "notes": "Free in a browser (official page, checked 2026-12-23). Streaming permission was not stated in the application; check the official guidance before streaming."
+ }
+}

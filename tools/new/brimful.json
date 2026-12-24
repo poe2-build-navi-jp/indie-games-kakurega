@@ -1,0 +1,38 @@
+{
+ "slug":"brimful",
+ "play_url":"https://yuru-seimitsu.itch.io/brimful",
+ "platform":"itch.io",
+ "shelves":["puzzle"],
+ "stat_ja":"itch.io",
+ "stat_en":"itch.io",
+ "ja":{
+  "title":"表面張力 Brimful",
+  "title_alt":"",
+  "author":"ゆる精密",
+  "short":"タンブラーの縁を超えて水をぷっくり盛り上げる精密採点パズル。流量を調整し、こぼれる前に止めるギリギリの駆け引きが楽しめます。",
+  "meta":"itch.io ・ 無料 ・ 約1分",
+  "tags":["パズル","精密採点","ブラウザ","無料","短編"],
+  "genre":"精密採点パズル",
+  "credit":"画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt":"表面張力 Brimful イメージ画",
+  "shot_alts":["表面張力 Brimful イメージ画（タンブラー）"],
+  "details":[["ジャンル","精密採点パズル"],["作者","ゆる精密"],["対応機種","ブラウザ（itch.io）"],["対応言語","日本語・英語"],["実況・配信","未回答"],["配信","itch.io"],["価格","無料"],["生成AI利用","AI制作・人間レビュー（作者ページに明記）"]],
+  "review":["空のタンブラーに水を注ぎ、縁を超えて表面が盛り上がる状態を目指す精密採点ゲームです。スライドバーで流量を調整し、こぼれる前に止めます。","勢いよく注ぐほど水面が波立ち、止めた後も揺れ続けます。3杯1セットで1回約1分、無料・登録不要、日英切替があります。"],
+  "notes":"実況・配信可否は申請で未回答です。作者ページにはAI制作・人間レビューと明記されています。"
+ },
+ "en":{
+  "title":"Brimful",
+  "title_alt":"表面張力",
+  "author":"yuru-seimitsu",
+  "short":"A precision puzzle about filling a tumbler until the water bulges above the rim. Control the flow and stop before it spills.",
+  "meta":"itch.io · Free · About 1 min",
+  "tags":["Puzzle","Precision","Browser","Free","Short"],
+  "genre":"Precision puzzle",
+  "credit":"Images: key art created for this listing (not official screenshots)",
+  "main_alt":"Brimful key art",
+  "shot_alts":["Brimful key art (tumbler)"],
+  "details":[["Genre","Precision puzzle"],["Developer","yuru-seimitsu"],["Device","Browser (itch.io)"],["Languages","Japanese and English"],["Streaming","No answer given"],["Platform","itch.io"],["Price","Free"],["AI use","Made with AI, reviewed by a human (stated on the game page)"]],
+  "review":["Pour water into an empty tumbler and try to make the surface bulge above the rim. Adjust the flow with a slider and stop before it spills.","Pouring harder makes bigger waves, and the surface keeps wobbling after you stop. Three cups take about a minute, free with no sign-up, in Japanese or English."],
+  "notes":"Streaming permission: no answer given in the submission. The game page states it was made with AI and reviewed by a human."
+ }
+}

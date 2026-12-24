@@ -6,7 +6,77 @@
 <description>New articles about indie games by solo developers</description>
 <language>en</language>
 <atom:link href="https://indie-games-kakurega.pages.dev/en/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 15 Dec 2026 00:39:05 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:31:12 +0900</lastBuildDate>
+<item>
+<title>How to Publish Your Game on unityroom: WebGL Build to Release</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Step-by-step guide to posting a Unity browser game on unityroom: WebGL build settings, game registration, upload, visibility options, and tips to get played.</description>
+</item>
+<item>
+<title>4 Free Two-Player Online Games to Play in Your Browser</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/two-player-online-browser-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/two-player-online-browser-games</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Four free two-player online games that run in a browser: a 1v1 quiz duel, a word-guessing duel, a five-card deck battler, and a trump card arena, based on public listing information.</description>
+</item>
+<item>
+<title>5 One-Minute Browser Games to Play Free in Short Breaks</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/one-minute-browser-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/one-minute-browser-games</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Five free browser games that finish a round in about a minute: ribbon tying, balloon merging, a 60-second dodge game, a reflex test, and a quit-while-ahead game, based on public listings.</description>
+</item>
+<item>
+<title>Indie Game Revenue and Taxes in Japan: The 200,000 Yen Rule</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/indie-game-tax-return</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/indie-game-tax-return</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Tax basics for Japanese indie developers with game revenue: how the 200,000 yen side-income rule works, resident tax filing, income categories, expenses and records.</description>
+</item>
+<item>
+<title>How to Localize Your Indie Game: English Version Step by Step</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/indie-game-localization</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/indie-game-localization</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Localization steps for indie developers: externalizing text, layout headroom, commissioning translation, localizing the store page, and common mistakes to avoid.</description>
+</item>
+<item>
+<title>How to Recruit Playtesters for Your Indie Game</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/game-playtest-recruitment</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/game-playtest-recruitment</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>How indie developers can recruit playtesters: where to post, what to write in the call, questions that get useful feedback, and fixes when nobody signs up.</description>
+</item>
+<item>
+<title>Free Game Assets for Indie Developers: BGM, Sound Effects and Art You Can Use Commercially</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/game-dev-free-assets</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/game-dev-free-assets</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Free asset sites for game development by category — BGM, sound effects, art and fonts — with commercial-use and credit conditions, plus the three license points to always check.</description>
+</item>
+<item>
+<title>5 Free Management Simulation Games to Play in Your Browser</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/free-management-simulation-browser-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/free-management-simulation-browser-games</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Five free management simulation games: running a company across generations, a 30-day cafe, morning-market buying, a price war with the shop next door, and building management, based on public listings.</description>
+</item>
+<item>
+<title>5 Daily Puzzle Games to Play Free in Your Browser</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/daily-puzzle-browser-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/daily-puzzle-browser-games</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Five free daily puzzle games with fresh problems every day: a daily board puzzle, a cat logic puzzle, a code-breaking dial puzzle, a word search, and an English quiz, based on public listings.</description>
+</item>
+<item>
+<title>4 Free Christmas Browser Games: Tree Decorating, Gifts and Snowmen</title>
+<link>https://indie-games-kakurega.pages.dev/en/articles/christmas-free-browser-games</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/christmas-free-browser-games</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<description>Four free Christmas browser games you can open right away: decorating a 3D tree, tying gift ribbons, building snowmen, and a snowy action game, based on public listing information.</description>
+</item>
 <item>
 <title>Takaratomy Enters Indie Games with New Publishing Label "ENJOYN GAMES" — First Three Titles Announced</title>
 <link>https://indie-games-kakurega.pages.dev/en/articles/takaratomy-enjoyn-games</link>
@@ -148,11 +218,11 @@
 <description>Five indie games starring cats: Mewgenics (nominated at The Game Awards 2026), Stray, Little Kitty, Big City, Cat Quest III and Cats are Liquid - A Better Place, with release dates and Japanese support checked on Steam.</description>
 </item>
 <item>
-<title>Best Indie Games to Grab in the Steam Winter Sale 2026: 5 Picks</title>
+<title>Steam Winter Sale 2026: 9 Indie Game Picks With Sale Prices</title>
 <link>https://indie-games-kakurega.pages.dev/en/articles/steam-winter-sale-2026-indie-picks</link>
 <guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-winter-sale-2026-indie-picks</guid>
 <pubDate>Tue, 08 Dec 2026 12:00:00 +0900</pubDate>
-<description>Five indie games to grab in the Steam Winter Sale 2026 (December 17, 2026 – January 4, 2027): Hollow Knight: Silksong, Hades II, Blue Prince, ANIMAL WELL and Cult of the Lamb, with release dates, Japanese support and system requirements verified from official Steam pages.</description>
+<description>The Steam Winter Sale 2026 runs until January 5, 2027 at 3am JST. Nine indie picks with Japanese-store sale prices checked on the morning of December 18, 2026, from Vampire Survivors at 374 yen to Hades II.</description>
 </item>
 <item>
 <title>Steam Awards 2026 Voting Guide: Dates, All 14 Categories &amp; How to Vote</title>
@@ -286,76 +356,6 @@
 <guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-wishlist-grow</guid>
 <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
 <description>How to grow your Steam wishlist, using only official Steamworks documentation. From publishing your Coming Soon page, to polishing your store page, releasing a demo, and joining Steam Next Fest — plus what Valve does not publish about wishlist targets and sales predictions.</description>
-</item>
-<item>
-<title>How to Make a Steam Store Page | Steps and Requirements Before Coming Soon</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-store-page-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-store-page-guide</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>How to make a Steam store page, organized from the official Steamworks documentation only: basic info, descriptions, capsule images, screenshots, tags, the review deadline, and how to publish your Coming Soon page.</description>
-</item>
-<item>
-<title>Steam Changes Its Release Review: Minimum System Requirements Required, Build Reviews Take Up to 12 Business Days</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-release-review-changes</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-release-review-changes</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>Valve announced changes to Steam's pre-release review process on November 3, 2026. Build reviews that normally take 3-5 business days now take up to 12. Here are the new checklist items and the minimum system requirements rule, based on the official Steamworks documentation.</description>
-</item>
-<item>
-<title>How to Promote Your Game on Steam | Inside Steam vs. Outside Steam, Explained</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-promotion-methods</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-promotion-methods</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>Promoting a game on Steam comes down to two systems: promotion inside Steam and promotion that brings people to Steam from outside. Inside Steam is about being found and sending notifications; outside Steam is about bringing players to your store page. This guide explains how wishlists, tags, Next Fest, update visibility, capsule art, curators, X, streamers and press each fit together, using only official Steamworks documentation.</description>
-</item>
-<item>
-<title>How to Grow Your Steam Wishlist with Steam Next Fest | Before, During, and After</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-next-fest-wishlist</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-next-fest-wishlist</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>How to use Steam Next Fest to grow your Steam wishlist, using only official Steamworks documentation. Eligibility and registration deadlines, what to prepare before the fest (demo and store page), how to funnel players to your wishlist during the fest, and what to do after. Next edition: June 14–21, 2027 (per Valve).</description>
-</item>
-<item>
-<title>What Is Steam Next Fest? How to Find Demos and Join as a Developer</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-next-fest</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-next-fest</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>The next edition runs June 14–21, 2027 (registration closes April 25). Steam Next Fest is a weeklong event where free demos of unreleased games gather. This guide covers how to find demos and spot the best ones, plus the eligibility rules and steps for developers — using only official Steamworks documentation.</description>
-</item>
-<item>
-<title>New Indie Games on Steam in 2026 | 5 Notable Releases</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-indie-new-releases-2026</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-indie-new-releases-2026</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>Five notable indie games released on Steam in 2026: Cairn, Mewgenics, Lost and Found Co., MOUSE: P.I. For Hire and Mina the Hollower, with Steam system requirements (minimum and recommended).</description>
-</item>
-<item>
-<title>How to Sell Your Indie Game in Steam Sales: Discounts, Visibility, and Timing</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-indie-game-sales</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-indie-game-sales</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>How to sell your indie game in Steam sales: seasonal and themed sale types and how to join them, how to set a discount rate under the 30-day rules, wishlist tactics before and after a sale, and how visibility works during a sale.</description>
-</item>
-<item>
-<title>Steam Direct for Indie Developers | Fee, Review, and How to Publish</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-direct-indie-dev</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-direct-indie-dev</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>How to publish an indie game on Steam through Steam Direct: signing up for Steamworks, the $100 fee and its recoupment after $1,000 in revenue, tax paperwork, the Coming Soon page, store page and build reviews, and the steps to release.</description>
-</item>
-<item>
-<title>How to Make Steam Capsule Art | Sizes, Rules, and Tips to Stand Out</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/steam-capsule-art-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/steam-capsule-art-guide</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>How to make Steam capsule art, organized from the sizes and rules confirmed in the official Steamworks documentation: header, small, main, and vertical capsules plus the four library assets, what text is not allowed, and tips to stand out.</description>
-</item>
-<item>
-<title>Solo Game Development | How to Make a Game Alone</title>
-<link>https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/en/articles/solo-indie-game-dev</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
-<description>How to make a game alone: how one person handles planning, code, art, sound, and promotion, when to do it yourself, outsource it, or use free assets, and how to manage time and scope as a solo developer.</description>
 </item>
 </channel>
 </rss>

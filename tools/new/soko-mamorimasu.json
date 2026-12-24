@@ -1,0 +1,118 @@
+{
+ "slug": "soko-mamorimasu",
+ "play_url": "https://protect-the-gate-game.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "card"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "そこ、守ります？",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "LEFT・CENTER・RIGHTの3地点から攻撃と防御を選び、CPUの作戦を読む短時間対戦ゲーム。CPUはあなたのクセを見ている。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "読み合い",
+   "対戦",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "攻防読み合い対戦",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "そこ、守ります？ イメージ画",
+  "shot_alts": [
+   "そこ、守ります？ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "攻防読み合い対戦"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "LEFT・CENTER・RIGHTの3つのゲートから、攻撃する場所と守る場所を1つずつ選び、CPUと同時に公開する読み合い対戦です。相手が守っていない場所へ攻撃できればポイントが入ります。",
+   "CPUはあなたの行動のクセを見ており、ラウンドを重ねるほど読まれやすくなります。攻撃成功で2ポイントのDOUBLE ATTACKや、ゲートが閉鎖されるLOCKED GATEもあります。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Will You Guard There?",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Pick where to attack and where to guard among three gates, reading the CPU — which is watching your habits.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Mind game",
+   "Versus",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Attack-and-guard mind game",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Will You Guard There? key art",
+  "shot_alts": [
+   "Will You Guard There? key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Attack-and-guard mind game"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Choose one gate to attack and one to guard among LEFT, CENTER and RIGHT, revealed simultaneously with the CPU. Hit an unguarded gate to score.",
+   "The CPU learns your habits over rounds. DOUBLE ATTACK pays double and LOCKED GATE closes a gate entirely."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "game-quiz",
+ "play_url": "https://pareasobi.com/game-quiz/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "ゲームクイズ",
+  "author": "パレード（パレあそび）",
+  "short": "ゲームに関する四択クイズ全1,000問。制限時間つきで無料で遊べるブラウザクイズ。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "クイズ",
+   "ブラウザ",
+   "無料",
+   "四択"
+  ],
+  "genre": "クイズ",
+  "details": [
+   [
+    "ジャンル",
+    "クイズ"
+   ],
+   [
+    "作者",
+    "パレード（パレあそび）"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "ゲームにまつわる問題を四択で答えていく、全1,000問のブラウザクイズです。1問ごとに制限時間があり、知識と反射の両方が試されます。",
+   "問題数が多いので、少しずつ進めても、まとめて挑戦しても楽しめます。ダウンロード不要で無料で遊べます。"
+  ],
+  "notes": "実況・配信可否は申請で未記入です。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "title_alt": "",
+  "main_alt": "ゲームクイズ イメージ画",
+  "shot_alts": [
+   "ゲームクイズ イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Game Quiz",
+  "author": "Parade (Pareasobi)",
+  "short": "1,000 four-choice questions about games, timed and free to play in the browser.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Quiz",
+   "Browser",
+   "Free",
+   "Trivia"
+  ],
+  "genre": "Quiz",
+  "details": [
+   [
+    "Genre",
+    "Quiz"
+   ],
+   [
+    "Developer",
+    "Parade (Pareasobi)"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Answer four-choice questions about games from a pool of 1,000, each with a time limit, in this browser quiz.",
+   "With so many questions, it works for both short sessions and longer runs. Free, no download needed."
+  ],
+  "notes": "Streaming permission was not stated in the submission.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Game Quiz key art",
+  "shot_alts": [
+   "Game Quiz key art (subtitle)"
+  ]
+ }
+}

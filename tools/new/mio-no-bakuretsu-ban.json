@@ -1,0 +1,119 @@
+{
+ "slug": "mio-no-bakuretsu-ban",
+ "play_url": "https://bakuretsu-free.pages.dev/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle",
+  "card"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "ミオの爆裂盤",
+  "title_alt": "",
+  "author": "ゲーム山",
+  "short": "石を挟んで返す盤上バトルに爆弾が加わる100面の対戦ゲーム。壁マスや誘爆を使いこなして黒瀬ミオと戦う。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "盤上対戦",
+   "爆弾",
+   "パズル",
+   "ブラウザ"
+  ],
+  "genre": "爆弾リバーシ対戦",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "ミオの爆裂盤 イメージ画",
+  "shot_alts": [
+   "ミオの爆裂盤 イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "爆弾リバーシ対戦"
+   ],
+   [
+    "作者",
+    "ゲーム山"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "相手の石を挟んで返す盤上バトルに、爆弾の要素が加わった対戦ゲームです。ボーナスマスで爆弾を手に入れ、十字方向の爆発や誘爆で盤面をひっくり返します。",
+   "ワールド2からは壁マスが登場し、壁を盾や仕切りとして使う読み合いになります。面ごとに勝利条件が変わり、対戦モードも用意されています。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Mio's Explosive Board",
+  "title_alt": "",
+  "author": "Gameyama",
+  "short": "A 100-stage board battle where reversi meets bombs — use wall tiles and chain explosions against Mio.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Board battle",
+   "Bombs",
+   "Puzzle",
+   "Browser"
+  ],
+  "genre": "Bomb reversi battle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Mio's Explosive Board key art",
+  "shot_alts": [
+   "Mio's Explosive Board key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Bomb reversi battle"
+   ],
+   [
+    "Developer",
+    "Gameyama"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "A board battle where sandwiching flips stones, plus bombs: earn bombs on bonus tiles and flip the board with cross-shaped blasts and chain reactions.",
+   "Wall tiles from world 2 act as shields and dividers. Win conditions change per stage, and a versus mode is included."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

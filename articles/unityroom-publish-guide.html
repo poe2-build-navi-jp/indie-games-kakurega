@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順｜インディーズゲームの隠れ家</title>
+<meta name="description" content="unityroomへ自作ゲームを投稿する手順をまとめました。UnityのWebGLビルド設定、基本情報とWebGL設定の入力、アップロード、公開設定と遊んでもらう工夫まで解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順">
+<meta property="og:description" content="unityroomへ自作ゲームを投稿する手順をまとめました。UnityのWebGLビルド設定、基本情報とWebGL設定の入力、アップロード、公開設定と遊んでもらう工夫まで解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順",
+     "item": "https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順",
+   "description": "unityroomへ自作ゲームを投稿する手順をまとめました。UnityのWebGLビルド設定、基本情報とWebGL設定の入力、アップロード、公開設定と遊んでもらう工夫まで解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-24"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "unityroomへの投稿は無料ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "無料です。WebGLビルドをアップロードすれば審査なしで公開できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "unityroomで公開したゲームはスマホで遊べますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ブラウザで動くため開くことはできますが、操作は作品次第です。タッチ操作に対応しているか紹介文に書いておくと親切です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/unityroom-publish-guide">日本語</a> / <a href="/en/articles/unityroom-publish-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順</p>
+  <article class="prose">
+    <h1>unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順</h1>
+    <p class="article-date"><time datetime="2026-12-24">2026年12月24日</time></p>
+<p>unityroomは、Unityで作ったブラウザゲームを無料で公開できる投稿サイトです。WebGLビルドを用意し、基本情報とWebGL設定を入力してアップロードすれば、審査なしでそのまま公開できます。1週間ゲームジャムの会場としても知られています。</p>
+<h2>投稿までの手順</h2>
+<h3>1. UnityでWebGLビルドを作る</h3><p>Build SettingsでプラットフォームをWebGL（新しいUnityではWeb）に切り替えます。WebGLモジュールが入っていない場合は、Unity Hubの「モジュールを加える」から追加してください。圧縮形式はGzipが無難です。</p>
+<h3>2. アカウントを作ってゲームを登録する</h3><p>unityroomでログインし、「ゲームを登録する」からタイトル、ゲームID、紹介文、想定プレイ時間を入力します。ゲームIDはURLになるため、短く分かりやすい文字列にしましょう。</p>
+<h3>3. WebGL設定を入力する</h3><p>Unityのバージョン、表示サイズ、操作方法を入力します。バージョンの選択を間違えると起動しないため、プロジェクトのバージョンと必ず一致させてください。表示サイズは960×540が標準です。</p>
+<h3>4. ビルドをアップロードする</h3><p>ビルドしたフォルダをアップロードし、「完了」表示を確認します。更新時は同じゲームIDへ再アップロードすれば上書きできます。</p>
+<h3>5. 公開設定を選ぶ</h3><p>一般公開にすると一覧と検索に出ます。試作段階や授業提出では、URLを知っている人だけが遊べる限定公開が向いています。</p>
+<h2>遊んでもらうための工夫</h2>
+<ul><li>タイトルと紹介文の1行目で「何をするゲームか」を伝える</li><li>想定プレイ時間を正直に書く。短いほど試してもらえる</li><li>1週間ゲームジャム等のイベントに参加すると、期間中に見てもらえる</li><li>公開後はXやDiscordでリンクを共有し、<a href="/articles/game-playtest-recruitment">テストプレイ募集</a>につなげる</li></ul>
+<p>他の公開先との比較は<a href="/articles/choose-where-to-publish-game">公開先の選び方</a>、itch.io版は<a href="/articles/publish-game-on-itch-io">itch.ioで公開する方法</a>をどうぞ。</p>
+<h2>よくある質問</h2><h3>unityroomへの投稿は無料ですか？</h3><p>無料です。WebGLビルドをアップロードすれば審査なしで公開できます。</p><h3>unityroomで公開したゲームはスマホで遊べますか？</h3><p>ブラウザで動くため開くことはできますが、操作は作品次第です。タッチ操作に対応しているか紹介文に書いておくと親切です。</p>
+        <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/publish-game-on-switch-indie">Switchに個人開発のゲームを出す方法｜登録から審査・発売まで</a></li>
+      <li><a href="/articles/where-to-publish-indie-games">個人開発ゲームの公開先の選び方｜ブラウザ公開の3サイトと、掲載の出し方</a></li>
+      <li><a href="/articles/steam-direct-indie-dev">Steam Directで個人開発ゲームを出す方法｜登録料・審査・公開までの手順</a></li>
+      <li><a href="/articles/make-games-with-ai-workflow">AIでゲームを作る方法｜企画から公開までの実践ワークフロー</a></li>
+      <li><a href="/articles/rpg-maker-indie-dev">RPGツクールで個人開発する方法｜無料体験版からSteam公開まで</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/games/sunahori">スナホリ -砂浜の宝探し 放置ゲーム-</a></li>
+      <li><a href="/games/dolphin-cruise">海を飛べ！『ドルフィンクルーズ！』</a></li>
+      <li><a href="/games/drain-shooting">ドレインシューティング</a></li>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta"><p><a href="/">ゲームを探す（トップページ）→</a></p><p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p></div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/unityroom-publish-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

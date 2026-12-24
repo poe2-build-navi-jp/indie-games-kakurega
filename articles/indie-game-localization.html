@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発ゲームを英語化して海外に届けるローカライズの手順をまとめました。テキストの外部化、翻訳の頼み方、ストアページの英語化、注意点を解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-localization">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-localization">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-localization">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-localization">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順">
+<meta property="og:description" content="個人開発ゲームを英語化して海外に届けるローカライズの手順をまとめました。テキストの外部化、翻訳の頼み方、ストアページの英語化、注意点を解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-localization">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-localization"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順",
+   "description": "個人開発ゲームを英語化して海外に届けるローカライズの手順をまとめました。テキストの外部化、翻訳の頼み方、ストアページの英語化、注意点を解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-localization",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-24"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "英語化は機械翻訳だけで足りますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "下訳には使えますが、ストアページとチュートリアルは人の確認を入れるのが安全です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "いつからローカライズを考えればよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "開発初期にテキストを外部化しておくのが理想です。翻訳自体は文章が固まってからで構いません。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-localization">日本語</a> / <a href="/en/articles/indie-game-localization">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ 個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順</p>
+  <article class="prose">
+    <h1>個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順</h1>
+    <p class="article-date"><time datetime="2026-12-24">2026年12月24日</time></p>
+<p>ローカライズで一番大事なのは翻訳そのものより、テキストをコードから分けて管理することです。文字列を外部ファイルに集めておけば、翻訳の依頼も差し替えも、言語の追加も一気に楽になります。Steamでは英語対応の有無が、海外プレイヤーに見つけてもらえるかの分かれ目になります。</p>
+<h2>ローカライズの手順</h2>
+<h3>1. テキストを外部化する</h3><p>画面に出る文字列をCSVやJSONなどの言語ファイルに集め、キーで呼び出す形にします。画像に文字を焼き込まないことも重要です。焼き込んだ文字は言語ごとに画像を作り直すことになります。</p>
+<h3>2. 文字数と表示崩れを想定する</h3><p>英語は日本語より長くなりがちです。ボタンや枠は、文字が1.5倍になっても崩れない余白を取ってください。フォントが英語や記号に対応しているかも確認します。</p>
+<h3>3. 翻訳を頼む</h3><p>選択肢は、自分の翻訳、機械翻訳＋人の確認、翻訳者への依頼の3つです。ゲームの世界観や用語集を一緒に渡すと、訳のブレが減ります。ストアページとチュートリアルだけでもプロの確認を入れると、第一印象の事故を防げます。</p>
+<h3>4. ストアページを英語化する</h3><p>タイトル、説明文、カプセル画像の文字、スクリーンショットの字幕まで英語版を用意します。タグも英語圏の検索に合うものを選び直してください。</p>
+<h2>よくある失敗</h2>
+<ul><li>直訳で意味が変わる。特にアイテム名やスキル名は、効果が伝わる訳を優先する</li><li>日付・通貨・単位の表記を日本式のままにする</li><li>翻訳後に実機で全画面を確認しない。文字あふれは画面でしか分からない</li></ul>
+<p>海外へ出す土台として、<a href="/articles/steam-store-page-guide">Steamストアページの作り方</a>と<a href="/articles/steam-tags-guide">Steamタグの選び方</a>もあわせてどうぞ。</p>
+<h2>よくある質問</h2><h3>英語化は機械翻訳だけで足りますか？</h3><p>下訳には使えますが、ストアページとチュートリアルは人の確認を入れるのが安全です。</p><h3>いつからローカライズを考えればよいですか？</h3><p>開発初期にテキストを外部化しておくのが理想です。翻訳自体は文章が固まってからで構いません。</p>
+        <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/indie-roguelike-recommendations">インディーゲームのローグライクおすすめ5選｜何度も遊べる名作を厳選</a></li>
+      <li><a href="/articles/indie-game-dev-motivation">個人開発ゲームのモチベーションを維持する方法｜やめずに続ける仕組み</a></li>
+      <li><a href="/articles/unity-indie-dev-beginners">Unityで個人開発を始める方法｜無料で始める手順と最初の1本</a></li>
+      <li><a href="/articles/game-playtest-recruitment">ゲームのテストプレイ募集方法｜個人開発で遊んでもらい感想をもらう手順</a></li>
+      <li><a href="/articles/steam-direct-indie-dev">Steam Directで個人開発ゲームを出す方法｜登録料・審査・公開までの手順</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/games/market-jam">Market Jam</a></li>
+      <li><a href="/games/fair-steal">「ちゃんと半分こしたよ」はんぶんネコババ 3D</a></li>
+      <li><a href="/games/shiba-skip">「散歩に行くだけだから」人間水切り 3D（Shiba Skip 3D）</a></li>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta"><p><a href="/">ゲームを探す（トップページ）→</a></p><p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p></div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/en/articles/indie-game-localization">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

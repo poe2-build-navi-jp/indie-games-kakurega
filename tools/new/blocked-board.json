@@ -1,0 +1,120 @@
+{
+ "slug": "blocked-board",
+ "play_url": "https://www.quickenbrain.com/ja/blocked-board",
+ "platform": "QuickenBrain",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "ピンのある盤 Blocked Board",
+  "title_alt": "",
+  "author": "QuickenBrain",
+  "short": "5×5の盤に刺さるピン4本を避け、残りのマスを木のピースで埋める日替わりパズル。埋め方は1通りではありません。",
+  "meta": "ブラウザ ・ 無料 ・ スマホ対応",
+  "tags": [
+   "パズル",
+   "ブラウザ",
+   "無料",
+   "日替わり",
+   "スマホ対応"
+  ],
+  "genre": "配置パズル",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "ピンのある盤 Blocked Board イメージ画",
+  "shot_alts": [
+   "ピンのある盤 Blocked Board イメージ画（盤面）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "配置パズル"
+   ],
+   [
+    "作者",
+    "QuickenBrain"
+   ],
+   [
+    "対応機種",
+    "ブラウザ・スマホ／PC"
+   ],
+   [
+    "対応言語",
+    "日本語・英語ほか"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "QuickenBrain"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "5×5のトレーにピンが4本刺さり、残りのマスを木のピースで埋めていきます。ピースはドラッグでも、タップしてマスを選ぶ形でも置けます。",
+   "同じレベルではその日は誰でも同じ盤で、毎日新しい盤になります。すべてのマスが埋まれば正解で、埋め方は1通りではありません。時間制限なしで進められます。"
+  ],
+  "notes": "スクリーンショット使用は、個人情報等が写らないゲーム画面に限る条件付きです。実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Blocked Board",
+  "title_alt": "ピンのある盤",
+  "author": "QuickenBrain",
+  "short": "Fit wooden pieces around four pins on a 5x5 tray in this daily packing puzzle with many valid solutions.",
+  "meta": "Browser · Free · Mobile OK",
+  "tags": [
+   "Puzzle",
+   "Browser",
+   "Free",
+   "Daily",
+   "Mobile OK"
+  ],
+  "genre": "Packing puzzle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Blocked Board key art",
+  "shot_alts": [
+   "Blocked Board key art (board)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Packing puzzle"
+   ],
+   [
+    "Developer",
+    "QuickenBrain"
+   ],
+   [
+    "Device",
+    "Browser, mobile and desktop"
+   ],
+   [
+    "Languages",
+    "Japanese, English and more"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "QuickenBrain"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Four pins stand in a 5x5 tray, and you fill the remaining squares with wooden pieces by dragging or tapping.",
+   "Everyone at the same level gets the same board each day, and a new board arrives daily. Any complete filling counts, so there is more than one solution, with no time limit."
+  ],
+  "notes": "Screenshot use is limited to game screens with no personal information. Streaming permission: no answer given."
+ }
+}

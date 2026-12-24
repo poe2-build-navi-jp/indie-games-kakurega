@@ -1,0 +1,118 @@
+{
+ "slug": "yukemuri-no-kyujitsu-tabi",
+ "play_url": "https://pingpong-free.pages.dev/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "湯けむりの休日旅 ― 梓と遥のたび日和",
+  "title_alt": "",
+  "author": "ゲーム山",
+  "short": "温泉街を歩いて湯上がりに卓球で決着する、梓と遥の休日旅シリーズ。操作キャラを選べる卓球対決付き。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "温泉",
+   "卓球",
+   "ゲームブック",
+   "ブラウザ"
+  ],
+  "genre": "温泉旅ゲームブック",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "湯けむりの休日旅 ― 梓と遥のたび日和 イメージ画",
+  "shot_alts": [
+   "湯けむりの休日旅 ― 梓と遥のたび日和 イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "温泉旅ゲームブック"
+   ],
+   [
+    "作者",
+    "ゲーム山"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "『梓と遥のたび日和』新シリーズで、二人が温泉街を歩く休日旅です。旅の途中では、テニス対決の雪辱戦として湯上がりの卓球勝負が待っています。",
+   "卓球では操作するキャラを選べ、番外戦や協力戦のペア対決、アルバムやエンディング一覧も用意されています。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Yukemuri Holiday Trip",
+  "title_alt": "",
+  "author": "Gameyama",
+  "short": "Walk a hot-spring town and settle things with table tennis after the bath in this Azusa and Haruka holiday trip.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Hot spring",
+   "Table tennis",
+   "Gamebook",
+   "Browser"
+  ],
+  "genre": "Hot-spring trip gamebook",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Yukemuri Holiday Trip key art",
+  "shot_alts": [
+   "Yukemuri Holiday Trip key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Hot-spring trip gamebook"
+   ],
+   [
+    "Developer",
+    "Gameyama"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "A new Azusa and Haruka travel series: a hot-spring town stroll that ends in a post-bath table-tennis rematch.",
+   "Choose which character to control, with extra matches, a co-op pair battle, an album and ending list."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

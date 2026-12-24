@@ -1,0 +1,119 @@
+{
+ "slug": "ameyo-no-yatagarasukan",
+ "play_url": "https://kokuchoukan.pages.dev/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "escape",
+  "horror"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "雨夜の八咫館 ― 消えた遺言状 ―（体験版）",
+  "title_alt": "",
+  "author": "ゲーム山",
+  "short": "雨の洋館で消えた遺言状を探す推理ゲームブック『弁護士・真行寺律の事件簿』第0話の体験版。全49場面・手がかり集めとエンディング図鑑付き。",
+  "meta": "ブラウザ ・ 体験版無料（本編単話100円）",
+  "tags": [
+   "推理",
+   "ゲームブック",
+   "ブラウザ",
+   "体験版"
+  ],
+  "genre": "推理ゲームブック",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "雨夜の八咫館 ― 消えた遺言状 ―（体験版） イメージ画",
+  "shot_alts": [
+   "雨夜の八咫館 ― 消えた遺言状 ―（体験版） イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "推理ゲームブック"
+   ],
+   [
+    "作者",
+    "ゲーム山"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "体験版無料（本編単話100円）"
+   ]
+  ],
+  "review": [
+   "雨の洋館「八咫館」を舞台に、消えた遺言状の行方を追う推理ゲームブックです。『弁護士・真行寺律の事件簿』の第0話（体験版）として公開されています。",
+   "全49場面を進みながら手がかりを集め、探偵手帳で整理していきます。エンディングは5種用意され、本編は単話100円で案内されています。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Ameyo no Yatagarasukan (Trial)",
+  "title_alt": "",
+  "author": "Gameyama",
+  "short": "A mystery gamebook trial: search a rainy mansion for a vanished will across 49 scenes, collecting clues and endings.",
+  "meta": "Browser · Free trial (full episodes 100 JPY)",
+  "tags": [
+   "Mystery",
+   "Gamebook",
+   "Browser",
+   "Trial"
+  ],
+  "genre": "Mystery gamebook",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Ameyo no Yatagarasukan (Trial) key art",
+  "shot_alts": [
+   "Ameyo no Yatagarasukan (Trial) key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Mystery gamebook"
+   ],
+   [
+    "Developer",
+    "Gameyama"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free trial (full episodes 100 JPY)"
+   ]
+  ],
+  "review": [
+   "A mystery gamebook set in a rainy mansion, tracking a vanished will. This is episode 0 (trial) of the Shinji Ritsu attorney series.",
+   "Explore 49 scenes, gather clues in your detective notebook, and aim for one of five endings. Full episodes are offered at 100 JPY each."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

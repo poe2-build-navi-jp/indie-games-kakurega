@@ -1,0 +1,38 @@
+{
+ "slug":"better-inning",
+ "play_url":"https://betterinning.com/?lang=ja",
+ "platform":"ブラウザ",
+ "shelves":["simulation"],
+ "stat_ja":"ブラウザ",
+ "stat_en":"Browser",
+ "ja":{
+  "title":"Better Inning（ベターイニング）",
+  "title_alt":"오늘은 후보, 내일은 레전드",
+  "author":"@BetterInning",
+  "short":"高校から引退まで野球選手を育てるブラウザ向けキャリアシミュレーション。訓練とシーズンを重ね、プロ入りや移籍・FAの選択で選手人生を進めます。",
+  "meta":"ブラウザ ・ 野球育成",
+  "tags":["シミュレーション","野球","育成","ブラウザ"],
+  "genre":"野球選手育成シミュレーション",
+  "credit":"画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt":"Better Inning イメージ画",
+  "shot_alts":["Better Inning イメージ画（野球場）"],
+  "details":[["ジャンル","野球選手育成シミュレーション"],["作者","@BetterInning"],["対応機種","ブラウザ（PC・スマホ）"],["対応言語","韓国語中心（日本語URLあり）"],["実況・配信","未回答"],["配信","ブラウザ"],["価格","ブラウザ版"]],
+  "review":["高校時代から引退まで、一人の野球選手のキャリアを育てるシミュレーションです。訓練してシーズンを回し、プロ入り、残留・再契約、移籍やFAといった選択を重ねていきます。","投手・打者・投打兼任に対応し、インストール不要でPCとスマホのブラウザから遊べます。申請名はBetter Inningで、実物ページの題名は韓国語の「오늘은 후보, 내일은 레전드」です。"],
+  "notes":"実況・配信可否は申請で未回答です。日本語URLで申請されていますが、確認時点のページ題名は韓国語表示でした。"
+ },
+ "en":{
+  "title":"Better Inning",
+  "title_alt":"",
+  "author":"@BetterInning",
+  "short":"A browser baseball career simulation from high school to retirement — train through seasons and choose your path through pro contracts, transfers and free agency.",
+  "meta":"Browser · Baseball career sim",
+  "tags":["Simulation","Baseball","Career","Browser"],
+  "genre":"Baseball career simulation",
+  "credit":"Images: key art created for this listing (not official screenshots)",
+  "main_alt":"Better Inning key art",
+  "shot_alts":["Better Inning key art (stadium)"],
+  "details":[["Genre","Baseball career simulation"],["Developer","@BetterInning"],["Device","Browser (PC and mobile)"],["Languages","Primarily Korean (Japanese URL available)"],["Streaming","No answer given"],["Platform","Browser"],["Price","Browser version"]],
+  "review":["Raise one baseball player from high school through retirement. Train, play through seasons, and make career choices covering turning pro, re-signing, transfers and free agency.","Pitcher, batter and two-way paths are supported, with no installation needed on PC or mobile browsers. The submission name is Better Inning; the live page title is in Korean."],
+  "notes":"Streaming permission: no answer given in the submission."
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "slopticus-maximus",
+ "play_url": "https://playslopticus.itch.io/slopticus-maximus",
+ "platform": "itch.io",
+ "shelves": [
+  "rpg",
+  "action"
+ ],
+ "stat_ja": "itch.io",
+ "stat_en": "itch.io",
+ "ja": {
+  "title": "スロプティカス・マキシマス",
+  "title_alt": "Slopticus Maximus",
+  "author": "thunk",
+  "short": "拳と腰布から始める剣闘士のターン制バトルRPG。6章・100戦、ブラウザで無料プレイ可能。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "RPG",
+   "ターン制",
+   "itch.io",
+   "無料"
+  ],
+  "genre": "ターン制バトルRPG",
+  "details": [
+   [
+    "ジャンル",
+    "ターン制バトルRPG"
+   ],
+   [
+    "作者",
+    "thunk"
+   ],
+   [
+    "対応機種",
+    "ブラウザ（PC向けテスト版もあり）"
+   ],
+   [
+    "対応言語",
+    "英語"
+   ],
+   [
+    "スマホ対応",
+    "対応（横向き推奨）"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "itch.io"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "最初の武器は拳、服は腰布だけ。闘技場で5戦を生き延びるところから始まる、剣闘士のターン制バトルRPGです。距離を見て詰めるか、スタミナを残して防ぐか、挑発で切り抜けるかの判断が勝敗を分けます。",
+   "全6章、100戦目にはクロノスとの戦いが待っています。ボスから名武器を奪い、毒やエンチャントで育てることもできます。生成AIを制作に使っていることが作者ページに明記されています。"
+  ],
+  "notes": "実況・配信可否は申請で未記入です。進行はブラウザ内に保存されます。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "スロプティカス・マキシマス イメージ画",
+  "shot_alts": [
+   "スロプティカス・マキシマス イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Slopticus Maximus",
+  "author": "thunk",
+  "short": "A turn-based gladiator RPG starting with fists and a loincloth — six chapters, 100 bouts, free in the browser.",
+  "meta": "Browser · Free",
+  "tags": [
+   "RPG",
+   "Turn-based",
+   "itch.io",
+   "Free"
+  ],
+  "genre": "Turn-based battle RPG",
+  "details": [
+   [
+    "Genre",
+    "Turn-based battle RPG"
+   ],
+   [
+    "Developer",
+    "thunk"
+   ],
+   [
+    "Device",
+    "Browser (desktop test builds also available)"
+   ],
+   [
+    "Languages",
+    "English"
+   ],
+   [
+    "Smartphone",
+    "Supported (landscape recommended)"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "itch.io"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Your first weapon is a fist and your first outfit a loincloth. Survive five bouts in the fighting pits, judging distance, stamina and taunts each turn.",
+   "Fight through six chapters toward Kronos in bout 100, win signature weapons from bosses, and add poisons and enchantments. The developer discloses generative AI use in production."
+  ],
+  "notes": "Streaming permission was not stated in the submission. Progress saves in the browser.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Slopticus Maximus key art",
+  "shot_alts": [
+   "Slopticus Maximus key art (subtitle)"
+  ]
+ }
+}
