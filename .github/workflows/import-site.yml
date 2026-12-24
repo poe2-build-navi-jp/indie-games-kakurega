@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - site.zip
+      - site.zip.part*
 permissions:
   contents: write
 jobs:
@@ -15,6 +16,7 @@ jobs:
         run: |
           set -euo pipefail
           tmp="$(mktemp -d)"
+          if ls site.zip.part* >/dev/null 2>&1; then cat site.zip.part* > site.zip; fi
           unzip -q site.zip -d "$tmp"
           rm site.zip
           src="$tmp"
