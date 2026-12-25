@@ -3544,4 +3544,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/oshi-fes-ohako"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/oshi-fes-ohako"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/hakoyura</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/hakoyura"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/hakoyura"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/hakoyura</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/hakoyura"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/hakoyura"/>
+  </url>
 </urlset>

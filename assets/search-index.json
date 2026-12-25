@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "はこゆら",
+   "u": "/games/hakoyura",
+   "i": "/assets/capsules/small/hakoyura.jpg",
+   "k": "パズル 対戦 落ちもの ブラウザ スマホ対応 短編"
+  },
+  {
    "t": "推しフェス おはこカードバトル",
    "u": "/games/oshi-fes-ohako",
    "i": "/assets/capsules/small/oshi-fes-ohako.jpg",
@@ -1490,6 +1496,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Hakoyura",
+   "u": "/en/games/hakoyura",
+   "i": "/assets/capsules/small/hakoyura.jpg",
+   "k": "Puzzle Versus Falling blocks Browser Mobile OK Short"
+  },
   {
    "t": "Oshi Fes – Ohako Card Battle",
    "u": "/en/games/oshi-fes-ohako",
