@@ -1,6 +1,24 @@
 {
  "ja": [
   {
+   "t": "推しフェス おはこカードバトル",
+   "u": "/games/oshi-fes-ohako",
+   "i": "/assets/capsules/small/oshi-fes-ohako.jpg",
+   "k": "カードゲーム ブラウザ スマホ対応 ファンメイド"
+  },
+  {
+   "t": "BUGTACT（バグタクト）",
+   "u": "/games/bugtact",
+   "i": "/assets/capsules/small/bugtact.jpg",
+   "k": "パズル ロジック Android スマホ対応 短編"
+  },
+  {
+   "t": "サンタ靴下つめつめ",
+   "u": "/games/stuff-the-stocking",
+   "i": "/assets/capsules/small/stuff-the-stocking.jpg",
+   "k": "パズル ミニゲーム クリスマス 短編 スマホ対応 無料"
+  },
+  {
    "t": "万来！おおばけ旅絵巻",
    "u": "/games/banrai-obake-scrolls",
    "i": "/assets/capsules/small/banrai-obake-scrolls.jpg",
@@ -1472,6 +1490,24 @@
   }
  ],
  "en": [
+  {
+   "t": "Oshi Fes – Ohako Card Battle",
+   "u": "/en/games/oshi-fes-ohako",
+   "i": "/assets/capsules/small/oshi-fes-ohako.jpg",
+   "k": "Card game Browser Mobile OK Fan-made"
+  },
+  {
+   "t": "BUGTACT Logic Puzzle",
+   "u": "/en/games/bugtact",
+   "i": "/assets/capsules/small/bugtact.jpg",
+   "k": "Puzzle Logic Android Mobile Short"
+  },
+  {
+   "t": "Stuff the Stocking",
+   "u": "/en/games/stuff-the-stocking",
+   "i": "/assets/capsules/small/stuff-the-stocking.jpg",
+   "k": "Puzzle Mini game Christmas Short Mobile OK Free"
+  },
   {
    "t": "Banrai! Obake Scrolls",
    "u": "/en/games/banrai-obake-scrolls",

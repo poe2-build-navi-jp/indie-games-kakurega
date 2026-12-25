@@ -1,0 +1,134 @@
+{
+ "slug": "oshi-fes-ohako",
+ "platform": "ブラウザ",
+ "play_url": "https://fabas-official.github.io/oshifes/",
+ "shelves": [
+  "card"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "推しフェス おはこカードバトル",
+  "title_alt": "Oshi Fes – Ohako Card Battle",
+  "author": "うっちーP",
+  "short": "ブラウザですぐ遊べる、ファンメイド・非公式のカードバトル。スマホ対応、日本語・英語切替あり。",
+  "meta": "ブラウザ ・ スマホ対応",
+  "genre": "カードゲーム",
+  "tags": [
+   "カードゲーム",
+   "ブラウザ",
+   "スマホ対応",
+   "ファンメイド"
+  ],
+  "main_alt": "推しフェス おはこカードバトル紹介画像",
+  "shot_alts": [
+   "推しフェス おはこカードバトル紹介画像"
+  ],
+  "credit": "画像：隠れ家作成の紹介画像",
+  "details": [
+   [
+    "ジャンル",
+    "カードゲーム"
+   ],
+   [
+    "作者",
+    "うっちーP"
+   ],
+   [
+    "プレイ時間",
+    "未記入（申請）"
+   ],
+   [
+    "対応言語",
+    "日本語・英語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "可・収益化可。ただしApple Musicプレビュー音源部分は対象外"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "プレイURLでご確認ください"
+   ],
+   [
+    "備考",
+    "ファンメイド・非公式作品です"
+   ]
+  ],
+  "review": [
+   "ブラウザでそのまま遊べるカードバトルです。スマホにも対応し、日本語・英語の切替が用意されています。",
+   "本作はファンメイド・非公式作品です。実況・配信と収益化は可能ですが、Apple Musicプレビュー音源が流れる部分は対象外です。配信する場合は、その部分を避けるか音を切るなどの配慮をしてください。"
+  ],
+  "notes": "ブラウザでプレイ可能（2026-12-25確認）。ファンメイド・非公式作品です。配信・収益化は可ですが、Apple Musicプレビュー音源部分は対象外です。想定プレイ時間は申請未記入です。"
+ },
+ "en": {
+  "title": "Oshi Fes – Ohako Card Battle",
+  "title_alt": "",
+  "author": "Ucchy-P",
+  "short": "A fan-made, unofficial card battle you can play right in your browser. Mobile-friendly, with Japanese/English switching.",
+  "meta": "Browser · Mobile OK",
+  "genre": "Card game",
+  "tags": [
+   "Card game",
+   "Browser",
+   "Mobile OK",
+   "Fan-made"
+  ],
+  "main_alt": "Oshi Fes – Ohako Card Battle artwork",
+  "shot_alts": [
+   "Oshi Fes – Ohako Card Battle artwork"
+  ],
+  "credit": "Image: artwork created by Indie Games Kakurega",
+  "details": [
+   [
+    "Genre",
+    "Card game"
+   ],
+   [
+    "Developer",
+    "Ucchy-P"
+   ],
+   [
+    "Play time",
+    "Not specified (application)"
+   ],
+   [
+    "Languages",
+    "Japanese / English"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization, except the Apple Music preview audio"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Please check the play page"
+   ],
+   [
+    "Note",
+    "Fan-made, unofficial work"
+   ]
+  ],
+  "review": [
+   "A card battle you can play right in your browser, with smartphone support and Japanese/English language switching.",
+   "This is a fan-made, unofficial work. Streaming and monetization are allowed, but the Apple Music preview audio portions are excluded — mute or avoid those parts when streaming."
+  ],
+  "notes": "Playable in a browser (checked 2026-12-25). Fan-made, unofficial work. Streaming/monetization allowed except for Apple Music preview audio. Play time was not specified in the application."
+ }
+}
