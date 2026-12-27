@@ -1224,3 +1224,12 @@ body.store-home .site-search button { padding: 0 14px; }
 .genre-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
 .genre-chips a{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
 .rank-prev{font-size:.92rem;color:var(--text-body)}
+
+/* 2026-12-27 追加: 検索・絞り込み／開発者一覧／ランキング過去回 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:0 0 12px}
+.filter-bar label{display:flex;flex-direction:column;gap:4px;font-size:.82rem;color:var(--text-dim);flex:1 1 140px;min-width:0}
+.filter-bar input,.filter-bar select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid var(--line);border-radius:4px;background:rgba(0,0,0,.25);color:inherit;font:inherit}
+.filter-count{font-size:.9rem;color:var(--text-dim);margin:0 0 10px}
+.dev-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.dev-list li{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;border:1px solid var(--line);padding:10px 12px}
+.dev-count{margin-left:auto;font-size:.85rem;color:var(--text-dim);white-space:nowrap}
