@@ -155,7 +155,7 @@ gtag('config', 'G-L5C8PQZV7T');
     <h1>How to Make a Game with AI: A Practical Workflow from Idea to Release</h1>
     <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
 
-    <p><strong>The fastest way to make a game with AI is to loop through planning, a spec sheet, code generation, art and music, debugging, and verification in small cycles.</strong> Do not ask for the finished game in one go. Build the smallest playable version first, then grow it while checking each step. This guide covers the concrete steps of that loop, prompt patterns, how to verify AI output, and how to split the work between AI and humans. For an overview of what AI is good and bad at in each stage, and for copyright and AI disclosure rules, see our companion guide, <a href="/en/articles/ai-indie-game-dev.html">Solo Game Development with AI: A Stage-by-Stage Guide</a>.</p>
+    <p><strong>The fastest way to make a game with AI is to loop through planning, a spec sheet, code generation, art and music, debugging, and verification in small cycles.</strong> Do not ask for the finished game in one go. Build the smallest playable version first, then grow it while checking each step. This guide covers the concrete steps of that loop, prompt patterns, how to verify AI output, and how to split the work between AI and humans. For an overview of what AI is good and bad at in each stage, and for copyright and AI disclosure rules, see our companion guide, <a href="/en/articles/ai-indie-game-dev">Solo Game Development with AI: A Stage-by-Stage Guide</a>.</p>
     <h2>How the loop works: small cycles around a spec sheet</h2>
     <p>The most common way AI game projects stall is asking for something big at the start, then losing track of what broke along the way. Three rules prevent that.</p>
     <ul>
@@ -200,7 +200,7 @@ gtag('config', 'G-L5C8PQZV7T');
     </ol>
     <p>When you ask for one feature, use a prompt with four parts: what to build, the conditions, the constraints, and how to check it. For example: "Make player movement. Conditions: arrow keys move one tile in each direction. Constraints: the player cannot enter wall tiles. Follow the 'Controls' section of the spec sheet. How to check: start the game and press the arrow keys — the player should stop when hitting a wall." Writing it this way makes it harder for the AI to build behavior that differs from the spec.</p>
     <h3>Choosing between coding assistants</h3>
-    <p>Editor completion tools (such as GitHub Copilot) suit short functions and routine code. Agent-style tools that work across several files from the terminal or editor (such as Claude Code) suit larger jobs like "read the spec sheet and add this feature." Either way, always read the output yourself before accepting it. For the kinds of AI support available in engines such as Unity and Godot, see the code and engines section of our companion guide, <a href="/en/articles/ai-indie-game-dev.html">Solo Game Development with AI</a>.</p>
+    <p>Editor completion tools (such as GitHub Copilot) suit short functions and routine code. Agent-style tools that work across several files from the terminal or editor (such as Claude Code) suit larger jobs like "read the spec sheet and add this feature." Either way, always read the output yourself before accepting it. For the kinds of AI support available in engines such as Unity and Godot, see the code and engines section of our companion guide, <a href="/en/articles/ai-indie-game-dev">Solo Game Development with AI</a>.</p>
     <h3>Always back up before letting AI change code</h3>
     <p>Before AI changes your code, always back it up. If you use version control such as Git, commit; if not, copy the whole folder. Being able to return to a working state quickly is what lets you keep looping when an AI change goes wrong.</p>
 
@@ -212,7 +212,7 @@ gtag('config', 'G-L5C8PQZV7T');
       <li>Once the baseline is set, produce the rest with the same conditions. Put the same wording for color, style, and composition from the baseline asset into every prompt.</li>
       <li>Use uniform file names in the form "type_name_number" and separate folders by type (for example, bg_stage1, chara_hero, se_click).</li>
     </ol>
-    <p>Reject anything whose style drifts or does not fit the spec, and regenerate it. If you change the baseline halfway through, everything needs redoing, so lock the baseline with the first asset and do not move it. For commercial use and terms of asset tools, see the copyright and licensing section of our companion guide, <a href="/en/articles/ai-indie-game-dev.html">Solo Game Development with AI</a>.</p>
+    <p>Reject anything whose style drifts or does not fit the spec, and regenerate it. If you change the baseline halfway through, everything needs redoing, so lock the baseline with the first asset and do not move it. For commercial use and terms of asset tools, see the copyright and licensing section of our companion guide, <a href="/en/articles/ai-indie-game-dev">Solo Game Development with AI</a>.</p>
 
     <h2>Step 5: Debugging — how to hand an error to AI</h2>
     <p>When an error appears, do not just say "fix it." Hand over three things.</p>
@@ -260,11 +260,11 @@ gtag('config', 'G-L5C8PQZV7T');
     <h3>What should I do when AI-generated code does not work?</h3>
     <p>Give the AI three things: the full error message, the relevant code, and the behavior you expect. If it still does not work, restore the last working state and ask again with the feature split into smaller pieces.</p>
     <h3>Can AI finish a game on its own?</h3>
-    <p>AI can help with drafts, asset roughs, and coding assistance, but judging fun, verifying behavior, and checking rights are human jobs. For the strengths and limits of each stage, plus copyright and AI disclosure rules, see our companion guide, <a href="/en/articles/ai-indie-game-dev.html">Solo Game Development with AI: A Stage-by-Stage Guide</a>.</p>
+    <p>AI can help with drafts, asset roughs, and coding assistance, but judging fun, verifying behavior, and checking rights are human jobs. For the strengths and limits of each stage, plus copyright and AI disclosure rules, see our companion guide, <a href="/en/articles/ai-indie-game-dev">Solo Game Development with AI: A Stage-by-Stage Guide</a>.</p>
 
     <h2>Sources</h2>
     <ul>
-      <li><a href="/en/articles/ai-indie-game-dev.html">Solo Game Development with AI: A Stage-by-Stage Guide (this site)</a></li>
+      <li><a href="/en/articles/ai-indie-game-dev">Solo Game Development with AI: A Stage-by-Stage Guide (this site)</a></li>
       <li><a href="https://code.claude.com/docs/en/glossary">Claude Code official documentation (glossary, agentic coding explained)</a></li>
       <li><a href="https://docs.github.com/en/copilot">GitHub Copilot official documentation</a></li>
       <li><a href="https://docs.godotengine.org/">Godot official documentation</a></li>

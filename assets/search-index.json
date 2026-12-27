@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "バイトディフェンス（Part-Time Defense）",
+   "u": "/games/part-time-defense",
+   "i": "/assets/capsules/small/part-time-defense.jpg",
+   "k": "アクション サバイバル スマホ対応 Android itch.io"
+  },
+  {
    "t": "煩悩、ひとつだけ残せます。",
    "u": "/games/bonno-hitotsu",
    "i": "/assets/capsules/small/bonno-hitotsu.jpg",
@@ -1520,6 +1526,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Part-Time Defense",
+   "u": "/en/games/part-time-defense",
+   "i": "/assets/capsules/small/part-time-defense.jpg",
+   "k": "Action Survival Mobile OK Android itch.io"
+  },
   {
    "t": "Leave Just One Bonno",
    "u": "/en/games/bonno-hitotsu",

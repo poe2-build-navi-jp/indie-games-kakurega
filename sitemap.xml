@@ -3772,4 +3772,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/developers/dev-d04a810d/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/developers/dev-d04a810d/"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/part-time-defense</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/part-time-defense"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/part-time-defense"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/part-time-defense</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/part-time-defense"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/part-time-defense"/>
+  </url>
 </urlset>
