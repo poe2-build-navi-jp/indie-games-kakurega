@@ -207,7 +207,7 @@ def page_html(g, lang, sizes, form_url):
              if L.get('notes') else '')
     form = ('<p><a class="sub-button" href="%s" target="_blank" rel="noopener">%s</a></p>\n' % (e(form_url), t['players_btn'])
             if form_url else '')
-    credit = L.get('credit') or t['credit'].format(p=g['platform'])
+    credit = L.get('credit') or t['credit'].format(p=g.get('platform_' + lang) or ('browser' if lang == 'en' and g['platform'] == 'ブラウザ' else g['platform']))
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -265,7 +265,7 @@ def page_html(g, lang, sizes, form_url):
 <div class="play-box">
 <h2>{e(t['play_h'].format(t=L['title']))}</h2>
 <div class="play-box-action"><span class="price-badge">{t['free']}</span><a class="play-button" href="{e(g['play_url'])}" target="_blank" rel="noopener">{t['play']}</a></div>
-<p class="play-note">{e(t['play_note'].format(p=g['platform']))}</p>
+<p class="play-note">{e(t['play_note'].format(p=g.get('platform_' + lang) or ('browser' if lang == 'en' and g['platform'] == 'ブラウザ' else g['platform'])))}</p>
 </div>
 
 <section class="block">
@@ -312,8 +312,21 @@ def prepend_row(s, row):
     return s[:i] + row + s[i:]
 
 
+TOP_MAX = 12  # トップの新着は12件まで（2026-12-26 スリム化）
+
+
+def trim_top(s):
+    rows = list(re.finditer(r'      <article class="game-row".*?</article>\n', s, re.S))
+    for r in reversed(rows[TOP_MAX:]):
+        s = s[:r.start()] + s[r.end():]
+    return s
+
+
 def add_slide(s, slide, lang):
+    # トップにカルーセルがない場合は何もしない（2026-12-26 スリム化で撤去）
     m = re.search(r'<div class="carousel-track">\n', s)
+    if not m:
+        return trim_top(s)
     s = s[:m.end()] + slide + s[m.end():]
     caps = list(re.finditer(r'<article class="main-cap".*?</article>\n', s, re.S))
     for c in reversed(caps[CAROUSEL_MAX:]):

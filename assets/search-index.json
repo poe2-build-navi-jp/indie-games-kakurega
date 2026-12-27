@@ -1,6 +1,30 @@
 {
  "ja": [
   {
+   "t": "煩悩、ひとつだけ残せます。",
+   "u": "/games/bonno-hitotsu",
+   "i": "/assets/capsules/small/bonno-hitotsu.jpg",
+   "k": "アクション ブラウザ 無料 スマホ対応 おみくじ"
+  },
+  {
+   "t": "GULP! - Jungle Predator",
+   "u": "/games/gulp-jungle-predator",
+   "i": "/assets/capsules/small/gulp-jungle-predator.jpg",
+   "k": "アクション サバイバル ローグライク 3D オープンワールド Windows"
+  },
+  {
+   "t": "DUNK ON THEM",
+   "u": "/games/dunk-on-them",
+   "i": "/assets/capsules/small/dunk-on-them.jpg",
+   "k": "シミュレーション スポーツ 育成 スロット スマホ対応 ブラウザ"
+  },
+  {
+   "t": "鏡餅ぴったり重ね",
+   "u": "/games/perfect-kagami-mochi",
+   "i": "/assets/capsules/small/perfect-kagami-mochi.jpg",
+   "k": "パズル ミニゲーム お正月 短編 スマホ対応 無料"
+  },
+  {
    "t": "はこゆら",
    "u": "/games/hakoyura",
    "i": "/assets/capsules/small/hakoyura.jpg",
@@ -1497,7 +1521,31 @@
  ],
  "en": [
   {
-   "t": "Hakoyura",
+   "t": "Leave Just One Bonno",
+   "u": "/en/games/bonno-hitotsu",
+   "i": "/assets/capsules/small/bonno-hitotsu.jpg",
+   "k": "Action Browser Free Smartphone Fortune"
+  },
+  {
+   "t": "GULP! - Jungle Predator",
+   "u": "/en/games/gulp-jungle-predator",
+   "i": "/assets/capsules/small/gulp-jungle-predator.jpg",
+   "k": "Action Survival Roguelike 3D Open World Windows"
+  },
+  {
+   "t": "DUNK ON THEM",
+   "u": "/en/games/dunk-on-them",
+   "i": "/assets/capsules/small/dunk-on-them.jpg",
+   "k": "Simulation Sports Raising Slot Mobile OK Browser"
+  },
+  {
+   "t": "Perfect Kagami Mochi",
+   "u": "/en/games/perfect-kagami-mochi",
+   "i": "/assets/capsules/small/perfect-kagami-mochi.jpg",
+   "k": "Puzzle Mini game New Year Short Mobile OK Free"
+  },
+  {
+   "t": "Wobble Box",
    "u": "/en/games/hakoyura",
    "i": "/assets/capsules/small/hakoyura.jpg",
    "k": "Puzzle Versus Falling blocks Browser Mobile OK Short"
