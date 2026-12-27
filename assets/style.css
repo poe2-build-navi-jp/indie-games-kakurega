@@ -1218,3 +1218,9 @@ body.store-home .site-search button { padding: 0 14px; }
 }
 .community-strip .cs-discord:hover { background: #4752c4; text-decoration: none; }
 .community-strip .cs-more { margin-left: auto; font-size: 0.86rem; white-space: nowrap; }
+
+/* 2026-12-27 追加: 手取り導線・ジャンル別おすすめ・前週比 */
+.tedori-note{font-size:.88rem;color:var(--text-dim);margin:18px 0 0}
+.genre-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.genre-chips a{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+.rank-prev{font-size:.92rem;color:var(--text-body)}
