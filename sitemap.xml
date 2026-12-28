@@ -3870,4 +3870,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/mochi-turner"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/mochi-turner"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/pipigard</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/pipigard"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/pipigard"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/pipigard</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/pipigard"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/pipigard"/>
+  </url>
 </urlset>

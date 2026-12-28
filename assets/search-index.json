@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "ピピガルド",
+   "u": "/games/pipigard",
+   "i": "/assets/capsules/small/pipigard.jpg",
+   "k": "対戦 育成 3Dバトル スマホ対応 日本語対応 英語対応"
+  },
+  {
    "t": "餅つき返し名人",
    "u": "/games/mochi-turner",
    "i": "/assets/capsules/small/mochi-turner.jpg",
@@ -1556,6 +1562,12 @@
   }
  ],
  "en": [
+  {
+   "t": "PIPIGARD",
+   "u": "/en/games/pipigard",
+   "i": "/assets/capsules/small/pipigard.jpg",
+   "k": "Versus Raising 3D battle Mobile OK Japanese English"
+  },
   {
    "t": "Mochi Turner",
    "u": "/en/games/mochi-turner",
