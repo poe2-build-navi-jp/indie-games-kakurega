@@ -3846,4 +3846,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/loop-heist"/>
   </url>
 <url><loc>https://indie-games-kakurega.pages.dev/en/streaming/bridge/</loc></url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/screamburb</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/screamburb"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/screamburb"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/screamburb</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/screamburb"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/screamburb"/>
+  </url>
 </urlset>

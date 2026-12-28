@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "Screamburb（スクリームバーブ）",
+   "u": "/games/screamburb",
+   "i": "/assets/capsules/small/screamburb.jpg",
+   "k": "ホラー 協力プレイ 対戦 スマホ対応 英語のみ"
+  },
+  {
    "t": "Loop Heist（ループ・ハイスト）「2人で開く扉」ブラウザ体験版",
    "u": "/games/loop-heist",
    "i": "/assets/capsules/small/loop-heist.jpg",
@@ -1544,6 +1550,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Screamburb",
+   "u": "/en/games/screamburb",
+   "i": "/assets/capsules/small/screamburb.jpg",
+   "k": "Horror Co-op Versus Mobile OK English"
+  },
   {
    "t": "Loop Heist — “A Door for Two” Browser Demo",
    "u": "/en/games/loop-heist",
