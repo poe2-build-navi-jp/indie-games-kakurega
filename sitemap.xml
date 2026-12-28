@@ -3858,4 +3858,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/screamburb"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/screamburb"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/mochi-turner</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/mochi-turner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/mochi-turner"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/mochi-turner</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/mochi-turner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/mochi-turner"/>
+  </url>
 </urlset>

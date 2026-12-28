@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "餅つき返し名人",
+   "u": "/games/mochi-turner",
+   "i": "/assets/capsules/small/mochi-turner.jpg",
+   "k": "ミニゲーム 精密採点 スマホ対応 日本語対応 英語対応"
+  },
+  {
    "t": "Screamburb（スクリームバーブ）",
    "u": "/games/screamburb",
    "i": "/assets/capsules/small/screamburb.jpg",
@@ -1550,6 +1556,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Mochi Turner",
+   "u": "/en/games/mochi-turner",
+   "i": "/assets/capsules/small/mochi-turner.jpg",
+   "k": "Mini game Precision scoring Mobile OK Japanese English"
+  },
   {
    "t": "Screamburb",
    "u": "/en/games/screamburb",
