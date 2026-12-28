@@ -18,6 +18,8 @@
     } catch (err) {
       return;
     }
+    // 作品ページ以外（掲載申請ページ等）のボタンはプレイ開始ではないので数えない
+    if (!pageGameSlug()) return;
     if (typeof window.gtag !== 'function') return;
     window.gtag('event', 'play_click', {
       link_url: url.href,

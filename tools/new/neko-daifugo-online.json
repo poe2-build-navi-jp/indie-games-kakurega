@@ -1,0 +1,129 @@
+{
+  "slug": "neko-daifugo-online",
+  "platform": "ブラウザ",
+  "platform_en": "browser",
+  "play_url": "https://daifugo.t7x.net/",
+  "shelves": [
+    "card"
+  ],
+  "stat_ja": "ブラウザ",
+  "stat_en": "Browser",
+  "ja": {
+    "title": "ねこ大富豪 ONLINE",
+    "title_alt": "Neko Daifugo Online",
+    "author": "わいわいちゃん",
+    "short": "ねこたちと囲む大富豪。4〜6人卓でCPU対戦・全国対戦・友達対戦、ローカルルールも選べます。",
+    "meta": "1局数分 ・ スマホ対応",
+    "tags": [
+      "カードゲーム",
+      "大富豪",
+      "オンライン対戦",
+      "スマホ対応",
+      "日本語対応"
+    ],
+    "genre": "カードゲーム（大富豪）",
+    "main_alt": "ねこ大富豪 ONLINE 紹介画像",
+    "shot_alts": [
+      "ねこ大富豪 ONLINE 紹介画像"
+    ],
+    "credit": "画像：作者の配信ページ（ブラウザ）より",
+    "notes": "登録不要でブラウザで遊べます。実況・配信は条件ありです。CPU戦か、参加者全員が同意した友達対戦での配信・収益化は可と申請されています。全国対戦・招待リンク・ルームコード・個人情報は映さないでください。",
+    "details": [
+      [
+        "ジャンル",
+        "カードゲーム（大富豪）"
+      ],
+      [
+        "作者",
+        "わいわいちゃん"
+      ],
+      [
+        "プレイ時間",
+        "1局数分"
+      ],
+      [
+        "対応言語",
+        "日本語・英語"
+      ],
+      [
+        "スマホ対応",
+        "対応"
+      ],
+      [
+        "実況・配信",
+        "条件あり（CPU戦・同意済み友達対戦は収益化可。全国対戦・招待リンク・ルームコード・個人情報は映さない）"
+      ],
+      [
+        "配信",
+        "ブラウザ"
+      ],
+      [
+        "価格",
+        "無料"
+      ]
+    ],
+    "review": [
+      "ねこたちと卓を囲む大富豪のブラウザゲームです。4〜6人の卓で、ひとりならCPU対戦、友達とは招待リンクやルームコードで対戦でき、全国対戦も用意されています。空席はCPUが埋めるため、人数がそろわなくても始められます。",
+      "8切り、革命、階段などローカルルールを選んで、自分たちの卓のルールに合わせられます。登録不要で、スマホでもPCでもすぐに1局遊べます。"
+    ]
+  },
+  "en": {
+    "title": "Neko Daifugo Online",
+    "title_alt": "",
+    "author": "Waiwaichan",
+    "short": "Daifugo with cats around the table. 4–6 player tables, CPU, online and friend matches with house rules.",
+    "meta": "A few minutes · Mobile OK",
+    "tags": [
+      "Card Game",
+      "Daifugo",
+      "Online",
+      "Mobile OK",
+      "English"
+    ],
+    "genre": "Card game (Daifugo)",
+    "main_alt": "Neko Daifugo Online key visual",
+    "shot_alts": [
+      "Neko Daifugo Online key visual"
+    ],
+    "credit": "Images: from the developer's browser page",
+    "notes": "No sign-up needed; plays in the browser. Streaming is conditional: CPU matches and friend matches where everyone agrees may be streamed and monetized. Do not show public online matches, invite links, room codes, or personal information.",
+    "details": [
+      [
+        "Genre",
+        "Card game (Daifugo)"
+      ],
+      [
+        "Developer",
+        "Waiwaichan"
+      ],
+      [
+        "Play time",
+        "A few minutes per game"
+      ],
+      [
+        "Languages",
+        "Japanese, English"
+      ],
+      [
+        "Smartphone",
+        "Supported"
+      ],
+      [
+        "Streaming",
+        "Conditional (CPU / agreed friend matches, monetization OK; do not show public matches, invite links, room codes, or personal info)"
+      ],
+      [
+        "Platform",
+        "Browser"
+      ],
+      [
+        "Price",
+        "Free"
+      ]
+    ],
+    "review": [
+      "A browser version of Daifugo, the Japanese climbing card game, with cats around the table. Tables seat four to six; play solo against CPUs, invite friends, or join online matches, with CPUs filling empty seats.",
+      "House rules such as 8 Cut, Revolution and runs can be switched on or off to match your table. No account is needed, on phone or desktop."
+    ]
+  }
+}

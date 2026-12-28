@@ -1,6 +1,24 @@
 {
  "ja": [
   {
+   "t": "Loop Heist（ループ・ハイスト）「2人で開く扉」ブラウザ体験版",
+   "u": "/games/loop-heist",
+   "i": "/assets/capsules/small/loop-heist.jpg",
+   "k": "脱出 謎解き パズル タイムループ スマホ対応"
+  },
+  {
+   "t": "hexiom",
+   "u": "/games/hexiom",
+   "i": "/assets/capsules/small/hexiom.jpg",
+   "k": "パズル 論理パズル デイリー スマホ対応 日本語対応"
+  },
+  {
+   "t": "ねこ大富豪 ONLINE",
+   "u": "/games/neko-daifugo-online",
+   "i": "/assets/capsules/small/neko-daifugo-online.jpg",
+   "k": "カードゲーム 大富豪 オンライン対戦 スマホ対応 日本語対応"
+  },
+  {
    "t": "バイトディフェンス（Part-Time Defense）",
    "u": "/games/part-time-defense",
    "i": "/assets/capsules/small/part-time-defense.jpg",
@@ -1526,6 +1544,24 @@
   }
  ],
  "en": [
+  {
+   "t": "Loop Heist — “A Door for Two” Browser Demo",
+   "u": "/en/games/loop-heist",
+   "i": "/assets/capsules/small/loop-heist.jpg",
+   "k": "Escape Puzzle Time Loop Mobile OK English"
+  },
+  {
+   "t": "hexiom",
+   "u": "/en/games/hexiom",
+   "i": "/assets/capsules/small/hexiom.jpg",
+   "k": "Puzzle Logic Daily Puzzle Mobile OK English"
+  },
+  {
+   "t": "Neko Daifugo Online",
+   "u": "/en/games/neko-daifugo-online",
+   "i": "/assets/capsules/small/neko-daifugo-online.jpg",
+   "k": "Card Game Daifugo Online Mobile OK English"
+  },
   {
    "t": "Part-Time Defense",
    "u": "/en/games/part-time-defense",
