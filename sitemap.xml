@@ -3784,4 +3784,17 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/part-time-defense"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/part-time-defense"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/updates/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/streaming/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/tools/price/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+<url><loc>https://indie-games-kakurega.pages.dev/streaming/bridge/</loc></url>
 </urlset>
