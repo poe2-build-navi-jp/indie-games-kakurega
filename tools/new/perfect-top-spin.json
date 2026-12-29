@@ -1,0 +1,133 @@
+{
+ "slug": "perfect-top-spin",
+ "platform": "ブラウザ（itch.io）",
+ "platform_en": "Browser (itch.io)",
+ "play_url": "https://yuru-seimitsu.itch.io/perfect-top-spin",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "こま回し、紐巻き名人",
+  "title_alt": "Perfect Top Spin",
+  "author": "yuru-seimitsu",
+  "short": "こまに紐を巻いて投げるだけの、1回約1分の精密採点ゲームです。",
+  "meta": "1回約1分 ・ スマホ・PC対応 ・ 日英切替あり",
+  "tags": [
+   "シミュレーション",
+   "採点",
+   "スマホ対応",
+   "ブラウザ",
+   "無料",
+   "短時間"
+  ],
+  "genre": "精密採点ゲーム",
+  "main_alt": "こま回し、紐巻き名人 紹介画像",
+  "shot_alts": [
+   "こま回し、紐巻き名人 画面",
+   "こま回し、紐巻き名人 採点画面"
+  ],
+  "credit": "画像：作者の配信ページ（itch.io）より",
+  "notes": "ブラウザで無料で遊べます。実況・配信の可否は未選択のため、配信前に作者の条件をご確認ください。",
+  "details": [
+   [
+    "ジャンル",
+    "精密採点ゲーム"
+   ],
+   [
+    "作者",
+    "yuru-seimitsu"
+   ],
+   [
+    "プレイ時間",
+    "1回約1分（3回勝負）"
+   ],
+   [
+    "対応言語",
+    "日本語・English"
+   ],
+   [
+    "スマホ対応",
+    "対応（PCも対応）"
+   ],
+   [
+    "実況・配信",
+    "未選択（配信前に作者の条件を確認）"
+   ],
+   [
+    "配信",
+    "ブラウザ（itch.io）"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "こまの上を左右にこすって紐を巻き、溝をちょうど埋める7巻きと巻き目のそろい方、投げるタイミングを競う精密採点ゲームです。緩いとほどけて失速し、巻きすぎると跳ね回ります。",
+   "巻き45点・そろい25点・投げ30点の100点満点で、称号が図鑑に集まります。今日のお題もあり、1回約1分でスマホ・PCのどちらでも遊べます。"
+  ]
+ },
+ "en": {
+  "title": "Perfect Top Spin",
+  "title_alt": "",
+  "author": "yuru-seimitsu",
+  "short": "Wind the string around a spinning top and throw it — a precision scoring game, about a minute per play.",
+  "meta": "About 1 minute · Mobile & desktop · Japanese / English",
+  "tags": [
+   "Simulation",
+   "Scoring",
+   "Mobile OK",
+   "Browser",
+   "Free",
+   "Short session"
+  ],
+  "genre": "Precision scoring game",
+  "main_alt": "Perfect Top Spin key visual",
+  "shot_alts": [
+   "Perfect Top Spin screen",
+   "Perfect Top Spin scoring screen"
+  ],
+  "credit": "Images: from the developer's itch.io page",
+  "notes": "Free to play in your browser. Streaming permission was not stated, so please check the developer's conditions before streaming.",
+  "details": [
+   [
+    "Genre",
+    "Precision scoring game"
+   ],
+   [
+    "Developer",
+    "yuru-seimitsu"
+   ],
+   [
+    "Play time",
+    "About 1 minute (3 throws)"
+   ],
+   [
+    "Languages",
+    "Japanese / English"
+   ],
+   [
+    "Smartphone",
+    "Supported (desktop too)"
+   ],
+   [
+    "Streaming",
+    "Not stated (check the developer's conditions first)"
+   ],
+   [
+    "Platform",
+    "Browser (itch.io)"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Rub left and right over the top to wind the string, aiming for exactly 7 coils that fill the groove, even coils, and a throw when the needle is dead center. Too loose and it unravels; too many coils and it bounces around.",
+   "Scoring is wrap 45 + evenness 25 + throw 30, with collectible titles and a daily theme. Each game takes about a minute on mobile or desktop."
+  ]
+ }
+}

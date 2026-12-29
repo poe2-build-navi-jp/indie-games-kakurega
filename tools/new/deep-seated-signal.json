@@ -1,0 +1,131 @@
+{
+ "slug": "deep-seated-signal",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://deep-seated-signal.online/",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "地底からの信号",
+  "title_alt": "Deep-seated Signal",
+  "author": "Dmitriy04230442",
+  "short": "地底の信号カプセルを掘り出す、最大8人で協力できるブラウザ掘削アドベンチャーです。",
+  "meta": "最大8人協力 ・ ブラウザ ・ 無料",
+  "tags": [
+   "シミュレーション",
+   "協力プレイ",
+   "掘削",
+   "マルチプレイ",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "協力掘削アドベンチャー",
+  "main_alt": "地底からの信号 紹介画像",
+  "shot_alts": [
+   "地底からの信号 紹介画像"
+  ],
+  "credit": "画像：隠れ家作成の紹介画像（実画面ではありません）",
+  "notes": "ブラウザで無料で遊べます。実況・配信の可否は未選択のため、配信前に作者の条件をご確認ください。",
+  "details": [
+   [
+    "ジャンル",
+    "協力掘削アドベンチャー"
+   ],
+   [
+    "作者",
+    "Dmitriy04230442"
+   ],
+   [
+    "プレイ時間",
+    "じっくり探索"
+   ],
+   [
+    "対応言語",
+    "Englishほか"
+   ],
+   [
+    "スマホ対応",
+    "ブラウザ対応"
+   ],
+   [
+    "実況・配信",
+    "未選択（配信前に作者の条件を確認）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "長く沈黙していた観測所の地下から、3つの信号が発信され始めました。地下を掘り進み、信号カプセルを回収して、その下に何があるのかを確かめる協力掘削アドベンチャーです。",
+   "金やルビーなどの鉱物、溶岩、廃坑、爆発物が地下に待っています。リンクを共有すれば最大8人で同じ鉱山を掘れ、世界はサーバーに保存されます。"
+  ]
+ },
+ "en": {
+  "title": "Deep-seated Signal",
+  "title_alt": "",
+  "author": "Dmitriy04230442",
+  "short": "A browser digging adventure for up to 8 players — recover signal capsules from deep underground.",
+  "meta": "Up to 8 players co-op · Browser · Free",
+  "tags": [
+   "Simulation",
+   "Co-op",
+   "Digging",
+   "Multiplayer",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Co-op digging adventure",
+  "main_alt": "Deep-seated Signal key visual",
+  "shot_alts": [
+   "Deep-seated Signal key visual"
+  ],
+  "credit": "Image: introduction image made by Kakurega (not a screenshot)",
+  "notes": "Free to play in your browser. Streaming permission was not stated, so please check the developer's conditions before streaming.",
+  "details": [
+   [
+    "Genre",
+    "Co-op digging adventure"
+   ],
+   [
+    "Developer",
+    "Dmitriy04230442"
+   ],
+   [
+    "Play time",
+    "Exploration at your pace"
+   ],
+   [
+    "Languages",
+    "English and more"
+   ],
+   [
+    "Smartphone",
+    "Browser supported"
+   ],
+   [
+    "Streaming",
+    "Not stated (check the developer's conditions first)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "An abandoned station has been silent for years, but three mysterious signals have started transmitting from deep underground. Dig down, recover the signal capsules, and uncover what lies beneath.",
+   "Precious minerals, dynamic lava, abandoned mines and explosives wait underground. Share a link to dig together with up to 8 players, and your world is saved on the server."
+  ]
+ }
+}

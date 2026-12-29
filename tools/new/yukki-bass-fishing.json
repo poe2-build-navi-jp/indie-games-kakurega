@@ -1,0 +1,129 @@
+{
+ "slug": "yukki-bass-fishing",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://tsuriwave.com/bass-game.tsuriwave.com/?openExternalBrowser=1",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "ユッキーのバス釣り No.1",
+  "title_alt": "",
+  "author": "つりうぇいぶ！",
+  "short": "バス釣りYouTuber「ユッキー」監修の、ブラウザで遊べる本格バス釣りゲームです。",
+  "meta": "スマホ対応 ・ ブラウザ ・ 無料",
+  "tags": [
+   "シミュレーション",
+   "釣り",
+   "スマホ対応",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "バス釣りゲーム",
+  "main_alt": "ユッキーのバス釣り No.1 紹介画像",
+  "shot_alts": [
+   "ユッキーのバス釣り No.1 紹介画像"
+  ],
+  "credit": "画像：隠れ家作成の紹介画像（実画面ではありません）",
+  "notes": "ブラウザで無料で遊べます。実況・配信の可否は未選択のため、配信前に作者の条件をご確認ください。",
+  "details": [
+   [
+    "ジャンル",
+    "バス釣りゲーム"
+   ],
+   [
+    "作者",
+    "つりうぇいぶ！"
+   ],
+   [
+    "プレイ時間",
+    "1回数分から"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "未選択（配信前に作者の条件を確認）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "釣り場を選んでキャストし、バスの習性や天候・水温を考えてルアーを選ぶ本格バス釣りゲームです。魚群探知機やランキング機能もあります。",
+   "ブラウザでそのまま始められ、スマートフォンでのプレイに対応しています。"
+  ]
+ },
+ "en": {
+  "title": "Yukki's Bass Fishing No.1",
+  "title_alt": "",
+  "author": "Tsuriwave",
+  "short": "A full-fledged bass fishing game supervised by bass fishing YouTuber Yukki, playable in your browser.",
+  "meta": "Mobile OK · Browser · Free",
+  "tags": [
+   "Simulation",
+   "Fishing",
+   "Mobile OK",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Bass fishing game",
+  "main_alt": "Yukki's Bass Fishing No.1 key visual",
+  "shot_alts": [
+   "Yukki's Bass Fishing No.1 key visual"
+  ],
+  "credit": "Image: introduction image made by Kakurega (not a screenshot)",
+  "notes": "Free to play in your browser. Streaming permission was not stated, so please check the developer's conditions before streaming.",
+  "details": [
+   [
+    "Genre",
+    "Bass fishing game"
+   ],
+   [
+    "Developer",
+    "Tsuriwave"
+   ],
+   [
+    "Play time",
+    "A few minutes and up"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated (check the developer's conditions first)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Choose a fishing spot, cast, and pick lures while thinking about bass behavior, weather and water temperature. A fish finder and rankings are included.",
+   "It runs right in your browser and supports smartphone play."
+  ]
+ }
+}

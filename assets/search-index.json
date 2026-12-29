@@ -1,6 +1,24 @@
 {
  "ja": [
   {
+   "t": "ユッキーのバス釣り No.1",
+   "u": "/games/yukki-bass-fishing",
+   "i": "/assets/capsules/small/yukki-bass-fishing.jpg",
+   "k": "シミュレーション 釣り スマホ対応 ブラウザ 無料"
+  },
+  {
+   "t": "地底からの信号",
+   "u": "/games/deep-seated-signal",
+   "i": "/assets/capsules/small/deep-seated-signal.jpg",
+   "k": "シミュレーション 協力プレイ 掘削 マルチプレイ ブラウザ 無料"
+  },
+  {
+   "t": "こま回し、紐巻き名人",
+   "u": "/games/perfect-top-spin",
+   "i": "/assets/capsules/small/perfect-top-spin.jpg",
+   "k": "シミュレーション 採点 スマホ対応 ブラウザ 無料 短時間"
+  },
+  {
    "t": "パズモン",
    "u": "/games/pazumon",
    "i": "/assets/capsules/small/pazumon.jpg",
@@ -998,6 +1016,24 @@
   }
  ],
  "en": [
+  {
+   "t": "Yukki's Bass Fishing No.1",
+   "u": "/en/games/yukki-bass-fishing",
+   "i": "/assets/capsules/small/yukki-bass-fishing.jpg",
+   "k": "Simulation Fishing Mobile OK Browser Free"
+  },
+  {
+   "t": "Deep-seated Signal",
+   "u": "/en/games/deep-seated-signal",
+   "i": "/assets/capsules/small/deep-seated-signal.jpg",
+   "k": "Simulation Co-op Digging Multiplayer Browser Free"
+  },
+  {
+   "t": "Perfect Top Spin",
+   "u": "/en/games/perfect-top-spin",
+   "i": "/assets/capsules/small/perfect-top-spin.jpg",
+   "k": "Simulation Scoring Mobile OK Browser Free Short session"
+  },
   {
    "t": "Pazumon",
    "u": "/en/games/pazumon",
