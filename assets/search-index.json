@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "だんご家族",
+   "u": "/games/dango-family",
+   "i": "/assets/capsules/small/dango-family.jpg",
+   "k": "パズル 癒し タッチパズル スマホ対応 Android iOS"
+  },
+  {
+   "t": "誰が勇者を殺したのか",
+   "u": "/games/who-killed-the-hero",
+   "i": "/assets/capsules/small/who-killed-the-hero.jpg",
+   "k": "パズル 推理 論理パズル スマホ対応 Android iOS"
+  },
+  {
    "t": "ピピガルド",
    "u": "/games/pipigard",
    "i": "/assets/capsules/small/pipigard.jpg",
@@ -974,6 +986,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Dango Family",
+   "u": "/en/games/dango-family",
+   "i": "/assets/capsules/small/dango-family.jpg",
+   "k": "Puzzle Relaxing Touch puzzle Mobile OK Android iOS"
+  },
+  {
+   "t": "Who Killed the Hero?",
+   "u": "/en/games/who-killed-the-hero",
+   "i": "/assets/capsules/small/who-killed-the-hero.jpg",
+   "k": "Puzzle Mystery Logic puzzle Mobile OK Android iOS"
+  },
   {
    "t": "PIPIGARD",
    "u": "/en/games/pipigard",
