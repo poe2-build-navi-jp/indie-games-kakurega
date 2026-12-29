@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam早期アクセスとは？個人開発が使うべきか判断する基準｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Steam早期アクセスの仕組みと、個人開発が使うべきか判断する基準を公式ドキュメントをもとに整理します。向いているゲーム、避けた方がいいケース、ストアページで必ず書くことを解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-early-access-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steam早期アクセスとは？個人開発が使うべきか判断する基準">
+<meta property="og:description" content="Steam早期アクセスの仕組みと、個人開発が使うべきか判断する基準を公式ドキュメントをもとに整理します。向いているゲーム、避けた方がいいケース、ストアページで必ず書くことを解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-early-access-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steam早期アクセスとは？個人開発が使うべきか判断する基準",
+     "item": "https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steam早期アクセスとは？個人開発が使うべきか判断する基準",
+   "description": "Steam早期アクセスの仕組みと、個人開発が使うべきか判断する基準を公式ドキュメントをもとに整理します。向いているゲーム、避けた方がいいケース、ストアページで必ず書くことを解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-early-access-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2026-12-29"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "早期アクセスは、完成前に売って資金を集める仕組みですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。公式ドキュメントは「クラウドファンディングではない」と明記しています。買った人が今の状態で遊べることが前提です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "早期アクセスの期間はどれくらいが普通ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "決まった期間はありません。目標期間をストアページに書き、進捗に合わせて更新し続けることが大事です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "早期アクセス中に値上げや割引はできますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できますが、値上げ後30日間は割引ができないなどのルールがあります。公式ドキュメントで条件を確認してください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-early-access-guide">日本語</a> / <a href="/en/articles/steam-early-access-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a＞ Steam早期アクセスとは？個人開発が使うべきか判断する基準</p>
+
+  <article class="prose">
+    <h1>Steam早期アクセスとは？個人開発が使うべきか判断する基準</h1>
+    <p class="article-date"><time datetime="2026-12-29">2026年12月29日</time></p>
+
+    <p>Steam早期アクセスは、<strong>開発中のゲームを「未完成」だと明示したうえで販売し、プレイヤーの感想を受けながら完成させる仕組み</strong>です。結論を先に書くと、遊べる核がすでに面白く、更新を続けられる体制があるなら強い味方になります。逆に、まだ遊べる形になっていない、資金集めが目的、更新の時間が取れない場合は避けた方が安全です。この記事では公式ドキュメントの内容をもとに、判断基準を整理します。</p>
+<h2>早期アクセスとは何か</h2>
+<p>公式ドキュメントでは、早期アクセスは「プレイ可能なアルファ版やベータ版など、リリースに向けて継続的な開発を計画しているゲーム」に最適だと説明されています。大事なのは、買った人がその場で遊べることです。予約販売とは違い、購入時点でプレイ可能なビルドを渡す必要があります。</p>
+<p>また、公式ははっきりと「早期アクセスは製品開発のクラウドファンディングではない」と書いています。開発資金を集めるためだけに使うと、買った人の期待とずれて低評価につながりやすくなります。</p>
+<h2>向いているゲーム・向いていないゲーム</h2>
+<table class="rank-table"><tr><th>向いている</th><th>向いていない</th></tr>
+<tr><td>繰り返し遊ぶタイプ（ローグライク、サバイバル、経営シミュレーションなど）で、調整の感想がそのまま品質になる</td><td>ストーリーを一度読んだら終わるタイプで、未完成の状態で出すと楽しみが減る</td></tr>
+<tr><td>核の遊びがすでに面白く、足りないのは量やバランス</td><td>核の遊び自体がまだ固まっていない</td></tr>
+<tr><td>月1回以上の更新と、感想への返信を続けられる</td><td>本業や生活の都合で、数か月止まる可能性がある</td></tr>
+<tr><td>セーブデータの互換など、壊れる可能性を事前に伝えられる</td><td>完成時期や追加内容を約束しないと売れない状態</td></tr></table>
+<p>公式のルールでも「今後の予定に関する具体的な約束をしない」ことが求められています。買う人は将来の約束ではなく、今の状態で判断できるようにするのが原則です。</p>
+<h2>使うと決めたら、ストアページで必ず書くこと</h2>
+<ol>
+<li><strong>早期アクセスにした理由と、最終的なゴール。</strong>なぜ今出すのかを最初に書きます。</li>
+<li><strong>大体の期間。</strong>目標期間があるなら具体的に、ないならその理由を書きます。</li>
+<li><strong>今の状態で遊べる範囲。</strong>モード、ステージ数、機能を具体的に。進捗に合わせて数週間から数か月おきに更新します。</li>
+<li><strong>完全版との違いと、価格の予定。</strong>完成時に値上げするかどうかも含めます。</li>
+<li><strong>感想の受け取り方。</strong>掲示板やDiscordなど、どこで意見を集めるかを決めておきます。</li>
+</ol>
+<p>ストアページ全体の作り方は<a href="/articles/steam-store-page-guide">Steamストアページの作り方</a>、価格の決め方は<a href="/articles/steam-pricing-guide">Steamの価格設定ガイド</a>もあわせて確認してください。</p>
+<h2>早期アクセスの前に、デモで確かめる</h2>
+<p>いきなり早期アクセスで売る前に、無料デモで反応を見る進め方も有効です。デモで「もっと遊びたい」という声が集まるなら、早期アクセスの土台があります。逆にデモの感想が薄い場合は、核の遊びを直してから出す方が結果的に早くなります。デモの出し方は<a href="/articles/game-demo-promotion">ゲームのデモ版を宣伝する方法</a>にまとめています。</p>
+<h2>よくある質問</h2>
+<h3>早期アクセスは、完成前に売って資金を集める仕組みですか？</h3>
+<p>いいえ。公式ドキュメントは「クラウドファンディングではない」と明記しています。買った人が今の状態で遊べることが前提で、感想を受けながら開発を続けるための仕組みです。</p>
+<h3>早期アクセスの期間はどれくらいが普通ですか？</h3>
+<p>決まった期間はありません。大事なのは、目標期間をストアページに書き、進捗に合わせて更新し続けることです。長く止まると「開発が止まった」と受け取られます。</p>
+<h3>早期アクセス中に値上げや割引はできますか？</h3>
+<p>できますが、値上げ後30日間は割引ができないなど、Steam側のルールがあります。価格を変える前に公式ドキュメントで条件を確認してください。</p>
+<h2>出典（公式ページ）</h2>
+<ul><li><a href="https://partner.steamgames.com/doc/store/earlyaccess?language=japanese">Steamworks：早期アクセス（公式ドキュメント）</a></li></ul>
+<p>条件は変更されることがあります。最新の内容は公式ページで確認してください。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/steam-store-page-guide">Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</a></li>
+      <li><a href="/articles/steam-pricing-guide">Steamの価格はいくらにすべき？インディーゲームの値付けの決め方</a></li>
+      <li><a href="/articles/game-demo-promotion">ゲームのデモを公開して宣伝する方法｜体験版で遊んでもらうまでの手順</a></li>
+      <li><a href="/articles/steam-wishlist-grow">Steamウィッシュリストを増やす方法｜Coming SoonからNext Festまでの手順</a></li>
+      <li><a href="/articles/why-indie-games-dont-sell">個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/steam-early-access-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
