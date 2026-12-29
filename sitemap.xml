@@ -4094,4 +4094,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/yukki-bass-fishing"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/yukki-bass-fishing"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/pocket-lop</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/pocket-lop"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/pocket-lop"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/pocket-lop</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/pocket-lop"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/pocket-lop"/>
+  </url>
 </urlset>

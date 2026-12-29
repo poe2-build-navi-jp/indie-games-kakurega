@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "ポケットロップ",
+   "u": "/games/pocket-lop",
+   "i": "/assets/capsules/small/pocket-lop.jpg",
+   "k": "シミュレーション 育成 癒し スマホ対応 iOS Android 短時間"
+  },
+  {
    "t": "ユッキーのバス釣り No.1",
    "u": "/games/yukki-bass-fishing",
    "i": "/assets/capsules/small/yukki-bass-fishing.jpg",
@@ -1016,6 +1022,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Pocket Lop",
+   "u": "/en/games/pocket-lop",
+   "i": "/assets/capsules/small/pocket-lop.jpg",
+   "k": "Simulation Virtual pet Cozy Mobile OK iOS Android Short session"
+  },
   {
    "t": "Yukki's Bass Fishing No.1",
    "u": "/en/games/yukki-bass-fishing",
