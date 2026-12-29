@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "パズモン",
+   "u": "/games/pazumon",
+   "i": "/assets/capsules/small/pazumon.jpg",
+   "k": "パズル RPG パズルRPG スマホ対応 ブラウザ 基本無料"
+  },
+  {
+   "t": "Draw Alive: Fish - Photo to Aquarium",
+   "u": "/games/draw-alive-fish",
+   "i": "/assets/capsules/small/draw-alive-fish.jpg",
+   "k": "シミュレーション アクアリウム 癒し サンドボックス Steam シングルプレイヤー"
+  },
+  {
    "t": "だんご家族",
    "u": "/games/dango-family",
    "i": "/assets/capsules/small/dango-family.jpg",
@@ -986,6 +998,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Pazumon",
+   "u": "/en/games/pazumon",
+   "i": "/assets/capsules/small/pazumon.jpg",
+   "k": "Puzzle RPG Puzzle RPG Mobile OK Browser Free to play"
+  },
+  {
+   "t": "Draw Alive: Fish - Photo to Aquarium",
+   "u": "/en/games/draw-alive-fish",
+   "i": "/assets/capsules/small/draw-alive-fish.jpg",
+   "k": "Simulation Aquarium Relaxing Sandbox Steam Single-player"
+  },
   {
    "t": "Dango Family",
    "u": "/en/games/dango-family",
