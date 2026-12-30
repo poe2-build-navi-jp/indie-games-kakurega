@@ -1,6 +1,24 @@
 {
  "ja": [
   {
+   "t": "Draw&Battle",
+   "u": "/games/draw-and-battle",
+   "i": "/assets/capsules/small/draw-and-battle.jpg",
+   "k": "シミュレーション お絵かき 対戦 スマホ対応 Android"
+  },
+  {
+   "t": "アマルコルド リン編",
+   "u": "/games/amarcord-rin",
+   "i": "/assets/capsules/small/amarcord-rin.jpg",
+   "k": "ノベル 恋愛 スマホ対応 日本語対応"
+  },
+  {
+   "t": "その一言、小春に通じる？",
+   "u": "/games/koharu-mini",
+   "i": "/assets/capsules/small/koharu-mini.jpg",
+   "k": "シミュレーション 会話 短編 スマホ対応 日本語対応"
+  },
+  {
    "t": "ポケットロップ",
    "u": "/games/pocket-lop",
    "i": "/assets/capsules/small/pocket-lop.jpg",
@@ -1022,6 +1040,24 @@
   }
  ],
  "en": [
+  {
+   "t": "Draw&Battle",
+   "u": "/en/games/draw-and-battle",
+   "i": "/assets/capsules/small/draw-and-battle.jpg",
+   "k": "Simulation Drawing Versus Mobile OK Android"
+  },
+  {
+   "t": "Amarcord: Rin Chapter",
+   "u": "/en/games/amarcord-rin",
+   "i": "/assets/capsules/small/amarcord-rin.jpg",
+   "k": "Visual novel Romance Mobile OK Japanese"
+  },
+  {
+   "t": "Will Koharu Understand That Line?",
+   "u": "/en/games/koharu-mini",
+   "i": "/assets/capsules/small/koharu-mini.jpg",
+   "k": "Simulation Conversation Short Mobile OK Japanese"
+  },
   {
    "t": "Pocket Lop",
    "u": "/en/games/pocket-lop",
