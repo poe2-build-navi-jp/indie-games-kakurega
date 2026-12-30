@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "だるま目入れ、ぴったり",
+   "u": "/games/perfect-daruma-eye",
+   "i": "/assets/capsules/small/perfect-daruma-eye.jpg",
+   "k": "シミュレーション 精密採点 短編 スマホ対応 日本語対応 英語対応"
+  },
+  {
    "t": "Draw&Battle",
    "u": "/games/draw-and-battle",
    "i": "/assets/capsules/small/draw-and-battle.jpg",
@@ -1040,6 +1046,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Perfect Daruma Eye",
+   "u": "/en/games/perfect-daruma-eye",
+   "i": "/assets/capsules/small/perfect-daruma-eye.jpg",
+   "k": "Simulation Precision Short Mobile OK Japanese English"
+  },
   {
    "t": "Draw&Battle",
    "u": "/en/games/draw-and-battle",

@@ -4142,4 +4142,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/draw-and-battle"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/draw-and-battle"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/perfect-daruma-eye</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/perfect-daruma-eye"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/perfect-daruma-eye"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/perfect-daruma-eye</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/perfect-daruma-eye"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/perfect-daruma-eye"/>
+  </url>
 </urlset>
