@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "Squishy Quest（ねりけしクエスト）",
+   "u": "/games/squishy-quest",
+   "i": "/assets/capsules/small/squishy-quest.jpg",
+   "k": "ローグライク 育成 短編 スマホ対応 日本語対応"
+  },
+  {
+   "t": "除夜の鐘、そっと一打",
+   "u": "/games/one-gentle-bell",
+   "i": "/assets/capsules/small/one-gentle-bell.jpg",
+   "k": "シミュレーション 精密採点 短編 スマホ対応 日本語対応 英語対応"
+  },
+  {
    "t": "だるま目入れ、ぴったり",
    "u": "/games/perfect-daruma-eye",
    "i": "/assets/capsules/small/perfect-daruma-eye.jpg",
@@ -1046,6 +1058,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Squishy Quest (Nerikeshi Quest)",
+   "u": "/en/games/squishy-quest",
+   "i": "/assets/capsules/small/squishy-quest.jpg",
+   "k": "Roguelike Raising Short Mobile OK Japanese"
+  },
+  {
+   "t": "One Gentle Bell",
+   "u": "/en/games/one-gentle-bell",
+   "i": "/assets/capsules/small/one-gentle-bell.jpg",
+   "k": "Simulation Precision Short Mobile OK Japanese English"
+  },
   {
    "t": "Perfect Daruma Eye",
    "u": "/en/games/perfect-daruma-eye",
