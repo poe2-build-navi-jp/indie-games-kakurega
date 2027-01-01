@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "Retry: Detective Mystery Cases",
+   "u": "/games/retry-detective-mystery-cases",
+   "i": "/assets/capsules/small/retry-detective-mystery-cases.jpg",
+   "k": "脱出・謎解き 推理 ミステリー スマホ対応 英語対応 韓国語対応"
+  },
+  {
    "t": "Squishy Quest（ねりけしクエスト）",
    "u": "/games/squishy-quest",
    "i": "/assets/capsules/small/squishy-quest.jpg",
@@ -1058,6 +1064,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Retry: Detective Mystery Cases",
+   "u": "/en/games/retry-detective-mystery-cases",
+   "i": "/assets/capsules/small/retry-detective-mystery-cases.jpg",
+   "k": "Escape & Mystery Detective Mystery Mobile OK English Korean"
+  },
   {
    "t": "Squishy Quest (Nerikeshi Quest)",
    "u": "/en/games/squishy-quest",
