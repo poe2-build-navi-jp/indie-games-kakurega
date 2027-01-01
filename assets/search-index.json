@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "ひとふきドルチェ",
+   "u": "/games/hitofuki-dolce",
+   "i": "/assets/capsules/small/hitofuki-dolce.jpg",
+   "k": "パズル 物理パズル スマホ対応 日本語対応 無料"
+  },
+  {
+   "t": "プリン大脱走",
+   "u": "/games/pudding-great-escape",
+   "i": "/assets/capsules/small/pudding-great-escape.jpg",
+   "k": "アクション スマホ対応 日本語対応 英語対応 無料"
+  },
+  {
    "t": "Retry: Detective Mystery Cases",
    "u": "/games/retry-detective-mystery-cases",
    "i": "/assets/capsules/small/retry-detective-mystery-cases.jpg",
@@ -1064,6 +1076,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Hitofuki Dolce",
+   "u": "/en/games/hitofuki-dolce",
+   "i": "/assets/capsules/small/hitofuki-dolce.jpg",
+   "k": "Puzzle Physics Puzzle Mobile OK Japanese Free"
+  },
+  {
+   "t": "Pudding Great Escape",
+   "u": "/en/games/pudding-great-escape",
+   "i": "/assets/capsules/small/pudding-great-escape.jpg",
+   "k": "Action Mobile OK Japanese English Free"
+  },
   {
    "t": "Retry: Detective Mystery Cases",
    "u": "/en/games/retry-detective-mystery-cases",
