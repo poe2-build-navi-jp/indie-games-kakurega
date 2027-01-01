@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "夜桜",
+   "u": "/games/yozakura",
+   "i": "/assets/capsules/small/yozakura.jpg",
+   "k": "レース ドリフト 3D スマホ対応 英語のみ 無料"
+  },
+  {
    "t": "迷宮アライブ",
    "u": "/games/mayqalive",
    "i": "/assets/capsules/small/mayqalive.jpg",
@@ -1082,6 +1088,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Yozakura",
+   "u": "/en/games/yozakura",
+   "i": "/assets/capsules/small/yozakura.jpg",
+   "k": "Racing Drifting 3D Mobile Supported English Free"
+  },
   {
    "t": "Mayq Alive",
    "u": "/en/games/mayqalive",
