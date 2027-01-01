@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例｜インディーズゲームの隠れ家</title>
+<meta name="description" content="SteamのContent Surveyで生成AIをどう申告するか、公式ドキュメントをもとにまとめました。画像・音声・文章・翻訳は開示が必要、コード補助などの開発効率化は不要という2026年1月改定の基準と、記入の考え方を解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-ai-disclosure-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例">
+<meta property="og:description" content="SteamのContent Surveyで生成AIをどう申告するか、公式ドキュメントをもとにまとめました。画像・音声・文章・翻訳は開示が必要、コード補助などの開発効率化は不要という2026年1月改定の基準と、記入の考え方を解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-ai-disclosure-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例",
+     "item": "https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例",
+   "description": "SteamのContent Surveyで生成AIをどう申告するか、公式ドキュメントをもとにまとめました。画像・音声・文章・翻訳は開示が必要、コード補助などの開発効率化は不要という2026年1月改定の基準と、記入の考え方を解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-ai-disclosure-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "コード補助にAIを使っただけでも申告が必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。開発効率化のためのAI利用は、2026年1月改定で申告対象ではないと明確になりました。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AIで作って人が大きく描き直した画像はどうなりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "出荷されてプレイヤーが触れるアートワークなので、開示側で申告してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "申告内容はストアページに表示されますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "申告内容の多くはストアページに表示されます。正確に書くことが大事です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-ai-disclosure-guide">日本語</a> / <a href="/en/articles/steam-ai-disclosure-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a＞ Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例</p>
+
+  <article class="prose">
+    <h1>Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例</h1>
+    <p class="article-date"><time datetime="2027-01-01">2027年1月1日</time></p>
+
+    <p>Steamで生成AIを使ったゲームを売るには、<strong>Content Survey（コンテンツ調査）の生成AI欄で、プレイヤーが触れるコンテンツへのAIの使い方を申告</strong>します。結論を先に書くと、開示が必要なのは画像・音声・文章・翻訳など「ゲームと一緒に出荷されてプレイヤーが消費するもの」で、コード補助やバグ探しなど開発効率化のためのAI利用は、2026年1月の改定で申告対象ではないと明確になりました。</p>
+<h2>申告は2つの区分</h2>
+<table class="rank-table"><tr><th>区分</th><th>内容</th><th>やること</th></tr>
+<tr><td>事前生成（Pre-Generated）</td><td>開発中にAIで作り、ゲームに同梱されてプレイヤーが触れるもの。アートワーク、サウンド、物語、ローカライズなど</td><td>使い方を詳しく記述する。審査では通常のコンテンツと同じ基準で評価される</td></tr>
+<tr><td>ライブ生成（Live-Generated）</td><td>ゲーム実行中にAIが生成するもの。NPCの会話文など</td><td>記述に加え、違法な生成を防ぐガードレールを説明する</td></tr></table>
+<p>Content Surveyは、ストアページとビルドを審査に出す前に記入します。一般コンテンツ、成人向けコンテンツ、生成AIコンテンツの3部構成で、すべて埋めないと審査に出せません。</p>
+<h2>開示が必要なもの・不要なもの</h2>
+<table class="rank-table"><tr><th>使い方</th><th>開示</th><th>理由</th></tr>
+<tr><td>画像・テクスチャ・背景（編集後も含む）</td><td>必要</td><td>出荷されるアートワーク</td></tr>
+<tr><td>BGM・効果音・ボイス</td><td>必要</td><td>出荷されるサウンド</td></tr>
+<tr><td>セリフ・シナリオ・説明文</td><td>必要</td><td>出荷される物語・文章</td></tr>
+<tr><td>翻訳・ローカライズ</td><td>必要</td><td>公式が例に挙げるローカライズ</td></tr>
+<tr><td>実行中のAI会話生成</td><td>必要（ライブ生成）</td><td>ガードレールの説明も必要</td></tr>
+<tr><td>コード補完・コード補助・バグ探し</td><td>不要</td><td>開発効率化であり、調査の対象ではない</td></tr>
+<tr><td>出荷されないコンセプト案</td><td>不要</td><td>プレイヤーが触れない</td></tr></table>
+<p>判断の基準は1つで、「プレイヤーが見たり聞いたり読んだりするものをAIが作ったか」です。人が後から編集していても、出荷されるものなら開示側に倒してください。</p>
+<h2>記入の書き方</h2>
+<ol>
+<li><strong>何に使ったかを具体的に。</strong>「背景画像の一部を生成AIで作成し、手作業で修正して使用」のように、対象と工程を書きます。</li>
+<li><strong>範囲を正直に。</strong>申告内容は審査でビルドやストアページと照合されます。少なく見せる書き方は避けてください。</li>
+<li><strong>ライブ生成はガードレールを書く。</strong>禁止ワードのフィルタ、生成範囲の制限、報告の仕組みなど、違法コンテンツを防ぐ対策を説明します。</li>
+<li><strong>マーケティング素材も対象。</strong>ストアページの画像や動画にAI生成物を使う場合も、申告の対象に含まれます。</li>
+</ol>
+<p>なお、ライブ生成による成人向け性的コンテンツは、開示しても販売できません。また、申告したからといって違法・侵害コンテンツが許されるわけではありません。</p>
+<h2>紹介サイトへの申請でも同じ考え方</h2>
+<p>このサイトへの<a href="/submit">掲載申請</a>でも、生成AIの使用有無を申告してもらっています。Steamの申告と揃えておくと、説明が一貫してトラブルを避けられます。ストアページ全体の準備は<a href="/articles/steam-store-page-guide">Steamストアページの作り方</a>も確認してください。</p>
+<h2>よくある質問</h2>
+<h3>コード補助にAIを使っただけでも申告が必要ですか？</h3>
+<p>いいえ。公式ドキュメントは、開発環境に組み込まれたAIツールによる効率化はこの調査の対象ではないと明記しています。</p>
+<h3>AIで作って人が大きく描き直した画像はどうなりますか？</h3>
+<p>出荷されてプレイヤーが触れるアートワークであることに変わりはないため、開示側で申告してください。</p>
+<h3>申告内容はストアページに表示されますか？</h3>
+<p>申告内容の多くはストアページに表示され、購入判断の材料になります。正確に書くことが大事です。</p>
+<h2>出典（公式ページ）</h2>
+<ul><li><a href="https://partner.steamgames.com/doc/gettingstarted/contentsurvey">Steamworks：Content Survey（公式ドキュメント）</a></li></ul>
+<p>ルールは更新されることがあります。申請前に公式ページで最新の内容を確認してください。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/steam-store-page-guide">Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</a></li>
+      <li><a href="/articles/ai-indie-game-dev">AIを使った個人ゲーム開発｜工程別の活用法と注意点まとめ</a></li>
+      <li><a href="/articles/make-games-with-ai-workflow">AIでゲームを作る方法｜企画から公開までの実践ワークフロー</a></li>
+      <li><a href="/articles/steam-early-access-guide">Steam早期アクセスとは？個人開発が使うべきか判断する基準</a></li>
+      <li><a href="/articles/where-to-publish-indie-games">個人開発ゲームの公開先の選び方｜ブラウザ公開の3サイトと、掲載の出し方</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/steam-ai-disclosure-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

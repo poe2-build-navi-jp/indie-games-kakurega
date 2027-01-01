@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam AI Disclosure Guide: What to Declare and How to Write It | Indie Games Kakurega</title>
+<meta name="description" content="How to fill in the generative AI section of Steam&#x27;s Content Survey, based on official Steamworks documentation: art, audio, text, and localization need disclosure, while code assistants and other efficiency tools do not.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-ai-disclosure-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/steam-ai-disclosure-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="Steam AI Disclosure Guide: What to Declare and How to Write It">
+<meta property="og:description" content="How to fill in the generative AI section of Steam&#x27;s Content Survey, based on official Steamworks documentation: art, audio, text, and localization need disclosure, while code assistants and other efficiency tools do not.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/steam-ai-disclosure-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-ai-disclosure-guide-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steam AI Disclosure Guide: What to Declare and How to Write It",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/steam-ai-disclosure-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steam AI Disclosure Guide: What to Declare and How to Write It",
+   "description": "How to fill in the generative AI section of Steam's Content Survey, based on official Steamworks documentation: art, audio, text, and localization need disclosure, while code assistants and other efficiency tools do not.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/steam-ai-disclosure-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-ai-disclosure-guide.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Research Institute"
+   },
+   "datePublished": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "I only used an AI code assistant. Must I disclose?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Efficiency gains from AI development tools are not the focus of the survey."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What about AI art a human heavily redrew?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It still ships and players consume it, so disclose it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my disclosure appear on the store page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Much of it will, so write it accurately."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="Indie Games Kakurega - New Articles" href="https://indie-games-kakurega.pages.dev/en/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/steam-ai-disclosure-guide">日本語</a> / <a href="/en/articles/steam-ai-disclosure-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/simulation/">Simulation</a>
+<a href="/en/rpg/">RPG</a><a href="/en/action/">Action</a><a href="/en/puzzle/">Puzzle</a><a href="/en/shooting/">Shooting</a><a href="/en/roguelike/">Roguelike</a><a href="/en/card/">Card Games</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a&gt; Steam AI Disclosure Guide: What to Declare and How to Write It</p>
+
+  <article class="prose">
+    <h1>Steam AI Disclosure Guide: What to Declare and How to Write It</h1>
+    <p class="article-date"><time datetime="2027-01-01">January 1, 2027</time></p>
+
+    <p>To sell a game that uses generative AI on Steam, you <strong>declare how AI was used for content players consume, in the generative AI section of the Content Survey</strong>. In short, disclosure covers art, audio, text, and localization that ship with the game, while AI used for development efficiency — code assistants, debugging help — was explicitly taken out of scope in the January 2026 revision.</p>
+<h2>Two Categories</h2>
+<table class="rank-table"><tr><th>Category</th><th>What it covers</th><th>What you do</th></tr>
+<tr><td>Pre-Generated</td><td>Content created with AI during development that ships with the game: artwork, sound, narrative, localization</td><td>Describe the use in detail; it is reviewed like any other content</td></tr>
+<tr><td>Live-Generated</td><td>Content created by AI while the game runs, such as NPC dialogue</td><td>Describe it plus the guardrails that prevent illegal output</td></tr></table>
+<p>You complete the Content Survey before submitting your store page and build for review. It has three mandatory sections: General Content, Mature Content, and Generative AI Content.</p>
+<h2>What Needs Disclosure</h2>
+<table class="rank-table"><tr><th>Use</th><th>Disclose?</th><th>Why</th></tr>
+<tr><td>Art, textures, backgrounds (even if edited later)</td><td>Yes</td><td>Artwork that ships</td></tr>
+<tr><td>Music, sound effects, voice lines</td><td>Yes</td><td>Sound that ships</td></tr>
+<tr><td>Dialogue, story, descriptions</td><td>Yes</td><td>Narrative that ships</td></tr>
+<tr><td>Translation and localization</td><td>Yes</td><td>Named by Valve as an example</td></tr>
+<tr><td>Live AI dialogue during play</td><td>Yes (live)</td><td>Guardrails must also be described</td></tr>
+<tr><td>Code assistants, autocomplete, debugging</td><td>No</td><td>Efficiency gains are not the focus of the survey</td></tr>
+<tr><td>Concept sketches that never ship</td><td>No</td><td>Players never consume them</td></tr></table>
+<p>The test is simple: did AI make something players see, hear, or read? If yes, disclose it, even if a human edited it afterwards.</p>
+<h2>How to Write the Disclosure</h2>
+<ol>
+<li><strong>Be specific about what AI made</strong>, for example: "Some background art was generated with AI tools and then edited by hand."</li>
+<li><strong>State the scope honestly.</strong> Your answers are compared against your build and store page during review.</li>
+<li><strong>For live generation, describe guardrails</strong> such as filters, output limits, and reporting.</li>
+<li><strong>Marketing material counts too.</strong> AI content on your store page or in trailers is in scope.</li>
+</ol>
+<p>Live-generated adult-only sexual content cannot ship even with disclosure, and disclosure never makes illegal or infringing content acceptable.</p>
+<h2>The Same Thinking for Listing Sites</h2>
+<p>Our <a href="/en/submit">submission form</a> also asks about generative AI use. Keeping your answers consistent with your Steam disclosure avoids confusion. See also <a href="/en/articles/steam-store-page-guide">building a Steam store page</a>.</p>
+<h2>FAQ</h2>
+<h3>I only used an AI code assistant. Must I disclose?</h3>
+<p>No. The official documentation says efficiency gains from AI tools built into development environments are not the focus of this section.</p>
+<h3>What about AI art that a human heavily redrew?</h3>
+<p>It is still artwork that ships and players consume, so disclose it.</p>
+<h3>Will my disclosure appear on the store page?</h3>
+<p>Much of it will, and customers use it in purchase decisions. Write it accurately.</p>
+<h2>Source</h2>
+<ul><li><a href="https://partner.steamgames.com/doc/gettingstarted/contentsurvey">Steamworks: Content Survey (official documentation)</a></li></ul>
+<p>Rules can change. Confirm the latest details on the official page before submitting.</p>
+
+    <!-- internal-links:start -->
+    <h2>Related Articles</h2>
+    <ul>
+      <li><a href="/en/articles/steam-store-page-guide">How to Make a Steam Store Page | Steps and Requirements Before Coming Soon</a></li>
+      <li><a href="/en/articles/ai-indie-game-dev">Solo Game Development with AI: A Stage-by-Stage Guide</a></li>
+      <li><a href="/en/articles/make-games-with-ai-workflow">How to Make a Game with AI: A Practical Workflow from Idea to Release</a></li>
+      <li><a href="/en/articles/steam-early-access-guide">Steam Early Access Explained: Should Solo Indie Devs Use It?</a></li>
+      <li><a href="/en/articles/where-to-publish-indie-games">Where to Publish Your Indie Game: Browser Platforms Compared</a></li>
+    </ul>
+    <h2>Explore More</h2>
+    <ul>
+      <li><a href="/en/ranking/">Weekly Ranking</a></li>
+      <li><a href="/en/articles/">Game Media</a></li>
+      <li><a href="/en/streaming/">Stream-Friendly Games</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/en/sitemap">Sitemap</a>
+      <a href="/articles/steam-ai-disclosure-guide">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

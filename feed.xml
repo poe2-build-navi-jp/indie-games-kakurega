@@ -6,7 +6,28 @@
 <description>個人開発ゲームの紹介メディア。新着記事フィード</description>
 <language>ja</language>
 <atom:link href="https://indie-games-kakurega.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 29 Dec 2026 07:14:26 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:30:00 +0900</lastBuildDate>
+<item>
+<title>インディーゲーム紹介サイトに無料で掲載してもらう方法｜投稿サイトとの違いと準備</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-listing-sites-free</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-listing-sites-free</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<description>作ったインディーゲームを無料で紹介・掲載してもらう方法をまとめました。投稿サイトと紹介サイトの違い、掲載条件、申請前の準備を解説します。</description>
+</item>
+<item>
+<title>BitSummit出展の費用とエントリー手順｜2027年1月31日締切、総費用の見積もり方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/bitsummit-exhibit-cost-entry</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/bitsummit-exhibit-cost-entry</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<description>BitSummit 2027の一般出展エントリー費用と締切を公式情報でまとめました。総費用の見積もり方とエントリー文の準備を解説します。</description>
+</item>
+<item>
+<title>Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<description>SteamのContent Surveyで生成AIをどう申告するか、公式ドキュメントをもとにまとめました。</description>
+</item>
 <item>
 <title>Steam早期アクセスとは？個人開発が使うべきか判断する基準</title>
 <link>https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide</link>
