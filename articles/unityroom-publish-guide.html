@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順｜インディーズゲームの隠れ家</title>
-<meta name="description" content="unityroomへ自作ゲームを投稿する手順をまとめました。UnityのWebGLビルド設定、基本情報とWebGL設定の入力、アップロード、公開設定と遊んでもらう工夫まで解説します。">
+<meta name="description" content="unityroomへの投稿方法を、UnityのWebGL（Web）ビルド、ゲーム登録、WebGL設定、アップロード、公開設定、起動しない時の確認まで手順で解説します。">
 <link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
 <link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/unityroom-publish-guide">
 <link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="インディーズゲームの隠れ家">
 <meta property="og:title" content="unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順">
-<meta property="og:description" content="unityroomへ自作ゲームを投稿する手順をまとめました。UnityのWebGLビルド設定、基本情報とWebGL設定の入力、アップロード、公開設定と遊んでもらう工夫まで解説します。">
+<meta property="og:description" content="unityroomへの投稿方法を、UnityのWebGL（Web）ビルド、ゲーム登録、WebGL設定、アップロード、公開設定、起動しない時の確認まで手順で解説します。">
 <meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide">
 <meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide.jpg">
 <meta property="og:image:width" content="1200">
@@ -49,7 +49,7 @@
   {
    "@type": "Article",
    "headline": "unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順",
-   "description": "unityroomへ自作ゲームを投稿する手順をまとめました。UnityのWebGLビルド設定、基本情報とWebGL設定の入力、アップロード、公開設定と遊んでもらう工夫まで解説します。",
+   "description": "unityroomへの投稿方法を、UnityのWebGL（Web）ビルド、ゲーム登録、WebGL設定、アップロード、公開設定、起動しない時の確認まで手順で解説します。",
    "url": "https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide",
    "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide.jpg",
    "inLanguage": "ja",
@@ -57,7 +57,8 @@
     "@type": "Organization",
     "name": "オカピ研究所"
    },
-   "datePublished": "2026-12-24"
+   "datePublished": "2026-12-24",
+   "dateModified": "2027-01-01"
   },
   {
    "@type": "FAQPage",
@@ -76,6 +77,30 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "ブラウザで動くため開くことはできますが、操作は作品次第です。タッチ操作に対応しているか紹介文に書いておくと親切です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "unityroomへの投稿に審査はありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "WebGLビルドをアップロードして公開設定を選ぶ流れで、ストアのような事前審査を待つ形ではありません。ただし投稿内容はunityroomの規約に従う必要があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "投稿したゲームを更新できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "同じゲームIDへ新しいビルドを再アップロードすることで更新できます。更新後はURLを開き直して反映を確認してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Unity以外のゲームも投稿できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "この記事はUnityのWebGLビルドを前提にしています。他エンジンのWebビルドは、投稿画面の案内とunityroom公式の規約で対応形式を確認してから投稿してください。"
      }
     }
    ]
@@ -135,19 +160,38 @@ gtag('config', 'G-L5C8PQZV7T');
   <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順</p>
   <article class="prose">
     <h1>unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順</h1>
-    <p class="article-date"><time datetime="2026-12-24">2026年12月24日</time></p>
-<p>unityroomは、Unityで作ったブラウザゲームを無料で公開できる投稿サイトです。WebGLビルドを用意し、基本情報とWebGL設定を入力してアップロードすれば、審査なしでそのまま公開できます。1週間ゲームジャムの会場としても知られています。</p>
-<h2>投稿までの手順</h2>
+    <p class="article-date"><time datetime="2026-12-24">2026年12月24日</time>（2027年1月1日更新）</p>
+<p><strong>結論：unityroomへ投稿するには、UnityでWebGL（新しいUnityではWeb）ビルドを作り、unityroomでゲームを登録して、WebGL設定の入力とビルドのアップロードを行い、最後に公開設定を選ぶ</strong>という流れです。unityroomはブラウザで遊べるフリーゲームの投稿サイトで、Unity1週間ゲームジャムの会場としても知られています。</p>
+<table><thead><tr><th>段階</th><th>やること</th><th>つまずきやすい点</th></tr></thead><tbody>
+<tr><td>ビルド</td><td>Web／WebGL向けに書き出す</td><td>WebGL Build Supportが未導入</td></tr>
+<tr><td>登録</td><td>タイトル・ゲームID・紹介文・想定プレイ時間</td><td>ゲームIDはURLになる</td></tr>
+<tr><td>設定</td><td>Unityバージョン・表示サイズ・操作方法</td><td>バージョン不一致で起動しない</td></tr>
+<tr><td>公開</td><td>アップロード後に公開範囲を選ぶ</td><td>公開後に実機・別ブラウザで未確認</td></tr></tbody></table>
+<h2>unityroomへの投稿手順（WebGLビルドから公開まで）</h2>
 <h3>1. UnityでWebGLビルドを作る</h3><p>Build SettingsでプラットフォームをWebGL（新しいUnityではWeb）に切り替えます。WebGLモジュールが入っていない場合は、Unity Hubの「モジュールを加える」から追加してください。圧縮形式はGzipが無難です。</p>
 <h3>2. アカウントを作ってゲームを登録する</h3><p>unityroomでログインし、「ゲームを登録する」からタイトル、ゲームID、紹介文、想定プレイ時間を入力します。ゲームIDはURLになるため、短く分かりやすい文字列にしましょう。</p>
 <h3>3. WebGL設定を入力する</h3><p>Unityのバージョン、表示サイズ、操作方法を入力します。バージョンの選択を間違えると起動しないため、プロジェクトのバージョンと必ず一致させてください。表示サイズは960×540が標準です。</p>
 <h3>4. ビルドをアップロードする</h3><p>ビルドしたフォルダをアップロードし、「完了」表示を確認します。更新時は同じゲームIDへ再アップロードすれば上書きできます。</p>
 <h3>5. 公開設定を選ぶ</h3><p>一般公開にすると一覧と検索に出ます。試作段階や授業提出では、URLを知っている人だけが遊べる限定公開が向いています。</p>
-<h2>遊んでもらうための工夫</h2>
+<h2>公開後に遊んでもらうための工夫</h2>
 <ul><li>タイトルと紹介文の1行目で「何をするゲームか」を伝える</li><li>想定プレイ時間を正直に書く。短いほど試してもらえる</li><li>1週間ゲームジャム等のイベントに参加すると、期間中に見てもらえる</li><li>公開後はXやDiscordでリンクを共有し、<a href="/articles/game-playtest-recruitment">テストプレイ募集</a>につなげる</li></ul>
 <p>他の公開先との比較は<a href="/articles/choose-where-to-publish-game">公開先の選び方</a>、itch.io版は<a href="/articles/publish-game-on-itch-io">itch.ioで公開する方法</a>をどうぞ。</p>
+<h2>unityroomで起動しない・表示されない時の確認</h2>
+<table><thead><tr><th>症状</th><th>先に確認すること</th></tr></thead><tbody>
+<tr><td>読み込みで止まる／起動しない</td><td>WebGL設定のUnityバージョンが、ビルドしたプロジェクトのバージョンと一致しているか</td></tr>
+<tr><td>画面が切れる／小さい</td><td>表示サイズと、ゲーム側の解像度・Canvas設定が合っているか</td></tr>
+<tr><td>音が出ない</td><td>ブラウザの自動再生制限を避けるため、クリックやキー入力の後に音を鳴らす作りになっているか</td></tr>
+<tr><td>スマホで操作できない</td><td>キーボード前提になっていないか。タッチ対応の有無を紹介文に明記する</td></tr>
+<tr><td>更新が反映されない</td><td>同じゲームIDへ再アップロードしたか、ブラウザのキャッシュを消して開き直したか</td></tr></tbody></table>
+<p>公開直後は、自分の開発環境だけでなく、別のブラウザやスマホでもURLを開き、タイトル画面から最後まで進めるか確認してください。手順や画面表示は変わることがあるため、投稿時は<a href="https://unityroom.com/">unityroom公式サイト</a>の画面案内を優先してください。Unity側のWebビルド設定は<a href="https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/web-build-settings">Unity公式ドキュメント</a>でも確認できます。</p>
+<h2>unityroomとitch.io、どちらに投稿するか</h2>
+<ul><li><strong>unityroom</strong>：Unityのブラウザゲームを日本の開発者・プレイヤーに見てもらいたい時、Unity1週間ゲームジャムに参加する時に向いています。</li>
+<li><strong>itch.io</strong>：海外のプレイヤーにも届けたい時、有料販売やダウンロード版も置きたい時に向いています。手順は<a href="/articles/publish-game-on-itch-io">itch.ioで公開する方法</a>へ。</li>
+<li><strong>両方に投稿</strong>：同じWebビルドを使い回せる場合は、反応の違いを見るために両方へ置く選択もあります。</li></ul>
+<p>公開先全体の比較は<a href="/articles/choose-where-to-publish-game">公開先の選び方</a>、ジャム参加の進め方は<a href="/articles/unity-one-week-game-jam">Unity1週間ゲームジャムの参加方法</a>を参照してください。</p>
 <h2>よくある質問</h2><h3>unityroomへの投稿は無料ですか？</h3><p>無料です。WebGLビルドをアップロードすれば審査なしで公開できます。</p><h3>unityroomで公開したゲームはスマホで遊べますか？</h3><p>ブラウザで動くため開くことはできますが、操作は作品次第です。タッチ操作に対応しているか紹介文に書いておくと親切です。</p>
-        <!-- internal-links:start -->
+        <h3>unityroomへの投稿に審査はありますか？</h3><p>WebGLビルドをアップロードして公開設定を選ぶ流れで、ストアのような事前審査を待つ形ではありません。ただし投稿内容はunityroomの規約に従う必要があります。</p><h3>投稿したゲームを更新できますか？</h3><p>同じゲームIDへ新しいビルドを再アップロードすることで更新できます。更新後はURLを開き直して反映を確認してください。</p><h3>Unity以外のゲームも投稿できますか？</h3><p>この記事はUnityのWebGLビルドを前提にしています。他エンジンのWebビルドは、投稿画面の案内とunityroom公式の規約で対応形式を確認してから投稿してください。</p>
+<!-- internal-links:start -->
     <h2>関連記事</h2>
     <ul>
       <li><a href="/articles/publish-game-on-switch-indie">Switchに個人開発のゲームを出す方法｜登録から審査・発売まで</a></li>

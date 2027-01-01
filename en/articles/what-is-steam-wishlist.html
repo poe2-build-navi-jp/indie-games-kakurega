@@ -57,7 +57,8 @@
     "@type": "Organization",
     "name": "Okapi Lab"
    },
-   "datePublished": "2026-12-07"
+   "datePublished": "2026-12-07",
+   "dateModified": "2027-01-01"
   },
   {
    "@type": "FAQPage",
@@ -93,8 +94,10 @@
       "@type": "Answer",
       "text": "No. Wishlist additions, deletions, and purchases are visible to the developer in the Sales & Activation Reports portal in Steamworks. Ordinary players cannot see the count on the public store page."
      }
-    }
-   ]
+    },
+{"@type": "Question", "name": "Does every discount trigger a wishlist notification?", "acceptedAnswer": {"@type": "Answer", "text": "No. A discount notification is issued only when the discount is 20% or more, lasts over 8 hours, and applies to the lowest-priced package. Discounting only a deluxe edition does not trigger it. There is also a 1-2 week cooldown between notifications for the same product."}},
+{"@type": "Question", "name": "Do more wishlists make my game appear in Steam recommendations?", "acceptedAnswer": {"@type": "Answer", "text": "In general, wishlists are not a factor in algorithmic visibility, apart from a few exceptions such as Popular Upcoming, according to Steamworks documentation. There is also no minimum number of wishlists required before Steam starts showing your game. The value of wishlists is notifying interested players at launch and during sales."}}
+]
   }
  ]
 }
@@ -153,10 +156,16 @@ gtag('config', 'G-L5C8PQZV7T');
 
   <article class="prose">
     <h1>What Is a Steam Wishlist? How It Works, Notifications &amp; Visibility</h1>
-    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time></p>
+    <p class="article-date"><time datetime="2026-12-07">December 7, 2026</time> (updated January 1, 2027)</p>
 
     <p>A Steam wishlist is a <strong>free way to ask Steam to remember a game you are interested in</strong>. Once a game is on your wishlist, Steam automatically notifies you when it <strong>launches, goes on sale, or releases a demo</strong>. This guide explains what a wishlist is, when notifications arrive, whether wishlists affect visibility, and what developers can see about the numbers — using only official Steamworks documentation. For concrete steps to grow your wishlist count, see our companion article, <a href="/en/articles/steam-wishlist-grow">How to Grow Your Steam Wishlist</a>.</p>
-    <h2>What a wishlist is</h2>
+    <p>Here are the three notification triggers and their conditions at a glance.</p>
+<table class="rank-table"><tr><th>Trigger</th><th>Conditions</th></tr>
+<tr><td>Release (including Early Access launch and the move to full release)</td><td>Everyone who has the game wishlisted at that time receives an email and/or mobile push notification</td></tr>
+<tr><td>Discount (sale)</td><td>A discount of 20% or more, lasting over 8 hours, that also applies to the lowest-priced package</td></tr>
+<tr><td>Demo release</td><td>Once, when a free demo becomes available. The developer pushes a button within two weeks of the demo release to send it</td></tr>
+<tr><td>Shared limits</td><td>A 1-2 week cooldown between notifications for the same product. A verified email address and email preferences also affect delivery</td></tr></table>
+<h2>What a Steam Wishlist Is: Definition and How It Works</h2>
     <p>A wishlist is a list where players save games they are interested in so Steam can keep track of them. According to Steamworks documentation, once a game's store page is publicly visible, players can start adding it to their wishlist. Adding is done from a button on the store page and <strong>costs nothing</strong>. You decide later whether to buy, and you can remove a game from your list any time you lose interest.</p>
     <p>For developers, a wishlist means two things. First, it shows <strong>how much interest the game has</strong> — how many people are already interested before release, as a number. Second, it grows <strong>the audience that can be notified at launch or during a sale</strong>, because the number of people who receive the notification is exactly the number of wishlisters. In short, for players a wishlist is a "tell me later" note; for developers it is a list of people to notify.</p>
     <p>Note that a wishlist is not a pre-order. Adding a game does not buy it automatically — whether to buy on launch day is a decision each wisher makes at the time. Valve's documentation notes that people wishlist for different reasons: some buy on launch day, others wait for a sale, for time to play, or for a friend to play with.</p>
@@ -210,7 +219,7 @@ gtag('config', 'G-L5C8PQZV7T');
     </ul>
     <p>In other words, the window for collecting wishlists runs from the day the Coming Soon page goes public until release day. Publish late, and that window gets shorter.</p>
 
-    <h2>How to grow wishlists: see the companion article</h2>
+    <h2>How to Grow Your Wishlist</h2>
     <p>This article covered only the definition and mechanics of wishlists. For the actual steps to grow your count, see <a href="/en/articles/steam-wishlist-grow">How to Grow Your Steam Wishlist</a>, which covers publishing your Coming Soon page, polishing your store page, releasing a demo, and joining Steam Next Fest, using only official information.</p>
 
     <h2>Frequently asked questions</h2>
@@ -223,7 +232,12 @@ gtag('config', 'G-L5C8PQZV7T');
     <h3>Is the wishlist count shown on the store page?</h3>
     <p>No. Wishlist additions, deletions, and purchases are visible to the developer in the Sales &amp; Activation Reports portal in Steamworks. Ordinary players cannot see the count on the public store page.</p>
 
-    <h2>Sources (official pages)</h2>
+    <h3>Does every discount trigger a wishlist notification?</h3>
+<p>No. A discount notification is issued only when the discount is 20% or more, lasts over 8 hours, and applies to the lowest-priced package. Discounting only a deluxe edition does not trigger it. There is also a 1-2 week cooldown between notifications for the same product.</p>
+<h3>Do more wishlists make my game appear in Steam recommendations?</h3>
+<p>In general, wishlists are not a factor in algorithmic visibility, apart from a few exceptions such as Popular Upcoming, according to Steamworks documentation. There is also no minimum number of wishlists required before Steam starts showing your game. The value of wishlists is notifying interested players at launch and during sales.</p>
+<p>Wishlists start with the Coming Soon page you publish by <a href="/en/articles/steam-store-page-guide">making a Steam store page</a>. For growing them at events, see <a href="/en/articles/steam-next-fest-wishlist">how to grow your Steam wishlist with Steam Next Fest</a>.</p>
+<h2>Sources (official pages)</h2>
     <ul>
       <li><a href="https://partner.steamgames.com/doc/marketing/wishlist">Steamworks: Wishlists (notification triggers, two-week cooldown, verified-email requirement, no minimum, no sales-prediction formula)</a></li>
       <li><a href="https://partner.steamgames.com/doc/marketing/visibility">Steamworks: Visibility on Steam (wishlists not a visibility factor, Popular Upcoming as the exception, purchases, languages and tags matter)</a></li>
