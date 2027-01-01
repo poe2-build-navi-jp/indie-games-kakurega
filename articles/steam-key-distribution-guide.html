@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Steamキーの発行上限と種類、実況者・レビュアーへの配布記録の付け方、偽レビュアーの見分け方をSteamworks公式ドキュメントに基づいて解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-key-distribution-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策">
+<meta property="og:description" content="Steamキーの発行上限と種類、実況者・レビュアーへの配布記録の付け方、偽レビュアーの見分け方をSteamworks公式ドキュメントに基づいて解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-key-distribution-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策",
+     "item": "https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策",
+   "description": "Steamキーの発行上限と種類、実況者・レビュアーへの配布記録の付け方、偽レビュアーの見分け方をSteamworks公式ドキュメントに基づいて解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-key-distribution-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Steamキーは何本まで発行できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "公式ドキュメントでは、Default Releaseは発売時に最大5,000本まで、発売前アクセス用のRelease State Overrideは合計おおむね2,500本までとされています。それ以上は個別審査となり、追加が保証されるわけではありません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "偽レビュアーかどうかはどう確認すればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "連絡元アドレスのドメインが媒体やチャンネルの公式連絡先と一致するか、過去の実績が実在するかを確認してください。怪しい場合は公式側の連絡先へ確認を取り直し、渡す本数を最小限に絞るのが安全です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "配布記録には何を残せばいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発行日・種類・本数・用途タグ、渡した相手とURL、渡した日、掲載・配信の実施URL、未使用分の残数を残すと、後からの確認や追加申請がしやすくなります。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-key-distribution-guide">日本語</a> / <a href="/en/articles/steam-key-distribution-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a＞ Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策</p>
+
+  <article class="prose">
+    <h1>Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策</h1>
+    <p class="article-date"><time datetime="2027-01-01">2027年1月1日</time></p>
+
+    <p>Steamキーの配布とは、実況者・レビュアー・他ストア販売用に、Steam上で使える1回限りのコードを発行して渡すことです。結論から言うと、キーは現金と同じ扱いで、用途ごとに小分けに発行し、誰に何本渡したかを記録し、相手の身元を確認してから渡すのが安全です。</p>
+<h2>キーの種類と発行上限</h2>
+<p>Steamworks公式ドキュメントによると、キーは主に3種類あります。発売前アクセス用のキーを販売に回すなど、用途を取り違えると規約上の問題になるため、まず種類を分けて管理しましょう。</p>
+<table class="rank-table"><thead><tr><th>種類</th><th>用途</th><th>上限・注意</th></tr></thead><tbody>
+<tr><td>Default Release</td><td>他ストア販売・小売・発売後の配布</td><td>発売時に最大5,000本まで。以降は個別審査で追加が保証されない</td></tr>
+<tr><td>Release State Override</td><td>発売前の小規模ベータ、プレス・実況者への先行アクセス</td><td>合計おおむね2,500本まで。販売は禁止</td></tr>
+<tr><td>Developer Autogrant（devcomp）</td><td>パートナーグループ外の開発関係者用</td><td>少量のみ。顧客への配布は禁止</td></tr>
+</tbody></table>
+<p>また、Steamで初めてゲームを発売する開発者は、AppID作成から3週間経つまでキーをリクエストできないとされています。発売直前に慌てないよう、配布計画は早めに立ててください。なお上限や条件は変更されることがあるため、申請前に必ず公式ドキュメントで最新情報を確認しましょう。</p>
+<h2>用途別に分けて配布記録を付ける</h2>
+<p>キーはまとめて大量発行せず、用途ごとに小さな単位で発行するのが基本です。発行のたびに次の項目を表計算などに記録しておくと、後から有効化状況や流出元を追いやすくなります。</p>
+<ul>
+<li>発行日・キーの種類・本数・用途タグ（例：実況者A、レビュー媒体B、イベント配布）</li>
+<li>渡した相手の名前・チャンネルや媒体のURL・連絡先アドレス</li>
+<li>渡した日と、掲載・配信の予定日や実施URL</li>
+<li>未使用分の残り本数と、無効化が必要になった場合の対応メモ</li>
+</ul>
+<p>記録があると「あと何本残っているか」「どの相手がまだ使っていないか」が分かり、追加発行の申請でも根拠を示しやすくなります。</p>
+<h2>偽レビュアーの見分け方</h2>
+<p>有名媒体や大手実況者を名乗ってキーを要求し、転売する詐欺が知られています。次の点を確認してから渡してください。</p>
+<ul>
+<li>連絡元アドレスのドメインが、媒体・チャンネルの公式サイトに載っている連絡先と一致するか</li>
+<li>チャンネルや媒体のプロフィール欄に、そのアドレスや連絡手段が明記されているか</li>
+<li>過去のレビュー・配信実績が実在し、活動が継続しているか</li>
+<li>一度に大量のキーを要求したり、急かしたりしていないか（通常は1〜数本で足ります）</li>
+</ul>
+<p>少しでも怪しい場合は、公式サイト側の連絡先へ自分から確認を取り直すか、渡す本数を最小限に絞りましょう。Steamキュレーター向けには、メールでキーを送らずSteam上の仕組みでレビュー用コピーを渡す方法もあります。</p>
+<h2>実況者へ渡すときの進め方</h2>
+<p>実況者への依頼では、キーと一緒に、配信可否の条件・発売前の配信解禁日時・ネタバレ範囲を短く明記すると行き違いが減ります。当サイトでは実況者と開発者をつなぐ<a href="/streaming/bridge/">実況者橋渡し</a>の無料登録を受け付けています。作品の掲載自体は<a href="/submit">掲載申請フォーム</a>からどうぞ。</p>
+<p>出典：<a href="https://partner.steamgames.com/doc/features/keys">Steamworks公式ドキュメント「Steam Keys」</a>（上限・種類・条件は変更される場合があります）。</p>
+<h2>よくある質問</h2>
+<h3>Steamキーは何本まで発行できますか？</h3>
+<p>公式ドキュメントでは、Default Releaseは発売時に最大5,000本まで、発売前アクセス用のRelease State Overrideは合計おおむね2,500本までとされています。それ以上は個別審査となり、追加が保証されるわけではありません。</p>
+<h3>偽レビュアーかどうかはどう確認すればいいですか？</h3>
+<p>連絡元アドレスのドメインが媒体やチャンネルの公式連絡先と一致するか、過去の実績が実在するかを確認してください。怪しい場合は公式側の連絡先へ確認を取り直し、渡す本数を最小限に絞るのが安全です。</p>
+<h3>配布記録には何を残せばいいですか？</h3>
+<p>発行日・種類・本数・用途タグ、渡した相手とURL、渡した日、掲載・配信の実施URL、未使用分の残数を残すと、後からの確認や追加申請がしやすくなります。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/how-to-ask-streamers">ゲームを実況者・配信者に遊んでもらう方法｜依頼メールの書き方とキーの渡し方</a></li>
+      <li><a href="/articles/indie-game-streaming-guidelines">ゲーム実況ガイドラインの作り方｜個人開発が先に決める7項目</a></li>
+      <li><a href="/articles/game-streamer-request-followup">ゲームを配信者に依頼した後の進め方｜返信・キー・日程・配信後のお礼まで</a></li>
+      <li><a href="/articles/steam-store-page-guide">Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</a></li>
+      <li><a href="/articles/indie-game-press-outreach">インディーゲームのプレスへの連絡方法｜記事にしてもらうための送り方とタイミング</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/steam-key-distribution-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

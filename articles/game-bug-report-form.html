@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方｜インディーズゲームの隠れ家</title>
+<meta name="description" content="バグ報告フォームの項目設計（環境・再現手順・スクリーンショット）、優先度の付け方、修正告知文へのつなげ方を、項目例の表つきで解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-bug-report-form">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-bug-report-form">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-bug-report-form">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/game-bug-report-form">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方">
+<meta property="og:description" content="バグ報告フォームの項目設計（環境・再現手順・スクリーンショット）、優先度の付け方、修正告知文へのつなげ方を、項目例の表つきで解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/game-bug-report-form">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-bug-report-form.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方",
+     "item": "https://indie-games-kakurega.pages.dev/articles/game-bug-report-form"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方",
+   "description": "バグ報告フォームの項目設計（環境・再現手順・スクリーンショット）、優先度の付け方、修正告知文へのつなげ方を、項目例の表つきで解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/game-bug-report-form",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-bug-report-form.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "バグ報告フォームの必須項目は何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不具合の概要、プレイ環境（プラットフォームとバージョン）、再現手順の3つが最低限です。スクリーンショットや発生頻度を加えると、再現確認の往復が減ります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Googleフォームでファイルアップロードを使う注意点は？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "回答者にGoogleアカウントへのログインが必要になります。ログインの手間を避けたい場合は、画像共有サービスのURLを貼ってもらう形式も選べます。個人情報が写り込む場合の注意書きも添えましょう。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "報告が多すぎて対応しきれない場合はどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "進行不能やデータ破損など影響の大きいものから優先度を付けて対応し、フォーム冒頭や告知で対応状況を共有しましょう。すべてに個別返信できない場合は、その旨をあらかじめ明記しておくと行き違いが減ります。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/game-bug-report-form">日本語</a> / <a href="/en/articles/game-bug-report-form">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a＞ ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方</p>
+
+  <article class="prose">
+    <h1>ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方</h1>
+    <p class="article-date"><time datetime="2027-01-01">2027年1月1日</time></p>
+
+    <p>バグ報告フォームとは、プレイヤーが不具合を見つけたときに、開発者が再現・修正できるだけの情報を漏れなく集めるための入力窓口です。結論として、自由記述だけに頼らず「環境・再現手順・証拠（スクリーンショットや動画）」を項目として分けて聞く形にすると、確認の往復が大きく減ります。</p>
+<h2>Googleフォームでの項目設計</h2>
+<p>Googleフォームは無料で作れて回答が表計算に自動でたまるため、個人開発の最初の窓口に向いています。項目は多すぎると回答率が下がるので、必須は最小限にし、詳しい情報は任意項目に分けましょう。</p>
+<table class="rank-table"><thead><tr><th>項目</th><th>形式</th><th>聞き方のポイント</th></tr></thead><tbody>
+<tr><td>不具合の概要</td><td>短文・必須</td><td>「どこで何が起きたか」を一文で。例：3面ボス戦で画面が固まる</td></tr>
+<tr><td>プレイ環境</td><td>選択式＋短文</td><td>プラットフォーム、OS、機種、ゲームのバージョン番号</td></tr>
+<tr><td>再現手順</td><td>長文・必須</td><td>「1. ○○を開く 2. △△を押す」のように順番で書いてもらう</td></tr>
+<tr><td>発生頻度</td><td>選択式</td><td>毎回／ときどき／1回だけ。再現性の判断材料になる</td></tr>
+<tr><td>スクリーンショット・動画</td><td>ファイルアップロード or URL</td><td>エラー表示や固まった画面。個人情報が写る場合は注意書きを添える</td></tr>
+<tr><td>セーブデータの状況</td><td>選択式・任意</td><td>進行度や直前の行動。特定条件の切り分けに役立つ</td></tr>
+<tr><td>連絡先</td><td>短文・任意</td><td>追加確認や修正完了の連絡用。返信を約束できない場合はその旨を明記</td></tr>
+</tbody></table>
+<p>フォームの冒頭には、対象バージョン、報告前に最新版へ更新してほしいこと、個人情報（本名・住所など）は書かないでほしいことを短く書いておきましょう。ファイルアップロードを使う場合は、回答者にGoogleアカウントへのログインが必要になる点にも注意が必要です。</p>
+<h2>集まった報告への優先度の付け方</h2>
+<ul>
+<li><strong>最優先</strong>：進行不能、セーブデータ破損、起動できない、課金まわりの不具合</li>
+<li><strong>高</strong>：特定条件で必ず再現するクラッシュ、ゲームバランスを壊す不具合</li>
+<li><strong>中</strong>：表示崩れ、音声の不具合、再現条件が曖昧なもの</li>
+<li><strong>低</strong>：誤字、軽微な見た目の問題、要望に近いもの</li>
+</ul>
+<p>優先度は「影響の大きさ×発生頻度」で決め、同じ報告が複数届いたら頻度を上げて扱います。対応しない・できないものも、理由をメモしておくと後の問い合わせに答えやすくなります。</p>
+<p>回答がたまってきたら、スプレッドシート側に「状態（未確認・再現済み・修正済み・対応見送り）」「対応バージョン」「メモ」の列を足して管理しましょう。フォームの回答列は直接書き換えず、管理用の列を右側に追加する形にすると、元の報告内容が残って後から見返しやすくなります。週に一度まとめて確認するなど、確認の頻度を決めておくと報告が放置されにくくなります。</p>
+<h2>修正告知文へのつなげ方</h2>
+<p>修正が終わったら、報告フォームの記録をそのまま告知文の材料にできます。「どの環境で・何が起きていたか・どう直したか」を1件ずつ短く書き、報告への感謝を添えると、プレイヤーに改善が伝わりやすくなります。告知文の書き方は<a href="/articles/indie-game-patch-notes">アップデート告知文の書き方</a>の記事で詳しく紹介しています。</p>
+<p>作品の掲載申請は<a href="/submit">掲載申請フォーム</a>から受け付けています。掲載ページにバグ報告フォームへのリンクを置くと、プレイヤーが迷わず報告できる導線になります。</p>
+<h2>よくある質問</h2>
+<h3>バグ報告フォームの必須項目は何ですか？</h3>
+<p>不具合の概要、プレイ環境（プラットフォームとバージョン）、再現手順の3つが最低限です。スクリーンショットや発生頻度を加えると、再現確認の往復が減ります。</p>
+<h3>Googleフォームでファイルアップロードを使う注意点は？</h3>
+<p>回答者にGoogleアカウントへのログインが必要になります。ログインの手間を避けたい場合は、画像共有サービスのURLを貼ってもらう形式も選べます。個人情報が写り込む場合の注意書きも添えましょう。</p>
+<h3>報告が多すぎて対応しきれない場合はどうすればいいですか？</h3>
+<p>進行不能やデータ破損など影響の大きいものから優先度を付けて対応し、フォーム冒頭や告知で対応状況を共有しましょう。すべてに個別返信できない場合は、その旨をあらかじめ明記しておくと行き違いが減ります。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/indie-game-patch-notes">アップデート告知文の書き方｜パッチノートで離れたプレイヤーを戻す型</a></li>
+      <li><a href="/articles/game-playtest-recruitment">ゲームのテストプレイ募集方法｜個人開発で遊んでもらい感想をもらう手順</a></li>
+      <li><a href="/articles/game-community-building">ゲームのコミュニティの作り方｜Discord以外でファンを集める方法</a></li>
+      <li><a href="/articles/steam-early-access-guide">Steam早期アクセスとは？個人開発が使うべきか判断する基準</a></li>
+      <li><a href="/articles/indie-game-discord-community">インディーゲームのDiscordコミュニティの作り方｜集めて育てる運営のコツ</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/game-bug-report-form">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

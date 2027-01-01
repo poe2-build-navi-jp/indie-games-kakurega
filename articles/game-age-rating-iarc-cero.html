@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】｜インディーズゲームの隠れ家</title>
+<meta name="description" content="個人開発のゲーム年齢レーティングを、IARCの無料質問票、Steamのコンテンツ調査、App Store独自の年齢区分、日本の家庭用ゲーム向けCERO審査で比較し、配信先ごとの使い分けを公式情報で解説します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-age-rating-iarc-cero">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】">
+<meta property="og:description" content="個人開発のゲーム年齢レーティングを、IARCの無料質問票、Steamのコンテンツ調査、App Store独自の年齢区分、日本の家庭用ゲーム向けCERO審査で比較し、配信先ごとの使い分けを公式情報で解説します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-age-rating-iarc-cero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】",
+     "item": "https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】",
+   "description": "個人開発のゲーム年齢レーティングを、IARCの無料質問票、Steamのコンテンツ調査、App Store独自の年齢区分、日本の家庭用ゲーム向けCERO審査で比較し、配信先ごとの使い分けを公式情報で解説します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-age-rating-iarc-cero.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "IARCの質問票はどこで答えられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "参加ストアの提出画面の中だけです。IARC公式FAQでは、質問票へは参加しているデジタルストアの提出ポータルからのみアクセスできると案内されています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Steamに出す場合もIARCが必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Steamは独自のコンテンツ調査を使うため、Steam向けにはSteamworksで申告します。他の参加ストアにも出す場合は、そのストアでIARC質問票への回答が必要になることがあります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "日本でコンソール向けに売る場合はCEROが必須ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "対象プラットフォームや販売形態で扱いが変わります。CERO公式の対象一覧と、各プラットフォーム事業者の案内を確認してから判断してください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/game-age-rating-iarc-cero">日本語</a> / <a href="/en/articles/game-age-rating-iarc-cero">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a＞ ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】</p>
+
+  <article class="prose">
+    <h1>ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】</h1>
+    <p class="article-date"><time datetime="2027-01-01">2027年1月1日</time></p>
+
+    <p>ゲームの年齢レーティングは、<strong>配信先ごとに仕組みが違い、1つの審査で全てをまかなえるわけではありません</strong>。個人開発では、まず配信先を決め、その配信先の画面で質問票に答えるのが基本です。IARCは参加ストアの提出画面で答える無料の質問票、Steamは独自のコンテンツ調査、App StoreはApple独自の年齢区分、日本の家庭用ゲームではCERO審査が使われます。</p>
+<h2>配信先ごとの使い分け表</h2>
+<table class="rank-table"><thead><tr><th>仕組み</th><th>対象</th><th>費用の目安</th><th>答え方</th></tr></thead><tbody>
+<tr><td>IARC</td><td>Google Play、Microsoft Store、Nintendo eShopなど参加ストア</td><td>開発者は現時点で無料（公式FAQ）</td><td>参加ストアの提出画面で質問票に回答</td></tr>
+<tr><td>Steamコンテンツ調査</td><td>Steam</td><td>Steam Direct等の費用とは別に、調査自体の料金は案内されていない</td><td>Steamworksで内容を申告</td></tr>
+<tr><td>App Store年齢区分</td><td>iOS／iPadOS等</td><td>Apple Developer Programの年会費の範囲</td><td>App Store Connectで質問に回答しAppleが生成</td></tr>
+<tr><td>CERO</td><td>日本国内で販売される家庭用ゲームソフト等</td><td>審査料は公式の案内で確認</td><td>CEROへ審査を依頼</td></tr>
+</tbody></table>
+<h2>IARC：1回の質問票で地域ごとの区分が出る</h2>
+<p>IARC（International Age Rating Coalition、国際年齢評価連合）は、デジタル配信のゲームとアプリ向けに、各地域の年齢区分を1回の質問票で出す仕組みです。公式FAQでは、開発者の費用は「現時点では無料」とされ、質問票には参加ストアの提出画面からしかアクセスできないと案内されています。回答すると地域ごとの年齢区分・内容説明・インタラクティブ要素が付きます。日本のCEROはIARCの参加機関ではないため、IARCでCERO区分が出るわけではありません。出典：<a href="https://www.globalratings.com/">IARC公式サイト</a>。</p>
+<h2>SteamとApp Storeは独自方式</h2>
+<p>SteamはIARC参加ストアではなく、Steamworksのコンテンツ調査で暴力・性的表現・ギャンブル要素などを申告します。申告内容はストアページの表示や成人向けコンテンツの扱いに影響するため、実態に合わせて答えることが大切です。App Storeでは、開発者が敏感なコンテンツの種類と頻度を開示し、Appleが年齢区分を生成します。現在の区分は4+・9+・13+・16+・18+です。出典：<a href="https://developer.apple.com/jp/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions/">Apple Developer「年齢制限指定の値と定義」</a>。</p>
+<h2>CERO：日本の家庭用ゲーム向け審査</h2>
+<p>CERO（コンピュータエンターテインメントレーティング機構）は、日本国内で販売される家庭用ゲームソフト等を対象に、A（全年齢対象）・B（12才以上対象）・C（15才以上対象）・D（17才以上対象）・Z（18才以上のみ対象）の区分で審査する機関です。対象プラットフォームや審査料、申込方法は変わることがあるため、コンソール向けに日本で販売する場合は公式案内を直接確認してください。出典：<a href="https://www.cero.gr.jp/">CERO公式サイト</a>。</p>
+<h2>個人開発の進め方</h2>
+<ul><li>配信先を先に決め、必要な仕組みだけを調べる（全機関への申請は不要なことが多い）</li><li>暴力・性的表現・言語・ギャンブル・課金・ユーザー交流の有無を、提出前に一覧化しておく</li><li>内容を変更したら、質問票の回答も更新する</li><li>区分は法令やストア方針で変わりうるため、提出時点の公式案内を正とする</li></ul>
+<p>年齢区分が決まったら、作品の入口づくりも進めましょう。当サイトへの掲載は<a href="/submit">掲載申請</a>から受け付けています。実況・収益化の条件もあわせて明記すると、配信者に見つけてもらいやすくなります。</p>
+<h2>よくある質問</h2>
+<h3>IARCの質問票はどこで答えられますか？</h3><p>参加ストアの提出画面の中だけです。IARC公式FAQでは、質問票へは参加しているデジタルストアの提出ポータルからのみアクセスできると案内されています。</p>
+<h3>Steamに出す場合もIARCが必要ですか？</h3><p>Steamは独自のコンテンツ調査を使うため、Steam向けにはSteamworksで申告します。他の参加ストアにも出す場合は、そのストアでIARC質問票への回答が必要になることがあります。</p>
+<h3>日本でコンソール向けに売る場合はCEROが必須ですか？</h3><p>対象プラットフォームや販売形態で扱いが変わります。CERO公式の対象一覧と、各プラットフォーム事業者の案内を確認してから判断してください。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/publish-game-on-switch-indie">Switchに個人開発のゲームを出す方法｜登録から審査・発売まで</a></li>
+      <li><a href="/articles/steam-direct-indie-dev">Steam Directで個人開発ゲームを出す方法｜登録料・審査・公開までの手順</a></li>
+      <li><a href="/articles/choose-where-to-publish-game">自作ゲームを公開する場所の選び方｜Steam・itch.io・スマホ・ブラウザの比較</a></li>
+      <li><a href="/articles/publish-game-on-itch-io">itch.ioで自作ゲームを公開する方法｜無料・審査なしの手順と設定</a></li>
+      <li><a href="/articles/where-to-publish-indie-games">個人開発ゲームの公開先の選び方｜ブラウザ公開の3サイトと、掲載の出し方</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/game-age-rating-iarc-cero">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

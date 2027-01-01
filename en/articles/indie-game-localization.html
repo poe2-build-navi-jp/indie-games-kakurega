@@ -57,14 +57,15 @@
     "@type": "Organization",
     "name": "オカピ研究所"
    },
-   "datePublished": "2026-12-24"
+   "datePublished": "2026-12-24",
+   "dateModified": "2027-01-01"
   },
   {
    "@type": "FAQPage",
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Is machine translation enough?",
+     "name": "Is machine translation enough to localize an indie game?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Fine as a draft, but get human review for the store page and tutorial."
@@ -72,10 +73,18 @@
     },
     {
      "@type": "Question",
-     "name": "When should I start localization?",
+     "name": "When should I start localizing my indie game?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Externalize text early in development; translate once wording is stable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where should I start when localizing my indie game into English?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Externalize your text into language files first, then localize the store page and tutorial. Those decide the first impression, so have a person review machine-translated drafts there. The full in-game text can wait until the wording is final."
      }
     }
    ]
@@ -137,6 +146,14 @@ gtag('config', 'G-L5C8PQZV7T');
     <h1>How to Localize Your Indie Game: English Version Step by Step</h1>
     <p class="article-date"><time datetime="2026-12-24">December 24, 2026</time></p>
 <p>The most important part of localization is not translation itself but keeping text separate from code. Collect strings into language files and adding English, fixing wording, or adding more languages all become easy. On Steam, English support often decides whether overseas players find your game at all.</p>
+<h2>Quick answer</h2>
+<p>Localizing an indie game starts with keeping text separate from code. Collect strings into language files first, and adding English, fixing wording, or adding more languages all become much easier.</p>
+<table class="rank-table">
+<thead><tr><th>Point</th><th>What to know</th></tr></thead>
+<tbody><tr><td>Step 1: Externalize</td><td>Put on-screen strings in CSV or JSON language files called by key; do not bake text into images</td></tr><tr><td>Step 2: Plan for length</td><td>English tends to run longer, so leave room for text up to about 1.5× and check font coverage</td></tr><tr><td>Step 3: Translate</td><td>Choose between translating yourself, machine translation with human review, or hiring a translator; share a glossary and world notes</td></tr><tr><td>Step 4: Store page</td><td>Localize the title, description, capsule text, screenshot captions, and tags</td></tr><tr><td>Priority</td><td>Have a person check at least the store page and tutorial to protect the first impression</td></tr></tbody>
+</table>
+<p>Related reading: <a href="/en/articles/publish-game-on-itch-io">How to publish your game on itch.io</a>, <a href="/en/articles/game-community-building">How to build a game community</a>.</p>
+
 <h2>Localization steps</h2>
 <h3>1. Externalize text</h3><p>Move on-screen strings into CSV or JSON language files referenced by keys. Never bake text into images; baked text means remaking art per language.</p>
 <h3>2. Plan for longer text</h3><p>English usually runs longer than Japanese. Leave headroom so buttons survive text at 1.5x length, and check font coverage.</p>
@@ -145,8 +162,9 @@ gtag('config', 'G-L5C8PQZV7T');
 <h2>Common mistakes</h2>
 <ul><li>Literal translation that changes meaning, especially item and skill names</li><li>Leaving dates, currency and units in Japanese format</li><li>Not checking every screen after translation; overflow only shows on screen</li></ul>
 <p>See also <a href="/en/articles/steam-store-page-guide">building a Steam store page</a> and <a href="/en/articles/steam-tags-guide">choosing Steam tags</a>.</p>
-<h2>FAQ</h2><h3>Is machine translation enough?</h3><p>Fine as a draft, but get human review for the store page and tutorial.</p><h3>When should I start localization?</h3><p>Externalize text early in development; translate once wording is stable.</p>
-        <!-- internal-links:start -->
+<h2>FAQ</h2><h3>Is machine translation enough to localize an indie game?</h3><p>Fine as a draft, but get human review for the store page and tutorial.</p><h3>When should I start localizing my indie game?</h3><p>Externalize text early in development; translate once wording is stable.</p>
+        <h3>Where should I start when localizing my indie game into English?</h3><p>Externalize your text into language files first, then localize the store page and tutorial. Those decide the first impression, so have a person review machine-translated drafts there. The full in-game text can wait until the wording is final.</p>
+<!-- internal-links:start -->
     <h2>Related articles</h2>
     <ul>
       <li><a href="/en/articles/game-jam-beginner">How to Join a Game Jam as a Beginner | Your First Week, Step by Step</a></li>

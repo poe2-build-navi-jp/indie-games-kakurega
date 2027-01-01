@@ -57,7 +57,8 @@
     "@type": "Organization",
     "name": "オカピ研究所"
    },
-   "datePublished": "2026-12-07"
+   "datePublished": "2026-12-07",
+   "dateModified": "2027-01-01"
   },
   {
    "@type": "FAQPage",
@@ -156,6 +157,14 @@ gtag('config', 'G-L5C8PQZV7T');
     <p class="article-date"><time datetime="2026-12-07">2026年12月7日</time></p>
 
     <p>結論から言うと、インディーゲームの有料広告に「出せば売れる」という保証はありません。ただし<strong>「何のために出すか」と「何で効果を測るか」を先に決めておけば、効果があったかどうかは自分の数字で判断できます</strong>。広告の行き先は、発売前ならSteamのストアページ（ウィッシュリスト追加）、発売後ならストアページ（購入）かデモのページが基本です。広告を出す前に、まず「Steamの中には有料広告枠がない」ことを知っておいてください。広告はSteamの外で出し、Steamへ人を送る仕組みです。この記事では、X広告・Reddit広告・YouTube広告・Meta広告の仕組みと始め方、予算の考え方、UTMとウィッシュリストでの測り方、広告が向く場合・向かない場合、無料宣伝との使い分けを整理します。宣伝全体の戦略や無料施策の優先順位については<a href="/articles/indie-game-marketing">インディーゲームのマーケティング設計</a>、無料でできる宣伝のまとめは<a href="/articles/free-game-promotion-methods">無料でできるゲーム宣伝まとめ</a>、Steamの中での露出の増やし方は<a href="/articles/steam-promotion-methods">Steamでゲームを宣伝する方法</a>で詳しく解説しています。</p>
+<h2>結論・早見表</h2>
+<p>インディーゲームの広告に「出せば売れる」保証はありません。効果は、目的と測り方を先に決め、1ウィッシュリストあたりの広告費で判断するのが結論です。Steamの中には有料広告枠がなく、広告はSteamの外で出してストアページへ送ります。</p>
+<table class="rank-table">
+<thead><tr><th>項目</th><th>要点</th></tr></thead>
+<tbody><tr><td>X広告</td><td>普段の投稿をそのまま広げられる。最低出稿額なしと案内されている。素材はGIFや短い動画が相性よい</td></tr><tr><td>Reddit広告</td><td>特定のコミュニティへ絞れる。1日5ドルから始められ、広告グループは1日最大20%超過することがある</td></tr><tr><td>YouTube広告</td><td>トレーラーを見せる形式。スキップ可能な広告は5秒後にスキップでき、最初の5秒で何のゲームか伝える</td></tr><tr><td>測り方</td><td>UTMパラメータ（utm_sourceかutm_campaignが必須）を付け、72時間以内のウィッシュリスト追加・購入を成果として見る</td></tr><tr><td>小さく始める</td><td>1媒体・1目的・1〜2種類の素材で1〜2週間テストし、続ける上限額を先に決める</td></tr></tbody>
+</table>
+<p>あわせて読みたい記事：<a href="/articles/game-marketing-plan">ゲームのマーケティング方法</a>、<a href="/articles/how-to-make-game-trailer">ゲームトレーラーの作り方</a>。</p>
+
     <p>なお、この記事の事実は、Steamworks・Google広告の公式ドキュメントを直接確認したものと、X・Reddit・Metaの公式ヘルプの内容を複数の情報源で照合したものを組み合わせています。X・Reddit・Metaの公式ヘルプページは、この記事の執筆時に直接の取得ができなかったため、公式ヘルプを引用した複数の解説記事で内容を突き合わせて確認しました。料金や画面の細部は変わることがあるため、出稿前に必ず各プラットフォームの公式ページで最新の内容を確認してください。</p>
     <h2>広告の前に知っておくこと：Steamの中に有料広告枠はない</h2>
     <p>Steamでゲームを売る場合、まず押さえておきたい公式の前提があります。Steamworksのドキュメント「Advertising on Steam」には、<strong>「Steam does not contain any paid advertising（Steam内に有料広告はありません）」</strong>と明記されています。Steamのストア内に広告枠を買って自分のゲームを目立たせることはできません。同じページでは、Steamの外で有料広告を出してストアページへ誘導することは認められており、その効果を測るためにストアウィジェットとUTM Analyticsの利用が勧められています。</p>

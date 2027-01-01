@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes | Indie Games Kakurega</title>
+<meta name="description" content="Designing a bug report form with environment, reproduction steps and screenshots, setting priorities, and turning reports into patch notes, with a field example table.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-bug-report-form">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-bug-report-form">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/game-bug-report-form">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/game-bug-report-form">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes">
+<meta property="og:description" content="Designing a bug report form with environment, reproduction steps and screenshots, setting priorities, and turning reports into patch notes, with a field example table.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/game-bug-report-form">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-bug-report-form-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/game-bug-report-form"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes",
+   "description": "Designing a bug report form with environment, reproduction steps and screenshots, setting priorities, and turning reports into patch notes, with a field example table.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/game-bug-report-form",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/game-bug-report-form.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Research Institute"
+   },
+   "datePublished": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are the essential fields in a bug report form?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At minimum: a summary of the bug, the environment (platform and version), and reproduction steps. Adding screenshots and frequency reduces follow-up questions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I know about file uploads in Google Forms?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Respondents need to sign in with a Google account. If you want to avoid that friction, let players paste a URL from an image-sharing service instead, and warn them about personal information in screenshots."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I receive more reports than I can handle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Prioritize by impact, starting with progression blockers and data loss, and share your status in announcements. If you cannot reply to everyone, say so on the form in advance."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="Indie Games Kakurega - New Articles" href="https://indie-games-kakurega.pages.dev/en/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/game-bug-report-form">日本語</a> / <a href="/en/articles/game-bug-report-form">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/simulation/">Simulation</a>
+<a href="/en/rpg/">RPG</a><a href="/en/action/">Action</a><a href="/en/puzzle/">Puzzle</a><a href="/en/shooting/">Shooting</a><a href="/en/roguelike/">Roguelike</a><a href="/en/card/">Card Games</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games & articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a&gt; How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes</p>
+
+  <article class="prose">
+    <h1>How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes</h1>
+    <p class="article-date"><time datetime="2027-01-01">January 1, 2027</time></p>
+
+    <p>A bug report form is an intake channel that collects enough detail for you to reproduce and fix a problem a player found. In short, do not rely on a single free-text box: separate the fields into environment, reproduction steps, and evidence such as screenshots or video, and you will cut down on back-and-forth.</p>
+<h2>Designing the form in Google Forms</h2>
+<p>Google Forms is free and collects answers into a spreadsheet automatically, which makes it a good first channel for solo developers. Too many fields lower the response rate, so keep required fields minimal and make the rest optional.</p>
+<table class="rank-table"><thead><tr><th>Field</th><th>Type</th><th>How to ask</th></tr></thead><tbody>
+<tr><td>Summary of the bug</td><td>Short text, required</td><td>One sentence: where and what happened, e.g. "screen freezes in the stage 3 boss fight"</td></tr>
+<tr><td>Environment</td><td>Choice + short text</td><td>Platform, OS, device model, and game version number</td></tr>
+<tr><td>Reproduction steps</td><td>Long text, required</td><td>Numbered steps: "1. Open X, 2. Press Y"</td></tr>
+<tr><td>Frequency</td><td>Multiple choice</td><td>Every time / sometimes / once only; helps judge reproducibility</td></tr>
+<tr><td>Screenshot or video</td><td>File upload or URL</td><td>Error messages or the frozen screen; warn about personal information</td></tr>
+<tr><td>Save data state</td><td>Choice, optional</td><td>Progress and recent actions; helps isolate conditions</td></tr>
+<tr><td>Contact</td><td>Short text, optional</td><td>For follow-up questions; state clearly if you cannot promise a reply</td></tr>
+</tbody></table>
+<p>At the top of the form, briefly note the target version, ask players to update to the latest version first, and tell them not to include personal information. Note that file uploads require respondents to sign in with a Google account.</p>
+<h2>Prioritizing reports</h2>
+<ul>
+<li><strong>Critical</strong>: progression blockers, save corruption, failure to launch, payment issues</li>
+<li><strong>High</strong>: reliably reproducible crashes, bugs that break game balance</li>
+<li><strong>Medium</strong>: visual glitches, audio problems, unclear reproduction conditions</li>
+<li><strong>Low</strong>: typos, minor visual issues, feature requests in disguise</li>
+</ul>
+<p>Set priority by impact times frequency, and raise the frequency when the same report arrives more than once. Keep notes on reports you will not fix, so you can answer later questions consistently.</p>
+<h2>Turning reports into patch notes</h2>
+<p>Once a fix ships, your form records become raw material for the announcement: briefly state the environment, what happened, and how you fixed it, and thank the reporters. Our article on <a href="/en/articles/indie-game-patch-notes">writing patch notes</a> covers the format in detail.</p>
+<p>You can list your game via the <a href="/en/submit">submission form</a>. Adding a link to your bug report form on your listing page gives players a clear path to report problems.</p>
+<h2>FAQ</h2>
+<h3>What are the essential fields in a bug report form?</h3>
+<p>At minimum: a summary of the bug, the environment (platform and version), and reproduction steps. Adding screenshots and frequency reduces follow-up questions.</p>
+<h3>What should I know about file uploads in Google Forms?</h3>
+<p>Respondents need to sign in with a Google account. If you want to avoid that friction, let players paste a URL from an image-sharing service instead, and warn them about personal information in screenshots.</p>
+<h3>What if I receive more reports than I can handle?</h3>
+<p>Prioritize by impact, starting with progression blockers and data loss, and share your status in announcements. If you cannot reply to everyone, say so on the form in advance.</p>
+
+    <!-- internal-links:start -->
+    <h2>Related Articles</h2>
+    <ul>
+      <li><a href="/en/articles/indie-game-patch-notes">How to Write Patch Notes That Bring Players Back</a></li>
+      <li><a href="/en/articles/game-playtest-recruitment">How to Recruit Playtesters for Your Indie Game</a></li>
+      <li><a href="/en/articles/game-community-building">How to Build a Game Community Without Discord | Gather Fans on X, Bluesky, Steam, Reddit, and itch.io</a></li>
+      <li><a href="/en/articles/steam-early-access-guide">Steam Early Access Explained: Should Solo Indie Devs Use It?</a></li>
+      <li><a href="/en/articles/indie-game-discord-community">How to Build a Discord Community for Your Indie Game | Grow and Nurture Your Players</a></li>
+    </ul>
+    <h2>Explore More</h2>
+    <ul>
+      <li><a href="/en/ranking/">Weekly Ranking</a></li>
+      <li><a href="/en/articles/">Game Media</a></li>
+      <li><a href="/en/streaming/">Stream-Friendly Games</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/en/sitemap">Sitemap</a>
+      <a href="/articles/game-bug-report-form">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

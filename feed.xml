@@ -6,7 +6,70 @@
 <description>個人開発ゲームの紹介メディア。新着記事フィード</description>
 <language>ja</language>
 <atom:link href="https://indie-games-kakurega.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 01 Jan 2027 22:30:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:45:00 +0900</lastBuildDate>
+<item>
+<title>ゲーム実況者への依頼文 例文集｜件名・冒頭・締めまでコピーして使える文面</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-streamer-request-template</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-streamer-request-template</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>ゲーム実況者への依頼文の例文を、件名・冒頭1行・プレイ時間・実況と収益化の可否・キーやURLの渡し方・断られても角が立たない締めまで、コピーして使えるテンプレートで紹介します。</description>
+</item>
+<item>
+<title>ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-age-rating-iarc-cero</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>個人開発のゲーム年齢レーティングを、IARCの無料質問票、Steamのコンテンツ調査、App Store独自の年齢区分、日本の家庭用ゲーム向けCERO審査で比較し、配信先ごとの使い分けを公式情報で解説します。</description>
+</item>
+<item>
+<title>インディーゲーム展示会 出展一覧｜デジゲー博・BitSummit・TGS・ゲームパビリオン比較</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-exhibitions-list</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-exhibitions-list</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>インディーゲームの展示会・出展先を一覧で比較。デジゲー博、BitSummit、東京ゲームショウのインディー枠、ゲームパビリオンjpを、時期・会場・規模・費用の確認方法で整理します。</description>
+</item>
+<item>
+<title>Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>Steamキーの発行上限と種類、実況者・レビュアーへの配布記録の付け方、偽レビュアーの見分け方をSteamworks公式ドキュメントに基づいて解説します。</description>
+</item>
+<item>
+<title>ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-bug-report-form</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-bug-report-form</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>バグ報告フォームの項目設計（環境・再現手順・スクリーンショット）、優先度の付け方、修正告知文へのつなげ方を、項目例の表つきで解説します。</description>
+</item>
+<item>
+<title>インディーゲームのReddit宣伝ルール｜サブレディットごとの自己宣伝と投稿文の型</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-reddit-promotion</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-reddit-promotion</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>Redditで海外宣伝する際の全体ルールとサブレディットごとの自己宣伝ルール、削除されにくい投稿文の型、英語版掲載ページの用意までを解説します。</description>
+</item>
+<item>
+<title>ゲーム販売の特定商取引法表記｜BOOTH・Steam・自前販売で住所は必要？</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-tokushoho-legal-notice</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-tokushoho-legal-notice</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>個人でゲームを売るときの特定商取引法に基づく表記を、BOOTH・Steam・自前サイトの販売形態ごとに整理。住所を出したくない場合の「請求があれば遅滞なく開示」やバーチャルオフィス等の選択肢を、消費者庁の公式案内をもとに解説します。</description>
+</item>
+<item>
+<title>インディーゲームのクラウドファンディング比較｜CAMPFIREとKickstarterの手数料・支援者層・英語対応</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-crowdfunding-compare</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-crowdfunding-compare</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>インディーゲームの資金調達でCAMPFIREとKickstarterを比較。手数料（CAMPFIREは利用12%＋決済5%＋税、Kickstarterは5%＋決済手数料）、支援者層、英語対応、リターン設計の違いを公式情報で裏取りして整理します。</description>
+</item>
+<item>
+<title>ゲームの開発中止・サービス終了の告知文｜タイミング、購入者・支援者への対応とテンプレート</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-discontinuation-announcement</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-discontinuation-announcement</guid>
+<pubDate>Fri, 01 Jan 2027 22:45:00 +0900</pubDate>
+<description>インディーゲームの開発中止やサービス終了を伝えるときの告知タイミング、購入者・クラウドファンディング支援者への対応、セーブデータの保存と再公開の余地、そしてそのまま使える告知文テンプレートを整理します。</description>
+</item>
 <item>
 <title>インディーゲーム紹介サイトに無料で掲載してもらう方法｜投稿サイトとの違いと準備</title>
 <link>https://indie-games-kakurega.pages.dev/articles/indie-game-listing-sites-free</link>
