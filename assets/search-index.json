@@ -1,6 +1,12 @@
 {
  "ja": [
   {
+   "t": "迷宮アライブ",
+   "u": "/games/mayqalive",
+   "i": "/assets/capsules/small/mayqalive.jpg",
+   "k": "RPG ローグライク スマホ一部対応 日本語対応 無料"
+  },
+  {
    "t": "ひとふきドルチェ",
    "u": "/games/hitofuki-dolce",
    "i": "/assets/capsules/small/hitofuki-dolce.jpg",
@@ -1076,6 +1082,12 @@
   }
  ],
  "en": [
+  {
+   "t": "Mayq Alive",
+   "u": "/en/games/mayqalive",
+   "i": "/assets/capsules/small/mayqalive.jpg",
+   "k": "RPG Roguelike Partial Mobile Support Japanese Free"
+  },
   {
    "t": "Hitofuki Dolce",
    "u": "/en/games/hitofuki-dolce",

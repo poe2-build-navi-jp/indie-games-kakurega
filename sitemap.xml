@@ -4214,4 +4214,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/hitofuki-dolce"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/hitofuki-dolce"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/mayqalive</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/mayqalive"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/mayqalive"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/mayqalive</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/mayqalive"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/mayqalive"/>
+  </url>
 </urlset>
