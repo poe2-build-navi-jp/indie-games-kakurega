@@ -1,0 +1,128 @@
+{
+ "slug": "fair-steal",
+ "play_url": "https://funigames.com/fair-steal",
+ "platform": "FUNI Games",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "「ちゃんと半分こしたよ」はんぶんネコババ 3D",
+  "title_alt": "",
+  "author": "FUNI Games",
+  "short": "ケーキを半分こしたあと25秒、よそ見している方のお皿からいちごをこっそり切り取る無料3Dパズル。",
+  "meta": "ブラウザ ・ 無料 ・ パズル",
+  "tags": [
+   "パズル",
+   "3D",
+   "無料",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "3Dカットパズル",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "はんぶんネコババ 3D イメージ画",
+  "shot_alts": [
+   "はんぶんネコババ 3D イメージ画（ケーキと猫）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "3Dカットパズル"
+   ],
+   [
+    "作者",
+    "FUNI Games"
+   ],
+   [
+    "プレイ時間",
+    "1回1分以内"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "OK（収益化可）"
+   ],
+   [
+    "配信",
+    "FUNI Games（ブラウザ）"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "まずケーキを公平に半分こ。そのあと25秒、猫のトラさんとシロ夫人がよそ見している方のお皿から、いちごをこっそり切り取ります。見られたら袖の中身は全部返却です。",
+   "ターゲットはケーキ、クルマ、金の延べ棒など6つで、中に隠れたお宝もあります。連続でくすねるほど倍率が上がるため、引き際の判断が勝負どころです。登録不要でブラウザですぐ遊べます。"
+  ],
+  "notes": "無料・登録不要（FUNI Games公式ページ、2026-12-22確認）。実況・配信は収益化も含めて歓迎と公式に案内されています。"
+ },
+ "en": {
+  "title": "Fair Steal 3D",
+  "title_alt": "「ちゃんと半分こしたよ」はんぶんネコババ 3D",
+  "author": "FUNI Games",
+  "short": "Split the cake fairly, then spend 25 seconds quietly slicing strawberries from whichever cat is looking away. A free 3D puzzle.",
+  "meta": "Browser · Free · Puzzle",
+  "tags": [
+   "Puzzle",
+   "3D",
+   "Free",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "3D cutting puzzle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Fair Steal 3D key art",
+  "shot_alts": [
+   "Fair Steal 3D key art (cake and cats)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "3D cutting puzzle"
+   ],
+   [
+    "Developer",
+    "FUNI Games"
+   ],
+   [
+    "Play time",
+    "Under a minute per run"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "OK (monetization allowed)"
+   ],
+   [
+    "Platform",
+    "FUNI Games (browser)"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "First, split the cake fairly in half. Then, for 25 seconds, quietly slice strawberries from the plate of whichever cat is looking away. Get caught, and everything in your sleeve goes back.",
+   "There are six targets, from cake and a car to gold bars, with hidden treasures inside. Consecutive steals raise your multiplier, so knowing when to walk away is the real decision. No sign-up; play instantly in a browser."
+  ],
+  "notes": "Free with no sign-up (official FUNI Games page, checked 2026-12-22). Streaming, including monetization, is welcomed according to the official guideline."
+ }
+}

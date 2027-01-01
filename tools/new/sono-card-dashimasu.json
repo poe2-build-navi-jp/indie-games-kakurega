@@ -1,0 +1,118 @@
+{
+ "slug": "sono-card-dashimasu",
+ "play_url": "https://sono-card-game.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "card"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "そのカード、出します？",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "同じ5枚のカードでCPUと5ラウンド勝負。強いカードをいつ使うか、相手の残り手札を読む短時間カードゲーム。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "カードゲーム",
+   "読み合い",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "カード読み合い対戦",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "そのカード、出します？ イメージ画",
+  "shot_alts": [
+   "そのカード、出します？ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "カード読み合い対戦"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "YOUとCPUは1・3・5・7・9の同じ5枚からスタートし、同時に公開して大きい数字が勝つカード対戦です。使ったカードは戻らず、5ラウンドで全て使い切ります。",
+   "9を弱いカードに使ってしまうと不利になるため、今勝つか次の勝負に残すかの読み合いが軸です。指定カードで勝つと2ポイントのTARGETや、強さが逆転するREVERSEもあります。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Will You Play That Card?",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Five identical cards, five rounds against the CPU — decide when to spend your strong cards while reading the opponent's hand.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Card game",
+   "Mind game",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Card mind game",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Will You Play That Card? key art",
+  "shot_alts": [
+   "Will You Play That Card? key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Card mind game"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Both sides start with 1, 3, 5, 7 and 9, reveal simultaneously, and the higher card wins. Used cards are gone, so all five are spent over five rounds.",
+   "Wasting your 9 on a weak card hurts later, so timing is everything. TARGET rounds pay double, and REVERSE flips card strength."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "koharu-mini",
+ "platform": "公式サイト",
+ "platform_en": "Official site",
+ "play_url": "https://koharu-mini.yumex-games.workers.dev/",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "その一言、小春に通じる？",
+  "title_alt": "KOHARU+ mini",
+  "author": "YUMEX Games",
+  "short": "自由に入力した一言でヒロイン小春の反応が変わる、約1分の無料ミニ版。18歳以上対象です。",
+  "meta": "約1分 ・ ブラウザ ・ スマホ対応",
+  "tags": [
+   "シミュレーション",
+   "会話",
+   "短編",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "会話シミュレーション（ミニ版）",
+  "main_alt": "その一言、小春に通じる？ 紹介画像",
+  "shot_alts": [
+   "紹介画像"
+  ],
+  "credit": "画像：作者の公式サイトより",
+  "notes": "18歳以上対象・性的描写なし。生成AI使用（絵・音楽・シナリオの一部、本編の返事）。書いた文は保存も送信もされません。本編はSteam版があります。実況・配信は収益化も含めて可と申請されています。",
+  "details": [
+   [
+    "ジャンル",
+    "会話シミュレーション（ミニ版）"
+   ],
+   [
+    "作者",
+    "YUMEX Games"
+   ],
+   [
+    "プレイ時間",
+    "約1分（4場面）"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ（公式サイト）"
+   ],
+   [
+    "対象年齢",
+    "18歳以上"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "自由入力の一言でヒロイン小春の反応が変わる、KOHARU+の無料ミニ版です。4つの場面で、自分の言葉がどう通じるかを約1分で試せます。",
+   "ミニ版の返事は決まった台詞ですが、本編では小春の返事をAIがその場で考えます。まずミニ版で雰囲気を確かめてから、本編へ進める作りです。"
+  ]
+ },
+ "en": {
+  "title": "Will Koharu Understand That Line?",
+  "title_alt": "KOHARU+ mini",
+  "author": "YUMEX Games",
+  "short": "Type a line of your own and see how Koharu reacts — a free one-minute mini version. Ages 18+.",
+  "meta": "About 1 min · Browser · Mobile OK",
+  "tags": [
+   "Simulation",
+   "Conversation",
+   "Short",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "Conversation simulation (mini version)",
+  "main_alt": "Will Koharu Understand That Line? key visual",
+  "shot_alts": [
+   "紹介画像"
+  ],
+  "credit": "Images: from the developer's official site",
+  "notes": "Ages 18+; no sexual content. Generative AI is used (part of the art, music and scenario, and replies in the full version). What you type is neither saved nor sent. The full version is on Steam. Streaming, including monetized streaming, is allowed according to the application.",
+  "details": [
+   [
+    "Genre",
+    "Conversation simulation (mini version)"
+   ],
+   [
+    "Developer",
+    "YUMEX Games"
+   ],
+   [
+    "Play time",
+    "About 1 min (4 scenes)"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Allowed (monetization OK)"
+   ],
+   [
+    "Platform",
+    "Browser (official site)"
+   ],
+   [
+    "Age rating",
+    "18+"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "A free mini version of KOHARU+ where a line you type freely changes how the heroine Koharu reacts. Four scenes let you test how your words land in about a minute.",
+   "Replies in the mini version are fixed lines, while in the full version an AI thinks up Koharu's replies on the spot. Try the mini version first to get a feel for it."
+  ]
+ }
+}

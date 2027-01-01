@@ -1,0 +1,116 @@
+{
+ "slug": "nagatacho-survival",
+ "play_url": "https://daisstudio.com/nagatacho/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "永田町サバイバル",
+  "author": "Dai's studio",
+  "short": "90年代の政界を生き抜くシミュレーター。名前と出自を決めて、1周30〜45分の政界サバイバルへ。",
+  "meta": "ブラウザ ・ シミュレーション",
+  "tags": [
+   "シミュレーション",
+   "無料",
+   "日本語対応"
+  ],
+  "genre": "政界シミュレーション",
+  "review": [
+   "90年代の政界を舞台に、名前・出自・性別を決めて政治の世界を生き抜きます。1周の目安は30〜45分です。",
+   "派閥や選挙の駆け引きを、ブラウザで手軽に体験できます。"
+  ],
+  "notes": "ブラウザでプレイ可能（公式ページ、2026-12-23確認）。実況・配信の可否は申請で未回答のため、配信前に公式案内をご確認ください。",
+  "title_alt": "",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "永田町サバイバル イメージ画",
+  "shot_alts": [
+   "永田町サバイバル イメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "政界シミュレーション"
+   ],
+   [
+    "作者",
+    "Dai's studio"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "申請で未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Nagatacho Survival",
+  "author": "Dai's studio",
+  "short": "Survive 1990s Japanese politics. One run takes about 30 to 45 minutes.",
+  "meta": "Browser · Simulation",
+  "tags": [
+   "Simulation",
+   "Free",
+   "Japanese"
+  ],
+  "genre": "Political simulation",
+  "review": [
+   "Set your name, background and gender, then survive the world of 1990s Japanese politics. One run takes about 30 to 45 minutes.",
+   "Faction and election maneuvering, playable in a browser."
+  ],
+  "notes": "Playable in a browser (official page, checked 2026-12-23). Streaming permission was not stated; check official guidance first.",
+  "title_alt": "",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Nagatacho Survival key art",
+  "shot_alts": [
+   "Nagatacho Survival key art"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Political simulation"
+   ],
+   [
+    "Developer",
+    "Dai's studio"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated in application"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ]
+ }
+}

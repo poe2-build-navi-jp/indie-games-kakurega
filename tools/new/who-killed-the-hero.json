@@ -1,0 +1,134 @@
+{
+ "slug": "who-killed-the-hero",
+ "platform": "Google Play / App Store",
+ "platform_en": "Google Play / App Store",
+ "play_url": "https://play.google.com/store/apps/details?id=com.whokilledthehero.app",
+ "shelves": [
+  "puzzle",
+  "escape"
+ ],
+ "stat_ja": "Android/iOS",
+ "stat_en": "Android/iOS",
+ "ja": {
+  "title": "誰が勇者を殺したのか",
+  "title_alt": "",
+  "author": "GameSushi株式会社",
+  "short": "倒れた勇者と同じ部屋にいた者が真犯人。証言を手がかりに容疑者を配置して推理する、8ビット風ファンタジー論理パズルです。",
+  "meta": "全105幕 ・ スマホ対応 ・ 10言語対応",
+  "tags": [
+   "パズル",
+   "推理",
+   "論理パズル",
+   "スマホ対応",
+   "Android",
+   "iOS"
+  ],
+  "genre": "論理推理パズル",
+  "main_alt": "誰が勇者を殺したのか 紹介画像",
+  "shot_alts": [
+   "誰が勇者を殺したのか プレイ画面",
+   "誰が勇者を殺したのか 推理画面"
+  ],
+  "credit": "画像：作者の配信ページ（App Store）より",
+  "notes": "Android版（Google Play）とiOS版（App Store）があります。チュートリアル3問と第1章（1〜15幕）は無料で体験でき、第2〜7章などは完全版の購入で広告なしで遊べます。実況・配信の可否は未回答のため、配信前に作者の条件をご確認ください。",
+  "details": [
+   [
+    "ジャンル",
+    "論理推理パズル"
+   ],
+   [
+    "作者",
+    "GameSushi株式会社"
+   ],
+   [
+    "プレイ時間",
+    "全105幕（1幕ずつ）"
+   ],
+   [
+    "対応言語",
+    "日本語を含む10言語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "未回答（配信前に作者の条件を確認）"
+   ],
+   [
+    "配信",
+    "Android（Google Play）／iOS（App Store）"
+   ],
+   [
+    "価格",
+    "基本無料（広告・アプリ内購入あり）"
+   ]
+  ],
+  "review": [
+   "8ビット風のファンタジー現場で、勇者を殺した真犯人を見つける論理推理パズルです。各行・各列に1人ずつ容疑者を配置し、証言を手がかりに事件現場を再現して、勇者と同じ部屋にいた人物を突き止めます。",
+   "舞台は15種類のレトロファンタジー現場、全105幕のストーリー。ヒント、配置補助、取り消し機能があり、本編はオフラインでもプレイできます。日本語を含む10言語に対応しています。"
+  ]
+ },
+ "en": {
+  "title": "Who Killed the Hero?",
+  "title_alt": "",
+  "author": "GameSushi KK",
+  "short": "The culprit was in the same room as the fallen hero. Place suspects using their testimonies in this 8-bit fantasy logic puzzle.",
+  "meta": "105 acts · Mobile OK · 10 languages",
+  "tags": [
+   "Puzzle",
+   "Mystery",
+   "Logic puzzle",
+   "Mobile OK",
+   "Android",
+   "iOS"
+  ],
+  "genre": "Logic mystery puzzle",
+  "main_alt": "Who Killed the Hero? key visual",
+  "shot_alts": [
+   "Who Killed the Hero? gameplay",
+   "Who Killed the Hero? deduction screen"
+  ],
+  "credit": "Images: from the developer's App Store page",
+  "notes": "Available on Android (Google Play) and iOS (App Store). The 3 tutorial questions and Chapter 1 (Acts 1-15) are free to try; the full version unlocks Chapters 2-7 and more without ads. Streaming permission was not stated, so please check the developer's conditions before streaming.",
+  "details": [
+   [
+    "Genre",
+    "Logic mystery puzzle"
+   ],
+   [
+    "Developer",
+    "GameSushi KK"
+   ],
+   [
+    "Play time",
+    "105 acts, one at a time"
+   ],
+   [
+    "Languages",
+    "10 languages including Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated (check the developer's conditions first)"
+   ],
+   [
+    "Platform",
+    "Android (Google Play) / iOS (App Store)"
+   ],
+   [
+    "Price",
+    "Free to start (ads and in-app purchases)"
+   ]
+  ],
+  "review": [
+   "An 8-bit style fantasy logic puzzle about finding who killed the hero. Place one suspect in each row and column, recreate the crime scene from their testimonies, and identify who was in the same room as the hero.",
+   "The story spans 105 acts across 15 retro fantasy locations, with hints, placement assistance and undo. The main game can be played offline, and 10 languages including Japanese are supported."
+  ]
+ }
+}

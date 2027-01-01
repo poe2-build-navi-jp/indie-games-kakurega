@@ -1,0 +1,118 @@
+{
+ "slug": "trump-battle-arena",
+ "play_url": "https://card-arena-free.pages.dev/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "card"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "トランプバトルアリーナ ― 革命都市のトランプ対戦 ―",
+  "author": "ゲーム山",
+  "short": "大富豪・ブラックジャック・ババ抜き／ジジ抜きの3対戦が1つになったブラウザアリーナ。オンライン対戦対応。",
+  "meta": "ブラウザ ・ 無料版あり",
+  "tags": [
+   "カードゲーム",
+   "オンライン対戦",
+   "ブラウザ",
+   "トランプ"
+  ],
+  "genre": "トランプ対戦",
+  "details": [
+   [
+    "ジャンル",
+    "トランプ対戦"
+   ],
+   [
+    "作者",
+    "ゲーム山"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料版は1日20分まで、300円買い切りで時間制限なし"
+   ]
+  ],
+  "review": [
+   "大富豪、ブラックジャック、ババ抜き／ジジ抜きの3つのトランプ対戦が1つのアリーナに集まったブラウザゲームです。CPUとのソロ対戦のほか、ランダムマッチングや部屋コードでの友達対戦、観客機能もあります。",
+   "無料版は3ゲーム合計で1日20分まで遊べ、300円の買い切りで時間制限がなくなります。購入者が参加した部屋は全員が時間制限なしになる仕組みです。"
+  ],
+  "notes": "実況・配信可否は申請で未記入です。オンライン対戦では名前の入力が必要です。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "title_alt": "",
+  "main_alt": "トランプバトルアリーナ ― 革命都市のトランプ対戦 ― イメージ画",
+  "shot_alts": [
+   "トランプバトルアリーナ ― 革命都市のトランプ対戦 ― イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Trump Battle Arena",
+  "author": "Gameyama",
+  "short": "Daifugo, Blackjack and Old Maid in one browser arena, with online matches and spectator features.",
+  "meta": "Browser · Free version",
+  "tags": [
+   "Card game",
+   "Online multiplayer",
+   "Browser",
+   "Playing cards"
+  ],
+  "genre": "Card battle",
+  "details": [
+   [
+    "Genre",
+    "Card battle"
+   ],
+   [
+    "Developer",
+    "Gameyama"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free version 20 min/day; 300 JPY one-time removes the limit"
+   ]
+  ],
+  "review": [
+   "Three card games — Daifugo, Blackjack, and Old Maid (including Jiji-nuki) — share one browser arena, with CPU solo play, random matchmaking, friend rooms by code, and spectators.",
+   "The free version allows 20 minutes a day across all three games; a 300 JPY one-time purchase removes the limit, including for everyone in a room the buyer joins."
+  ],
+  "notes": "Streaming permission was not stated in the submission. A name is required for online play.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Trump Battle Arena key art",
+  "shot_alts": [
+   "Trump Battle Arena key art (subtitle)"
+  ]
+ }
+}

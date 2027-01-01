@@ -1,0 +1,130 @@
+{
+  "slug": "loop-heist",
+  "platform": "ブラウザ",
+  "platform_en": "browser",
+  "play_url": "https://hae.so/loop-heist/demo/?play=1&lang=ja&utm_source=kakurega&utm_medium=directory&utm_campaign=kakurega_jp",
+  "shelves": [
+    "escape",
+    "puzzle"
+  ],
+  "stat_ja": "ブラウザ体験版",
+  "stat_en": "Browser demo",
+  "ja": {
+    "title": "Loop Heist（ループ・ハイスト）「2人で開く扉」ブラウザ体験版",
+    "title_alt": "Loop Heist",
+    "author": "HAESO GAMES",
+    "short": "過去の自分と協力する博物館泥棒パズルの体験版。感圧板を踏んだ自分を残し、扉の向こうの宝を盗みます。",
+    "meta": "約1〜3分 ・ スマホ対応",
+    "tags": [
+      "脱出",
+      "謎解き",
+      "パズル",
+      "タイムループ",
+      "スマホ対応"
+    ],
+    "genre": "脱出・謎解きパズル（体験版）",
+    "main_alt": "Loop Heist ブラウザ体験版 紹介画像",
+    "shot_alts": [
+      "Loop Heist ブラウザ体験版 紹介画像"
+    ],
+    "credit": "画像：作者の配信ページ（ブラウザ）より",
+    "notes": "ブラウザ体験版です。製品版はAndroid／iPhone／iPad向けに配信されています。実況・配信は条件ありと申請されています。配信前に作者の条件をご確認ください。",
+    "details": [
+      [
+        "ジャンル",
+        "脱出・謎解きパズル（体験版）"
+      ],
+      [
+        "作者",
+        "HAESO GAMES"
+      ],
+      [
+        "プレイ時間",
+        "約1〜3分"
+      ],
+      [
+        "対応言語",
+        "日本語・英語・その他"
+      ],
+      [
+        "スマホ対応",
+        "対応"
+      ],
+      [
+        "実況・配信",
+        "条件あり（配信前に作者の条件を確認）"
+      ],
+      [
+        "配信",
+        "ブラウザ体験版"
+      ],
+      [
+        "価格",
+        "無料（体験版）"
+      ]
+    ],
+    "review": [
+      "博物館の宝を盗む、タイムループ型の謎解きパズルのブラウザ体験版です。感圧板を踏んで扉を開けた自分の動きを記録して巻き戻すと、過去の自分が同じ動きを繰り返し、その間に現在の自分が扉の向こうへ進んで宝を持ち出します。",
+      "体験版は「2人で開く扉」の1部屋で、想定プレイ時間は約1〜3分。仕組みを短く試せます。製品版は63の盗みが用意されています。"
+    ]
+  },
+  "en": {
+    "title": "Loop Heist — “A Door for Two” Browser Demo",
+    "title_alt": "",
+    "author": "HAESO GAMES",
+    "short": "A museum heist puzzle demo where your past self holds the door open while you steal the treasure.",
+    "meta": "About 1–3 min · Mobile OK",
+    "tags": [
+      "Escape",
+      "Puzzle",
+      "Time Loop",
+      "Mobile OK",
+      "English"
+    ],
+    "genre": "Escape puzzle (demo)",
+    "main_alt": "Loop Heist browser demo key visual",
+    "shot_alts": [
+      "Loop Heist browser demo key visual"
+    ],
+    "credit": "Images: from the developer's browser page",
+    "notes": "This is the browser demo; the full game is on Android, iPhone and iPad. Streaming is conditional per the application; check the developer's conditions before streaming.",
+    "details": [
+      [
+        "Genre",
+        "Escape puzzle (demo)"
+      ],
+      [
+        "Developer",
+        "HAESO GAMES"
+      ],
+      [
+        "Play time",
+        "About 1–3 min"
+      ],
+      [
+        "Languages",
+        "Japanese, English and more"
+      ],
+      [
+        "Smartphone",
+        "Supported"
+      ],
+      [
+        "Streaming",
+        "Conditional (check the developer's conditions first)"
+      ],
+      [
+        "Platform",
+        "Browser demo"
+      ],
+      [
+        "Price",
+        "Free (demo)"
+      ]
+    ],
+    "review": [
+      "A time-loop museum heist puzzle demo. Stand on the pressure plate, rewind and keep that run, and your past self repeats it — holding the door open while you slip through, take the treasure and reach the exit.",
+      "The demo is one room, “A Door for Two”, taking about 1–3 minutes. The full game contains 63 heists."
+    ]
+  }
+}

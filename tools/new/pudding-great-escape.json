@@ -1,0 +1,121 @@
+{
+ "slug": "pudding-great-escape",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://games.techlinkage.tech/pudding",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "プリン大脱走",
+  "title_alt": "",
+  "author": "Techlinkage Games",
+  "short": "赤い皿を避けながら3枚の皿を左右に動かし、プリン「ぷる吉」をフォークから救うアクション。直前でかわすと分身が身代わりになります。",
+  "meta": "ブラウザ ・ スマホ対応 ・ 無料",
+  "tags": [
+   "アクション",
+   "スマホ対応",
+   "日本語対応",
+   "英語対応",
+   "無料"
+  ],
+  "genre": "アクション",
+  "main_alt": "プリン大脱走 タイトル画面",
+  "shot_alts": [
+   "フォークをかわすプレイ画面"
+  ],
+  "credit": "画像：公式サイト（games.techlinkage.tech）より",
+  "notes": "無料・登録不要で遊べます。対応言語は日本語と英語（ENボタンで切替）です。スマホは左右タップ、PCは矢印キー／クリックで操作します。実況・配信は条件ありで、事前に個別相談が必要です。収益化可否は未定のため、配信前に作者へ確認してください。生成AIを利用していると申請で明記されています。",
+  "details": [
+   [
+    "ジャンル",
+    "アクション"
+   ],
+   [
+    "作者",
+    "Techlinkage Games"
+   ],
+   [
+    "対応言語",
+    "日本語・英語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "条件あり（事前に個別相談）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "カフェの皿の上を左右に跳び移り、迫るフォークからプリン「ぷる吉」を救うアクションゲームです。赤い皿を避けながら3枚の皿を使い分け、直前でかわすと分身が身代わりになる仕掛けもあります。",
+   "ノーマルは10回のピンチをかわす構成で、ハードは全30波。ハードを越えるとエンドレス（エクストリーム）に挑戦できます。スマホは左右タップ、PCは矢印キーやクリックで遊べる、短時間で何度も挑める一作です。"
+  ]
+ },
+ "en": {
+  "title": "Pudding Great Escape",
+  "title_alt": "プリン大脱走",
+  "author": "Techlinkage Games",
+  "short": "Move Purukichi the pudding between three plates, avoid the red plate, and dodge the fork. A last-second dodge leaves a decoy behind.",
+  "meta": "Browser · Mobile OK · Free",
+  "tags": [
+   "Action",
+   "Mobile OK",
+   "Japanese",
+   "English",
+   "Free"
+  ],
+  "genre": "Action",
+  "main_alt": "Pudding Great Escape title screen",
+  "shot_alts": [
+   "Dodging the fork in gameplay"
+  ],
+  "credit": "Images: from the official site (games.techlinkage.tech)",
+  "notes": "Free to play, no registration. Languages: Japanese and English (switch with the EN button). Tap left/right on mobile, or use arrow keys / clicks on PC. Streaming is conditional: please consult the developer in advance. Monetization is undecided, so check with the developer before streaming. The developer states generative AI was used.",
+  "details": [
+   [
+    "Genre",
+    "Action"
+   ],
+   [
+    "Developer",
+    "Techlinkage Games"
+   ],
+   [
+    "Languages",
+    "Japanese, English"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Conditional (consult in advance)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Hop between plates on a café table and save Purukichi the pudding from the descending fork. Avoid the red plate, use all three plates, and time a last-second dodge to leave a decoy in your place.",
+   "Normal mode asks you to survive 10 close calls; Hard runs 30 waves, and clearing it unlocks an endless Extreme mode. Tap on mobile or use arrow keys and clicks on PC for quick, repeatable runs."
+  ]
+ }
+}

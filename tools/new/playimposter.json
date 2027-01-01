@@ -1,0 +1,68 @@
+{
+  "slug": "playimposter",
+  "play_url": "https://playimposter.com/ja/imposter/play-online/",
+  "platform": "Browser",
+  "shelves": ["escape"],
+  "stat_ja": "ブラウザ",
+  "stat_en": "Browser",
+  "ja": {
+    "title": "インポスターゲーム オンライン（PlayImposter）",
+    "title_alt": "Imposter by PlayImposter",
+    "author": "arster",
+    "short": "3〜10人で遊べる無料の正体隠匿パーティーゲーム。プライベートルームのコードや招待リンクで、各端末から参加できます。",
+    "meta": "3〜10人 ・ スマホ対応 ・ 日本語",
+    "tags": ["パーティー", "正体隠匿", "オンライン対戦", "ブラウザ", "無料", "スマホ対応"],
+    "genre": "パーティー・正体隠匿ゲーム",
+    "main_alt": "インポスターゲーム オンライン 掲載用イメージ画：お題を確認する参加者たち",
+    "shot_alts": ["インポスターゲーム オンライン 掲載用イメージ画：ヒントと投票でインポスターを探す場面"],
+    "details": [
+      ["ジャンル", "パーティー・正体隠匿ゲーム"],
+      ["作者", "arster"],
+      ["対応機種", "ブラウザ（スマホ・PC）"],
+      ["対応言語", "日本語"],
+      ["プレイ人数", "3〜10人"],
+      ["プレイ時間", "未記入"],
+      ["スマホ対応", "対応"],
+      ["実況・配信", "未記入"],
+      ["配信", "ブラウザ"],
+      ["価格", "無料（インストール・登録不要）"]
+    ],
+    "review": [
+      "市民には同じお題、インポスターには違うお題が配られる正体隠匿パーティーゲームです。ヒントを話し合って、誰のお題がずれているのかを見つけます。設定によっては、お題のないブランクも加わります。",
+      "プライベートルームを作り、コードやQRリンク、招待リンクを共有すると、各プレイヤーが自分のスマホやPCから参加できます。開始すると秘密の役割とお題が各端末に配られ、ヒントと投票でインポスターを当てます。",
+      "アプリのインストールも会員登録も不要で、ブラウザですぐ始められます。運営はまだプレイしていません。"
+    ],
+    "notes": "各プレイヤーが自分のスマホやPCから参加する形式です。対応言語は日本語です。実況・配信の可否は申請に未記入のため、配信前に作者へ確認してください。",
+    "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）"
+  },
+  "en": {
+    "title": "Imposter by PlayImposter",
+    "title_alt": "",
+    "author": "arster",
+    "short": "A free social-deduction party game for 3–10 players. Create a private room and invite friends with a code or link; everyone joins from their own device.",
+    "meta": "3–10 players · Mobile OK · Japanese",
+    "tags": ["Party", "Social deduction", "Online multiplayer", "Browser", "Free", "Mobile OK"],
+    "genre": "Party / social deduction game",
+    "main_alt": "Imposter by PlayImposter listing artwork: players checking their secret words",
+    "shot_alts": ["Imposter by PlayImposter listing artwork: giving clues and voting for the imposter"],
+    "details": [
+      ["Genre", "Party / social deduction game"],
+      ["Developer", "arster"],
+      ["Device", "Browser (phone / desktop)"],
+      ["Languages", "Japanese only (as stated in the submission; this listing links to the Japanese page)"],
+      ["Players", "3–10"],
+      ["Play time", "Not stated"],
+      ["Smartphone", "Supported"],
+      ["Streaming", "Not stated"],
+      ["Platform", "Browser"],
+      ["Price", "Free (no install, no sign-up)"]
+    ],
+    "review": [
+      "A social-deduction party game where citizens all receive the same secret word and the imposter receives a different one. Compare clues to spot whose word does not match; an optional Blank role gets no word at all.",
+      "Create a private room and share the code, QR link or invite link, and every player joins from their own phone or computer. When the round starts, secret roles and words are dealt to each device, and the group uses clues and voting to find the imposter.",
+      "No app install and no account are needed; it starts right away in the browser. The editor has not played it yet."
+    ],
+    "notes": "Each player joins from their own phone or computer. The submission states Japanese only, and this listing links to the Japanese page. Streaming permission was not stated in the submission, so please check with the developer before streaming.",
+    "credit": "Images: created for this listing (not official screenshots)"
+  }
+}

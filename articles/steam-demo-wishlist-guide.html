@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Steam体験版（デモ）の効果を、ウィッシュリストへの転換で測る方法と出し方の要点を公式ドキュメントをもとに解説します。UTM計測、通知のタイミング、逆効果になるケースも整理します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-demo-wishlist-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法">
+<meta property="og:description" content="Steam体験版（デモ）の効果を、ウィッシュリストへの転換で測る方法と出し方の要点を公式ドキュメントをもとに解説します。UTM計測、通知のタイミング、逆効果になるケースも整理します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-demo-wishlist-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法",
+     "item": "https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法",
+   "description": "Steam体験版（デモ）の効果を、ウィッシュリストへの転換で測る方法と出し方の要点を公式ドキュメントをもとに解説します。UTM計測、通知のタイミング、逆効果になるケースも整理します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-demo-wishlist-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-02"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Steamのデモは製品版の発売前でも出せますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "出せます。デモは製品版とは別のApp IDで作り、製品版のストアページが公開されていれば、発売前でも公開できます。ウィッシュリストへの通知はデモ初回公開から2週間以内に1回だけ送れるので、タイミングを決めてから公開してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デモの長さはどれくらいがよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "決まった正解はありません。核の遊びが伝わり、続きが気になるところで終わる長さが目安です。長すぎると製品版で満足されてしまい、短すぎると面白さが伝わりません。クリアまでの時間と離脱地点を測って調整してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デモを出したのにウィッシュリストが増えません。何を見ればよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "まずストアページへの訪問数、次に訪問からウィッシュリストへの転換、最後にデモを遊んだ人の反応の順で見てください。訪問が少なければ告知の問題、訪問があるのに増えなければページとデモの中身の問題です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デモ専用のストアページは作るべきですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "必須ではありません。専用ページを作るとデモ自体のレビューを受けられますが、デモ専用の説明文・トレーラー・スクリーンショット5枚以上など用意するものが増えます。手が回らない場合は製品版ページのボタン表示だけでも始められます。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-demo-wishlist-guide">日本語</a> / <a href="/en/articles/steam-demo-wishlist-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法</p>
+
+  <article class="prose">
+    <h1>Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法</h1>
+    <p class="article-date"><time datetime="2027-01-02">2027年1月2日</time></p>
+
+<p>Steamの体験版（デモ）の効果は、<strong>「遊んだ人がウィッシュリストに入れるかどうか」を発売前に測れること</strong>です。動画やスクリーンショットでは伝わらない手触りが伝わり、感想も集まります。ただし、出すだけで自動的に人が集まるわけではありません。この記事では、デモの出し方の要点と、効果を数字で確かめる計測の手順を、公式ドキュメントをもとに整理します。</p>
+<h2>早見表：デモで測る数字</h2>
+<table class="rank-table"><tr><th>見る数字</th><th>どこで見るか</th><th>読み方</th></tr>
+<tr><td>ストアページ訪問数</td><td>Steamworksのトラフィック内訳</td><td>そもそも人が来ているか。少なければ告知不足</td></tr>
+<tr><td>ウィッシュリスト追加数</td><td>Steamworksの売上・有効化レポート等</td><td>訪問数と同期間で比べ、転換率を出す</td></tr>
+<tr><td>告知リンクごとの反応</td><td>UTMアナリティクス</td><td>どの告知が効いたかをリンク別に分ける</td></tr>
+<tr><td>デモの感想・レビュー</td><td>デモ専用ページのレビュー、掲示板、SNS</td><td>数字の理由を言葉で確かめる</td></tr></table>
+<h2>デモの出し方（要点）</h2>
+<ol>
+<li><strong>製品版のストアページを先に公開する。</strong>デモを遊んだ人がウィッシュリストに入れる先が必要です。</li>
+<li><strong>デモ用App IDを作る。</strong>公式ドキュメントのとおり、デモは製品版にひも付いた別App IDで、デポとビルドは製品版と同じように設定します。</li>
+<li><strong>表示方法を選ぶ。</strong>製品版ページにボタンを出すだけか、デモ専用ストアページを作るか。専用ページではデモのレビューを受けられますが、デモ専用の説明・トレーラー・スクリーンショット5枚以上が必要です。</li>
+<li><strong>セーブの引き継ぎを考える。</strong>クラウドセーブを製品版と共有すると、買った人が続きから遊べます。共通ファイルの共有デポ化も移行をなめらかにします。</li>
+<li><strong>通知のタイミングを決める。</strong>デモ初回公開から2週間以内に、ウィッシュリスト登録者へ1回だけ通知を送れます。告知と合わせて使ってください。</li>
+</ol>
+<p>デモの中身の決め方や宣伝の進め方は<a href="/articles/game-demo-promotion">ゲームのデモを公開して宣伝する方法</a>にまとめています。</p>
+<h2>効果の計測手順</h2>
+<ol>
+<li><strong>公開前の基準を記録する。</strong>デモ公開前1〜2週間の訪問数とウィッシュリスト追加数を控えておくと、公開後の変化が読めます。</li>
+<li><strong>告知リンクにUTMパラメータを付ける。</strong>公式のUTMアナリティクスでは、リンク経由の訪問と、その後72時間以内のウィッシュリスト追加・購入が計測されます。SNS、動画、記事ごとにパラメータを分けると、どの告知が効いたか分かります。</li>
+<li><strong>転換率を同じ期間で計算する。</strong>ウィッシュリスト追加数÷訪問数です。期間をそろえないと比較になりません。UTMの数字は訪問から4日後に確定する点にも注意してください。</li>
+<li><strong>数字と感想をセットで読む。</strong>訪問が多いのに転換が低いなら、ページの見せ方かデモの最初の数分を疑います。感想で繰り返し出る指摘から直してください。</li>
+</ol>
+<p>ウィッシュリスト全体の増やし方は<a href="/articles/steam-wishlist-grow">Steamウィッシュリストを増やす方法</a>、Next Festとの関係は<a href="/articles/steam-next-fest-wishlist">Steam Next Festでウィッシュリストを増やす方法</a>も確認してください。なお、次回Next Festの日程は公式発表で確認してください。</p>
+<h2>デモが逆効果になるケース</h2>
+<ul>
+<li>核の遊びがまだ面白くなく、遊んだ人が離れてしまう</li>
+<li>バグや動作の重さで、製品版への期待まで下がる</li>
+<li>デモで遊び切れてしまい、製品版を買う理由がなくなる</li>
+<li>公開後に更新も返信も止まり、放置に見える</li>
+</ul>
+<p>この場合は、デモを引っ込めるより、最初の数分の体験と安定性を直して更新する方が効きます。デモは無効化・再有効化もできますが、無効化するとダウンロードも起動もできなくなるため、告知済みのリンク先が消える点に注意してください。</p>
+<h2>よくある質問</h2>
+<h3>Steamのデモは製品版の発売前でも出せますか？</h3>
+<p>出せます。デモは製品版とは別のApp IDで作り、製品版のストアページが公開されていれば、発売前でも公開できます。ウィッシュリストへの通知はデモ初回公開から2週間以内に1回だけ送れるので、タイミングを決めてから公開してください。</p>
+<h3>デモの長さはどれくらいがよいですか？</h3>
+<p>決まった正解はありません。核の遊びが伝わり、続きが気になるところで終わる長さが目安です。長すぎると製品版で満足されてしまい、短すぎると面白さが伝わりません。クリアまでの時間と離脱地点を測って調整してください。</p>
+<h3>デモを出したのにウィッシュリストが増えません。何を見ればよいですか？</h3>
+<p>まずストアページへの訪問数、次に訪問からウィッシュリストへの転換、最後にデモを遊んだ人の反応の順で見てください。訪問が少なければ告知の問題、訪問があるのに増えなければページとデモの中身の問題です。</p>
+<h3>デモ専用のストアページは作るべきですか？</h3>
+<p>必須ではありません。専用ページを作るとデモ自体のレビューを受けられますが、デモ専用の説明文・トレーラー・スクリーンショット5枚以上など用意するものが増えます。手が回らない場合は製品版ページのボタン表示だけでも始められます。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://partner.steamgames.com/doc/store/application/demos">Steamworks：デモ（公式ドキュメント）</a></li>
+<li><a href="https://partner.steamgames.com/doc/marketing/utm_analytics">Steamworks：UTMアナリティクス（公式ドキュメント）</a></li>
+</ul>
+<p>仕様は変更されることがあります。最新の内容は公式ページで確認してください。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/game-demo-promotion">ゲームのデモを公開して宣伝する方法｜体験版で遊んでもらうまでの手順</a></li>
+      <li><a href="/articles/steam-wishlist-grow">Steamウィッシュリストを増やす方法｜Coming SoonからNext Festまでの手順</a></li>
+      <li><a href="/articles/steam-next-fest-wishlist">Steam Next Festでウィッシュリストを増やす方法｜参加前後の準備と手順</a></li>
+      <li><a href="/articles/steam-store-page-guide">Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</a></li>
+      <li><a href="/articles/why-indie-games-dont-sell">個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/steam-demo-wishlist-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

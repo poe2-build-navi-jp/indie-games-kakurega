@@ -1,0 +1,118 @@
+{
+ "slug": "hanko-wo-osuna",
+ "play_url": "https://free-hanko.pages.dev/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "ハンコを押すな！ 〜即断力を磨け！契約＆法律相談チェック〜（無料版）",
+  "title_alt": "",
+  "author": "ゲーム山",
+  "short": "流れてくる契約条項と法律相談を12秒で判断する全150問・15ステージの即断ゲーム。無料版はステージ5まで。",
+  "meta": "ブラウザ ・ 無料版あり（ステージ5まで）",
+  "tags": [
+   "契約",
+   "法律",
+   "判断",
+   "ブラウザ"
+  ],
+  "genre": "契約チェック判断ゲーム",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "ハンコを押すな！ 〜即断力を磨け！契約＆法律相談チェック〜（無料版） イメージ画",
+  "shot_alts": [
+   "ハンコを押すな！ 〜即断力を磨け！契約＆法律相談チェック〜（無料版） イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "契約チェック判断ゲーム"
+   ],
+   [
+    "作者",
+    "ゲーム山"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料版あり（ステージ5まで）"
+   ]
+  ],
+  "review": [
+   "契約条項は差し戻し／承認、法律相談はストップ／OKで判断していく、即断力を試すゲームです。全150問、1問12秒、10問中8問以上正解で次へ進めます。",
+   "無料版はステージ5まで遊べ、完全版では残りのステージが解放されます。条文マップPDFの特典も案内されています。"
+  ],
+  "notes": "実況・配信可否は申請で未回答です。"
+ },
+ "en": {
+  "title": "Don't Stamp It! (Free Version)",
+  "title_alt": "",
+  "author": "Gameyama",
+  "short": "Judge contract clauses and legal consultations in 12 seconds each — 150 questions across 15 stages, free up to stage 5.",
+  "meta": "Browser · Free version (up to stage 5)",
+  "tags": [
+   "Contracts",
+   "Law",
+   "Judgment",
+   "Browser"
+  ],
+  "genre": "Contract-checking game",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Don't Stamp It! (Free Version) key art",
+  "shot_alts": [
+   "Don't Stamp It! (Free Version) key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Contract-checking game"
+   ],
+   [
+    "Developer",
+    "Gameyama"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free version (up to stage 5)"
+   ]
+  ],
+  "review": [
+   "Decide reject/approve on contract clauses and stop/OK on legal consultations, 12 seconds per question, 150 questions in all. Eight of ten correct advances you.",
+   "The free version covers up to stage 5; the full version unlocks the rest, with a statute-map PDF bonus."
+  ],
+  "notes": "Streaming permission: no answer given in the submission."
+ }
+}

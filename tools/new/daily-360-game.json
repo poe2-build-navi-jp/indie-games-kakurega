@@ -1,0 +1,128 @@
+{
+ "slug": "daily-360-game",
+ "play_url": "https://daily360game.com/",
+ "platform": "daily360game.com",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "Daily 360 Game",
+  "title_alt": "",
+  "author": "daily360game.com",
+  "short": "毎日8問の英語クイズに、問題を見る前に10〜80点を賭ける日替わりクイズ。満点は360点です。",
+  "meta": "ブラウザ ・ 無料 ・ 約5分",
+  "tags": [
+   "クイズ",
+   "ブラウザ",
+   "無料",
+   "日替わり",
+   "英語"
+  ],
+  "genre": "日替わりクイズ",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "Daily 360 Game イメージ画",
+  "shot_alts": [
+   "Daily 360 Game イメージ画（得点）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "日替わりクイズ"
+   ],
+   [
+    "作者",
+    "daily360game.com"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "英語"
+   ],
+   [
+    "プレイ時間",
+    "約5分"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "daily360game.com"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "毎日8つのカテゴリから1問ずつ出題され、問題を見る前に10〜80点のチップを1枚賭けます。チップは各数字1回だけ使え、合計が満点360点になります。",
+   "各問30秒で答え、正解なら賭けた点が入り、不正解は0点です。得意カテゴリに大きな点を回す読みが勝負どころで、無料・登録不要で遊べます。"
+  ],
+  "notes": "問題と画面は英語です。スクリーンショット使用は本作の画面のみで、他社素材の写り込みは除きます。スマホ対応と実況・配信可否は申請で未回答です（公式ページではスマホ・PC両対応と案内されています）。"
+ },
+ "en": {
+  "title": "Daily 360 Game",
+  "title_alt": "",
+  "author": "daily360game.com",
+  "short": "Eight daily trivia questions where you wager 10-80 points before seeing each clue, chasing a perfect 360.",
+  "meta": "Browser · Free · About 5 min",
+  "tags": [
+   "Trivia",
+   "Browser",
+   "Free",
+   "Daily",
+   "English"
+  ],
+  "genre": "Daily trivia",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Daily 360 Game key art",
+  "shot_alts": [
+   "Daily 360 Game key art (score)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Daily trivia"
+   ],
+   [
+    "Developer",
+    "daily360game.com"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "English"
+   ],
+   [
+    "Play time",
+    "About 5 min"
+   ],
+   [
+    "Streaming",
+    "No answer given"
+   ],
+   [
+    "Platform",
+    "daily360game.com"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Each day brings eight questions from eight categories. Before seeing a question, you wager one chip worth 10 to 80 points, each value usable once, for a perfect total of 360.",
+   "You have 30 seconds per question; correct answers bank the wager and misses score zero. Saving big chips for your strongest categories is the heart of the game. Free, with no sign-up."
+  ],
+  "notes": "Questions and interface are in English. Screenshot use is limited to this game's own screens. Streaming permission: no answer given."
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "bellwater-last-crossing",
+ "platform": "Browser",
+ "play_url": "https://bellwater.t1r2g490.chatgpt.site/",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "ベルウォーター：最後の渡し",
+  "title_alt": "Bellwater: Last Crossing",
+  "author": "Hardcoal Games",
+  "short": "夜の水路でランタンを灯台へ届ける無料ブラウザパズル。全3ステージ、矢印のマスで潮流に流される仕組みを読みながら進みます。",
+  "meta": "スマホ対応 ・ 英語のみ",
+  "tags": [
+   "パズル",
+   "ブラウザ",
+   "無料",
+   "スマホ対応",
+   "英語のみ"
+  ],
+  "genre": "パズル",
+  "main_alt": "ベルウォーター：最後の渡し 夜の水路と灯台のイメージ画",
+  "shot_alts": [
+   "ベルウォーター：最後の渡し 矢印の潮流のイメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "パズル"
+   ],
+   [
+    "作者",
+    "Hardcoal Games"
+   ],
+   [
+    "対応機種",
+    "ブラウザ（スマホ・PC）"
+   ],
+   [
+    "対応言語",
+    "英語のみ（日本語表記は紹介用）"
+   ],
+   [
+    "プレイ時間",
+    "未記入"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料（登録・ダウンロード不要）"
+   ]
+  ],
+  "review": [
+   "夜の水路でランタンを灯台へ届ける、無料のブラウザ向けパズルです。全3ステージで、矢印のマスに入ると潮流でもう1マス流されます。",
+   "岩と岸を避け、どこから流れに乗るかを考えるのがポイントです。手を戻す・やり直す・ヒントの機能があり、操作は矢印キー、WASD、画面ボタンに対応しています。",
+   "ゲーム内は英語のみです。運営はまだプレイしていません。"
+  ],
+  "notes": "日本語の画面は未対応で、ゲーム内は英語のみです。実況・配信の可否は申請に未記入のため、配信前に作者へ確認してください。画像は生成イメージ画で、実際のプレイ画面ではありません。",
+  "credit": "画像：生成イメージ画（実際のプレイ画面ではありません）"
+ },
+ "en": {
+  "title": "Bellwater: Last Crossing",
+  "title_alt": "",
+  "author": "Hardcoal Games",
+  "short": "A free browser puzzle about carrying a lantern through a night canal to the lighthouse. Three stages where arrow tiles sweep you one extra tile with the current.",
+  "meta": "Mobile OK · English only",
+  "tags": [
+   "Puzzle",
+   "Browser",
+   "Free",
+   "Mobile OK"
+  ],
+  "genre": "Puzzle",
+  "main_alt": "Bellwater: Last Crossing night canal and lighthouse illustration",
+  "shot_alts": [
+   "Bellwater: Last Crossing arrow currents illustration"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Puzzle"
+   ],
+   [
+    "Developer",
+    "Hardcoal Games"
+   ],
+   [
+    "Device",
+    "Browser (phone / desktop)"
+   ],
+   [
+    "Languages",
+    "English only"
+   ],
+   [
+    "Play time",
+    "Not stated"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free (no sign-up or download)"
+   ]
+  ],
+  "review": [
+   "Carry the lantern to the lighthouse through a night canal in this free browser puzzle. Across three stages, stepping on an arrow tile sweeps you one extra tile with the current.",
+   "Rocks and the shore block the current, so the key is choosing where to enter the flow. Undo, restart and hints are available, with arrow keys, WASD and on-screen buttons.",
+   "The game is in English. The editor has not played it yet."
+  ],
+  "notes": "Streaming permission was not stated in the submission, so please check with the developer before streaming. Images are generated illustrations, not actual gameplay screenshots.",
+  "credit": "Images: generated illustrations (not actual gameplay screenshots)"
+ }
+}

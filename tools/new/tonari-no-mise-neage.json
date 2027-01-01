@@ -1,0 +1,118 @@
+{
+ "slug": "tonari-no-mise-neage",
+ "play_url": "https://tonari-neage-game.onrender.com/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "隣の店、また値下げ。",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "隣のラーメン店と5ラウンドの価格勝負。安くして客数を取るか、高くして利益を取るかの読み合い。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "経営",
+   "価格競争",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "価格競争シミュレーション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "隣の店、また値下げ。 イメージ画",
+  "shot_alts": [
+   "隣の店、また値下げ。 イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "価格競争シミュレーション"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "隣のラーメン店と累計利益を競う、全5ラウンドの価格競争シミュレーションです。販売価格は500円から1,100円まで10円刻みで決められます。",
+   "相手より安いほど客は増えますが、1杯あたりの利益は減ります。天気や市場予測、原価を見ながら価格を読む判断が勝敗を分けます。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "The Shop Next Door Cut Prices Again.",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "A five-round price war with the ramen shop next door — undercut for customers or hold price for profit.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Management",
+   "Pricing",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Price competition sim",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "The Shop Next Door Cut Prices Again. key art",
+  "shot_alts": [
+   "The Shop Next Door Cut Prices Again. key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Price competition sim"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Compete on total profit against the neighboring ramen shop over five rounds, setting prices from 500 to 1,100 yen.",
+   "Lower prices draw more customers but thinner margins. Read the weather, market forecast and costs before deciding."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

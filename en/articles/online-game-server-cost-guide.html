@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Game Server Costs: Ranges by Architecture and How to Keep Them Down | Indie Games Kakurega</title>
+<meta name="description" content="Server cost ranges for online indie games by architecture — P2P, room servers, managed backends, always-on servers — plus free tiers, cost spikes, and how to estimate.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/online-game-server-cost-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/online-game-server-cost-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/online-game-server-cost-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/online-game-server-cost-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="Online Game Server Costs: Ranges by Architecture and How to Keep Them Down">
+<meta property="og:description" content="Server cost ranges for online indie games by architecture — P2P, room servers, managed backends, always-on servers — plus free tiers, cost spikes, and how to estimate.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/online-game-server-cost-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/online-game-server-cost-guide-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Online Game Server Costs: Ranges by Architecture and How to Keep Them Down",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/online-game-server-cost-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Online Game Server Costs: Ranges by Architecture and How to Keep Them Down",
+   "description": "Server cost ranges for online indie games by architecture — P2P, room servers, managed backends, always-on servers — plus free tiers, cost spikes, and how to estimate.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/online-game-server-cost-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/online-game-server-cost-guide-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Research Institute"
+   },
+   "datePublished": "2027-01-02"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much does a game server cost per month?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the architecture: peer-to-peer or host-based play costs almost nothing, a lightweight room server can start within free tiers or a few dollars, and an always-on dedicated server runs from tens of dollars upward. Check official pricing pages for current rates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I run online multiplayer on a free tier?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "While concurrency is low, yes. Free tiers cap requests or runtime; beyond that the service stops or billing starts. Confirm limits and billing triggers first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do costs suddenly spike?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Concurrency surges, connections that never close, growing logs and stored data, and attacks. Spending limits and disconnect-by-design prevent most surprises."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I shut the server down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Online features stop working. Decide in advance how you will announce shutdown, what stays playable offline, and how player data is handled."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="Indie Games Kakurega - New Articles" href="https://indie-games-kakurega.pages.dev/en/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/online-game-server-cost-guide">日本語</a> / <a href="/en/articles/online-game-server-cost-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/simulation/">Simulation</a>
+<a href="/en/rpg/">RPG</a><a href="/en/action/">Action</a><a href="/en/puzzle/">Puzzle</a><a href="/en/shooting/">Shooting</a><a href="/en/roguelike/">Roguelike</a><a href="/en/card/">Card Games</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games &amp; articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; Online Game Server Costs: Ranges by Architecture and How to Keep Them Down</p>
+
+  <article class="prose">
+    <h1>Online Game Server Costs: Ranges by Architecture and How to Keep Them Down</h1>
+    <p class="article-date"><time datetime="2027-01-02">January 2, 2027</time></p>
+
+<p>Game server costs <strong>range from zero to hundreds of dollars a month depending on architecture</strong>. For solo developers, the safe order is to start with no server or a tiny one, and consider always-on servers only after concurrency grows. This guide covers cost ranges by architecture, what drives bills up, and how to keep them down. Prices change, so confirm on official pages before committing.</p>
+<h2>Quick Reference: Cost by Architecture</h2>
+<table class="rank-table"><tr><th>Architecture</th><th>How it works</th><th>Cost range</th><th>Good for</th></tr>
+<tr><td>P2P / host-based</td><td>Players or a host device carry the session</td><td>Near zero (matchmaking help only)</td><td>Small versus / co-op</td></tr>
+<tr><td>Room management server</td><td>Server only creates rooms and holds state</td><td>Free tier to a few dollars/month</td><td>Room-code matches, turn-based</td></tr>
+<tr><td>Managed backend</td><td>Rent matchmaking, leaderboards, etc.</td><td>Usage-based by concurrency</td><td>Avoiding self-hosting</td></tr>
+<tr><td>Always-on dedicated server</td><td>Game server runs 24/7</td><td>Tens of dollars/month and up</td><td>MMOs, authoritative competitive play</td></tr></table>
+<h2>Know the Cost Components</h2>
+<ul>
+<li><strong>Compute:</strong> often billed by requests, connection duration, or CPU time. For example, Cloudflare Durable Objects includes a free plan (100,000 requests/day and more) and a paid plan from $5/month with usage-based overage — check the official pricing page.</li>
+<li><strong>Bandwidth:</strong> data transferred; frequent position sync adds up.</li>
+<li><strong>Storage / database:</strong> saves, leaderboards, logs. Unlimited log retention grows quietly.</li>
+<li><strong>Fixed costs:</strong> domain, certificates, monitoring, backups.</li>
+</ul>
+<h2>Design to Keep Costs Down</h2>
+<ol>
+<li><strong>Keep authoritative state in one place</strong> — the host device or a small per-room server — and keep everything else light.</li>
+<li><strong>Close connections.</strong> End sessions when matches end; check WebSocket hibernation support so idle sockets do not bill.</li>
+<li><strong>Send less, less often.</strong> Sync only changes; build leaderboards in batches and read the aggregate.</li>
+<li><strong>Set spending limits and alerts</strong> before launch so a surge cannot bill without bound.</li>
+<li><strong>Protect against abuse.</strong> Unauthenticated APIs are an entry point for cost attacks.</li>
+</ol>
+<h2>How to Estimate</h2>
+<ol>
+<li>Assume a concurrency level and messages per player per hour</li>
+<li>Use official unit prices to find where free tiers end</li>
+<li>Also price the "10× more popular" case</li>
+<li>Compare against expected revenue and decide your loss limit in advance</li>
+</ol>
+<p>See <a href="/en/articles/two-player-online-browser-games">free two-player online browser games</a> for examples and <a href="/en/articles/where-to-publish-indie-games">where to publish your indie game</a> for platform choices.</p>
+<h2>FAQ</h2>
+<h3>How much does a game server cost per month?</h3>
+<p>It depends on the architecture: peer-to-peer or host-based play costs almost nothing, a lightweight room server can start within free tiers or a few dollars, and an always-on dedicated server runs from tens of dollars upward. Check official pricing pages for current rates.</p>
+<h3>Can I run online multiplayer on a free tier?</h3>
+<p>While concurrency is low, yes. Free tiers cap requests or runtime; beyond that the service stops or billing starts. Confirm limits and billing triggers first.</p>
+<h3>When do costs suddenly spike?</h3>
+<p>Concurrency surges, connections that never close, growing logs and stored data, and attacks. Spending limits and disconnect-by-design prevent most surprises.</p>
+<h3>What happens if I shut the server down?</h3>
+<p>Online features stop working. Decide in advance how you will announce shutdown, what stays playable offline, and how player data is handled.</p>
+<h2>Source (Official Page)</h2>
+<ul>
+<li><a href="https://developers.cloudflare.com/durable-objects/platform/pricing">Cloudflare: Durable Objects pricing (official documentation)</a></li>
+</ul>
+<p>Pricing and free tiers can change. Confirm the latest details on official pages before committing.</p>
+
+    <!-- internal-links:start -->
+    <h2>Related Articles</h2>
+    <ul>
+      <li><a href="/en/articles/two-player-online-browser-games">4 Free Two-Player Online Games to Play in Your Browser</a></li>
+      <li><a href="/en/articles/where-to-publish-indie-games">Where to Publish Your Indie Game: Browser Platforms Compared</a></li>
+      <li><a href="/en/articles/steam-direct-indie-dev">Steam Direct for Indie Developers | Fee, Review, and How to Publish</a></li>
+      <li><a href="/en/articles/why-indie-games-dont-sell">Why Indie Games Don't Sell — and How to Fix It</a></li>
+      <li><a href="/en/articles/indie-multiplayer-recommendations">Best Indie Multiplayer Games | 5 Picks to Play with Friends</a></li>
+    </ul>
+    <h2>Explore More</h2>
+    <ul>
+      <li><a href="/en/ranking/">Weekly Ranking</a></li>
+      <li><a href="/en/articles/">Game Media</a></li>
+      <li><a href="/en/streaming/">Stream-Friendly Games</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/en/sitemap">Sitemap</a>
+      <a href="/articles/online-game-server-cost-guide">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+ "slug": "sono-suji-aterareru",
+ "play_url": "https://guess-the-number-1-7qqd.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "その数字、当てられる？",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "3桁の暗証コードをHITとBLOWのヒントから推理する数字当てゲーム。制限時間5分・10回まで。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "推理",
+   "数字",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "数字推理ゲーム",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "その数字、当てられる？ イメージ画",
+  "shot_alts": [
+   "その数字、当てられる？ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "数字推理ゲーム"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "0〜9の数字から作られた3桁の暗証コードを当てる推理ゲームです。数字も位置も正解ならHIT、数字だけ正解ならBLOWと表示されます。",
+   "制限時間は5分、挑戦は10回まで。少ない回数で、できるだけ早く解読するほど高評価になります。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Can You Guess the Number?",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Deduce a 3-digit code from HIT and BLOW hints within five minutes and ten tries.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Deduction",
+   "Numbers",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Number deduction game",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Can You Guess the Number? key art",
+  "shot_alts": [
+   "Can You Guess the Number? key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Number deduction game"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Crack a 3-digit code made of distinct digits: HIT means right digit and place, BLOW means right digit, wrong place.",
+   "Five minutes and ten tries — fewer attempts and faster solves score better."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

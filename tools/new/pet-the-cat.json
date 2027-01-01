@@ -1,0 +1,126 @@
+{
+ "slug": "pet-the-cat",
+ "play_url": "https://petthecat.co",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "Pet the Cat",
+  "author": "John D",
+  "short": "ブラウザで猫をなでてゴロゴロ音を聞く癒し系シミュレーター。13品種・6つの部屋、ダウンロード不要。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "猫",
+   "癒し",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "猫なでシミュレーター",
+  "details": [
+   [
+    "ジャンル",
+    "猫なでシミュレーター"
+   ],
+   [
+    "作者",
+    "John D"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "英語"
+   ],
+   [
+    "スマホ対応",
+    "対応（指でなでられます）"
+   ],
+   [
+    "実況・配信",
+    "可"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "マウスや指で猫をなでると、ゴロゴロという音と一緒に反応が返ってくる、ブラウザでそのまま遊べる癒し系の作品です。13品種の猫と6つの部屋から選べます。",
+   "耳・頭・ほっぺ・背中・おなかなど9か所に触れる場所があり、羽根やレーザーポインターでも遊べます。進行はブラウザ内に保存され、登録もダウンロードも不要です。"
+  ],
+  "notes": "実況・配信は申請で可とされています。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "title_alt": "",
+  "main_alt": "Pet the Cat イメージ画",
+  "shot_alts": [
+   "Pet the Cat イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Pet the Cat",
+  "author": "John D",
+  "short": "Pet a cat in your browser and hear it purr — 13 breeds, 6 cozy rooms, no download or sign-up.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Cat",
+   "Relaxing",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Cat petting simulator",
+  "details": [
+   [
+    "Genre",
+    "Cat petting simulator"
+   ],
+   [
+    "Developer",
+    "John D"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "English"
+   ],
+   [
+    "Smartphone",
+    "Supported (pet with a finger)"
+   ],
+   [
+    "Streaming",
+    "Allowed"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Stroke a cat with your mouse or finger and hear it purr in real time, right in the browser. Choose from 13 breeds and 6 cozy rooms.",
+   "Nine touch zones react differently, and feather and laser tools invite pounces. Progress saves locally; no download or sign-up is needed."
+  ],
+  "notes": "Streaming is allowed per the submission.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Pet the Cat key art",
+  "shot_alts": [
+   "Pet the Cat key art (subtitle)"
+  ]
+ }
+}

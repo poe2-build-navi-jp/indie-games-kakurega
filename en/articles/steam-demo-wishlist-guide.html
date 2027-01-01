@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam Demo Guide: Does It Grow Wishlists? Release and Measurement Steps | Indie Games Kakurega</title>
+<meta name="description" content="How to release a Steam demo and measure its effect on wishlists, based on official Steamworks docs: UTM tracking, the one-time notification window, and when a demo backfires.">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-demo-wishlist-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/en/articles/steam-demo-wishlist-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Indie Games Kakurega">
+<meta property="og:title" content="Steam Demo Guide: Does It Grow Wishlists? Release and Measurement Steps">
+<meta property="og:description" content="How to release a Steam demo and measure its effect on wishlists, based on official Steamworks docs: UTM tracking, the one-time notification window, and when a demo backfires.">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/en/articles/steam-demo-wishlist-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-demo-wishlist-guide-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://indie-games-kakurega.pages.dev/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Game Media",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steam Demo Guide: Does It Grow Wishlists? Release and Measurement Steps",
+     "item": "https://indie-games-kakurega.pages.dev/en/articles/steam-demo-wishlist-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steam Demo Guide: Does It Grow Wishlists? Release and Measurement Steps",
+   "description": "How to release a Steam demo and measure its effect on wishlists, based on official Steamworks docs: UTM tracking, the one-time notification window, and when a demo backfires.",
+   "url": "https://indie-games-kakurega.pages.dev/en/articles/steam-demo-wishlist-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-demo-wishlist-guide-en.jpg",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Okapi Research Institute"
+   },
+   "datePublished": "2027-01-02"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I release a Steam demo before the full game launches?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A demo is a separate App ID linked to your game, and it can go live before launch once the base game's store page is public. You can send one notification to wishlisters within two weeks of the demo's first release, so plan the timing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should a demo be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no fixed answer. Aim for long enough to show the core fun and end where players want more. Too long and the demo satisfies them; too short and the fun never lands. Measure completion time and drop-off points."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "My demo is out but wishlists are flat. What should I check?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check store page visits first, then visit-to-wishlist conversion, then player feedback. Few visits means a promotion problem; visits without wishlists means a page or demo problem."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a separate store page for the demo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A separate page lets the demo receive its own reviews, but it needs demo-specific text, a trailer, and at least five screenshots. A button on the base game's page is a fine start."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="Indie Games Kakurega - New Articles" href="https://indie-games-kakurega.pages.dev/en/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/en/"><span class="mark">⌂</span> Indie Games Kakurega</a>
+    <p class="site-tagline">A little hideaway for indie games</p>
+    <p class="lang-switch"><a href="/articles/steam-demo-wishlist-guide">日本語</a> / <a href="/en/articles/steam-demo-wishlist-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+<div class="wrap">
+<div class="nav-links">
+<a href="/en/">Store</a>
+<a href="/en/horror/">Horror</a>
+<a href="/en/escape/">Escape &amp; Mystery</a>
+<a href="/en/simulation/">Simulation</a>
+<a href="/en/rpg/">RPG</a><a href="/en/action/">Action</a><a href="/en/puzzle/">Puzzle</a><a href="/en/shooting/">Shooting</a><a href="/en/roguelike/">Roguelike</a><a href="/en/card/">Card Games</a>
+<a href="/en/ranking/">Ranking</a>
+<a href="/en/articles/" aria-current="page">Game Media</a>
+<a href="/en/operator-works">Our games</a>
+<a href="/en/community">Community</a>
+<a href="/en/submit">List your game</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="Search games &amp; articles" aria-label="Site search" autocomplete="off">
+<button type="submit" aria-label="Site search">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/en/">Top</a> &gt; <a href="/en/articles/">Game Media</a> &gt; Steam Demo Guide: Does It Grow Wishlists? Release and Measurement Steps</p>
+
+  <article class="prose">
+    <h1>Steam Demo Guide: Does It Grow Wishlists? Release and Measurement Steps</h1>
+    <p class="article-date"><time datetime="2027-01-02">January 2, 2027</time></p>
+
+<p>The real value of a Steam demo is that <strong>you can measure, before launch, whether people who play it add your game to their wishlist</strong>. It shows the feel of the game in a way video cannot, and it collects feedback. But a demo does not attract players by itself. This guide covers how to release one and how to measure whether it works, based on the official documentation.</p>
+<h2>Quick Reference: Numbers to Watch</h2>
+<table class="rank-table"><tr><th>Metric</th><th>Where to see it</th><th>How to read it</th></tr>
+<tr><td>Store page visits</td><td>Steamworks traffic breakdown</td><td>Are people arriving at all? Low visits mean weak promotion</td></tr>
+<tr><td>Wishlist additions</td><td>Steamworks sales &amp; activation reports</td><td>Compare with visits over the same period for a conversion rate</td></tr>
+<tr><td>Per-link response</td><td>UTM Analytics</td><td>Which announcement actually worked, link by link</td></tr>
+<tr><td>Demo feedback &amp; reviews</td><td>Demo page reviews, forums, social media</td><td>The words behind the numbers</td></tr></table>
+<h2>Releasing a Demo (Key Steps)</h2>
+<ol>
+<li><strong>Publish the base game's store page first.</strong> Demo players need somewhere to wishlist.</li>
+<li><strong>Create the demo App ID.</strong> Per the official docs, a demo is a separate App ID associated with the full game, with its own depots and builds.</li>
+<li><strong>Choose the store presence.</strong> A button on the base page, or a separate demo store page. A separate page can receive demo reviews but needs demo-specific text, a trailer, and at least five screenshots.</li>
+<li><strong>Plan save carry-over.</strong> Sharing cloud storage with the full game lets buyers continue where the demo ended; shared depots smooth the upgrade too.</li>
+<li><strong>Time the notification.</strong> Within two weeks of the demo's first release you can notify wishlisters once. Coordinate it with your announcements.</li>
+</ol>
+<p>For choosing demo content and promoting it, see <a href="/en/articles/game-demo-promotion">how to release and promote a game demo</a>.</p>
+<h2>How to Measure the Effect</h2>
+<ol>
+<li><strong>Record a baseline.</strong> Note visits and wishlist additions for one to two weeks before the demo so the change is readable.</li>
+<li><strong>Tag announcement links with UTM parameters.</strong> Steam's UTM Analytics counts visits from tagged links and wishlist additions or purchases within 72 hours. Use different parameters per channel to see what worked.</li>
+<li><strong>Compute conversion over matching periods.</strong> Wishlist additions divided by visits. UTM numbers finalize four days after the visit, so do not judge a link the next morning.</li>
+<li><strong>Read numbers and feedback together.</strong> Many visits but low conversion points at the page or the demo's first minutes. Fix what feedback repeats most.</li>
+</ol>
+<p>See also <a href="/en/articles/steam-wishlist-grow">how to grow your Steam wishlist</a> and <a href="/en/articles/steam-next-fest-wishlist">growing wishlists with Steam Next Fest</a>. Confirm the next Next Fest dates on official pages.</p>
+<h2>When a Demo Backfires</h2>
+<ul>
+<li>The core loop is not fun yet, so players bounce off</li>
+<li>Bugs or poor performance drag down expectations for the full game</li>
+<li>The demo is so complete there is no reason left to buy</li>
+<li>Updates and replies stop after release, so the game looks abandoned</li>
+</ul>
+<p>In these cases, fixing the first minutes and stability usually beats pulling the demo. You can deactivate a demo, but that also blocks downloads and launching, so announced links will break.</p>
+<h2>FAQ</h2>
+<h3>Can I release a Steam demo before the full game launches?</h3>
+<p>Yes. A demo is a separate App ID linked to your game, and it can go live before launch once the base game's store page is public. You can send one notification to wishlisters within two weeks of the demo's first release, so plan the timing.</p>
+<h3>How long should a demo be?</h3>
+<p>There is no fixed answer. Aim for long enough to show the core fun and end where players want more. Too long and the demo satisfies them; too short and the fun never lands. Measure completion time and drop-off points.</p>
+<h3>My demo is out but wishlists are flat. What should I check?</h3>
+<p>Check store page visits first, then visit-to-wishlist conversion, then player feedback. Few visits means a promotion problem; visits without wishlists means a page or demo problem.</p>
+<h3>Do I need a separate store page for the demo?</h3>
+<p>No. A separate page lets the demo receive its own reviews, but it needs demo-specific text, a trailer, and at least five screenshots. A button on the base game's page is a fine start.</p>
+<h2>Sources (Official Pages)</h2>
+<ul>
+<li><a href="https://partner.steamgames.com/doc/store/application/demos">Steamworks: Demos (official documentation)</a></li>
+<li><a href="https://partner.steamgames.com/doc/marketing/utm_analytics">Steamworks: UTM Analytics (official documentation)</a></li>
+</ul>
+<p>Rules can change. Always confirm the latest details on the official pages.</p>
+
+    <!-- internal-links:start -->
+    <h2>Related Articles</h2>
+    <ul>
+      <li><a href="/en/articles/game-demo-promotion">How to Release and Promote a Game Demo | Turn a Free Trial into Players</a></li>
+      <li><a href="/en/articles/steam-wishlist-grow">How to Grow Your Steam Wishlist</a></li>
+      <li><a href="/en/articles/steam-next-fest-wishlist">How to Grow Your Steam Wishlist with Steam Next Fest | Before, During, and After</a></li>
+      <li><a href="/en/articles/steam-store-page-guide">How to Make a Steam Store Page | Steps and Requirements Before Coming Soon</a></li>
+      <li><a href="/en/articles/why-indie-games-dont-sell">Why Indie Games Don't Sell — and How to Fix It</a></li>
+    </ul>
+    <h2>Explore More</h2>
+    <ul>
+      <li><a href="/en/ranking/">Weekly Ranking</a></li>
+      <li><a href="/en/articles/">Game Media</a></li>
+      <li><a href="/en/streaming/">Stream-Friendly Games</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/en/">Find a game (top page) →</a></p>
+      <p><a href="/en/submit">Made a game? Submit it here →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Okapi Lab</span>
+    <nav>
+      <a href="/en/about-listing">For developers</a>
+      <a href="/en/submit">Submit a game</a>
+      <a href="/en/about">About us</a>
+      <a href="/en/operator-works">Our games</a>
+      <a href="/en/community">Community</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/contact">Contact</a>
+      <a href="/en/articles/">Game Media</a>
+      <a href="/en/ranking/">Weekly ranking</a>
+      <a href="/en/sitemap">Sitemap</a>
+      <a href="/articles/steam-demo-wishlist-guide">日本語</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

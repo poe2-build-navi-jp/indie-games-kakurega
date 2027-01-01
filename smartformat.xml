@@ -6,50 +6,198 @@
 <description>個人開発ゲームの紹介メディア</description>
 <language>ja</language>
 <copyright>© オカピ研究所</copyright>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<lastBuildDate>Tue, 29 Dec 2026 07:14:26 +0900</lastBuildDate>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<lastBuildDate>Sat, 02 Jan 2027 05:21:57 +0900</lastBuildDate>
 <ttl>60</ttl>
 <snf:logo>https://indie-games-kakurega.pages.dev/assets/snf-logo.png</snf:logo>
 <snf:darkModeLogo>https://indie-games-kakurega.pages.dev/assets/snf-logo-dark.png</snf:darkModeLogo>
 <item>
-<title>Steam早期アクセスとは？個人開発が使うべきか判断する基準</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-early-access-guide</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
+<title>実況収益化ガイドライン例文集｜広告・投げ銭・切り抜き別の文面テンプレ</title>
+<link>https://indie-games-kakurega.pages.dev/articles/streaming-monetization-guideline-template</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/streaming-monetization-guideline-template</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-early-access-guide.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-early-access-guide.jpg" alt="Steam早期アクセスとは？個人開発が使うべきか判断する基準" width="1200" height="630" /></p>
-<p>Steam早期アクセスは、<strong>開発中のゲームを「未完成」だと明示したうえで販売し、プレイヤーの感想を受けながら完成させる仕組み</strong>です。結論を先に書くと、遊べる核がすでに面白く、更新を続けられる体制があるなら強い味方になります。逆に、まだ遊べる形になっていない、資金集めが目的、更新の時間が取れない場合は避けた方が安全です。この記事では公式ドキュメントの内容をもとに、判断基準を整理します。</p>
-<h2>早期アクセスとは何か</h2>
-<p>公式ドキュメントでは、早期アクセスは「プレイ可能なアルファ版やベータ版など、リリースに向けて継続的な開発を計画しているゲーム」に最適だと説明されています。大事なのは、買った人がその場で遊べることです。予約販売とは違い、購入時点でプレイ可能なビルドを渡す必要があります。</p>
-<p>また、公式ははっきりと「早期アクセスは製品開発のクラウドファンディングではない」と書いています。開発資金を集めるためだけに使うと、買った人の期待とずれて低評価につながりやすくなります。</p>
-<h2>向いているゲーム・向いていないゲーム</h2>
-<table class="rank-table"><tr><th>向いている</th><th>向いていない</th></tr>
-<tr><td>繰り返し遊ぶタイプ（ローグライク、サバイバル、経営シミュレーションなど）で、調整の感想がそのまま品質になる</td><td>ストーリーを一度読んだら終わるタイプで、未完成の状態で出すと楽しみが減る</td></tr>
-<tr><td>核の遊びがすでに面白く、足りないのは量やバランス</td><td>核の遊び自体がまだ固まっていない</td></tr>
-<tr><td>月1回以上の更新と、感想への返信を続けられる</td><td>本業や生活の都合で、数か月止まる可能性がある</td></tr>
-<tr><td>セーブデータの互換など、壊れる可能性を事前に伝えられる</td><td>完成時期や追加内容を約束しないと売れない状態</td></tr></table>
-<p>公式のルールでも「今後の予定に関する具体的な約束をしない」ことが求められています。買う人は将来の約束ではなく、今の状態で判断できるようにするのが原則です。</p>
-<h2>使うと決めたら、ストアページで必ず書くこと</h2>
-<ol>
-<li><strong>早期アクセスにした理由と、最終的なゴール。</strong>なぜ今出すのかを最初に書きます。</li>
-<li><strong>大体の期間。</strong>目標期間があるなら具体的に、ないならその理由を書きます。</li>
-<li><strong>今の状態で遊べる範囲。</strong>モード、ステージ数、機能を具体的に。進捗に合わせて数週間から数か月おきに更新します。</li>
-<li><strong>完全版との違いと、価格の予定。</strong>完成時に値上げするかどうかも含めます。</li>
-<li><strong>感想の受け取り方。</strong>掲示板やDiscordなど、どこで意見を集めるかを決めておきます。</li>
-</ol>
-<p>ストアページ全体の作り方はSteamストアページの作り方、価格の決め方はSteamの価格設定ガイドもあわせて確認してください。</p>
-<h2>早期アクセスの前に、デモで確かめる</h2>
-<p>いきなり早期アクセスで売る前に、無料デモで反応を見る進め方も有効です。デモで「もっと遊びたい」という声が集まるなら、早期アクセスの土台があります。逆にデモの感想が薄い場合は、核の遊びを直してから出す方が結果的に早くなります。デモの出し方はゲームのデモ版を宣伝する方法にまとめています。</p>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/streaming-monetization-guideline-template.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/streaming-monetization-guideline-template.jpg" alt="実況収益化ガイドライン例文集｜広告・投げ銭・切り抜き別の文面テンプレ" width="1200" height="630" /></p>
+<p>この記事は、実況ガイドラインの<strong>収益化まわりの例文だけ</strong>を集めたテンプレ集です。角括弧【 】を自分のゲームに置き換えれば、そのままガイドラインページに貼れます。ガイドライン全体の作り方（ネタバレ・事前連絡・禁止事項など）はゲーム実況ガイドラインの作り方にまとめています。</p>
+<h2>早見表：どの例文を使うか</h2>
+<table class="rank-table"><tr><th>方針</th><th>使う例文</th><th>向いているケース</th></tr>
+<tr><td>収益化を全面許可</td><td>例文A</td><td>配信の候補に入りやすくしたい。個人開発の基本形</td></tr>
+<tr><td>広告収益のみ許可</td><td>例文B</td><td>投げ銭・メンバーシップは分けたい場合</td></tr>
+<tr><td>収益化は不可</td><td>例文C</td><td>権利関係で収益化を許可できない場合</td></tr>
+<tr><td>切り抜きを別条件に</td><td>例文D（A〜Cに追加）</td><td>切り抜きの可否・クレジットを決めたい場合</td></tr>
+<tr><td>有料で配信を依頼</td><td>例文E（依頼時に個別提示）</td><td>報酬・キー提供など金銭や提供物がある依頼</td></tr>
+<tr><td>変更・クレジット</td><td>例文F（全方針共通）</td><td>どの方針でも末尾に入れる</td></tr></table>
+<h2>例文A：収益化を全面許可する</h2>
+<ul>
+<li>「【ゲーム名】のプレイ動画・配信は、広告収益・投げ銭・メンバーシップを含む収益化の有無を問わず、自由に行っていただけます。事前の連絡は不要です。」</li>
+<li>「動画の説明欄に、ゲーム名【ゲーム名】とストアページのURL【URL】を記載していただけると助かります。」</li>
+</ul>
+<h2>例文B：広告収益のみ許可する</h2>
+<ul>
+<li>「【ゲーム名】のプレイ動画・配信は自由に行っていただけます。収益化は、動画プラットフォームの広告収益に限り許可します。投げ銭・メンバーシップ等の、視聴者から直接金銭を受け取る形の収益化はお控えください。」</li>
+</ul>
+<p>「収益化」の一語で済ませず、広告・投げ銭・メンバーシップを分けて書くのがポイントです。配信者は自分の収益形態と照らして即断できます。</p>
+<h2>例文C：収益化を許可しない</h2>
+<ul>
+<li>「【ゲーム名】のプレイ動画・配信は、収益化を行わない場合に限り自由に行っていただけます。広告収益・投げ銭・メンバーシップ等による収益化は許可していません。」</li>
+</ul>
+<p>収益化不可にすると、収益化している配信者の大半が候補から外れます。権利上の理由がない場合は、例文Aを基本に検討してください。</p>
+<h2>例文D：切り抜き・二次利用の条件（追加条項）</h2>
+<ul>
+<li>許可する場合：「配信・動画の切り抜きも、収益化の有無を問わず自由に行っていただけます。切り抜きの際は、元の配信者名とゲーム名【ゲーム名】の記載をお願いします。」</li>
+<li>許可しない場合：「切り抜き動画の投稿は、元の配信者ご本人のみ許可します。第三者による切り抜きはお控えください。」</li>
+<li>素材について：「本作の素材（画像・音楽・データ）の抽出、再配布、単体での販売は禁止します。」</li>
+</ul>
+<h2>例文E：有料依頼時のPR表示（依頼時に個別に伝える）</h2>
+<ul>
+<li>「本依頼は有料のプロモーションです。配信・投稿の際は、タイトルまたは説明欄の冒頭に『PR』『広告』等の表示を入れ、プラットフォームの有料プロモーション表示機能もあわせてご利用ください。」</li>
+</ul>
+<p>日本では2023年10月1日から景品表示法のステルスマーケティング規制が施行され、事業者の広告であることを隠した表示は不当表示とされています。米国でもFTCのエンドースメント・ガイドで、金銭や無料提供といった関係の開示が求められています。通常のガイドラインに混ぜず、依頼の時点で個別に伝えるのが確実です。</p>
+<h2>例文F：変更と適用範囲（全方針共通の末尾）</h2>
+<ul>
+<li>「本ガイドラインは予告なく変更する場合があります。変更前に投稿された動画・配信には、変更前の内容が適用されます。」</li>
+<li>「本ガイドラインは、プラットフォームの規約や、第三者の権利（音楽等）に関する許諾を保証するものではありません。」</li>
+<li>「ご不明な点は【問い合わせ先】までご連絡ください。」</li>
+</ul>
+<p>完成したガイドラインは、ストアページ・公式サイト・SNSの固定投稿など、配信者が最初に見る場所へ置いてください。プレスキットにもURLを載せておくと、メディアや実況者が一度に確認できます。実況OKの作品をまとめた実況・配信OK一覧への掲載時にも、条件がはっきりしているほど紹介しやすくなります。</p>
 <h2>よくある質問</h2>
-<h3>早期アクセスは、完成前に売って資金を集める仕組みですか？</h3>
-<p>いいえ。公式ドキュメントは「クラウドファンディングではない」と明記しています。買った人が今の状態で遊べることが前提で、感想を受けながら開発を続けるための仕組みです。</p>
-<h3>早期アクセスの期間はどれくらいが普通ですか？</h3>
-<p>決まった期間はありません。大事なのは、目標期間をストアページに書き、進捗に合わせて更新し続けることです。長く止まると「開発が止まった」と受け取られます。</p>
-<h3>早期アクセス中に値上げや割引はできますか？</h3>
-<p>できますが、値上げ後30日間は割引ができないなど、Steam側のルールがあります。価格を変える前に公式ドキュメントで条件を確認してください。</p>
+<h3>「収益化OK」と書けば、投げ銭やメンバーシップも自動的に含まれますか？</h3>
+<p>含めるかどうかは開発者が決めることです。配信者が迷わないよう、広告収益・投げ銭（スーパーチャット等）・メンバーシップを分けて書くのがおすすめです。例文Bのように「広告収益のみ可」と分けることもできます。</p>
+<h3>切り抜き動画は、本編の配信許可に含まれますか？</h3>
+<p>自動的には含まれません。切り抜きは第三者が作ることも多いため、可否と、元の配信者・ゲーム名のクレジット要否を別に書いてください。例文Dがその形です。</p>
+<h3>有料で配信を依頼するとき、ガイドラインに何を足せばいいですか？</h3>
+<p>通常のガイドラインとは別に、依頼の時点で「広告」「PR」などの表示を入れてもらうことを伝えてください。日本では2023年10月1日からステルスマーケティング規制が施行され、広告であることを隠した表示は不当表示とされています。</p>
+<h3>ガイドラインを変更したら、過去の動画にも新しい条件が適用されますか？</h3>
+<p>さかのぼって適用しない形が一般的で、その旨を文面に入れておくと配信者が安心できます。例文Fの変更条項を入れておきましょう。</p>
 <h2>出典（公式ページ）</h2>
-<ul><li><a href="https://partner.steamgames.com/doc/store/earlyaccess?language=japanese">Steamworks：早期アクセス（公式ドキュメント）</a></li></ul>
+<ul>
+<li><a href="https://www.caa.go.jp/notice/statement/kono2/032705.html">消費者庁：景品表示法に基づくステルスマーケティング規制の告示指定について</a>（2023年10月1日施行）</li>
+<li><a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking">FTC：エンドースメント・ガイド（よくある質問）</a>（金銭や無料提供などの関係の開示）</li>
+</ul>
+<p>制度や条件は変更されることがあります。最新の内容は、必ず各公式ページで確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/streaming-monetization-guideline-template', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-regional-pricing-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-regional-pricing-guide.jpg" alt="Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点" width="1200" height="630" /></p>
+<p>Steamの海外向け価格は、<strong>米ドル価格を決めて終わりではなく、37通貨と4つの地域グループすべてに価格を入れて初めて世界中で買える状態になります</strong>。価格が空の通貨では、その地域のプレイヤーは購入できません。この記事では公式ドキュメントをもとに、地域別価格の決め方と注意点を整理します。</p>
+<h2>早見表：地域別価格の仕組み</h2>
+<table class="rank-table"><tr><th>項目</th><th>内容</th></tr>
+<tr><td>対応通貨</td><td>37通貨。プレイヤーは自国通貨で価格を見て支払う</td></tr>
+<tr><td>地域グループ</td><td>現地通貨がない地域向けに、割引した米ドル価格を設定できる4グループ（CIS、ラテンアメリカ、中東・北アフリカ、南アジア）</td></tr>
+<tr><td>換算ツール</td><td>為替レートのみ／購買力のみ／多変数（購買力・娯楽商品の価格・為替）の3方式</td></tr>
+<tr><td>最低価格</td><td>最低ベース価格（多変数換算で0.99ドル相当以上）と、割引時の最低取引価格（およそ0.49ドル）</td></tr>
+<tr><td>審査</td><td>最初の価格設定と調整案はValveがレビューし、通常1〜2営業日</td></tr></table>
+<h2>決め方の手順</h2>
+<ol>
+<li><strong>まず米ドル価格を決める。</strong>同ジャンル・同規模の作品と比べ、内容量に見合う価格帯に置きます。価格全体の考え方はSteamインディーゲームの価格の決め方を確認してください。</li>
+<li><strong>換算ツールの3方式を見比べる。</strong>為替のみは単純換算、購買力のみはその地域で払える額、多変数は購買力・同等の娯楽商品の価格・為替を合わせた方式です。方式で金額が大きく変わる通貨は、個別に検討してください。</li>
+<li><strong>全通貨・全地域グループを埋める。</strong>空欄があるとその地域で買えません。日本円など補助単位を使わない通貨は整数で入力します。</li>
+<li><strong>提出前に全価格を目視確認する。</strong>Valveのレビューは入力ミスをすべて見つける保証はないと公式が明記しています。桁の間違いは発売直後の混乱と返金につながります。</li>
+</ol>
+<h2>注意点</h2>
+<ul>
+<li><strong>安すぎる地域価格は転売・贈与の温床になります。</strong>購買力に合わせることと、極端に安くすることは別です。</li>
+<li><strong>発売後30日間は価格変更を控える</strong>よう公式が求めています。発売価格は慎重に決めてください。</li>
+<li><strong>値上げ後は30日間割引できません。</strong>セールの予定と合わせて価格変更の時期を決めてください。</li>
+<li><strong>税込み・税抜き表示は国で異なります。</strong>表示価格の扱いはSteam側が地域に合わせて処理しますが、受け取る額の計算では税の扱いを意識してください。</li>
+<li><strong>為替は動きます。</strong>円安・円高で実質価格がずれたら、換算ツールの候補を見直す機会にしてください。ただし頻繁な変更はクールダウンの制約を受けます。</li>
+</ul>
+<h2>よくある質問</h2>
+<h3>Steamの地域別価格は自動で決まりますか？</h3>
+<p>自動ではありません。価格を決めるのは開発者で、Steamworksの換算ツールが候補を提示します。候補をそのまま採用することも、通貨ごとに調整することもできます。</p>
+<h3>円価格だけ決めれば海外でも売れますか？</h3>
+<p>売れません。価格が入っていない通貨では、その通貨を使うプレイヤーが購入できません。37通貨と4つの地域グループすべてに価格を入れてください。</p>
+<h3>海外価格を安くしすぎると何が起きますか？</h3>
+<p>安い地域で買って転売・贈与する動きや、国内価格との不公平感につながります。最低価格のしきい値もあり、割引の深さにも限界が出ます。</p>
+<h3>価格はいつ変更できますか？</h3>
+<p>変更はできますが、発売後30日間は変更しないよう公式が求めています。また値上げすると、その後30日間は割引ができないクールダウンが発生します。</p>
+<h2>出典（公式ページ）</h2>
+<ul><li><a href="https://partner.steamgames.com/doc/store/pricing?language=japanese">Steamworks：価格設定（公式ドキュメント）</a></li></ul>
+<p>対応通貨や地域グループの内訳は変更されることがあります。最新の内容は公式ページで確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-regional-pricing-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamレビュー10件の壁｜スコアが表示される条件と最初の10件の集め方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-first-10-reviews</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-first-10-reviews</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-first-10-reviews.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-first-10-reviews.jpg" alt="Steamレビュー10件の壁｜スコアが表示される条件と最初の10件の集め方" width="1200" height="630" /></p>
+<p>Steamのストアページに「好評」「賛否両論」といったレビュースコアが表示されるのは、<strong>Steamで購入した人のレビューが10件集まってから</strong>です。結論を先に書くと、最初の壁は「レビューを書いてもらうこと」ではなく「Steamで買って遊んだ人を10人つくること」です。配布キーからのレビューは表示されてもスコアには数えられません。この記事では公式ドキュメントをもとに、数えられるレビューの条件と、最初の10件までの進め方を整理します。</p>
+<h2>早見表：どのレビューがスコアに数えられるか</h2>
+<table class="rank-table"><tr><th>入手方法</th><th>レビューを書けるか</th><th>スコアに数えられるか</th></tr>
+<tr><td>Steamで購入してプレイ</td><td>書ける</td><td><strong>数えられる</strong></td></tr>
+<tr><td>Steamキー登録（他ストア購入、配布、プレス用など）</td><td>書ける</td><td>数えられない</td></tr>
+<tr><td>無料週末でプレイ</td><td>書ける</td><td>数えられない</td></tr>
+<tr><td>ファミリーライブラリ共有でプレイ</td><td>書ける</td><td>数えられない</td></tr></table>
+<p>公式ドキュメントは「レビュースコアに含まれるのは、レビューしたアカウントによる購入（キー登録ではない）のみ」と明記しています。プレイ時間があれば誰でもレビュー自体は書けますが、スコアを動かすのは購入者だけです。</p>
+<h2>10件未満ではスコアが表示されない</h2>
+<p>Valveは2025年8月の公式発表で、全体のレビュースコア計算には10件のレビューが必要だと説明しています。10件に届くまではラベルが表示されず、買い手からは「まだ誰も評価していないゲーム」に見えます。だからこそ発売直後の目標は、まず購入者レビュー10件に置くのが現実的です。</p>
+<p>スコアは2種類表示されます。直近30日間のスコアと、全期間のスコアです。発売直後は両方がほぼ同じ内容になりますが、アップデートで評価が変わると、直近30日の方が先に動きます。</p>
+<p>なお、公開レビューが2,000件を超え、特定言語のレビューが200件以上ある大きなゲームでは、その言語だけのスコアが既定で表示される仕組みもあります。個人開発の発売直後はまず全体スコアの10件を目指せば十分です。</p>
+<h2>スコアと露出の関係</h2>
+<p>公式ドキュメントのFAQでは、賛否両論以上（好評40%以上）であればレビュースコアはアルゴリズム上の露出要因にならず、40%を下回って「やや不評」側に入るとフィーチャーされにくくなると説明されています。つまり、好評率を1%単位で追いかけるより、40%を割らないことと、買った人の期待と中身を一致させることの方が大事です。</p>
+<h2>やってはいけないレビューの集め方</h2>
+<ul>
+<li><strong>報酬と引き換えの依頼：</strong>ゲーム、DLC、お金、その他の報酬と引き換えにレビューを募ることは禁止です（プレスや配信者へプレビュー・レビュー用にコピーを送る場合は例外）。</li>
+<li><strong>ゲーム内からの依頼：</strong>アプリ内から顧客にレビューを依頼することも禁止されています。</li>
+<li><strong>操作・水増し：</strong>レビュー制度を悪用したり、人工的に操作したりすることも禁止です。</li>
+</ul>
+<p>キーを大量に配ってレビュー数を稼いでも、スコアの10件には届きません。キー配布の注意点はSteamキー配布の注意点にまとめています。</p>
+<h2>最初の10件までの進め方</h2>
+<ol>
+<li><strong>期待値をストアページで合わせる。</strong>スクリーンショット、動画、説明文が中身とずれていると、買った人の失望がそのまま低評価になります。作り方はSteamストアページの作り方を確認してください。</li>
+<li><strong>発売前にウィッシュリストを積む。</strong>発売日に買う人がいる状態を作ることが、10件への最短ルートです。Steamウィッシュリストを増やす方法もあわせてどうぞ。</li>
+<li><strong>デモで反応を確かめる。</strong>無料デモで「もっと遊びたい」という声が集まるなら、購入とレビューにつながりやすくなります。ゲームのデモを公開して宣伝する方法に手順をまとめています。</li>
+<li><strong>感想を受け取る場を用意し、返信する。</strong>掲示板やSNSで感想を聞き、不具合は直して告知します。開発者返信は公式レスポンスとして表示されますが、意見への反論に使うと逆効果になりやすい点は公式ドキュメントも注意しています。</li>
+<li><strong>アップデートで直近30日を動かす。</strong>発売後に直した内容を告知し続けると、新しい購入者の評価が直近30日スコアに反映されます。</li>
+</ol>
+<h2>よくある質問</h2>
+<h3>レビューが10件未満だとどうなりますか？</h3>
+<p>全体のレビュースコアが計算されず、ストアページに好評・賛否両論などのラベルが表示されません。Valveは全体スコアの計算に10件のレビューが必要だと公式に説明しています。</p>
+<h3>配布したSteamキーからのレビューは数えられますか？</h3>
+<p>レビュー自体はストアページに表示されますが、スコアには数えられません。スコアに含まれるのはSteamで購入したアカウントのレビューだけです。無料週末やファミリーライブラリ共有からのレビューも同様です。</p>
+<h3>レビューをお願いしてもいいですか？</h3>
+<p>ゲームやDLC、お金などの報酬と引き換えにレビューを募ること、ゲーム内からレビューを依頼することは公式ルールで禁止されています。遊んでもらう導線を整え、感想を受け取る場を用意する進め方が安全です。</p>
+<h3>レビュースコアが低いと露出が減りますか？</h3>
+<p>公式ドキュメントでは、賛否両論以上（好評40%以上）ならスコアはアルゴリズム上の露出要因にならず、40%を下回るとフィーチャーされにくくなると説明されています。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://partner.steamgames.com/doc/store/reviews">Steamworks：ユーザーレビュー（公式ドキュメント）</a></li>
+<li><a href="https://store.steampowered.com/news/app/593110/view/500579345320904529">Steam公式発表：言語に基づくユーザーレビュースコアの更新（2025年8月）</a></li>
+</ul>
 <p>条件は変更されることがあります。最新の内容は公式ページで確認してください。</p>
     <h2>あわせて探す</h2>
     <ul>
@@ -62,439 +210,64 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-early-access-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-first-10-reviews', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>個人開発者のSteamアワード攻略｜ノミネートされるカテゴリ設計と宣伝の順番</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-indie-dev-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-indie-dev-guide</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
+<title>Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-demo-wishlist-guide</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-indie-dev-guide.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-indie-dev-guide.jpg" alt="個人開発者のSteamアワード攻略｜ノミネートされるカテゴリ設計と宣伝の順番" width="1200" height="630" /></p>
-<p>結論として、Steamアワードは審査員ではなく<strong>プレイヤーのノミネートと投票</strong>で決まります。だから個人開発者がやることは、賞のためだけの特別な施策ではなく、<strong>「どのカテゴリで1位を取りたいゲームか」を先に決め、その一言が伝わるストアページと宣伝を積むこと</strong>です。</p>
-<h2>2026年の決勝作から分かるカテゴリ設計</h2><ul>
-<li><strong>言語に絶するで賞</strong>：めっちゃカメレオンのように、映像1本で遊びが伝わる作品が強い。</li>
-<li><strong>フレンドとプレイしたい賞</strong>：How to Fishのように、失敗が笑いになる協力作が強い。</li>
-<li><strong>これが私の仕事と言ってもいいで賞</strong>：DressmakerやTCG Card Shop Simulatorのように、作業ループの気持ちよさが強い。</li>
-<li><strong>ゆったり座ってリラックス賞</strong>：Big Walkのように、圧力の低さ自体が価値になる。</li>
-<li><strong>愛の為せる業賞</strong>：発売から1年以上、更新を続ける作品の賞。長く育てる設計が効きます。</li></ul>
-<h2>宣伝の順番</h2><ol>
-<li><strong>ストアページで一言を伝える</strong>：Steamストアページの作り方で必須項目をそろえます。</li>
-<li><strong>ウィッシュリストを積む</strong>：ウィッシュリストを増やす方法とNext Fest活用を発売前に回します。</li>
-<li><strong>発売後も更新と発信を続ける</strong>：愛の為せる業賞の対象になるだけでなく、ノミネート時期に思い出してもらえます。</li>
-<li><strong>ノミネート期間に知らせる</strong>：2026年は11月23日〜30日でした。期間が短いので、事前に告知文を用意しておくのが安全です。</li></ol>
-<h2>やってはいけないこと</h2><p>票の買収やボット投票は、制限なしアカウントだけが投票できる仕組みで防がれています。無理な票集めではなく、遊んだ人が自然に推したくなる体験と、推す理由を一言で言える設計に集中してください。</p>
-<p>決勝作の全体像は決勝進出作一覧、インディーの顔ぶれはインディー注目作、宣伝全体はSteamでゲームを宣伝する方法へ。作ったゲームは隠れ家への掲載申請もどうぞ。</p>
-<h2>よくある質問</h2><h3>個人開発でもSteamアワードで決勝に進めますか？</h3><p>進めます。2026年も小規模チームの作品が複数カテゴリで決勝に進んでいます。カテゴリ設計と一言で伝わる体験が重要です。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-indie-dev-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>2026年Steamアワード受賞結果はいつ発表？｜日本時間2027年1月3日午前3時・結果まとめ</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-winners</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-winners</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-winners.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-winners.jpg" alt="2026年Steamアワード受賞結果はいつ発表？｜日本時間2027年1月3日午前3時・結果まとめ" width="1200" height="630" /></p>
-<p>結論として、<strong>受賞結果は日本時間2027年1月3日午前3時</strong>（太平洋時間1月2日午前10時）に、投票締切と同時にSteamアワードの公式ページで発表されます。この記事は発表後に全14カテゴリの受賞作を追記する結果まとめです。2026年12月29日時点では、まだ投票期間中です。</p>
-<h2>発表までの流れ</h2><ul><li>ノミネート：2026年11月23日〜11月30日（終了）</li><li>決勝投票：2026年12月17日〜2027年1月2日午前10時（太平洋時間）</li><li>受賞発表：2027年1月2日午前10時（太平洋時間）＝日本時間1月3日午前3時</li><li>ウィンターセール：2027年1月4日まで（投票より2日長く続きます）</li></ul>
-<h2>結果の見方</h2><p>受賞作は開発者のもとへ実物のトロフィーが届き、ストアページにも仮想トロフィーが表示されます。結果が出たら、決勝進出作一覧と見比べて、どのカテゴリで予想外の結果になったかを確認するのが楽しみ方です。</p>
-<h2>発表前に読む記事</h2><p>ゲームオブザイヤー候補比較、殿堂入り賞、インディー注目作、投票ガイドをどうぞ。投票は締切まで変更できます。</p>
-<h2>よくある質問</h2><h3>受賞結果はいつ発表されますか？</h3><p>日本時間2027年1月3日午前3時です。投票締切と同時に公式ページで発表されます。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-winners', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-voting-guide</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-voting-guide.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-voting-guide.jpg" alt="Steamアワード2026 投票ガイド｜投票期間・全14カテゴリ・投票方法を解説" width="1200" height="630" /></p>
-<p>結論から言うと、<strong>Steamアワード2026の決勝投票は2026年12月17日から2027年1月2日まで</strong>行われます（開始・終了とも太平洋時間の午前10時）。ノミネート受付は2026年11月30日に終了済みで、決勝投票では各カテゴリの決勝進出作5本の中から1本を選んで投票します。今年は10周年記念で、歴代のゲームオブザイヤー受賞作が競う新設の「殿堂入り賞」を含む全14カテゴリです。この記事は公開情報をもとにしたニュース紹介です。</p>
-    <h2>Steamアワード2026のスケジュール</h2>
-    <ul>
-      <li>ノミネート受付：2026年11月23日〜11月30日午前10時（太平洋時間）※終了済み</li>
-      <li>決勝投票：2026年12月17日午前10時（太平洋時間）〜2027年1月2日午前10時（太平洋時間）</li>
-      <li>受賞発表：2027年1月2日、投票終了直後</li>
-      <li>Steamウィンターセール：2026年12月17日〜2027年1月4日（決勝投票と同時開催）</li>
-    </ul>
-    <p>日本時間では、決勝投票は12月18日午前3時ごろに始まり、2027年1月3日午前3時ごろに終わります。Steamの公式ページによると、決勝投票はSteamウィンターセール中にSteamアワードのページで行われ、投票終了直後に受賞作品が発表されます。ウィンターセールの日程は、ValveのSteamworks「Upcoming Steam Events」にも掲載されています。</p>
-    <h2>投票方法（決勝投票の手順）</h2>
-    <p>決勝投票は、SteamストアのSteamアワードのページで行います。手順は次のとおりです。</p>
-    <ol>
-      <li>Steamにサインインする（投票には制限なしのSteamアカウントが必要です）。</li>
-      <li>Steamアワードのページを開く。</li>
-      <li>各カテゴリに並んだ決勝進出作5本の中から、1本を選んで投票する。</li>
-      <li>全14カテゴリすべてに投票する必要はなく、投票したいカテゴリだけ投票できます。</li>
-    </ol>
-    <p>ノミネート受付は2026年11月30日午前10時（太平洋時間）で終了したため、ノミネートの追加や変更はもうできません。決勝投票では、ノミネートで票を集めた上位5本が決勝進出作として並びます。Steamの公式ページによると、ノミネーションの不正利用やボット投票を防ぐため、制限なしのSteamアカウントを持つユーザーがノミネートと投票を実行できます。</p>
-    <h2>全14カテゴリ一覧</h2>
-    <p>2026年のSteamアワードは全14カテゴリです。カテゴリ名と内容は、Steamの公式ページに掲載されているとおりです。</p>
-    <ol>
-      <li><strong>殿堂入り賞</strong>（新設）：過去10年間で第1位のゲームという称号をかけて、過去のゲームオブザイヤー受賞作品が競い合います。</li>
-      <li><strong>ゲームオブザイヤー賞</strong>：今年のゲームオブザイヤー受賞作品は瞬時に名作の仲間入り間違いなし、とされる最も注目の賞です。</li>
-      <li><strong>VRゲームオブザイヤー賞</strong>：VRという媒体を最大限に活かし、仮想世界の限界に挑むゲームを選びます。</li>
-      <li><strong>愛の為せる業賞</strong>：発売から長い年月が経った今も、新しいコンテンツが追加され続けているゲームを選びます。</li>
-      <li><strong>携帯型のベストゲーム賞</strong>：どこにでも持っていきたくなるほど楽しく、外出先でもっと楽しくなるゲームを選びます。</li>
-      <li><strong>あと5分だけのつもりだったで賞</strong>：プレイ時間がついつい長くなってしまうゲームを選びます。</li>
-      <li><strong>言語に絶するで賞</strong>：既存の枠に収まらない、ジャンル名すら存在しないような新奇なゲームを選びます。</li>
-      <li><strong>これが私の仕事と言ってもいいで賞</strong>：店舗の経営や芝刈りなど、現実の仕事をシミュレートするゲームを選びます。</li>
-      <li><strong>フレンドとプレイしたい賞</strong>：フレンドと一緒に遊ぶと最高のゲームを選びます。</li>
-      <li><strong>優れたビジュアルスタイル賞</strong>：現実の再現度ではなく、独創性のある外観と感覚を表現したビジュアルスタイルを持つゲームを選びます。</li>
-      <li><strong>高難易度のベストゲーム賞</strong>：強靭な精神を持つプレイヤーの忍耐が報われる、最も難易度の高い愛すべきゲームを選びます。</li>
-      <li><strong>ベストサウンドトラック賞</strong>：最も素晴らしいオリジナルサウンドトラックを持つゲームを選びます。</li>
-      <li><strong>優れた物語ゲーム賞</strong>：物語重視で、どんなメロドラマよりも惹き込むゲームを選びます。</li>
-      <li><strong>ゆったり座ってリラックス賞</strong>：忙しい日常の一服の清涼剤になる、まったりとリラックスできるゲームを選びます。</li>
-    </ol>
-    <h2>新設「殿堂入り賞」とは</h2><p>殿堂入り賞はSteamアワード10周年を記念した新カテゴリで、過去のゲームオブザイヤー受賞作が競います。決勝進出作はウィッチャー3、バルダーズゲート3、レッド・デッド・リデンプション2、エルデンリング、GTA Vの5本です。詳しくは殿堂入り賞の解説へ。</p><h2>決勝進出作（2026年12月17日発表）</h2><p>全14カテゴリの決勝進出作が発表されています。一覧は決勝進出作一覧、インディー注目作はこちら、ゲームオブザイヤー候補は比較記事にまとめました。</p><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse"><tr><th>カテゴリ</th><th>決勝進出作5本</th></tr><tr><th>殿堂入り賞</th><td>The Witcher 3: Wild Hunt — Remastered、Baldur&#x27;s Gate 3、Red Dead Redemption 2、ELDEN RING、Grand Theft Auto V Enhanced</td></tr>
-<tr><th>ゲームオブザイヤー賞</th><td>Forza Horizon 6、Crimson Desert Enhanced、Resident Evil Requiem、007 First Light、Phantom Blade Zero</td></tr>
-<tr><th>VRゲームオブザイヤー賞</th><td>Hot Dogs, Horseshoes &amp; Hand Grenades、Into the Radius 2、Little Nightmares VR: Altered Echoes、CONVRGENCE、Gas N Cars</td></tr>
-<tr><th>愛の為せる業賞</th><td>Dota 2、Project Zomboid、No Man&#x27;s Sky、Dead by Daylight、HELLDIVERS 2</td></tr>
-<tr><th>携帯型のベストゲーム賞</th><td>Valheim、Palworld、Subnautica 2、Forza Horizon 6、Slay the Spire 2</td></tr>
-<tr><th>あと5分だけのつもりだったで賞</th><td>Palworld、Subnautica 2、Slay the Spire 2、DEATH STRANDING 2: ON THE BEACH、Crimson Desert Enhanced</td></tr>
-<tr><th>言語に絶するで賞</th><td>PRAGMATA、YAPYAP、Scritchy Scratchy、ROB RUN、MECCHA CHAMELEON（めっちゃカメレオン）</td></tr>
-<tr><th>これが私の仕事と言ってもいいで賞</th><td>TCG Card Shop Simulator、Quarantine Zone: The Last Check、Shift At Midnight、Dressmaker、Probably Stolen - Cyberpunk Shopkeeper Sim</td></tr>
-<tr><th>フレンドとプレイしたい賞</th><td>LEGO Batman: Legacy of the Dark Knight、Far Far West、Gamble With Your Friends、How to Fish、BOMBANANA!</td></tr>
-<tr><th>優れたビジュアルスタイル賞</th><td>REANIMAL、MOUSE: P.I. For Hire、CONTROL Resonant、Assassin&#x27;s Creed Black Flag Resynced、Resident Evil Requiem</td></tr>
-<tr><th>高難易度のベストゲーム賞</th><td>Valheim、Mortal Shell II、Onimusha: Way of the Sword、Nioh 3、Phantom Blade Zero</td></tr>
-<tr><th>ベストサウンドトラック賞</th><td>Mewgenics、Forever Ago、ACE COMBAT 8: WINGS OF THEVE、Mixtape、Zenless Zone Zero</td></tr>
-<tr><th>優れた物語ゲーム賞</th><td>Esoteric Ebb、Annihilated、FINAL FANTASY RESONANCE、The Blood of Dawnwalker、007 First Light</td></tr>
-<tr><th>ゆったり座ってリラックス賞</th><td>Big Walk、Transport Fever 3、Potato Please、Moon Sweepers、One More Lawn</td></tr>
-</table></div><h2>インディーゲームが狙えるカテゴリ</h2>
-    <p>Steamアワードは大作だけの賞ではありません。個人開発や小規模チームの作品が決勝進出作に並ぶことも多く、特に次のカテゴリはインディーゲームと相性がよいカテゴリです。</p>
-    <ul>
-      <li><strong>携帯型のベストゲーム賞</strong>：Steam Deckで遊びやすい作品が評価されやすいカテゴリです。</li>
-      <li><strong>言語に絶するで賞</strong>：既存のジャンルに収まらない、変わった発想の作品が選ばれるカテゴリです。</li>
-      <li><strong>優れたビジュアルスタイル賞</strong>：ドット絵や手描きなど、独特の見た目を持つ作品が評価されるカテゴリです。</li>
-      <li><strong>ベストサウンドトラック賞</strong>：音楽のよさが光る作品が選ばれるカテゴリです。</li>
-      <li><strong>優れた物語ゲーム賞</strong>：ストーリー重視の作品が選ばれるカテゴリです。</li>
-      <li><strong>ゆったり座ってリラックス賞</strong>：短時間でまったり遊べる作品が選ばれるカテゴリです。</li>
-      <li><strong>愛の為せる業賞</strong>：発売から1年以上が経ち、今もアップデートが続く作品が対象のカテゴリです。</li>
-    </ul>
-    <p>決勝進出作のうちインディー注目作はインディー注目作まとめ、作り手向けは個人開発者向け攻略へどうぞ。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>
-    <h2>出典</h2>
-    <p><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a><br>
-    <a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events（Valve Steamworks）</a><br>
-    <a href="https://www.dexerto.com/gaming/steam-is-pitting-10-years-of-game-of-the-year-winners-against-each-other-3431243/">Steam is pitting 10 years of Game of the Year winners against each other（Dexerto）</a></p>
-    <h2>よくある質問</h2>
-    <h3>Steamアワード2026の決勝投票はいつからいつまでですか？</h3>
-    <p>2026年12月17日午前10時（太平洋時間）から2027年1月2日午前10時（太平洋時間）までです。日本時間では12月18日午前3時ごろに始まり、2027年1月3日午前3時ごろに終わります。投票終了直後に受賞作品が発表されます。</p>
-    <h3>ノミネート投票はまだできますか？</h3>
-    <p>できません。ノミネート受付は2026年11月30日午前10時（太平洋時間）で終了しました。12月17日から始まる決勝投票では、各カテゴリの決勝進出作5本の中から1本を選んで投票します。</p>
-    <h3>投票するには何が必要ですか？</h3>
-    <p>制限なしのSteamアカウントが必要です。Steamにサインインし、Steamアワードのページから各カテゴリの決勝進出作を選んで投票します。Steamの公式ページによると、ノミネーションの不正利用やボット投票を防ぐため、制限なしのアカウントを持つユーザーがノミネートと投票を実行できます。</p>
-    <h3>決勝進出作は発表されていますか？</h3>
-    <p>2026年12月17日に発表済みです。全14カテゴリの一覧は決勝進出作一覧記事にまとめています。</p>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-voting-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 リラックス・仕事系ゲーム｜ゆったり座ってリラックス賞まとめ</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-relaxing-games</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-relaxing-games</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-relaxing-games.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-relaxing-games.jpg" alt="Steamアワード2026 リラックス・仕事系ゲーム｜ゆったり座ってリラックス賞まとめ" width="1200" height="630" /></p>
-<p>癒やし系の決勝は2カテゴリあります。<strong>ゆったり座ってリラックス賞</strong>はBig Walk、Transport Fever 3、Potato Please、Moon Sweepers、One More Lawn。<strong>これが私の仕事と言ってもいいで賞</strong>はTCG Card Shop Simulator、Quarantine Zone: The Last Check、Shift At Midnight、Dressmaker、Probably Stolenです。</p>
-<h2>2つのカテゴリの違い</h2><p>リラックス賞は「圧力が少なく、短時間でも満足できる」ことが軸です。仕事賞は「作業の繰り返しそのものが気持ちよく、店や仕事が育っていく」ことが軸です。疲れている日は前者、手を動かして整えたい日は後者が向いています。</p>
-<h2>入口におすすめの3作</h2><ul>
-<li><strong>Big Walk</strong>：友達と歩く癒やし。協力の圧力が低いのが魅力です。</li>
-<li><strong>Dressmaker</strong>：工程を丁寧にこなす仕事系。完成の満足感が軸です。</li>
-<li><strong>TCG Card Shop Simulator</strong>：店を育てる経営の気持ちよさが軸です。</li></ul>
-<p>インディー全体はインディー注目作、経営系を探すなら経営シミュレーションおすすめとシミュレーションの棚へ。投票は投票ガイドからどうぞ。</p>
-<h2>よくある質問</h2><h3>疲れている日に向く候補は？</h3><p>ゆったり座ってリラックス賞のBig Walkなど、圧力の低い作品が向いています。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-relaxing-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>2026年Steamアワード決勝進出作一覧｜全14カテゴリ・61作品を全部紹介</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-nominees</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-nominees</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-nominees.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-nominees.jpg" alt="2026年Steamアワード決勝進出作一覧｜全14カテゴリ・61作品を全部紹介" width="1200" height="630" /></p>
-<p>結論から書くと、<strong>2026年Steamアワードは全14カテゴリ、各5本、重複を除くと61作品</strong>が決勝に進んでいます。投票は2026年12月17日に始まり、<strong>日本時間2027年1月3日午前3時</strong>（太平洋時間1月2日午前10時）に締め切られ、直後に受賞作が発表されます。10周年を記念した新カテゴリ「殿堂入り賞」も加わりました。</p>
-<h2>全14カテゴリ・決勝進出作一覧</h2><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse"><tr><th>カテゴリ</th><th>決勝進出作5本</th></tr><tr><th>殿堂入り賞</th><td>The Witcher 3: Wild Hunt — Remastered、Baldur&#x27;s Gate 3、Red Dead Redemption 2、ELDEN RING、Grand Theft Auto V Enhanced</td></tr>
-<tr><th>ゲームオブザイヤー賞</th><td>Forza Horizon 6、Crimson Desert Enhanced、Resident Evil Requiem、007 First Light、Phantom Blade Zero</td></tr>
-<tr><th>VRゲームオブザイヤー賞</th><td>Hot Dogs, Horseshoes &amp; Hand Grenades、Into the Radius 2、Little Nightmares VR: Altered Echoes、CONVRGENCE、Gas N Cars</td></tr>
-<tr><th>愛の為せる業賞</th><td>Dota 2、Project Zomboid、No Man&#x27;s Sky、Dead by Daylight、HELLDIVERS 2</td></tr>
-<tr><th>携帯型のベストゲーム賞</th><td>Valheim、Palworld、Subnautica 2、Forza Horizon 6、Slay the Spire 2</td></tr>
-<tr><th>あと5分だけのつもりだったで賞</th><td>Palworld、Subnautica 2、Slay the Spire 2、DEATH STRANDING 2: ON THE BEACH、Crimson Desert Enhanced</td></tr>
-<tr><th>言語に絶するで賞</th><td>PRAGMATA、YAPYAP、Scritchy Scratchy、ROB RUN、MECCHA CHAMELEON（めっちゃカメレオン）</td></tr>
-<tr><th>これが私の仕事と言ってもいいで賞</th><td>TCG Card Shop Simulator、Quarantine Zone: The Last Check、Shift At Midnight、Dressmaker、Probably Stolen - Cyberpunk Shopkeeper Sim</td></tr>
-<tr><th>フレンドとプレイしたい賞</th><td>LEGO Batman: Legacy of the Dark Knight、Far Far West、Gamble With Your Friends、How to Fish、BOMBANANA!</td></tr>
-<tr><th>優れたビジュアルスタイル賞</th><td>REANIMAL、MOUSE: P.I. For Hire、CONTROL Resonant、Assassin&#x27;s Creed Black Flag Resynced、Resident Evil Requiem</td></tr>
-<tr><th>高難易度のベストゲーム賞</th><td>Valheim、Mortal Shell II、Onimusha: Way of the Sword、Nioh 3、Phantom Blade Zero</td></tr>
-<tr><th>ベストサウンドトラック賞</th><td>Mewgenics、Forever Ago、ACE COMBAT 8: WINGS OF THEVE、Mixtape、Zenless Zone Zero</td></tr>
-<tr><th>優れた物語ゲーム賞</th><td>Esoteric Ebb、Annihilated、FINAL FANTASY RESONANCE、The Blood of Dawnwalker、007 First Light</td></tr>
-<tr><th>ゆったり座ってリラックス賞</th><td>Big Walk、Transport Fever 3、Potato Please、Moon Sweepers、One More Lawn</td></tr>
-</table></div>
-<p>並び順は順位ではありません。9作品が2カテゴリに重複して進出しています。ゲームオブザイヤーの5本は全て別カテゴリにも入っており、携帯型・あと5分だけではPalworld、Subnautica 2、Slay the Spire 2が重なります。</p>
-<h2>注目ポイント3つ</h2><ul><li><strong>殿堂入り賞</strong>：過去のゲームオブザイヤー受賞作同士の対決。決勝はウィッチャー3、バルダーズゲート3、RDR2、エルデンリング、GTA Vの5本です。</li><li><strong>低価格協力マルチの躍進</strong>：MECCHA CHAMELEON（めっちゃカメレオン）とHow to Fishがそれぞれ別カテゴリで決勝入りしました。</li><li><strong>早期アクセス作の存在感</strong>：Project Zomboid、Subnautica 2、Slay the Spire 2、ROB RUN、Far Far Westなど、開発途中の作品も決勝に並びます。</li></ul>
-<h2>投票前に読む順番</h2><p>まず投票ガイドで手順を確認し、迷ったらインディー注目作、協力ゲーム、リラックス系から選ぶのがおすすめです。受賞結果は結果発表ページにまとめます。</p>
-<h2>よくある質問</h2><h3>2026年Steamアワードの投票締切はいつですか？</h3><p>日本時間2027年1月3日午前3時です。締切直後に受賞作が発表されます。</p><h3>決勝進出作は何作品ですか？</h3><p>全14カテゴリ×5本で、重複を除くと61作品です。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-nominees', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 インディー注目作｜めっちゃカメレオン・How to Fish・Slay the Spire 2</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-indie-games</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-indie-games</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-indie-games.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-indie-games.jpg" alt="Steamアワード2026 インディー注目作｜めっちゃカメレオン・How to Fish・Slay the Spire 2" width="1200" height="630" /></p>
-<p>結論として、<strong>2026年は低価格の協力マルチと、仕事・日常を遊びに変える小規模作が決勝の主役</strong>です。大作の合間に、個人開発者や小規模チームの作品が複数カテゴリで決勝に進みました。</p>
-<h2>まず見るべき5作</h2><ul>
-<li><strong>MECCHA CHAMELEON（めっちゃカメレオン）</strong>：言語に絶するで賞。擬態かくれんぼという一言で伝わる遊びが強みです。</li>
-<li><strong>How to Fish</strong>：フレンドとプレイしたい賞。物理カオスの協力釣りで、配信映えする場面が多い作りです。</li>
-<li><strong>Slay the Spire 2</strong>：携帯型のベストゲーム賞と、あと5分だけのつもりだったで賞の2部門。短い判断を積み重ねるカードゲームです。</li>
-<li><strong>Big Walk</strong>：ゆったり座ってリラックス賞。友達と歩くこと自体を遊びにした協力作です。</li>
-<li><strong>Dressmaker</strong>：これが私の仕事と言ってもいいで賞。服作りの工程を丁寧に遊ばせる仕事系です。</li></ul>
-<h2>カテゴリ別インディー注目</h2>
-<h3>言語に絶するで賞</h3><p>YAPYAP、Scritchy Scratchy、ROB RUN、MECCHA CHAMELEONと、説明より映像で伝わる作品が並びます。個人開発では「スクリーンショット1枚で何をするゲームか分かるか」が重要だと分かる顔ぶれです。</p>
-<h3>これが私の仕事と言ってもいいで賞</h3><p>TCG Card Shop Simulator、Shift At Midnight、Dressmaker、Probably Stolenなど、店・勤務・作業の繰り返しを気持ちよくする作品が中心です。詳しくはリラックス・仕事系まとめへ。</p>
-<h3>フレンドとプレイしたい賞</h3><p>How to Fish、Gamble With Your Friends、Far Far West、BOMBANANA!と協力・対戦の笑いが中心です。協力ゲームまとめで比較できます。</p>
-<h3>ゆったり座ってリラックス賞</h3><p>Big Walk、Potato Please、Moon Sweepers、One More Lawnと、短時間・低圧力で続けられる作品が並びます。</p>
-<h2>個人開発者が学べること</h2><p>決勝作に共通するのは、ジャンル名より先に「何をして、どう笑える・癒やされるか」が伝わることです。作り手向けの整理は個人開発者向けSteamアワード攻略にまとめました。全体像は決勝進出作一覧、投票は投票ガイドからどうぞ。</p>
-<h2>よくある質問</h2><h3>Steamアワード2026で注目すべきインディーは？</h3><p>めっちゃカメレオン、How to Fish、Slay the Spire 2、Big Walk、Dressmakerが入口として分かりやすい5作です。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-indie-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 殿堂入り賞とは｜歴代ゲームオブザイヤー5作の対決</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-hall-of-fame</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-hall-of-fame</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-hall-of-fame.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-hall-of-fame.jpg" alt="Steamアワード2026 殿堂入り賞とは｜歴代ゲームオブザイヤー5作の対決" width="1200" height="630" /></p>
-<p>殿堂入り賞は、Steamアワード10周年を記念して新設されたカテゴリです。過去のゲームオブザイヤー受賞作同士が「過去10年で第1位」の称号をかけて競います。決勝進出作は次の5本です。</p>
-<ul><li>The Witcher 3: Wild Hunt — Remastered</li><li>Baldur's Gate 3</li><li>Red Dead Redemption 2</li><li>ELDEN RING</li><li>Grand Theft Auto V Enhanced</li></ul>
-<h2>見どころ</h2><p>オープンワールドの金字塔が3本、選択と物語の代表が2本という構図です。新作の賞と違い、<strong>何年経っても遊ばれ続けているか</strong>が問われます。愛の為せる業賞が「今も育っているゲーム」を選ぶのに対し、殿堂入り賞は「時代を代表した1本」を選ぶ賞です。</p>
-<h2>投票の考え方</h2><p>発売当時の衝撃で選ぶか、今から始める人へ勧める1本で選ぶかで答えが変わります。どちらも正解なので、自分の基準を決めてから投票するのがおすすめです。</p>
-<p>今年の候補はゲームオブザイヤー候補比較、全カテゴリは決勝進出作一覧、手順は投票ガイドへ。</p>
-<h2>よくある質問</h2><h3>殿堂入り賞の決勝進出作は？</h3><p>ウィッチャー3、バルダーズゲート3、レッド・デッド・リデンプション2、エルデンリング、GTA Vの5本です。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-hall-of-fame', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 ゲームオブザイヤー候補5作｜どれに投票する？比較まとめ</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-game-of-the-year</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-game-of-the-year</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-game-of-the-year.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-game-of-the-year.jpg" alt="Steamアワード2026 ゲームオブザイヤー候補5作｜どれに投票する？比較まとめ" width="1200" height="630" /></p>
-<p>ゲームオブザイヤー候補は<strong>Forza Horizon 6、Crimson Desert Enhanced、Resident Evil Requiem、007 First Light、Phantom Blade Zero</strong>の5作です。全作が別カテゴリにも決勝進出しており、今年を代表する顔ぶれがそのまま並びました。</p>
-<h2>候補5作と、もう1つの部門</h2><ul>
-<li><strong>Forza Horizon 6</strong>：携帯型のベストゲーム賞にも進出。持ち運んで遊ぶ楽しさまで評価されています。</li>
-<li><strong>Crimson Desert Enhanced</strong>：あと5分だけのつもりだったで賞にも進出。つい続けてしまう没入感が軸です。</li>
-<li><strong>Resident Evil Requiem</strong>：優れたビジュアルスタイル賞にも進出。映像の迫力が評価点です。</li>
-<li><strong>007 First Light</strong>：優れた物語ゲーム賞にも進出。物語重視の候補です。</li>
-<li><strong>Phantom Blade Zero</strong>：高難易度のベストゲーム賞にも進出。手応えのある戦闘が軸です。</li></ul>
-<h2>選び方</h2><p>迷ったら「今年いちばん長く遊んだか」ではなく、<strong>友達に今年の1本として勧めるならどれか</strong>で選ぶと決めやすくなります。レースと自由度ならForza、探索と没入ならCrimson Desert、恐怖と映像ならResident Evil、物語なら007、戦闘の手応えならPhantom Blade Zeroです。</p>
-<p>投票手順は投票ガイド、全カテゴリは決勝進出作一覧、歴代対決は殿堂入り賞へ。結果は結果発表ページにまとめます。</p>
-<h2>よくある質問</h2><h3>ゲームオブザイヤー候補は何作ですか？</h3><p>5作です。全作が別カテゴリにも決勝進出しています。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 協力ゲームまとめ</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-game-of-the-year', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>Steamアワード2026 協力ゲームまとめ｜フレンドとプレイしたい賞と低価格マルチ</title>
-<link>https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-coop-games</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-awards-2026-coop-games</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-coop-games.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-awards-2026-coop-games.jpg" alt="Steamアワード2026 協力ゲームまとめ｜フレンドとプレイしたい賞と低価格マルチ" width="1200" height="630" /></p>
-<p>フレンドとプレイしたい賞の候補は<strong>LEGO Batman: Legacy of the Dark Knight、Far Far West、Gamble With Your Friends、How to Fish、BOMBANANA!</strong>の5作です。加えて、言語に絶するで賞のMECCHA CHAMELEON（めっちゃカメレオン）も、友達と笑う遊びとして決勝に進んでいます。</p>
-<h2>選び方：笑いの種類で分ける</h2><ul>
-<li><strong>物理カオスで笑う</strong>：How to Fish。予想外の事故がそのまま笑いになります。</li>
-<li><strong>駆け引きで笑う</strong>：Gamble With Your Friends。共有の財布と借金が緊張と笑いを生みます。</li>
-<li><strong>かくれんぼで笑う</strong>：MECCHA CHAMELEON。擬態の上手い下手が一目で分かります。</li>
-<li><strong>協力して進む</strong>：Far Far West、LEGO Batman。役割分担で進める安心感があります。</li></ul>
-<h2>低価格協力マルチが強い理由</h2><p>友達を誘うとき、価格は参加のハードルそのものです。安くて、ルールが一瞬で分かり、失敗が笑いになる作品は、配信と口コミで広がりやすくなります。個人開発向けの整理は開発者向けガイド、インディー全体はインディー注目作へ。</p>
-<p>隠れ家でも協力ゲームを探せます。インディー協力ゲームおすすめと週間ランキングもあわせてどうぞ。投票は投票ガイドから。</p>
-<h2>よくある質問</h2><h3>友達と遊ぶならどれがおすすめですか？</h3><p>笑いの種類で選ぶのがおすすめです。物理カオスならHow to Fish、かくれんぼならめっちゃカメレオンです。</p>
-<h2>出典（公式ページ）</h2><ul><li><a href="https://store.steampowered.com/steamawards/nominations/2026?l=japanese">2026年Steamアワード（Steam公式）</a></li><li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Upcoming Steam Events (Valve Steamworks)</a></li></ul><p>決勝進出作と日程は2026年12月29日時点で公式ページと照合しています。最新情報は公式ページで確認してください。</p>
-<h2>Steamアワード2026 関連記事</h2><ul><li>Steamアワード2026 投票ガイド</li><li>2026年Steamアワード決勝進出作一覧</li><li>Steamアワード2026 インディー注目作</li><li>Steamアワード2026 ゲームオブザイヤー候補5作</li><li>Steamアワード2026 殿堂入り賞とは</li><li>Steamアワード2026 リラックス・仕事系ゲーム</li><li>2026年Steamアワード受賞結果はいつ発表？</li><li>個人開発者のSteamアワード攻略</li><li>Steamウィンターセール2026ガイド</li><li>Steamのインディーゲームおすすめ</li><li>Steamでゲームを宣伝する方法</li></ul>
-<h2>あわせて探す</h2><ul><li>週間ランキング</li><li>ゲームメディア</li><li>作品を掲載する</li></ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-awards-2026-coop-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>ゲーム実況ガイドラインの作り方｜個人開発が先に決める7項目</title>
-<link>https://indie-games-kakurega.pages.dev/articles/indie-game-streaming-guidelines</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-streaming-guidelines</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-streaming-guidelines.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-streaming-guidelines.jpg" alt="ゲーム実況ガイドラインの作り方｜個人開発が先に決める7項目" width="1200" height="630" /></p>
-<p>ゲーム実況ガイドラインは、<strong>「配信していいですか？」という問い合わせを減らし、配信者が安心して遊べるようにするためのページ</strong>です。結論を先に書くと、決めることは7項目だけです。収益化の可否、ネタバレの範囲、切り抜きの可否、事前連絡の要否、禁止事項、クレジット表記、問い合わせ先。この記事では各項目の決め方と、そのまま使える文面の型を紹介します。</p>
-<h2>なぜガイドラインが要るのか</h2>
-<p>配信者は、許可がはっきりしないゲームを避けます。特に収益化している配信者ほど、後から動画を消す事態を避けたいためです。逆に「収益化も含めて自由に配信できます」と一文あるだけで、配信の候補に入りやすくなります。個人開発にとって実況は、広告費をかけずに見つけてもらえる貴重な導線です。</p>
-<p>このサイトでも、実況・配信OKの作品をまとめた実況・配信OK一覧を用意しています。条件がはっきりしている作品ほど、配信者に紹介しやすくなります。</p>
-<h2>先に決める7項目</h2>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-demo-wishlist-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-demo-wishlist-guide.jpg" alt="Steam体験版（デモ）の効果と出し方｜ウィッシュリストへの計測方法" width="1200" height="630" /></p>
+<p>Steamの体験版（デモ）の効果は、<strong>「遊んだ人がウィッシュリストに入れるかどうか」を発売前に測れること</strong>です。動画やスクリーンショットでは伝わらない手触りが伝わり、感想も集まります。ただし、出すだけで自動的に人が集まるわけではありません。この記事では、デモの出し方の要点と、効果を数字で確かめる計測の手順を、公式ドキュメントをもとに整理します。</p>
+<h2>早見表：デモで測る数字</h2>
+<table class="rank-table"><tr><th>見る数字</th><th>どこで見るか</th><th>読み方</th></tr>
+<tr><td>ストアページ訪問数</td><td>Steamworksのトラフィック内訳</td><td>そもそも人が来ているか。少なければ告知不足</td></tr>
+<tr><td>ウィッシュリスト追加数</td><td>Steamworksの売上・有効化レポート等</td><td>訪問数と同期間で比べ、転換率を出す</td></tr>
+<tr><td>告知リンクごとの反応</td><td>UTMアナリティクス</td><td>どの告知が効いたかをリンク別に分ける</td></tr>
+<tr><td>デモの感想・レビュー</td><td>デモ専用ページのレビュー、掲示板、SNS</td><td>数字の理由を言葉で確かめる</td></tr></table>
+<h2>デモの出し方（要点）</h2>
 <ol>
-<li><strong>配信・動画投稿の可否。</strong>まず「可」と書くかどうか。条件付きなら条件を具体的に。</li>
-<li><strong>収益化の可否。</strong>広告収益、投げ銭、メンバーシップまで含めるかどうかを分けます。</li>
-<li><strong>ネタバレの範囲。</strong>エンディングや後半の展開を映してよいか。発売直後だけ制限する形もあります。</li>
-<li><strong>切り抜き・二次利用の可否。</strong>切り抜き動画、サムネイルへの画像使用など。</li>
-<li><strong>事前連絡の要否。</strong>「連絡不要」と書くと配信のハードルが下がります。連絡がほしい場合は連絡先を明記します。</li>
-<li><strong>禁止事項。</strong>誹謗中傷目的の利用、ゲームデータの抽出・再配布、公式と誤認させる表記など。</li>
-<li><strong>クレジット表記と問い合わせ先。</strong>ゲーム名とストアURLの記載をお願いする形が一般的です。</li>
+<li><strong>製品版のストアページを先に公開する。</strong>デモを遊んだ人がウィッシュリストに入れる先が必要です。</li>
+<li><strong>デモ用App IDを作る。</strong>公式ドキュメントのとおり、デモは製品版にひも付いた別App IDで、デポとビルドは製品版と同じように設定します。</li>
+<li><strong>表示方法を選ぶ。</strong>製品版ページにボタンを出すだけか、デモ専用ストアページを作るか。専用ページではデモのレビューを受けられますが、デモ専用の説明・トレーラー・スクリーンショット5枚以上が必要です。</li>
+<li><strong>セーブの引き継ぎを考える。</strong>クラウドセーブを製品版と共有すると、買った人が続きから遊べます。共通ファイルの共有デポ化も移行をなめらかにします。</li>
+<li><strong>通知のタイミングを決める。</strong>デモ初回公開から2週間以内に、ウィッシュリスト登録者へ1回だけ通知を送れます。告知と合わせて使ってください。</li>
 </ol>
-<h2>そのまま使える文面の型</h2>
-<p>以下は型の一例です。自分の方針に合わせて書き換えてください。</p>
-<ul>
-<li>「本作のプレイ動画・配信は、収益化の有無を問わず自由に行っていただけます。事前の連絡は不要です。」</li>
-<li>「動画の説明欄に、ゲーム名とストアページのURLを記載していただけると助かります。」</li>
-<li>「エンディング部分の配信は、発売から1か月間はお控えください。」（ネタバレ制限を入れる場合）</li>
-<li>「本作の素材（画像・音楽・データ）の抽出、再配布、単体での販売は禁止します。」</li>
-<li>「本ガイドラインは予告なく変更する場合があります。変更前に投稿された動画には、変更前の内容が適用されます。」</li>
-</ul>
-<p>最後の一文は大事です。後から条件を厳しくしても、既に投稿された動画にさかのぼって適用しないと書いておくと、配信者が安心できます。</p>
-<h2>置き場所と伝え方</h2>
-<p>ガイドラインは、ストアページ、公式サイト、SNSの固定投稿など、配信者が最初に見る場所へ置きます。ゲーム内のお知らせやタイトル画面からたどれる形も有効です。掲載申請の際にも条件を伝えておくと、紹介サイト側で正しく案内できます。配信者へ直接お願いする進め方は配信者にゲーム実況をお願いする方法、お願いした後のフォローは実況依頼のフォローアップにまとめています。</p>
-<h2>よくある質問</h2>
-<h3>ガイドラインがないと、実況は禁止ということになりますか？</h3>
-<p>自動的に禁止になるわけではありませんが、配信者は許可が不明な作品を避ける傾向があります。はっきり書くことが、配信されやすさに直結します。</p>
-<h3>収益化を禁止すると、配信は減りますか？</h3>
-<p>減る可能性が高いです。収益化している配信者が大半のため、「収益化も可」と書けるなら、その方が届く範囲は広がります。</p>
-<h3>発売後にガイドラインを変更してもいいですか？</h3>
-<p>変更自体はできますが、既に投稿された動画へさかのぼって適用しない形が一般的です。その旨を文面に入れておきましょう。</p>
-    <h2>あわせて探す</h2>
-    <ul>
-      <li>週間ランキング</li>
-      <li>ゲームメディア</li>
-      <li>実況・配信OK一覧</li>
-    </ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-streaming-guidelines', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>アップデート告知文の書き方｜パッチノートで離れたプレイヤーを戻す型</title>
-<link>https://indie-games-kakurega.pages.dev/articles/indie-game-patch-notes</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-patch-notes</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-patch-notes.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-patch-notes.jpg" alt="アップデート告知文の書き方｜パッチノートで離れたプレイヤーを戻す型" width="1200" height="630" /></p>
-<p>アップデート告知文は、<strong>「何が変わったか」を最初の3行で伝え、離れたプレイヤーに「戻る理由」を渡す文章</strong>です。結論を先に書くと、型は4つだけです。冒頭の要約、目玉の変更、細かい変更の一覧、次回の予定。この記事では、各部分の書き方とSNS投稿文の型を紹介します。</p>
-<h2>冒頭3行で「戻る理由」を書く</h2>
-<p>告知文を開いた人の大半は、最初の数行しか読みません。だから冒頭には、変更点の羅列ではなく「プレイヤーにとって何が良くなるか」を書きます。</p>
-<ul>
-<li>悪い例：「Ver1.2.0を公開しました。以下の変更を行いました。」</li>
-<li>良い例：「新しいステージ『雪原』を追加しました。あわせて、序盤の難易度を下げ、初めての人でも進みやすくしています。」</li>
-</ul>
-<p>バージョン番号は必要ですが、それ自体は戻る理由になりません。新しい遊び、直った不満、期間限定の要素など、プレイヤーの得になることを先に置きます。</p>
-<h2>変更点の並べ方</h2>
+<p>デモの中身の決め方や宣伝の進め方はゲームのデモを公開して宣伝する方法にまとめています。</p>
+<h2>効果の計測手順</h2>
 <ol>
-<li><strong>目玉の変更（1〜3点）。</strong>新ステージ、新キャラ、新モードなど。画像やGIFを添えると伝わりやすくなります。</li>
-<li><strong>遊びやすさの改善。</strong>操作、難易度、表示の改善。地味でも、既存プレイヤーには響きます。</li>
-<li><strong>バグ修正。</strong>「何が起きていたか」と「直ったこと」をセットで書きます。修正だけを書くと、問題があったこと自体が伝わりません。</li>
-<li><strong>既知の問題。</strong>まだ直っていないものは、正直に書く方が信頼されます。回避方法があれば添えます。</li>
+<li><strong>公開前の基準を記録する。</strong>デモ公開前1〜2週間の訪問数とウィッシュリスト追加数を控えておくと、公開後の変化が読めます。</li>
+<li><strong>告知リンクにUTMパラメータを付ける。</strong>公式のUTMアナリティクスでは、リンク経由の訪問と、その後72時間以内のウィッシュリスト追加・購入が計測されます。SNS、動画、記事ごとにパラメータを分けると、どの告知が効いたか分かります。</li>
+<li><strong>転換率を同じ期間で計算する。</strong>ウィッシュリスト追加数÷訪問数です。期間をそろえないと比較になりません。UTMの数字は訪問から4日後に確定する点にも注意してください。</li>
+<li><strong>数字と感想をセットで読む。</strong>訪問が多いのに転換が低いなら、ページの見せ方かデモの最初の数分を疑います。感想で繰り返し出る指摘から直してください。</li>
 </ol>
-<p>バランス調整は、数値だけでなく「なぜ変えたか」を一文添えると納得感が出ます。たとえば「強すぎて他の選択肢が使われていなかったため」といった理由です。</p>
-<h2>セーブデータと互換性の注意</h2>
-<p>アップデートでセーブデータが使えなくなる、仕様が大きく変わる場合は、冒頭近くで必ず伝えます。後から知ると、プレイヤーの不満が一気に大きくなります。引き継げるかどうか、引き継ぎ方法があるかどうかを、変更点より先に書くくらいでちょうどいいです。</p>
-<h2>SNS投稿文の型</h2>
-<p>告知文そのものより、SNSの投稿文の方が多くの人に届きます。型は「目玉＋画像＋リンク」です。</p>
+<p>ウィッシュリスト全体の増やし方はSteamウィッシュリストを増やす方法、Next Festとの関係はSteam Next Festでウィッシュリストを増やす方法も確認してください。なお、次回Next Festの日程は公式発表で確認してください。</p>
+<h2>デモが逆効果になるケース</h2>
 <ul>
-<li>「【アップデート】新ステージ『雪原』を追加しました。序盤の難易度も見直しています。詳細はこちら→（リンク）」</li>
-<li>画像やGIFは、目玉の変更が一目で分かるものを1枚。</li>
-<li>投稿のタイミングは、プレイヤーが多い夜の時間帯が無難です。</li>
+<li>核の遊びがまだ面白くなく、遊んだ人が離れてしまう</li>
+<li>バグや動作の重さで、製品版への期待まで下がる</li>
+<li>デモで遊び切れてしまい、製品版を買う理由がなくなる</li>
+<li>公開後に更新も返信も止まり、放置に見える</li>
 </ul>
-<p>開発の進捗を日常的に伝える進め方は開発記録（devlog）での宣伝方法、GIFの使い方はXでのGIF宣伝にまとめています。</p>
-<h2>告知の置き場所</h2>
-<p>告知文は、ストアのニュース欄、公式サイト、SNS、そしてゲーム内のお知らせに置きます。特にゲーム内のお知らせは、久しぶりに起動したプレイヤーが最初に見る場所です。アップデートのたびに更新する運用にすると、「開発が続いている」という安心感にもつながります。このサイトの更新情報の送り方も参考にしてください。</p>
+<p>この場合は、デモを引っ込めるより、最初の数分の体験と安定性を直して更新する方が効きます。デモは無効化・再有効化もできますが、無効化するとダウンロードも起動もできなくなるため、告知済みのリンク先が消える点に注意してください。</p>
 <h2>よくある質問</h2>
-<h3>小さなバグ修正だけでも告知すべきですか？</h3>
-<p>すべきです。短くて構いません。直ったことを伝えるだけでも、開発が続いている証拠になります。</p>
-<h3>パッチノートは長く詳しい方がいいですか？</h3>
-<p>冒頭の要約は短く、詳細は下に分ける形が読みやすいです。全部を詳しく書くより、目玉が伝わる構成を優先してください。</p>
-<h3>アップデートの頻度はどれくらいがいいですか？</h3>
-<p>決まった正解はありません。大事なのは、告知した予定を守ることです。間隔が空く場合は、その旨を先に伝えておくと安心されます。</p>
+<h3>Steamのデモは製品版の発売前でも出せますか？</h3>
+<p>出せます。デモは製品版とは別のApp IDで作り、製品版のストアページが公開されていれば、発売前でも公開できます。ウィッシュリストへの通知はデモ初回公開から2週間以内に1回だけ送れるので、タイミングを決めてから公開してください。</p>
+<h3>デモの長さはどれくらいがよいですか？</h3>
+<p>決まった正解はありません。核の遊びが伝わり、続きが気になるところで終わる長さが目安です。長すぎると製品版で満足されてしまい、短すぎると面白さが伝わりません。クリアまでの時間と離脱地点を測って調整してください。</p>
+<h3>デモを出したのにウィッシュリストが増えません。何を見ればよいですか？</h3>
+<p>まずストアページへの訪問数、次に訪問からウィッシュリストへの転換、最後にデモを遊んだ人の反応の順で見てください。訪問が少なければ告知の問題、訪問があるのに増えなければページとデモの中身の問題です。</p>
+<h3>デモ専用のストアページは作るべきですか？</h3>
+<p>必須ではありません。専用ページを作るとデモ自体のレビューを受けられますが、デモ専用の説明文・トレーラー・スクリーンショット5枚以上など用意するものが増えます。手が回らない場合は製品版ページのボタン表示だけでも始められます。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://partner.steamgames.com/doc/store/application/demos">Steamworks：デモ（公式ドキュメント）</a></li>
+<li><a href="https://partner.steamgames.com/doc/marketing/utm_analytics">Steamworks：UTMアナリティクス（公式ドキュメント）</a></li>
+</ul>
+<p>仕様は変更されることがあります。最新の内容は公式ページで確認してください。</p>
     <h2>あわせて探す</h2>
     <ul>
       <li>週間ランキング</li>
@@ -506,45 +279,61 @@ gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-streaming-gui
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-patch-notes', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-demo-wishlist-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>ゲーム開発を副業にする始め方｜本業と両立する進め方と収益の考え方</title>
-<link>https://indie-games-kakurega.pages.dev/articles/game-dev-side-job</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-dev-side-job</guid>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0900</pubDate>
+<title>Steam Deck Verifiedの取り方｜Valve互換性チェックの基準と申請の流れ</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-deck-verified-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-deck-verified-guide</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-side-job.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-side-job.jpg" alt="ゲーム開発を副業にする始め方｜本業と両立する進め方と収益の考え方" width="1200" height="630" /></p>
-<p>ゲーム開発を副業にする場合、結論はシンプルで、<strong>最初は「稼ぐ」より「小さな完成品を公開する」を目標にすること</strong>です。収益は作品が増えてから後についてくるもので、最初の1本で生活費をまかなう計画は現実的ではありません。この記事では、本業と両立する時間の作り方、完成させる進め方、収益の考え方、勤務先や税金の注意点を整理します。</p>
-<h2>まず確認すること：勤務先の副業規定</h2>
-<p>始める前に、勤務先の就業規則で副業が認められているかを確認してください。許可制の会社では申請が必要です。ゲーム開発は競合他社での労働とは性質が違いますが、会社の設備や情報を使わないこと、本業に支障を出さないことは前提になります。ここを曖昧にしたまま収益が出ると、後で困るのは自分です。</p>
-<h2>時間の作り方：週の合計を決める</h2>
-<p>副業のゲーム開発で挫折する一番の理由は、時間の見積もりが甘いことです。おすすめは、週に使える時間を先に決めて、その中で終わる規模にすることです。たとえば平日30分×4日＋休日2時間で週4時間。このペースなら、3か月で約50時間です。最初の作品は、その時間で完成する規模に切ります。</p>
-<ul>
-<li>平日は「30分で終わる作業」だけにします（バグ修正、小さな画面追加など）。</li>
-<li>休日に、まとまった作業（新しい仕組みの実装など）を置きます。</li>
-<li>進捗をSNSや開発記録に残すと、止まりにくくなります。</li>
-</ul>
-<p>規模の切り方はゲーム開発のスコープの決め方、続ける工夫は個人ゲーム開発のモチベーションの保ち方も参考にしてください。</p>
-<h2>収益の考え方：最初の1本は「実績」</h2>
-<p>個人開発ゲームの収益は、作品ごとに大きくばらつきます。平均や中央値の話はインディーゲームの平均売上にまとめていますが、大事なのは「当たるかどうかは出してみないと分からない」という前提で計画することです。</p>
-<ul>
-<li>1本目は、公開して感想をもらうことが目的。無料でも構いません。</li>
-<li>2本目以降で、有料販売や広告などの収益化を試します。</li>
-<li>作品が増えるほど、過去作も一緒に見つけてもらえるようになります。</li>
-</ul>
-<p>収益化の方法そのものはインディーゲームの収益化戦略にまとめています。副業として長く続けるなら、1本の売上より「毎年1本公開できる体制」の方が価値があります。</p>
-<h2>税金の注意点</h2>
-<p>副業の収入は、金額によって確定申告が必要になります。給与所得者で副業の所得が年間20万円を超える場合は、原則として確定申告が必要です。売上から経費を引いた「所得」で判断します。販売手数料や素材代などの経費は、領収書や明細を残しておきましょう。詳しくはインディーゲーム開発者の確定申告を確認してください。税金の扱いは人によって違うため、不安な場合は税理士や税務署に相談するのが確実です。</p>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-deck-verified-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-deck-verified-guide.jpg" alt="Steam Deck Verifiedの取り方｜Valve互換性チェックの基準と申請の流れ" width="1200" height="630" /></p>
+<p>Steam Deck Verifiedは、<strong>Valveの互換性チェックをすべて満たし、設定を変えなくても全機能にアクセスできるゲーム</strong>に付く印です。結論を先に書くと、個人開発で大事なのは「コントローラーだけで全操作できること」「小さい文字を9px未満にしないこと」「初期設定で800p・30fps出ること」の3点です。この記事では公式ドキュメントをもとに、基準と申請の流れを整理します。</p>
+<h2>早見表：4つの互換性バッジ</h2>
+<table class="rank-table"><tr><th>バッジ</th><th>意味</th></tr>
+<tr><td><strong>Verified</strong></td><td>互換性チェックをすべて満たす。設定作業なしで全機能にアクセスできる</td></tr>
+<tr><td><strong>Playable</strong></td><td>動作するが、利用者の手作業が必要な場合がある（コミュニティ設定の手動選択、画面キーボードの手動表示、ランチャーのタッチ操作など）</td></tr>
+<tr><td><strong>Unsupported</strong></td><td>Protonや特定ハードウェアとの互換性の問題で動作しない</td></tr>
+<tr><td><strong>Unknown</strong></td><td>互換性レビューが完了していない。動作情報がない</td></tr></table>
+<p>バッジはストアとライブラリで表示されます。結果はDeckやSteam Machineでゲームが利用できるかどうかには影響せず、表示のされ方に影響します。なおSteam DeckでVerifiedになったゲームは、Steam Machineでも必ずVerifiedになります。</p>
+<h2>Verifiedの基準（チェックリスト）</h2>
+<table class="rank-table"><tr><th>項目</th><th>基準</th></tr>
+<tr><td>コントローラー対応</td><td>Deck本体の操作系に対応し、初期の割り当てだけで全コンテンツにアクセスできる。コントローラー有効化のためにゲーム内設定の変更が必要であってはならない</td></tr>
+<tr><td>コントローラー図記号</td><td>画面の図記号が実際に使われている入力（Deck／Steam Controller／Xbox）に合うこと。使われていないマウス・キーボードの図記号を出さない。SteamInput APIの利用が強く推奨されている</td></tr>
+<tr><td>文字入力</td><td>名前入力など文字入力が必要な場面では、Steamworks APIで画面キーボードを開くか、コントローラーだけで入力できる仕組みを用意する</td></tr>
+<tr><td>性能（初期設定）</td><td>Steam Deckでは800pで30fps、Steam Machineでは1080pで30fpsの遊べるフレームレート</td></tr>
+<tr><td>互換性警告</td><td>OSやGPUが対応していないといった警告を利用者に出さない</td></tr>
+<tr><td>ランチャー</td><td>ランチャーがある場合、その画面もコントローラーで完全に操作できること</td></tr>
+<tr><td>解像度（Deckのみ）</td><td>Deck対応解像度で動作すること。1280x800（推奨）または1280x720</td></tr>
+<tr><td>文字の読みやすさ（Deckのみ）</td><td>1280x800で最小の文字の高さが9pxを下回らないこと（12pxが推奨）。画面から30cm離れて読めることが目安</td></tr>
+<tr><td>Proton</td><td>Linux版がないゲームはProton経由で動作する。Proton起因の重大な不具合や性能問題があるとUnsupportedになる</td></tr></table>
+<p>個人開発で外しやすいのは文字サイズと図記号です。PC向けUIをそのまま縮小すると9pxを割りやすく、キーボードのキー表示が残っていると図記号の条件で落ちます。設計段階で「Deckの画面で読めるか」を決めておくと後戻りが減ります。</p>
+<h2>申請から公開までの流れ</h2>
+<ol>
+<li><strong>通常のビルドレビューを先に完了する。</strong>互換性レビューのリクエストには、標準のビルドレビュー合格が必要です。</li>
+<li><strong>Steamworksからリクエストする。</strong>アプリのランディングページのTechnical Toolsにある「Steam Hardware Compatibility Review」リンクから申請します。ただしこのリンクは全パートナーに開かれているわけではなく、対象は順次拡大中です。Valve側が自動でキューに入れる場合もあります。</li>
+<li><strong>結果を受け取る。</strong>Valveは申請から1週間以内に結果を提供することを目指しています。結果はメールとSteamworksの詳細レポートで確認できます。</li>
+<li><strong>公開するか、直して再審査を受ける。</strong>結果を見て公開することも、新しいビルドを出して再レビューをリクエストすることもできます。何もしない場合、約1週間で結果が自動公開されます。</li>
+</ol>
+<p>未発売タイトルでも互換性レビューはリクエストできます。発売前にVerifiedを取っておくと、ストアページでDeck利用者に安心材料を示せます。対象は現時点ではゲームのみで、デモやDLC、ツール、サウンドトラックには原則として互換性レビューがありません。更新後に再審査を受けたい場合は、サポートチケットからリクエストできます。</p>
+<p>Steamへの出し方全体はSteam Directで個人開発ゲームを出す方法、Deckで遊べる作品の例はSteam Deck インディーゲームおすすめ5選もあわせて確認してください。</p>
 <h2>よくある質問</h2>
-<h3>副業のゲーム開発で、月にいくら稼げますか？</h3>
-<p>作品次第で、0円のこともあれば大きく売れることもあります。最初のうちは収益を当てにせず、完成と公開を積み重ねる計画が現実的です。</p>
-<h3>プログラミング未経験でも副業にできますか？</h3>
-<p>できますが、学習期間が上乗せされます。まずは無料のエンジンで小さなゲームを1本完成させることを目標にしてください。始め方は個人ゲーム開発の始め方にまとめています。</p>
-<h3>本業が忙しくて時間が取れません。どうすればいいですか？</h3>
-<p>規模を小さくするのが答えです。週4時間で3か月、約50時間で完成する作品に切れば、忙しくても前に進みます。</p>
+<h3>VerifiedとPlayableの違いは何ですか？</h3>
+<p>Verifiedは互換性チェックをすべて満たし、設定なしで全機能にアクセスできる状態です。Playableは動作しますが、コミュニティコントローラー設定の手動選択や画面キーボードの手動表示など、利用者の手作業が必要な場合があります。</p>
+<h3>PlayableやUnsupportedでもSteam Deckで売れますか？</h3>
+<p>売れます。互換性チェックの結果は、DeckやSteam Machineでゲームが利用できるかどうかには影響せず、表示のされ方に影響します。</p>
+<h3>発売前でも互換性チェックを受けられますか？</h3>
+<p>受けられます。未発売タイトルでも互換性レビューをリクエストできます。ただし通常のビルドレビューを先に完了している必要があります。</p>
+<h3>審査にはどれくらいかかりますか？</h3>
+<p>Valveは申請から1週間以内に結果を提供することを目指しています。結果が出てから約1週間、何もしないと結果は自動で公開されます。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://partner.steamgames.com/doc/steamhardware/compat">Steamworks：Steam DeckおよびSteam Machine互換性レビュー（公式ドキュメント）</a></li>
+<li><a href="https://www.steamdeck.com/en/verified">Steam Deck公式：Deck Verified</a></li>
+</ul>
+<p>基準は変更されることがあります。最新の内容は公式ページで確認してください。</p>
     <h2>あわせて探す</h2>
     <ul>
       <li>週間ランキング</li>
@@ -556,288 +345,897 @@ gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-patch-notes',
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-dev-side-job', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-deck-verified-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順</title>
-<link>https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/unityroom-publish-guide</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<title>オンラインゲームのサーバー費用の目安｜方式別のコストと抑え方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/online-game-server-cost-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/online-game-server-cost-guide</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/unityroom-publish-guide.jpg" alt="unityroomにゲームを投稿する方法｜WebGLビルドから公開までの手順" width="1200" height="630" /></p>
-<p>unityroomは、Unityで作ったブラウザゲームを無料で公開できる投稿サイトです。WebGLビルドを用意し、基本情報とWebGL設定を入力してアップロードすれば、審査なしでそのまま公開できます。1週間ゲームジャムの会場としても知られています。</p>
-<h2>投稿までの手順</h2>
-<h3>1. UnityでWebGLビルドを作る</h3><p>Build SettingsでプラットフォームをWebGL（新しいUnityではWeb）に切り替えます。WebGLモジュールが入っていない場合は、Unity Hubの「モジュールを加える」から追加してください。圧縮形式はGzipが無難です。</p>
-<h3>2. アカウントを作ってゲームを登録する</h3><p>unityroomでログインし、「ゲームを登録する」からタイトル、ゲームID、紹介文、想定プレイ時間を入力します。ゲームIDはURLになるため、短く分かりやすい文字列にしましょう。</p>
-<h3>3. WebGL設定を入力する</h3><p>Unityのバージョン、表示サイズ、操作方法を入力します。バージョンの選択を間違えると起動しないため、プロジェクトのバージョンと必ず一致させてください。表示サイズは960×540が標準です。</p>
-<h3>4. ビルドをアップロードする</h3><p>ビルドしたフォルダをアップロードし、「完了」表示を確認します。更新時は同じゲームIDへ再アップロードすれば上書きできます。</p>
-<h3>5. 公開設定を選ぶ</h3><p>一般公開にすると一覧と検索に出ます。試作段階や授業提出では、URLを知っている人だけが遊べる限定公開が向いています。</p>
-<h2>遊んでもらうための工夫</h2>
-<ul><li>タイトルと紹介文の1行目で「何をするゲームか」を伝える</li><li>想定プレイ時間を正直に書く。短いほど試してもらえる</li><li>1週間ゲームジャム等のイベントに参加すると、期間中に見てもらえる</li><li>公開後はXやDiscordでリンクを共有し、テストプレイ募集につなげる</li></ul>
-<p>他の公開先との比較は公開先の選び方、itch.io版はitch.ioで公開する方法をどうぞ。</p>
-<h2>よくある質問</h2><h3>unityroomへの投稿は無料ですか？</h3><p>無料です。WebGLビルドをアップロードすれば審査なしで公開できます。</p><h3>unityroomで公開したゲームはスマホで遊べますか？</h3><p>ブラウザで動くため開くことはできますが、操作は作品次第です。タッチ操作に対応しているか紹介文に書いておくと親切です。</p>
-    <h2>あわせて探す</h2>
-    <ul>
-      <li>スナホリ -砂浜の宝探し 放置ゲーム-</li>
-      <li>海を飛べ！『ドルフィンクルーズ！』</li>
-      <li>ドレインシューティング</li>
-      <li>週間ランキング</li>
-      <li>ゲームメディア</li>
-    </ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/unityroom-publish-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>2人で遊べる無料オンラインゲーム4選｜ブラウザで対戦できるクイズ・カード</title>
-<link>https://indie-games-kakurega.pages.dev/articles/two-player-online-browser-games</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/two-player-online-browser-games</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/two-player-online-browser-games.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/two-player-online-browser-games.jpg" alt="2人で遊べる無料オンラインゲーム4選｜ブラウザで対戦できるクイズ・カード" width="1200" height="630" /></p>
-<p>離れた相手と2人で対戦したい日に、ブラウザで開ける無料オンラインゲームを4本集めました。5問・各10秒の国クイズ対戦、隠れた言葉を当てる対戦、5枚デッキのカード対戦、大富豪など3種のトランプ対戦です。いずれも当サイト掲載作品で、紹介ページから作者のページへ進めます。</p>
-<h2>紹介する作品</h2>
-<h3>Smartest Country Game（国クイズ対戦）</h3><p>国旗・首都・一般教養・計算で競う1対1クイズです。5問・各10秒、ログイン不要でブラウザからすぐ対戦できます。短い勝負を何度も回したい日に向いています。</p>
-Smartest Country Game（国クイズ対戦）国旗・首都・一般教養・計算で競う1対1クイズ。5問・各10秒、ログイン不要でブラウザからすぐ対戦。クイズパズル対戦短編無料紹介ページを見る →
-<h3>あてマス！</h3><p>隠れた言葉を五十音表から1文字ずつ開けて当てる対戦ゲームです。22ジャンル・約18,000語で、CPUとも友達とも無料で遊べます。相手の開け方から言葉を推理する読み合いが核です。</p>
-あてマス！隠れた言葉を五十音表から1文字ずつ開けて当てる対戦ゲーム。22ジャンル・約18,000語、CPUとも友達とも無料で遊べる。言葉対戦ブラウザ無料無料紹介ページを見る →
-<h3>スピマテオンラインプラス</h3><p>たった5枚からデッキを組める、HPなしの対戦カードゲームです。ダメージを受けると手札を失う仕組みで、登録なしでNPCや他のプレイヤーとすぐ対戦できます。</p>
-スピマテオンラインプラスたった5枚からデッキを組める、HPなしの対戦カードゲーム。ダメージを受けると手札を失う。登録なしでNPCや他のプレイヤーとすぐに対戦できます。カードゲーム対戦TCGオンライン対戦無料紹介ページを見る →
-<h3>トランプバトルアリーナ</h3><p>大富豪・ブラックジャック・ババ抜き／ジジ抜きの3対戦が1つになったブラウザアリーナです。オンライン対戦に対応し、定番ルールでそのまま勝負できます。</p>
-トランプバトルアリーナ ― 革命都市のトランプ対戦 ―大富豪・ブラックジャック・ババ抜き／ジジ抜きの3対戦が1つになったブラウザアリーナ。オンライン対戦対応。カードゲームオンライン対戦ブラウザトランプ無料紹介ページを見る →
-<h2>よくある質問</h2>
-<h3>2人で無料でオンライン対戦できるブラウザゲームはありますか？</h3><p>はい。この記事の4本は当サイト掲載の無料作品で、紹介ページから作者のページへ進んで対戦できます。</p>
-<h3>登録なしですぐ対戦できるものはどれですか？</h3><p>Smartest Country Gameはログイン不要、スピマテオンラインプラスは登録なしで対戦できると公開情報にあります。</p>
-<h2>あわせて読みたい</h2><ul>
-<li>マルチプレイのインディーゲームおすすめ</li>
-<li>インディーカードゲームおすすめ</li>
-<li>スマホで遊べるブラウザゲーム</li>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/online-game-server-cost-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/online-game-server-cost-guide.jpg" alt="オンラインゲームのサーバー費用の目安｜方式別のコストと抑え方" width="1200" height="630" /></p>
+<p>オンラインゲームのサーバー費用は、<strong>方式の選び方で月0円から数万円以上まで変わります</strong>。結論を先に書くと、個人開発では「サーバーを持たない・小さく持つ」方式から始め、同時接続が増えてから常時稼働サーバーを検討する順序が安全です。この記事では方式別の費用の目安と、費用が膨らむ原因・抑え方を整理します。料金は変わるため、契約前に各公式ページで確認してください。</p>
+<h2>早見表：方式別の費用感</h2>
+<table class="rank-table"><tr><th>方式</th><th>仕組み</th><th>費用の目安</th><th>向いているゲーム</th></tr>
+<tr><td>P2P／ホスト方式</td><td>プレイヤー同士・ホスト端末が通信の中心</td><td>ほぼ0円（マッチング補助のみ）</td><td>少人数対戦・協力</td></tr>
+<tr><td>ルーム管理サーバー</td><td>部屋の作成・状態管理だけをサーバーが担う</td><td>無料枠〜月数百円程度から</td><td>ルームコード式対戦、ターン制</td></tr>
+<tr><td>マネージドサービス</td><td>対戦・ランキング等の基盤を借りる</td><td>同時接続数に応じた従量・月額</td><td>自前運用を避けたい場合</td></tr>
+<tr><td>常時稼働の専用サーバー</td><td>ゲームサーバーを24時間動かす</td><td>月数千円〜数万円以上</td><td>常時接続MMO、権威サーバー必須の対戦</td></tr></table>
+<h2>費用の内訳を知る</h2>
+<ul>
+<li><strong>コンピュート（処理）</strong>：リクエスト数、接続時間、CPU時間で課金されることが多い項目です。例えばCloudflare Durable Objectsは、無料プランで1日10万リクエスト等の枠があり、有料プランは月5ドルからで、枠を超えた分が従量課金になります（公式料金ページで確認してください）。</li>
+<li><strong>通信量（帯域）</strong>：送受信データ量。位置同期の頻度が高いほど増えます。</li>
+<li><strong>保存（ストレージ・DB）</strong>：セーブデータ、ランキング、ログ。ログを無制限に残すと静かに膨らみます。</li>
+<li><strong>固定費</strong>：ドメイン、証明書、監視、バックアップなど。</li>
 </ul>
-    <h2>あわせて探す</h2>
-    <ul>
-      <li>カードゲーム一覧</li>
-      <li>そこ、守ります？</li>
-      <li>そのカード、出します？</li>
-      <li>ミオの爆裂盤</li>
-      <li>週間ランキング</li>
-      <li>ゲームメディア</li>
-    </ul>]]></content:encoded>
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/two-player-online-browser-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-</item>
-<item>
-<title>1分で遊べる無料ブラウザゲーム5選｜暇つぶしにちょうどよい短時間ゲーム</title>
-<link>https://indie-games-kakurega.pages.dev/articles/one-minute-browser-games</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/one-minute-browser-games</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
-<dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/one-minute-browser-games.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/one-minute-browser-games.jpg" alt="1分で遊べる無料ブラウザゲーム5選｜暇つぶしにちょうどよい短時間ゲーム" width="1200" height="630" /></p>
-<p>待ち時間や休憩の1分に収まる、無料ブラウザゲームを5本集めました。プレゼントのリボンを結ぶ精密採点、6投で合体を目指す風船マージ、60秒仕事をかわす回避アクション、合図で押す反射神経、やめ時を決める短時間勝負です。いずれも当サイト掲載作品で、紹介ページから作者のページへ進めます。</p>
-<h2>紹介する作品</h2>
-<h3>プレゼントリボン結び</h3><p>リボンの両端を引いて点線の輪に合わせる精密採点ゲームです。1回1分、3箱1セットで、ぴったり合わせる気持ちよさを競います。</p>
-プレゼントリボン結びリボンの両端を引いて点線の輪に合わせる精密採点ゲーム。1回1分、3箱1セット。パズル無料スマホ対応日本語対応無料紹介ページを見る →
-<h3>Bopple Pop 6投チャレンジ</h3><p>ひもを引いて離すと風船が浮き上がり、同じ風船同士が合体するマージパズルです。6投で6回合体を目指す約1分のチャレンジで、無料で遊べます。</p>
-Bopple Pop 6投チャレンジひもを引いて離すと風船が浮き上がり、同じ風船同士が合体するマージパズル。6投で6回合体を目指す約1分のチャレンジ。無料で遊べます。パズルマージ風船スマホ対応無料紹介ページを見る →
-<h3>定時退社を目指せ！</h3><p>終業直前に降ってくる仕事を60秒かわして定時退社を目指す回避アクションです。1回でも当たると残業確定という分かりやすいルールです。</p>
-定時退社を目指せ！終業直前に降ってくる仕事を60秒かわして定時退社を目指す回避アクション。1回でも当たると残業確定。回避アクションブラウザ無料無料紹介ページを見る →
-<h3>待て！できるかな？</h3><p>「よし！」の合図でできるだけ早く押す反射神経ゲームです。全5ラウンドで、フライングは減点になります。</p>
-待て！できるかな？「よし！」の合図でできるだけ早く押す反射神経ゲーム。全5ラウンド、フライングは減点。反射神経犬ブラウザ無料無料紹介ページを見る →
-<h3>あと1回だけ。</h3><p>「あと1回だけ」を押すほど点は増えるが、BUSTすれば0点になる短時間ブラウザゲームです。どこでやめるかを決める駆け引きが核です。</p>
-あと1回だけ。「あと1回だけ」を押すほど点は増えるが、BUSTすれば0点。どこでやめるかを決める短時間ブラウザゲーム。スコアアタックブラウザ無料短時間無料紹介ページを見る →
+<h2>費用を抑える設計</h2>
+<ol>
+<li><strong>状態の正本を1か所に寄せる。</strong>ホスト端末かルーム単位の小さなサーバーに寄せ、周りは軽く保ちます。</li>
+<li><strong>常時接続を切る。</strong>対戦が終わったら接続を閉じ、放置接続で課金が続く設計を避けます。WebSocketの休止（ハイバネーション）対応も確認してください。</li>
+<li><strong>同期の頻度とデータ量を絞る。</strong>送るのは変化分だけにし、ランキング等の集計はバッチで作って読む形にします。</li>
+<li><strong>支出上限とアラートを設定する。</strong>急増時に青天井にならないよう、課金上限・通知を先に用意します。</li>
+<li><strong>不正・攻撃対策を入れる。</strong>認証なしで叩けるAPIは、費用攻撃の入口になります。</li>
+</ol>
+<h2>見積もる手順</h2>
+<ol>
+<li>想定する同時接続数と、1人あたりの1時間の通信回数を置く</li>
+<li>公式料金ページの単価で、無料枠・有料枠の境目を計算する</li>
+<li>「人気が出て10倍になった場合」の金額も出しておく</li>
+<li>売上の見込みと比べ、赤字が続く条件を先に決める</li>
+</ol>
+<p>ブラウザで遊べるオンライン対戦の例は2人で遊べる無料オンラインゲーム、公開先の選び方は個人開発ゲームの公開先の選び方も確認してください。</p>
 <h2>よくある質問</h2>
-<h3>1分で遊べる無料ブラウザゲームはありますか？</h3><p>はい。この記事の5本は1回が1分前後の無料ブラウザ作品で、紹介ページから作者のページへ進めます。</p>
-<h3>スマホの待ち時間に向いているものはどれですか？</h3><p>プレゼントリボン結びとBopple Popは約1分で1回が終わるため、短い待ち時間に収まります。</p>
-<h2>あわせて読みたい</h2><ul>
-<li>短時間で遊べるインディーゲームおすすめ</li>
-<li>無料ブラウザインディーゲームおすすめ</li>
-<li>スマホで遊べるブラウザゲーム</li>
+<h3>オンラインゲームのサーバー費用は月いくらくらいですか？</h3>
+<p>方式で大きく変わります。P2Pやホスト方式ならサーバー費用はほぼゼロ、ルーム管理だけの軽いサーバーなら無料枠〜月数百円、常時稼働の専用サーバーは月数千円〜数万円以上が目安です。公式料金ページで最新の単価を確認してください。</p>
+<h3>無料枠だけでオンライン対戦はできますか？</h3>
+<p>同時接続が少ないうちは可能です。ただし無料枠にはリクエスト数や稼働時間の上限があり、超えると止まるか課金が始まります。上限と課金開始の条件を先に確認してください。</p>
+<h3>費用が急に増えるのはどんなときですか？</h3>
+<p>同時接続の急増、常時接続を切らない設計、ログやデータ保存の肥大、攻撃・不正アクセスが主な原因です。課金上限（支出上限）の設定と、接続を切る設計で防げます。</p>
+<h3>サーバーを止めるとゲームはどうなりますか？</h3>
+<p>オンライン機能が使えなくなります。サービス終了の告知、オフラインでも遊べる部分の用意、データの扱いを、公開前から決めておくことが大事です。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://developers.cloudflare.com/durable-objects/platform/pricing">Cloudflare：Durable Objects 料金（公式ドキュメント）</a></li>
 </ul>
+<p>料金・無料枠は変更されることがあります。契約前に公式ページで最新の内容を確認してください。</p>
     <h2>あわせて探す</h2>
     <ul>
-      <li>「散歩に行くだけだから」人間水切り 3D（Shiba Skip 3D）</li>
-      <li>エッデ島災禍 Edde Blight</li>
-      <li>ランタン夜行 Lantern Yako</li>
       <li>週間ランキング</li>
       <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
     </ul>]]></content:encoded>
 <snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/one-minute-browser-games', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/online-game-server-cost-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点</title>
-<link>https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-tax-return</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<title>インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-tax-return.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-tax-return.jpg" alt="個人開発ゲームの収益と確定申告｜副業20万円ルールと住民税の注意点" width="1200" height="630" /></p>
-<p>会社員が個人開発ゲームで得た所得は、給与・退職所得以外の所得の合計が20万円を超えると、原則として所得税の確定申告が必要です。20万円以下でも住民税の申告は別に必要です。ここを混同するのが一番多い誤解です。</p>
-<h2>20万円ルールの正しい数え方</h2>
-<ul><li>20万円は売上ではなく、収入から経費を引いた「所得」で数える</li><li>ゲーム収益だけでなく、他の副業所得も合計する</li><li>医療費控除などで確定申告をする場合は、20万円以下の所得も申告書に含める</li><li>給与収入が2,000万円を超える場合など、例外もある</li></ul>
-<h2>住民税は20万円以下でも申告が必要</h2>
-<p>20万円ルールは所得税だけの話です。副業所得がある場合、所得税の確定申告をしない年でも、住んでいる市区町村へ住民税の申告が必要です。期限は原則3月15日です。</p>
-<h2>雑所得と事業所得の違い</h2>
-<p>個人開発の収益は、規模と継続性によって雑所得か事業所得かが分かれます。帳簿を付けていない場合は原則として雑所得と扱われます。事業所得になれば青色申告の控除など使える制度が増えますが、開業届や帳簿の保存が前提です。</p>
-<h2>経費にできるもの・記録の残し方</h2>
-<table><thead><tr><th>項目</th><th>例</th></tr></thead><tbody>
-<tr><td>手数料</td><td>Steam Direct登録料、ストア手数料</td></tr>
-<tr><td>素材・外注</td><td>有料素材、イラスト・音楽の依頼費</td></tr>
-<tr><td>ツール</td><td>エンジンやソフトの利用料</td></tr>
-<tr><td>通信・機材</td><td>開発に使った割合分のみ</td></tr>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization-cost.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization-cost.jpg" alt="インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例" width="1200" height="630" /></p>
+<p>ローカライズ費用は、<strong>原文の文字数 × 言語数 × 単価</strong>でほぼ決まります。結論を先に書くと、翻訳会社の公開料金では日本語→英語が<strong>1文字10円（税別）</strong>の例があり、20,000字のゲームなら英語化だけで約20万円です。この記事では公開料金をもとにした計算例と、見積もりで見落としやすい追加費用をまとめます。手順そのものは個人開発ゲームのローカライズ方法に分けています。</p>
+<h2>早見表：文字数別の費用目安（日本語→英語、1文字10円の例）</h2>
+<table class="rank-table"><tr><th>規模の目安</th><th>原文の文字数</th><th>英語1言語</th><th>3言語（英・中・韓の例）</th></tr>
+<tr><td>ストアページ</td><td>1,500字</td><td>15,000円</td><td>約48,000円</td></tr>
+<tr><td>パズル・カジュアル</td><td>5,000字</td><td>50,000円</td><td>約160,000円</td></tr>
+<tr><td>アクション・プラットフォーム</td><td>20,000字</td><td>200,000円</td><td>約640,000円</td></tr>
+<tr><td>アドベンチャー</td><td>50,000字</td><td>500,000円</td><td>約1,600,000円</td></tr></table>
+<p>上の表は、ゲーム翻訳を扱うArs Translationsの公開料金（日本語→英語10円／字、フランス語・スペイン語・イタリア語・ドイツ語・中国語・韓国語・ポルトガル語11円／字、税別）をもとにした計算です。3言語の列は「英語10円＋他2言語11円」で計算した概算で、複数言語同時発注の割引（同社では単価15%割引の記載あり）が適用されるかは見積もりで確認してください。最低料金は同社で9,000円（税別）と設定されています。これは1社の公開料金であり、相場の保証ではありません。</p>
+<h2>見積もりの手順</h2>
+<ol>
+<li><strong>原文を数える。</strong>UI、チュートリアル、アイテム・スキル説明、セリフ、実績、ストアページまで含めます。画像に埋め込んだ文字は別途書き起こしが必要です。</li>
+<li><strong>言語を絞る。</strong>費用は言語数に比例します。まず英語、次に反応のよい言語へ広げる順番が、個人開発では現実的です。</li>
+<li><strong>単価と最低料金を確認する。</strong>文字単価か単語単価か、最低料金、複数言語割引、納期による割増を聞きます。</li>
+<li><strong>追加費用を足す。</strong>下の項目を別枠で見積もります。</li>
+</ol>
+<h2>見落としやすい追加費用</h2>
+<ul>
+<li><strong>言語チェック（LQA）</strong>：翻訳文を実際の画面で確認する作業。ボタンからはみ出す、改行が崩れる、といった問題はここで見つかります。</li>
+<li><strong>フォント対応</strong>：中国語・韓国語などは対応フォントの組み込みとライセンス確認が必要です。</li>
+<li><strong>UIの作り直し</strong>：英語やドイツ語は日本語より長くなりやすく、表示枠の拡張作業が発生します。</li>
+<li><strong>ボイス</strong>：音声の再収録はテキスト翻訳とは別料金で、規模が大きく変わります。</li>
+<li><strong>発売後の更新</strong>：パッチノート1回1,000字なら約10,000円（上記の単価例）。更新頻度が高いゲームほど積み上がります。</li>
+</ul>
+<h2>Steamでの設定と優先順位</h2>
+<p>Steamでは、ストアページの翻訳とゲーム内テキストの対応言語を別々に設定でき、対応は「字幕」「インターフェース」「フルオーディオ」の区分で表示されます。予算が限られる場合は、まずストアページ（1,500字程度なら約15,000円／言語）から翻訳して海外の反応を見て、ウィッシュリストの伸びを見てからゲーム内テキストへ投資する順番も選べます。</p>
+<p>パブリッシャー契約では、ローカライズ費用が回収対象（売上から先に差し引かれる費用）に入ることがあります。その場合は自分で払わなくても、分配が始まる時期に影響します。詳しくはパブリッシャー契約の分配率にまとめています。</p>
+<h2>よくある質問</h2>
+<h3>ローカライズ費用は、まず何を数えれば見積もれますか？</h3>
+<p>原文の総文字数です。UI・チュートリアル・アイテム説明・セリフ・ストアページまで含めて数え、文字数×言語数×単価で概算できます。重複する定型文が多い場合は、実際の請求が下がることもあります。</p>
+<h3>ストアページだけ先に翻訳するのは有効ですか？</h3>
+<p>有効です。Steamではストアページの翻訳とゲーム内テキストの翻訳を別々に設定できます。まずストアページを翻訳して反応を見てから、ゲーム内テキストへ広げる順番も選べます。</p>
+<h3>機械翻訳やAI翻訳で費用はどこまで下がりますか？</h3>
+<p>下書きとしては使えますが、UIの文字数制限、変数（{name}など）の破壊、用語の統一は人が確認しないと崩れやすい部分です。費用を下げるなら、AI翻訳＋ネイティブチェックの組み合わせで見積もりを取る形が現実的です。</p>
+<h3>発売後のアップデート文も費用に入りますか？</h3>
+<p>入ります。パッチノートや追加シナリオの翻訳は都度発生し、最低料金が設定されている会社もあります。発売後も更新する前提なら、1回あたりの最低料金を確認しておきましょう。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://arstranslations.co.jp/en/price/game">Ars Translations：ゲーム翻訳・ローカライズ料金</a>（公開単価・最低料金・複数言語割引・ジャンル別見積もり例）</li>
+<li><a href="https://partner.steamgames.com/doc/store/localization">Steamworks：Localization and Languages</a>（ストアページとゲーム内テキストの別設定）</li>
+<li><a href="https://partner.steamgames.com/doc/store/localization/languages">Steamworks：Languages Supported on Steam</a></li>
+</ul>
+<p>料金は会社・言語・納期で変わります。発注前に必ず見積もりを取り、単価の対象範囲（校正込みか等）を確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-localization-cost', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>個人開発の法人化・開業届・副業の判断｜いつ会社にするか</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-incorporation-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-incorporation-guide</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-incorporation-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-incorporation-guide.jpg" alt="個人開発の法人化・開業届・副業の判断｜いつ会社にするか" width="1200" height="630" /></p>
+<p>個人開発の法人化は、<strong>売上が伸びたから自動的に得になるものではなく、利益の水準・社会保険料・事務負担を合わせて比べる判断</strong>です。結論を先に書くと、まずは開業届と青色申告で個人事業として整え、利益が安定して大きくなってから法人化を検討する順序が安全です。この記事では、副業・開業届・法人化の判断材料を公的機関の情報をもとに整理します。税金の個別判断は税理士等の専門家に確認してください。</p>
+<h2>早見表：3つの段階</h2>
+<table class="rank-table"><tr><th>段階</th><th>向いている状態</th><th>主な手続き・負担</th></tr>
+<tr><td>副業（雑所得・事業所得）</td><td>収入が小さい・不定期</td><td>確定申告。勤務先の副業規定を確認</td></tr>
+<tr><td>個人事業（開業届＋青色申告）</td><td>継続的に収入がある</td><td>開業届、青色申告承認申請。帳簿付けが必要</td></tr>
+<tr><td>法人（合同会社・株式会社）</td><td>利益が安定して大きい、取引・採用の必要がある</td><td>設立費用、決算・法人申告、社会保険、均等割</td></tr></table>
+<h2>開業届と青色申告</h2>
+<p>国税庁の案内では、新たに事業を始めた場合は「個人事業の開業・廃業等届出書」を提出します。2026年1月1日以後に始めた事業では、期限は<strong>事業を始めた年分の確定申告期限まで</strong>です（それ以前の開業は開始日から1か月以内でした）。</p>
+<p>青色申告にしたい場合は「所得税の青色申告承認申請書」が別途必要で、期限は原則<strong>青色申告したい年の3月15日まで</strong>、その年の1月16日以後に開業した場合は<strong>開業日から2か月以内</strong>です。開業届より青色の期限が先に来ることがあるため、一緒に出すと漏れません。青色申告には特別控除などの特典がありますが、帳簿付けが前提です。</p>
+<p>副業収入の確定申告の基本は個人開発ゲームの収益と確定申告も確認してください。</p>
+<h2>法人化で変わること</h2>
+<ul>
+<li><strong>税率の形が変わります。</strong>個人の所得税は所得が増えるほど税率が上がる累進課税（5〜45％）で、住民税等も加わります。法人税は中小法人で所得800万円以下の部分が15％、超える部分が23.2％とほぼ一定です。利益が大きいほど法人側が有利になりやすい一方、役員報酬には社会保険料がかかります。</li>
+<li><strong>赤字でもかかる費用があります。</strong>法人住民税の均等割は利益に関係なくかかり、資本金1,000万円以下・従業員50人以下の会社で最低年7万円程度です。</li>
+<li><strong>社会保険への加入が義務になります。</strong>社長1人でも健康保険・厚生年金に加入し、保険料は会社と本人で負担します。</li>
+<li><strong>事務負担が増えます。</strong>決算・法人税申告・源泉徴収など、個人事業より手続きが増え、税理士報酬などの維持費も見込む必要があります。</li>
+<li><strong>信用と分離のメリットがあります。</strong>取引先との契約、資金調達、事業と家計の分離、有限責任など、税金以外の理由で法人化するケースもあります。</li>
+</ul>
+<h2>判断の進め方</h2>
+<ol>
+<li>直近1〜2年の利益（売上ではなく経費を引いた額）を出す</li>
+<li>個人のままの場合の税金＋国民健康保険料等と、法人の場合の法人税等＋社会保険料＋均等割＋維持費を比べる</li>
+<li>利益を会社に残せるか（生活費で全部使うなら効果は小さい）を確認する</li>
+<li>取引先・プラットフォームの契約条件や、勤務先の副業規定を確認する</li>
+<li>迷う場合は、法人化のシミュレーションを税理士に依頼する</li>
+</ol>
+<h2>よくある質問</h2>
+<h3>副業でゲーム収入がある場合、開業届は必要ですか？</h3>
+<p>継続的に事業として行うなら、会社員でも開業届の対象になります。単発の雑所得とは扱いが違うため、収入の継続性で判断し、迷う場合は税務署や税理士に確認してください。勤務先の副業規定の確認も必要です。</p>
+<h3>開業届の提出期限はいつですか？</h3>
+<p>2026年1月1日以後に事業を始めた場合は、事業を始めた年分の確定申告期限までです。青色申告にしたい場合は申請期限が別にあり、原則その年の3月15日まで、1月16日以後に開業した場合は開業日から2か月以内です。</p>
+<h3>法人化すると税金は必ず安くなりますか？</h3>
+<p>必ずではありません。法人は赤字でも法人住民税の均等割（小さな会社で最低年7万円程度）がかかり、社会保険料や決算・申告の事務負担も増えます。利益の水準と社会保険料込みで比べる必要があります。</p>
+<h3>合同会社と株式会社はどちらがよいですか？</h3>
+<p>設立費用を抑えやすいのは合同会社、信用や資金調達で有利なのは株式会社です。1人で始める個人開発では合同会社から始める例が多いですが、取引先の条件も含めて判断してください。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2090.htm">国税庁：No.2090 新たに事業を始めたときの届出など</a></li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1350.htm">国税庁：No.1350 事業所得の課税のしくみ</a></li>
+</ul>
+<p>制度は改正されることがあります。最新の内容は公式ページで確認し、個別の判断は専門家に相談してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-incorporation-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>個人開発ゲームの助成金・補助金ガイド｜文化庁500万円と持続化補助金50万円の使い分け</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-grants-subsidies-japan</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-grants-subsidies-japan</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-grants-subsidies-japan.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-grants-subsidies-japan.jpg" alt="個人開発ゲームの助成金・補助金ガイド｜文化庁500万円と持続化補助金50万円の使い分け" width="1200" height="630" /></p>
+<p>個人開発ゲームでも使える公的支援はあります。結論を先に書くと、<strong>新しい作品の企画・制作を支えるなら文化庁メディア芸術クリエイター育成支援事業（創作支援は上限500万円、発表支援は上限100万円）、販路開拓や広報など「売るための費用」なら小規模事業者持続化補助金（通常枠は上限50万円、補助率2/3）</strong>が代表的な候補です。どちらも申請すれば必ずもらえるものではなく、対象条件と募集時期があります。この記事では公式情報をもとに、金額・対象・使い分けを整理します。</p>
+<h2>早見表：2つの制度の違い</h2>
+<table class="rank-table"><tr><th>項目</th><th>文化庁メディア芸術クリエイター育成支援事業</th><th>小規模事業者持続化補助金（通常枠）</th></tr>
+<tr><td>目的</td><td>メディア芸術（ゲームを含む）の新しい作品創作・発表の育成支援</td><td>小規模事業者の販路開拓・業務効率化</td></tr>
+<tr><td>上限額</td><td>創作支援500万円／発表支援100万円（いずれも税込）</td><td>50万円（特例の上乗せで最大250万円）</td></tr>
+<tr><td>対象</td><td>創作支援：5年以上の活動歴、または国内外の受賞歴がある概ね40代までの個人・団体。発表支援：3年以上の活動歴がある概ね40代までの個人・団体</td><td>小規模事業者等（業種ごとの従業員数基準あり。商業・サービス業は5人以下など）。個人事業主も対象</td></tr>
+<tr><td>お金以外の支援</td><td>アドバイザーの助言、技術提供、クリエイター交流、成果発表の機会</td><td>商工会・商工会議所の伴走支援（事業支援計画書の発行が必要）</td></tr>
+<tr><td>向いている支出</td><td>新作の企画・制作、完成度の高い作品の国内外での発表</td><td>広報、ウェブサイト制作、展示会出展など販路開拓の費用</td></tr></table>
+<p>金額だけ見ると文化庁の方が大きいですが、対象は「作品の企画」です。逆に持続化補助金は金額が小さい代わりに、売るための実務費用に使いやすい制度です。</p>
+<h2>文化庁メディア芸術クリエイター育成支援事業</h2>
+<p>文化庁の事業で、対象分野はメディアアート、ゲーム、アニメーション、マンガなどです。「メディア芸術」という名前でも、ゲームははっきり対象に含まれています。プログラムは2つあります。</p>
+<ul>
+<li><strong>国内クリエイター創作支援プログラム：</strong>新しい作品創作の企画が対象。支援上限額は500万円（税込）。5年以上の活動歴、または国内外で顕彰等の受賞歴がある概ね40代までのクリエイターが対象です。</li>
+<li><strong>国内クリエイター発表支援プログラム：</strong>作品発表の企画が対象で、発表場所は国内外を問いません。支援上限額は100万円（税込）。3年以上の活動歴がある概ね40代までのクリエイターが対象です。</li>
+</ul>
+<p>どちらも、支援金だけでなくアドバイザーによる助言やクリエイター同士の交流、成果発表の機会がセットになっています。支援額は企画内容に基づいて決まり、上限を超えた分は自己負担です。募集時期は年度で変わり、2026年度は5月13日から6月2日18時まででした。応募を考えるなら、春先に公式サイトを確認する習慣をつけておくと見逃しにくくなります。</p>
+<p>注意したいのは活動歴の条件です。創作支援は5年以上（または受賞歴）、発表支援は3年以上が目安のため、開発を始めたばかりの人はまず作品を発表して実績を積む段階になります。</p>
+<h2>小規模事業者持続化補助金</h2>
+<p>中小企業庁の制度で、小規模事業者が商工会・商工会議所の支援を受けながら経営計画を作り、販路開拓に取り組む費用の一部を補助します。通常枠の補助上限は50万円、補助率は原則2/3です。つまり上限50万円を受け取るには、75万円の対象経費が必要で、残りは自己負担になります。</p>
+<p>条件を満たすと上乗せもあります。インボイス特例で50万円、賃金引上げ特例で150万円が上乗せされ、両方併用で最大250万円です。ただし特例にはそれぞれ要件があるため、通常枠50万円を基本に考えるのが安全です。第20回公募では、ウェブサイト関連費と広報費にそれぞれ30万円の上限が設けられました。</p>
+<p>申請には経営計画と補助事業計画の作成、商工会・商工会議所による事業支援計画書（様式4）の発行、電子申請に必要なGビズIDの準備などが必要です。第20回（通常枠）の申請締切は2026年12月15日で、採択発表は2027年3月頃の予定とされています。次回の日程は公式サイトで確認してください。</p>
+<h2>申請前に確認したい3つの落とし穴</h2>
+<ol>
+<li><strong>採択＝即入金ではない。</strong>持続化補助金は採択後に交付決定、事業実施、実績報告、補助金請求という流れがあります。交付決定前に発注した費用が対象外になる場合があるため、公募要領の条件を先に確認してください。</li>
+<li><strong>対象経費かどうか。</strong>「ゲーム開発の費用なら何でも対象」ではありません。制度ごとに認められる経費の範囲が決まっています。使いたい支出が対象に当てはまるかを、申請前に窓口へ相談するのが確実です。</li>
+<li><strong>締切から逆算する。</strong>文化庁は募集期間が約3週間、持続化補助金は計画書作成と商工会・商工会議所への相談が必要です。募集開始を見てから書き始めると間に合わないことがあるため、企画書や経営計画のたたき台を先に用意しておきましょう。</li>
+</ol>
+<p>公的支援だけに頼る必要はありません。資金調達の選択肢全体はインディーゲームのクラウドファンディング比較、開発にかかる費用の目安は個人開発ゲームにかかる費用もあわせて確認してください。補助金を受けた後の税金の扱いは個人開発ゲームの収益と確定申告にまとめています。</p>
+<h2>よくある質問</h2>
+<h3>個人開発でも助成金・補助金に応募できますか？</h3>
+<p>できます。文化庁の創作支援・発表支援は個人または団体が対象で、ゲームも対象分野に含まれます。持続化補助金は小規模事業者等が対象で、個人事業主も含まれます。ただし活動歴や事業者要件など、それぞれ条件があります。</p>
+<h3>文化庁の支援と持続化補助金はどう使い分けますか？</h3>
+<p>新しい作品の企画・制作そのものへの支援なら文化庁、販路開拓や広報など事業として売るための費用なら持続化補助金が候補です。目的が違うため、自分の支出がどちらに当てはまるかで選びます。</p>
+<h3>採択されたらすぐお金がもらえますか？</h3>
+<p>いいえ。持続化補助金は採択後に交付決定、事業実施、実績報告、請求という手続きがあります。文化庁の支援も企画内容に基づいて支援額が決まり、超過分は自己負担です。交付決定前の発注など、公募要領の条件を必ず確認してください。</p>
+<h3>募集はいつですか？</h3>
+<p>年度ごとに変わります。文化庁は2026年度が5月13日から6月2日まで、持続化補助金（通常枠）第20回は2026年12月15日締切でした。次回日程は公式サイトで確認し、締切から逆算して準備してください。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94205301_01.pdf">文化庁：メディア芸術クリエイター育成支援事業の企画募集（公式発表資料）</a></li>
+<li><a href="https://mirasapo-plus.go.jp/infomation/8562/">経済産業省 中小企業庁ミラサポplus：小規模事業者持続化補助金とは</a></li>
+<li><a href="https://j-net21.smrj.go.jp/publicsupport/2018111504.html">J-Net21（中小機構）：小規模事業者持続化補助金</a></li>
+</ul>
+<p>金額・対象・募集時期は年度や公募回で変更されることがあります。申請前に最新の公募要領を公式ページで確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-grants-subsidies-japan', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>ゲームタイトルの商標登録｜J-PlatPatでの調べ方と1区分44,900円の費用</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-title-trademark-japan</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-title-trademark-japan</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-title-trademark-japan.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-title-trademark-japan.jpg" alt="ゲームタイトルの商標登録｜J-PlatPatでの調べ方と1区分44,900円の費用" width="1200" height="630" /></p>
+<p>ゲームタイトルは、ロゴやストアページを作り込む前に商標を調べておくと、後からの改名を避けやすくなります。結論を先に書くと、<strong>先行商標の調査はJ-PlatPat（特許情報プラットフォーム）で無料ででき、登録まで進む場合の特許庁費用は1区分で44,900円（出願料12,000円＋登録料32,900円）、商標権の存続期間は設定登録から10年</strong>です。この記事では調べ方と費用を公式情報をもとに整理します。なお、名前を使ってよいかどうかの最終判断はこの記事では行いません。迷う場合は知財総合支援窓口や弁理士に相談してください。</p>
+<h2>早見表：費用と期間</h2>
+<table class="rank-table"><tr><th>項目</th><th>金額・期間（特許庁料金）</th></tr>
+<tr><td>先行商標の調査（J-PlatPat）</td><td>無料</td></tr>
+<tr><td>出願料</td><td>3,400円＋区分数×8,600円（1区分なら12,000円、2区分なら20,600円）</td></tr>
+<tr><td>登録料（10年分一括）</td><td>区分数×32,900円（1区分なら32,900円）</td></tr>
+<tr><td>合計の目安</td><td>1区分44,900円／2区分86,400円（弁理士費用は別）</td></tr>
+<tr><td>登録料の分割納付</td><td>前期・後期それぞれ区分数×17,200円</td></tr>
+<tr><td>存続期間</td><td>設定登録の日から10年（商標法第19条）</td></tr>
+<tr><td>更新登録料（10年分一括）</td><td>区分数×43,600円</td></tr></table>
+<p>料金はINPITが公開している産業財産権関係料金一覧（令和7年4月1日現在）に基づきます。手続き前に特許庁の最新の料金一覧で確認してください。</p>
+<h2>ゲームに関わる区分は第9類と第41類が候補</h2>
+<p>商標は、使う商品・役務を指定して出願します。区分は第1類から第45類まであり、ゲームでは一般に次の2つが候補になります。</p>
+<ul>
+<li><strong>第9類：</strong>ダウンロードできるゲームソフト、記録されたゲームソフトなど、商品としてのゲーム。</li>
+<li><strong>第41類：</strong>ネットワーク上で提供されるオンラインゲームのサービスなど、役務としてのゲーム提供。</li>
+</ul>
+<p>ダウンロード販売が中心なら第9類、オンラインで遊ばせるサービスが中心なら第41類、両方なら2区分という考え方です。ただしグッズや書籍など別の展開を考えている場合は区分が増えることもあります。自分のゲームにどの区分と指定商品・役務が必要かは、J-PlatPatの「商品・役務名検索」で調べたり、相談窓口で確認したりしてください。</p>
+<h2>J-PlatPatでの調べ方</h2>
+<ol>
+<li><strong>商標検索を開く。</strong>J-PlatPatのメニューから「商標」→「商標検索」を選び、検索対象は「出願・登録情報」にします。</li>
+<li><strong>文字で検索する。</strong>検索項目「商標（検索用）」にタイトル名を入力します。完全一致検索のため、表記ゆれ（カタカナ・英字・スペースの有無など）でも検索し直してください。</li>
+<li><strong>読み（称呼）で検索する。</strong>称呼の単純文字列検索や類似検索を使うと、表記が違っても読みが同じ・似ている商標を見つけやすくなります。</li>
+<li><strong>区分で絞る。</strong>第9類・第41類など、関係する区分や類似群コードで絞り込み、ゲームと関係ない分野の同名商標と切り分けます。</li>
+<li><strong>結果を記録する。</strong>似た商標があれば、権利者、指定商品・役務、出願日、登録状況を控えておきます。判断に迷う材料になります。</li>
+</ol>
+<p>調べるタイミングは、名前を決めて絵やストアページを作り込む前が向いています。発売直前に同名の先行商標が見つかると、改名と素材の作り直しで時間も費用もかかります。</p>
+<h2>登録を検討する前に知っておきたいこと</h2>
+<ul>
+<li><strong>内容を表すだけの名前は登録が難しい場合があります。</strong>ゲームの内容をそのまま表す語だけのタイトルは、商標として認められない可能性があります。</li>
+<li><strong>Steamに同名ゲームがあることと、商標侵害かどうかは別問題です。</strong>ストアの同名検索は参考になりますが、権利関係の判断にはなりません。</li>
+<li><strong>日本の登録は日本国内のみです。</strong>海外販売を考える場合は、国・地域ごとの取得を別途検討する必要があります。</li>
+<li><strong>出願すれば必ず登録されるわけではありません。</strong>審査があり、同一・類似の先行商標があると登録にならないことがあります。</li>
+</ul>
+<p>販売まわりの法務はゲーム販売の特定商取引法表記、費用全体の目安は個人開発ゲームにかかる費用もあわせて確認してください。</p>
+<h2>よくある質問</h2>
+<h3>J-PlatPatで見つからなければ、そのタイトルを使って安全ですか？</h3>
+<p>安全とは言い切れません。検索条件の漏れ、読みが似た商標、未登録でも使われている名前など、検索だけで判断できない要素があります。似た名前が見つかった場合や判断に迷う場合は、知財総合支援窓口や弁理士に相談してください。</p>
+<h3>商標登録は自分で出願できますか？</h3>
+<p>手続き自体は自分でも可能です。ただし区分や指定商品・役務の選び方で保護範囲が変わるため、迷う場合は公的な相談窓口や弁理士への相談が安全です。</p>
+<h3>商標権は何年続きますか？</h3>
+<p>設定登録の日から10年です。更新登録を申請すれば10年ごとに延長でき、更新料は1区分43,600円（10年分一括）です。</p>
+<h3>日本の商標登録で海外でも守れますか？</h3>
+<p>日本の商標権が及ぶのは日本国内です。海外で販売する場合は、国・地域ごとの権利取得を別途検討する必要があります。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://www.j-platpat.inpit.go.jp/help/ja/t01/t0101.html">J-PlatPat（INPIT）：商標検索のヘルプ</a></li>
+<li><a href="https://www.j-platpat.inpit.go.jp/manual/ja/topics/tm_key.html">J-PlatPat（INPIT）：キーワードで商標を検索する</a></li>
+<li><a href="https://chizai-portal.inpit.go.jp/madoguchi/nara/files/docs/industrial_pcharge%202504.pdf">INPIT：産業財産権関係料金一覧（令和7年4月1日現在）</a></li>
+<li><a href="https://www.jpo.go.jp/system/process/tesuryo/hyou.html">特許庁：産業財産権関係料金一覧</a></li>
+</ul>
+<p>料金や制度は変更されることがあります。手続き前に公式ページで最新の内容を確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-title-trademark-japan', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>ゲームパブリッシャー契約の分配率｜50/50でも手取りが変わる回収条項</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-publisher-contract-revenue-split</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-publisher-contract-revenue-split</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-publisher-contract-revenue-split.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-publisher-contract-revenue-split.jpg" alt="ゲームパブリッシャー契約の分配率｜50/50でも手取りが変わる回収条項" width="1200" height="630" /></p>
+<p>パブリッシャー契約で一番目立つ数字は分配率ですが、<strong>手取りを決めるのは「回収（リクープ）」の条件</strong>です。同じ50/50契約でも、回収の差し引き方次第で、開発者に入る金額は0円から300万円まで変わります。この記事では契約調査のデータと計算例で、確認すべきポイントをまとめます。パブリッシャーの探し方や一覧はインディーゲームのパブリッシャーとは？に分けています。</p>
+<h2>早見表：調査データで見る分配率の目安</h2>
+<table class="rank-table"><tr><th>契約の形</th><th>開発者側の分配（平均）</th><th>開発者側の分配（中央値）</th></tr>
+<tr><td>開発資金の前払いあり</td><td>58.2%</td><td>50%</td></tr>
+<tr><td>前払いなし（宣伝・販売支援中心）</td><td>67.9%</td><td>70%</td></tr>
+<tr><td>コンソール向け契約</td><td>63.1%</td><td>60%</td></tr></table>
+<p>ゲーム法務事務所Voyer Lawが2017〜2025年に締結された100件超の契約を分析した調査（GameDev Reports経由で公表）による数字です。前払いがある契約では分配率の幅が2.5%〜90%と非常に大きく、平均だけでは自分の契約の良し悪しは判断できません。資金を多く出す契約ほど開発者側の分配が下がる、という傾向だけ押さえてください。</p>
+<h2>分配の前に引かれるもの</h2>
+<ul>
+<li><strong>ストアの取り分</strong>：分配は通常、ストア手数料を引いた後の純売上にかかります。Steamは通常30%（売上が大きい作品では段階的に下がります）。50/50契約なら、開発者の取り分は売上全体の約35%が上限の計算です。</li>
+<li><strong>返金・税金など</strong>：純売上の定義に何が含まれるかで、分配の母数が変わります。</li>
+<li><strong>回収対象の費用</strong>：前払い金のほか、宣伝費、ローカライズ、移植、QAなどが回収対象に入ることがあります。上限が書かれていない費用は要注意です。</li>
+</ul>
+<p>実例として、契約書を公開しているRaw Furyでは、開発資金に15%を上乗せした額と、外部の宣伝・サービス費用を売上から100%回収し終えてから、純売上を50/50で分ける形が示されています。</p>
+<h2>計算例：同じ50/50でも手取りはここまで変わる</h2>
+<p>前払い金300万円、分配50/50、ストア手数料を引いた後の純売上が600万円だった場合の、開発者に入る金額（前払い金そのものは除く）です。</p>
+<table class="rank-table"><tr><th>回収の差し引き方</th><th>開発者に入る金額</th><th>仕組み</th></tr>
+<tr><td>パブリッシャー側の取り分から回収</td><td>300万円</td><td>初日から50%を受け取り、回収は相手の取り分の中で行う</td></tr>
+<tr><td>売上全体から回収してから分配</td><td>150万円</td><td>最初の300万円は全額回収、残り300万円を半分ずつ</td></tr>
+<tr><td>開発者側の取り分からだけ回収</td><td>0円</td><td>開発者の取り分300万円が全額回収に回り、相手は自分の300万円も保持</td></tr></table>
+<p>調査では、前払い金が売上分配から回収される契約が93.9%、回収が終わるまで開発者への支払いが始まらない契約が48.4%とされています。「分配率50%」という一文だけでは、最初の支払いがいつになるか分かりません。</p>
+<h2>契約前に確認する6項目</h2>
+<ol>
+<li><strong>純売上の定義</strong>：何を引いた後の金額に分配率がかかるか。</li>
+<li><strong>回収対象と上限</strong>：宣伝費・ローカライズ・移植・QAの上限額と、上乗せ（マークアップ）の有無。</li>
+<li><strong>回収の差し引き方</strong>：売上全体からか、どちらの取り分からか。</li>
+<li><strong>契約期間と終了条件</strong>：自動更新の有無、権利が戻る条件。</li>
+<li><strong>IPと続編の権利</strong>：調査では前払いあり契約の96.4%で開発者がIPを保持していましたが、続編の権利条項がある契約も63.5%ありました。</li>
+<li><strong>報告と監査</strong>：売上・費用・回収残高の報告頻度と、帳簿を確認できる権利。</li>
+</ol>
+<p>提示された条件は、売上見込みを「想定・半分・4分の1」の3パターンで計算し直すと、分配率の見た目に惑わされずに比較できます。本記事は一般的な情報であり、法的な助言ではありません。署名前にゲーム契約に詳しい弁護士の確認を受けることをおすすめします。</p>
+<h2>よくある質問</h2>
+<h3>パブリッシャー契約の分配率は、だいたい何割が普通ですか？</h3>
+<p>契約100件超の調査では、開発資金の前払いがある契約で開発者側の分配は中央値50%、前払いがない契約では中央値70%でした。ただし幅が非常に大きいため、分配率だけでなく回収の条件とセットで見る必要があります。</p>
+<h3>分配率は、Steamの手数料を引く前と後、どちらにかかりますか？</h3>
+<p>一般的には、ストアの取り分を引いた後の金額（純売上）にかかります。Steamでは通常、売上の30%がValveの取り分になるため、50/50契約でも開発者の取り分は売上全体の約35%から始まる計算になります。</p>
+<h3>前払い金は、売れなかったら返さないといけませんか？</h3>
+<p>多くの契約では、前払い金は売上からの回収で精算され、売上が足りなければ返済義務までは負わない形が一般的です。ただし契約によって異なるため、回収できない場合の扱いを必ず条文で確認してください。</p>
+<h3>契約前に、最低限どこを確認すればいいですか？</h3>
+<p>純売上の定義、回収対象の費用と上限、回収の差し引き方、契約期間、IPと続編の権利、売上報告と監査の権利の6点です。可能であれば、ゲーム契約に詳しい弁護士に確認してもらうのが安全です。</p>
+<h2>出典（公式・調査ページ）</h2>
+<ul>
+<li><a href="https://rawfury.com/developer-resources/">Raw Fury：Developer Resources</a>（公開されているパブリッシャー契約書）</li>
+<li><a href="https://manalens.dev/blog/game-publisher-revenue-share">Voyer Lawによる100件超の契約分析の紹介</a>（二次情報。分配率・回収の統計）</li>
+<li><a href="https://www.gamedeveloper.com/business/what-makes-for-a-good-game-publishing-contract-2">Game Developer：公開契約書の分析記事</a>（Raw Furyの回収条件の解説）</li>
+</ul>
+<p>契約条件は案件ごとに異なります。数字は調査時点のものであり、自分の契約の条文が優先されます。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-publisher-contract-revenue-split', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>フリー素材の商用利用とクレジット表記｜CC0・CC BY・NCの見分け方</title>
+<link>https://indie-games-kakurega.pages.dev/articles/free-asset-commercial-use-credit</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/free-asset-commercial-use-credit</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/free-asset-commercial-use-credit.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/free-asset-commercial-use-credit.jpg" alt="フリー素材の商用利用とクレジット表記｜CC0・CC BY・NCの見分け方" width="1200" height="630" /></p>
+<p>「フリー素材」と書いてあっても、<strong>有料ゲーム・広告付きゲームでそのまま使えるとは限りません</strong>。判断は素材の見た目ではなく、ライセンス名で決まります。結論を先に書くと、商用ゲームで迷わず使えるのは<strong>CC0とCC BY</strong>で、<strong>NC（非営利）が付いた素材は有料・収益化作品では避ける</strong>のが基本です。この記事では見分け方と、クレジット表記の書き方をまとめます。素材サイトそのもののおすすめはゲーム開発のフリー素材おすすめに分けています。</p>
+<h2>早見表：ライセンス別の商用利用とクレジット</h2>
+<table class="rank-table"><tr><th>ライセンス</th><th>商用利用</th><th>クレジット</th><th>注意点</th></tr>
+<tr><td>CC0</td><td>可</td><td>法的な条件ではない（推奨）</td><td>商標・肖像など著作権以外の権利は別</td></tr>
+<tr><td>CC BY</td><td>可</td><td>必須</td><td>改変したらその旨を表示</td></tr>
+<tr><td>CC BY-SA</td><td>可</td><td>必須</td><td>改変物は同じライセンスで公開する条件が付く</td></tr>
+<tr><td>CC BY-ND</td><td>可</td><td>必須</td><td>改変した物の公開は不可（色替え・切り抜き等に注意）</td></tr>
+<tr><td>CC BY-NC など NC付き</td><td>不可（別途許可が必要）</td><td>必須</td><td>無料ゲームでも広告・課金があると商用とみなされ得る</td></tr>
+<tr><td>サイト独自の規約</td><td>規約次第</td><td>規約次第</td><td>「商用可」でも再配布・単体販売・NFT等が禁止されることが多い</td></tr></table>
+<p>CCライセンスは、表示（BY）・非営利（NC）・改変禁止（ND）・継承（SA）の組み合わせです。NCが付いていれば商用利用は許諾されず、SAが付いていれば改変物の公開条件が付きます。NDは、素材を加工して使うゲーム開発とは相性が悪い組み合わせです。</p>
+<h2>「無料ゲーム」でも商用になる場合</h2>
+<ul>
+<li><strong>有料販売</strong>：Steam・itch.io・アプリストアでの有料販売は商用利用です。</li>
+<li><strong>広告・課金</strong>：本体無料でも広告収益やアイテム課金があれば、商用と判断される余地があります。</li>
+<li><strong>クラウドファンディングの返礼</strong>：支援者向け配布も金銭が動くため、NC素材は避けてください。</li>
+<li><strong>宣伝素材への使用</strong>：ゲーム本体で許可されていても、広告バナーやグッズへの使用が別条件のことがあります。</li>
+</ul>
+<p>迷ったら「将来有料化・収益化する可能性があるか」で判断し、可能性があるならNC素材は最初から使わないのが、差し替えコストを避ける一番の方法です。</p>
+<h2>クレジット表記の書き方（TASL）</h2>
+<p>Creative Commonsは、クレジットに<strong>作品名（Title）・作者（Author）・出典（Source）・ライセンス（License）</strong>の4点を入れることを推奨しています。ゲームのクレジット欄では、次の形で十分です。</p>
+<ul>
+<li>「BGM：『〇〇〇〇』 作曲：△△△△（出典URL）／ CC BY 4.0」</li>
+<li>「効果音：効果音ラボ（https://soundeffect-lab.info/）」のように、サイトが指定する表記がある場合はその指定を優先します。</li>
+<li>改変した場合：「画像：『〇〇』 作者：△△ を改変して使用 ／ CC BY 4.0」</li>
+</ul>
+<p>置き場所は、ゲーム内のクレジット画面が基本です。あわせてストアページや公式サイトにも同じ一覧を置くと、作者や第三者から確認されたときにすぐ示せます。</p>
+<h2>素材台帳を残す（後から証明できる形に）</h2>
+<p>素材を入れた時点で、次の項目を表計算ソフトなどに1行ずつ記録しておくと、発売直前の確認が一気に楽になります。</p>
+<ul>
+<li>素材名／作者名／ダウンロード元URL</li>
+<li>ライセンス名と版（例：CC BY 4.0）／確認した日付</li>
+<li>改変の有無／クレジットの掲載場所</li>
+<li>規約ページのスクリーンショットや保存ファイル（規約は後から変わることがあります）</li>
+</ul>
+<p>フォントやアセットストアの素材は、CCではなく配布元のライセンスで決まります。Google Fontsのようなフォント配布や、Unity Asset Store等の購入素材は、それぞれの規約で商用利用と再配布の範囲を確認してください。また、CCライセンスは著作権の許諾であり、写っている人物の肖像や他社の商標まで許可するものではありません。</p>
+<h2>よくある質問</h2>
+<h3>無料で配布しているゲームなら、NC（非営利）の素材を使えますか？</h3>
+<p>ゲーム本体が無料でも、広告・課金・有料DLC・クラウドファンディングの返礼など金銭が動く形なら、商用利用と判断される余地があります。NC付き素材は、有料化や収益化の可能性がある作品では最初から避けるのが安全です。</p>
+<h3>クレジットはゲーム内のどこに書けばいいですか？</h3>
+<p>エンディングや設定画面のクレジット欄に、素材名・作者名・出典URL・ライセンス名をまとめて書く形が一般的です。ストアページや公式サイトにも同じ一覧を置くと、後から確認しやすくなります。</p>
+<h3>CC0の素材にもクレジットは必要ですか？</h3>
+<p>CC0は権利を放棄する仕組みで、クレジットは法的な条件ではありません。ただし作者への敬意と、後から出所を証明するためにも、台帳とクレジット欄には残しておくことをおすすめします。</p>
+<h3>素材を加工したら、クレジットの書き方は変わりますか？</h3>
+<p>CC BYなどでは、改変した旨を示すことが求められます。「〇〇（作者名）を改変して使用」のように、元の素材名と作者、改変したことを書いてください。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons：CC BY-NC 4.0（非営利条件の説明）</a></li>
+<li><a href="https://wiki.creativecommons.org/index.php?title=Recommended_practices_for_attribution&amp;oldid=117749">Creative Commons：クレジット表記の推奨方法（TASL）</a></li>
+<li><a href="https://soundeffect-lab.info/faq/">効果音ラボ FAQ</a>／<a href="https://fonts.google.com/faq?tid=321124133">Google Fonts FAQ</a>（素材・フォントごとの規約の例）</li>
+</ul>
+<p>ライセンスや規約は変更されることがあります。使う素材ごとに、必ず配布元の最新の規約を確認してください。本記事は一般的な情報であり、法的な助言ではありません。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/free-asset-commercial-use-credit', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-key-distribution-guide</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-key-distribution-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-key-distribution-guide.jpg" alt="Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策" width="1200" height="630" /></p>
+<p>Steamキーの配布とは、実況者・レビュアー・他ストア販売用に、Steam上で使える1回限りのコードを発行して渡すことです。結論から言うと、キーは現金と同じ扱いで、用途ごとに小分けに発行し、誰に何本渡したかを記録し、相手の身元を確認してから渡すのが安全です。</p>
+<h2>キーの種類と発行上限</h2>
+<p>Steamworks公式ドキュメントによると、キーは主に3種類あります。発売前アクセス用のキーを販売に回すなど、用途を取り違えると規約上の問題になるため、まず種類を分けて管理しましょう。</p>
+<table class="rank-table"><thead><tr><th>種類</th><th>用途</th><th>上限・注意</th></tr></thead><tbody>
+<tr><td>Default Release</td><td>他ストア販売・小売・発売後の配布</td><td>発売時に最大5,000本まで。以降は個別審査で追加が保証されない</td></tr>
+<tr><td>Release State Override</td><td>発売前の小規模ベータ、プレス・実況者への先行アクセス</td><td>合計おおむね2,500本まで。販売は禁止</td></tr>
+<tr><td>Developer Autogrant（devcomp）</td><td>パートナーグループ外の開発関係者用</td><td>少量のみ。顧客への配布は禁止</td></tr>
 </tbody></table>
-<ul><li>売上明細（Steamやitch.ioのレポート）を月ごとに保存する</li><li>経費の領収書と、開発に使った割合のメモを残す</li><li>入金口座を分けると集計が楽になる</li></ul>
-<p>この記事は一般的な情報の整理です。個別の判断は税務署や税理士に確認してください。収益化の設計自体は個人開発ゲームで稼ぐ方法と収益化の設計をどうぞ。</p>
-<h2>よくある質問</h2><h3>ゲーム収益が20万円以下なら何もしなくてよいですか？</h3><p>所得税の確定申告は原則不要ですが、住民税の申告は必要です。</p><h3>Steamの売上はどう記録すればよいですか？</h3><p>月ごとの売上明細を保存し、経費の領収書とあわせて所得を計算できる形にしておくのが基本です。</p>
+<p>また、Steamで初めてゲームを発売する開発者は、AppID作成から3週間経つまでキーをリクエストできないとされています。発売直前に慌てないよう、配布計画は早めに立ててください。なお上限や条件は変更されることがあるため、申請前に必ず公式ドキュメントで最新情報を確認しましょう。</p>
+<h2>用途別に分けて配布記録を付ける</h2>
+<p>キーはまとめて大量発行せず、用途ごとに小さな単位で発行するのが基本です。発行のたびに次の項目を表計算などに記録しておくと、後から有効化状況や流出元を追いやすくなります。</p>
+<ul>
+<li>発行日・キーの種類・本数・用途タグ（例：実況者A、レビュー媒体B、イベント配布）</li>
+<li>渡した相手の名前・チャンネルや媒体のURL・連絡先アドレス</li>
+<li>渡した日と、掲載・配信の予定日や実施URL</li>
+<li>未使用分の残り本数と、無効化が必要になった場合の対応メモ</li>
+</ul>
+<p>記録があると「あと何本残っているか」「どの相手がまだ使っていないか」が分かり、追加発行の申請でも根拠を示しやすくなります。</p>
+<h2>偽レビュアーの見分け方</h2>
+<p>有名媒体や大手実況者を名乗ってキーを要求し、転売する詐欺が知られています。次の点を確認してから渡してください。</p>
+<ul>
+<li>連絡元アドレスのドメインが、媒体・チャンネルの公式サイトに載っている連絡先と一致するか</li>
+<li>チャンネルや媒体のプロフィール欄に、そのアドレスや連絡手段が明記されているか</li>
+<li>過去のレビュー・配信実績が実在し、活動が継続しているか</li>
+<li>一度に大量のキーを要求したり、急かしたりしていないか（通常は1〜数本で足ります）</li>
+</ul>
+<p>少しでも怪しい場合は、公式サイト側の連絡先へ自分から確認を取り直すか、渡す本数を最小限に絞りましょう。Steamキュレーター向けには、メールでキーを送らずSteam上の仕組みでレビュー用コピーを渡す方法もあります。</p>
+<h2>実況者へ渡すときの進め方</h2>
+<p>実況者への依頼では、キーと一緒に、配信可否の条件・発売前の配信解禁日時・ネタバレ範囲を短く明記すると行き違いが減ります。当サイトでは実況者と開発者をつなぐ実況者橋渡しの無料登録を受け付けています。作品の掲載自体は掲載申請フォームからどうぞ。</p>
+<p>出典：<a href="https://partner.steamgames.com/doc/features/keys">Steamworks公式ドキュメント「Steam Keys」</a>（上限・種類・条件は変更される場合があります）。</p>
+<h2>よくある質問</h2>
+<h3>Steamキーは何本まで発行できますか？</h3>
+<p>公式ドキュメントでは、Default Releaseは発売時に最大5,000本まで、発売前アクセス用のRelease State Overrideは合計おおむね2,500本までとされています。それ以上は個別審査となり、追加が保証されるわけではありません。</p>
+<h3>偽レビュアーかどうかはどう確認すればいいですか？</h3>
+<p>連絡元アドレスのドメインが媒体やチャンネルの公式連絡先と一致するか、過去の実績が実在するかを確認してください。怪しい場合は公式側の連絡先へ確認を取り直し、渡す本数を最小限に絞るのが安全です。</p>
+<h3>配布記録には何を残せばいいですか？</h3>
+<p>発行日・種類・本数・用途タグ、渡した相手とURL、渡した日、掲載・配信の実施URL、未使用分の残数を残すと、後からの確認や追加申請がしやすくなります。</p>
     <h2>あわせて探す</h2>
     <ul>
-      <li>インポスターゲーム オンライン（PlayImposter）（Imposter by PlayImposter）</li>
-      <li>Water Sort Puzzle</li>
-      <li>フリクラ - フリック入力タイピング</li>
       <li>週間ランキング</li>
       <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
     </ul>]]></content:encoded>
 <snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-tax-return', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-key-distribution-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順</title>
-<link>https://indie-games-kakurega.pages.dev/articles/indie-game-localization</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-localization</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<title>Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例</title>
+<link>https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/steam-ai-disclosure-guide</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization.jpg" alt="個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順" width="1200" height="630" /></p>
-<p>ローカライズで一番大事なのは翻訳そのものより、テキストをコードから分けて管理することです。文字列を外部ファイルに集めておけば、翻訳の依頼も差し替えも、言語の追加も一気に楽になります。Steamでは英語対応の有無が、海外プレイヤーに見つけてもらえるかの分かれ目になります。</p>
-<h2>ローカライズの手順</h2>
-<h3>1. テキストを外部化する</h3><p>画面に出る文字列をCSVやJSONなどの言語ファイルに集め、キーで呼び出す形にします。画像に文字を焼き込まないことも重要です。焼き込んだ文字は言語ごとに画像を作り直すことになります。</p>
-<h3>2. 文字数と表示崩れを想定する</h3><p>英語は日本語より長くなりがちです。ボタンや枠は、文字が1.5倍になっても崩れない余白を取ってください。フォントが英語や記号に対応しているかも確認します。</p>
-<h3>3. 翻訳を頼む</h3><p>選択肢は、自分の翻訳、機械翻訳＋人の確認、翻訳者への依頼の3つです。ゲームの世界観や用語集を一緒に渡すと、訳のブレが減ります。ストアページとチュートリアルだけでもプロの確認を入れると、第一印象の事故を防げます。</p>
-<h3>4. ストアページを英語化する</h3><p>タイトル、説明文、カプセル画像の文字、スクリーンショットの字幕まで英語版を用意します。タグも英語圏の検索に合うものを選び直してください。</p>
-<h2>よくある失敗</h2>
-<ul><li>直訳で意味が変わる。特にアイテム名やスキル名は、効果が伝わる訳を優先する</li><li>日付・通貨・単位の表記を日本式のままにする</li><li>翻訳後に実機で全画面を確認しない。文字あふれは画面でしか分からない</li></ul>
-<p>海外へ出す土台として、Steamストアページの作り方とSteamタグの選び方もあわせてどうぞ。</p>
-<h2>よくある質問</h2><h3>英語化は機械翻訳だけで足りますか？</h3><p>下訳には使えますが、ストアページとチュートリアルは人の確認を入れるのが安全です。</p><h3>いつからローカライズを考えればよいですか？</h3><p>開発初期にテキストを外部化しておくのが理想です。翻訳自体は文章が固まってからで構いません。</p>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-ai-disclosure-guide.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-ai-disclosure-guide.jpg" alt="Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例" width="1200" height="630" /></p>
+<p>Steamで生成AIを使ったゲームを売るには、<strong>Content Survey（コンテンツ調査）の生成AI欄で、プレイヤーが触れるコンテンツへのAIの使い方を申告</strong>します。結論を先に書くと、開示が必要なのは画像・音声・文章・翻訳など「ゲームと一緒に出荷されてプレイヤーが消費するもの」で、コード補助やバグ探しなど開発効率化のためのAI利用は、2026年1月の改定で申告対象ではないと明確になりました。</p>
+<h2>申告は2つの区分</h2>
+<table class="rank-table"><tr><th>区分</th><th>内容</th><th>やること</th></tr>
+<tr><td>事前生成（Pre-Generated）</td><td>開発中にAIで作り、ゲームに同梱されてプレイヤーが触れるもの。アートワーク、サウンド、物語、ローカライズなど</td><td>使い方を詳しく記述する。審査では通常のコンテンツと同じ基準で評価される</td></tr>
+<tr><td>ライブ生成（Live-Generated）</td><td>ゲーム実行中にAIが生成するもの。NPCの会話文など</td><td>記述に加え、違法な生成を防ぐガードレールを説明する</td></tr></table>
+<p>Content Surveyは、ストアページとビルドを審査に出す前に記入します。一般コンテンツ、成人向けコンテンツ、生成AIコンテンツの3部構成で、すべて埋めないと審査に出せません。</p>
+<h2>開示が必要なもの・不要なもの</h2>
+<table class="rank-table"><tr><th>使い方</th><th>開示</th><th>理由</th></tr>
+<tr><td>画像・テクスチャ・背景（編集後も含む）</td><td>必要</td><td>出荷されるアートワーク</td></tr>
+<tr><td>BGM・効果音・ボイス</td><td>必要</td><td>出荷されるサウンド</td></tr>
+<tr><td>セリフ・シナリオ・説明文</td><td>必要</td><td>出荷される物語・文章</td></tr>
+<tr><td>翻訳・ローカライズ</td><td>必要</td><td>公式が例に挙げるローカライズ</td></tr>
+<tr><td>実行中のAI会話生成</td><td>必要（ライブ生成）</td><td>ガードレールの説明も必要</td></tr>
+<tr><td>コード補完・コード補助・バグ探し</td><td>不要</td><td>開発効率化であり、調査の対象ではない</td></tr>
+<tr><td>出荷されないコンセプト案</td><td>不要</td><td>プレイヤーが触れない</td></tr></table>
+<p>判断の基準は1つで、「プレイヤーが見たり聞いたり読んだりするものをAIが作ったか」です。人が後から編集していても、出荷されるものなら開示側に倒してください。</p>
+<h2>記入の書き方</h2>
+<ol>
+<li><strong>何に使ったかを具体的に。</strong>「背景画像の一部を生成AIで作成し、手作業で修正して使用」のように、対象と工程を書きます。</li>
+<li><strong>範囲を正直に。</strong>申告内容は審査でビルドやストアページと照合されます。少なく見せる書き方は避けてください。</li>
+<li><strong>ライブ生成はガードレールを書く。</strong>禁止ワードのフィルタ、生成範囲の制限、報告の仕組みなど、違法コンテンツを防ぐ対策を説明します。</li>
+<li><strong>マーケティング素材も対象。</strong>ストアページの画像や動画にAI生成物を使う場合も、申告の対象に含まれます。</li>
+</ol>
+<p>なお、ライブ生成による成人向け性的コンテンツは、開示しても販売できません。また、申告したからといって違法・侵害コンテンツが許されるわけではありません。</p>
+<h2>紹介サイトへの申請でも同じ考え方</h2>
+<p>このサイトへの掲載申請でも、生成AIの使用有無を申告してもらっています。Steamの申告と揃えておくと、説明が一貫してトラブルを避けられます。ストアページ全体の準備はSteamストアページの作り方も確認してください。</p>
+<h2>よくある質問</h2>
+<h3>コード補助にAIを使っただけでも申告が必要ですか？</h3>
+<p>いいえ。公式ドキュメントは、開発環境に組み込まれたAIツールによる効率化はこの調査の対象ではないと明記しています。</p>
+<h3>AIで作って人が大きく描き直した画像はどうなりますか？</h3>
+<p>出荷されてプレイヤーが触れるアートワークであることに変わりはないため、開示側で申告してください。</p>
+<h3>申告内容はストアページに表示されますか？</h3>
+<p>申告内容の多くはストアページに表示され、購入判断の材料になります。正確に書くことが大事です。</p>
+<h2>出典（公式ページ）</h2>
+<ul><li><a href="https://partner.steamgames.com/doc/gettingstarted/contentsurvey">Steamworks：Content Survey（公式ドキュメント）</a></li></ul>
+<p>ルールは更新されることがあります。申請前に公式ページで最新の内容を確認してください。</p>
     <h2>あわせて探す</h2>
     <ul>
-      <li>Market Jam</li>
-      <li>「ちゃんと半分こしたよ」はんぶんネコババ 3D</li>
-      <li>「散歩に行くだけだから」人間水切り 3D（Shiba Skip 3D）</li>
       <li>週間ランキング</li>
       <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
     </ul>]]></content:encoded>
 <snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-localization', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/steam-ai-disclosure-guide', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>ゲームのテストプレイ募集方法｜個人開発で遊んでもらい感想をもらう手順</title>
-<link>https://indie-games-kakurega.pages.dev/articles/game-playtest-recruitment</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-playtest-recruitment</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<title>インディーゲームのReddit宣伝ルール｜サブレディットごとの自己宣伝と投稿文の型</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-reddit-promotion</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-reddit-promotion</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-playtest-recruitment.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-playtest-recruitment.jpg" alt="ゲームのテストプレイ募集方法｜個人開発で遊んでもらい感想をもらう手順" width="1200" height="630" /></p>
-<p>テストプレイが集まるかどうかは、募集先よりも「何分遊んで、何を答えればよいか」が伝わるかで決まります。所要時間、対応環境、聞きたいことを3つ以内に絞って書く。これだけで応募のハードルは大きく下がります。</p>
-<h2>募集先の選び方</h2>
-<table><thead><tr><th>募集先</th><th>向いている段階</th><th>特徴</th></tr></thead><tbody>
-<tr><td>X（旧Twitter）</td><td>試作〜完成直前</td><td>拡散力はあるが、フォロワーが少ないと届かない</td></tr>
-<tr><td>Discordコミュニティ</td><td>開発中ずっと</td><td>濃い感想がもらえる。まず他人の作品に感想を返すのが近道</td></tr>
-<tr><td>unityroom・itch.io</td><td>ブラウザで遊べる試作</td><td>公開するだけで遊んでもらえる。コメント欄が感想置き場になる</td></tr>
-<tr><td>掲載サイト・紹介ページ</td><td>完成版・体験版</td><td>検索と一覧から新しい人に届く</td></tr>
-<tr><td>友人・家族</td><td>最初の動作確認</td><td>忖度が入るため、面白さの判断には使わない</td></tr>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-reddit-promotion.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-reddit-promotion.jpg" alt="インディーゲームのReddit宣伝ルール｜サブレディットごとの自己宣伝と投稿文の型" width="1200" height="630" /></p>
+<p>Redditでの海外宣伝とは、ジャンルやプラットフォームごとのコミュニティ（サブレディット）に参加し、ルールの中で自分のゲームを紹介することです。結論として、Reddit全体で自己宣伝そのものが禁止されているわけではありませんが、サブレディットごとにルールが大きく違うため、投稿前にそのコミュニティのルール確認が必須です。</p>
+<h2>ルールは2層構造になっている</h2>
+<p>公式のReddit Rulesでは、コミュニティのルールを守ること、関心のあるコミュニティに誠実に参加すること、スパムや票操作をしないこと、自分の立場を偽らないことが定められています。その上で、各サブレディットが独自の自己宣伝ルールを上乗せします。</p>
+<table class="rank-table"><thead><tr><th>層</th><th>決める人</th><th>内容の例</th></tr></thead><tbody>
+<tr><td>Reddit全体のルール</td><td>Reddit運営</td><td>スパム禁止、票操作禁止、立場を偽らない、コミュニティルールの遵守</td></tr>
+<tr><td>サブレディットのルール</td><td>各コミュニティのモデレーター</td><td>自己宣伝の全面禁止、週1回の宣伝スレッドのみ可、開発者であることの明示、投稿頻度の制限など</td></tr>
 </tbody></table>
-<h2>募集文に入れる5項目</h2>
-<ul><li>ジャンルと一言紹介（何をするゲームか）</li><li>所要時間（例：1プレイ5分）</li><li>対応環境（ブラウザ・Windows・スマホ可否）</li><li>聞きたいこと3つ以内（例：操作で迷った場所、難しすぎた場所）</li><li>感想の送り先と締切</li></ul>
-<h2>感想の質を上げる質問の作り方</h2>
-<p>「面白かったですか？」と聞くと「面白かったです」で終わります。代わりに「どこで迷いましたか」「やめたくなった場面はありますか」「もう1回遊ぶなら理由は何ですか」と、行動を聞く質問に変えてください。迷った場所はチュートリアルの直し所、やめたくなった場面は難易度とテンポの直し所です。</p>
-<h2>集まらない時の直し方</h2>
-<ul><li>スクリーンショットか短い動画を付ける（文字だけの募集は読まれない）</li><li>所要時間を短く見せる。5分で終わる部分だけ先に遊んでもらう</li><li>先に他人の作品へ感想を送る。返してもらえる確率が上がる</li><li>公開先を増やす。unityroomへの投稿方法と当サイトへの掲載申請も使えます</li></ul>
-<h2>よくある質問</h2><h3>テストプレイはどこで募集すればよいですか？</h3><p>試作段階はunityroomやitch.ioへの公開とDiscord、完成版はXと掲載サイトの組み合わせが定番です。</p><h3>感想が集まりません。どうすればよいですか？</h3><p>所要時間と聞きたいことを明記し、スクリーンショットを付けてください。先に他人の作品へ感想を送るのも有効です。</p>
+<p>よく言われる「宣伝は投稿の1割まで」という目安は、全体の公式ルールとして定められた数字ではなく、コミュニティ側が採用する場合のある運用です。数字を鵜呑みにせず、投稿先のルール欄と固定投稿を必ず読んでください。ルールは変わることもあるため、投稿のたびに確認するのが安全です。</p>
+<h2>投稿前にやること</h2>
+<ul>
+<li>投稿先のルール欄・Wiki・固定投稿で自己宣伝の可否と形式を確認する</li>
+<li>いきなり宣伝だけせず、普段からそのコミュニティの話題に参加しておく</li>
+<li>不明な点はモデレーターに事前にメッセージで確認する</li>
+<li>同じ内容を多数のサブレディットへ一斉投稿しない（スパムとみなされやすくなります）</li>
+</ul>
+<h2>削除されにくい投稿文の型</h2>
+<p>宣伝が許可されている場所でも、リンクだけの投稿は反応が薄くなりがちです。次の型で、読む価値のある投稿にしましょう。</p>
+<ul>
+<li><strong>タイトル</strong>：ジャンルと一番の特徴を具体的に。例「一人で作った、猫と暮らす農場シミュレーションのデモを公開しました」</li>
+<li><strong>冒頭</strong>：自分が開発者であることを明示し、何を作ったかを2〜3行で</li>
+<li><strong>本文</strong>：開発で苦労した点や工夫、GIFやスクリーンショットなど、コミュニティが楽しめる中身</li>
+<li><strong>リンク</strong>：最後に1つだけ。質問や感想を歓迎する一文を添える</li>
+</ul>
+<p>コメントには丁寧に返信し、批判にも冷静に対応すると、次回の投稿も受け入れられやすくなります。</p>
+<p>投稿する時間帯も反応に影響します。読者の多い地域の昼休みや夜など、コミュニティが活発な時間に合わせると見てもらいやすくなりますが、同じ投稿を繰り返して目立たせようとする行為はスパムとみなされかねません。反応が薄かった場合は、タイトルや画像を変えて別の機会に再挑戦するより、まずコメントや他人の投稿への参加でコミュニティに馴染むことを優先しましょう。開発の進捗を定期的に共有する形式が許可されているコミュニティでは、宣伝色の薄い開発日誌型の投稿が長く続けやすい方法です。</p>
+<h2>英語版の受け皿を用意する</h2>
+<p>Redditから来た海外の読者が日本語ページで離脱しないよう、英語で読める掲載ページを用意しておきましょう。当サイトでは英語版の掲載申請を受け付けており、英語版ページへのリンクを投稿に使えます。ゲーム自体の英語対応についてはインディーゲームのローカライズの記事も参考にしてください。</p>
+<p>出典：<a href="https://redditinc.com/policies/reddit-rules">Reddit公式ルール（Reddit Rules）</a>（各サブレディットのルールは投稿先で最新版を確認してください）。</p>
+<h2>よくある質問</h2>
+<h3>Redditで自分のゲームを宣伝してもいいのですか？</h3>
+<p>Reddit全体のルールで自己宣伝そのものが禁止されているわけではありません。ただしサブレディットごとに全面禁止や宣伝スレッド限定などのルールがあるため、投稿前にそのコミュニティのルールを必ず確認してください。</p>
+<h3>「宣伝は1割まで」というルールは本当ですか？</h3>
+<p>全体の公式ルールとして定められた数字ではありません。コミュニティ側が目安として採用する場合があるため、投稿先のルール欄で実際の条件を確認するのが確実です。</p>
+<h3>投稿が削除されたらどうすればいいですか？</h3>
+<p>同じ内容を再投稿せず、削除理由を確認してモデレーターに丁寧に問い合わせましょう。ルールに合う形（宣伝スレッドへの投稿など）に直せば、許可される場合があります。</p>
     <h2>あわせて探す</h2>
     <ul>
-      <li>和の箱庭ブロック</li>
-      <li>スナホリ -砂浜の宝探し 放置ゲーム-</li>
-      <li>海を飛べ！『ドルフィンクルーズ！』</li>
       <li>週間ランキング</li>
       <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
     </ul>]]></content:encoded>
 <snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-playtest-recruitment', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-reddit-promotion', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 <item>
-<title>ゲーム開発のフリー素材おすすめ｜BGM・効果音・画像を商用利用できるサイトと規約の見方</title>
-<link>https://indie-games-kakurega.pages.dev/articles/game-dev-free-assets</link>
-<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-dev-free-assets</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+<title>インディーゲーム紹介サイトに無料で掲載してもらう方法｜投稿サイトとの違いと準備</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-listing-sites-free</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-listing-sites-free</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
 <dc:creator>オカピ研究所</dc:creator>
-<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-free-assets.jpg" />
-<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-dev-free-assets.jpg" alt="ゲーム開発のフリー素材おすすめ｜BGM・効果音・画像を商用利用できるサイトと規約の見方" width="1200" height="630" /></p>
-<p>結論から言うと、効果音は効果音ラボ、BGMは甘茶の音楽工房と魔王魂、画像はぴぽやとOpenGameArtから探すのが個人開発の定番です。ただし「フリー」は「無条件」ではありません。商用利用の可否、クレジット表記の要否、再配布の禁止、この3点を素材ごとに確認してから使うのが事故を防ぐ唯一の方法です。</p>
-<h2>用途別のおすすめフリー素材サイト</h2>
-<table><thead><tr><th>用途</th><th>サイト</th><th>商用利用</th><th>クレジット</th></tr></thead><tbody>
-<tr><td>効果音</td><td>効果音ラボ</td><td>無料</td><td>不要（任意）</td></tr>
-<tr><td>BGM</td><td>甘茶の音楽工房</td><td>無料</td><td>任意</td></tr>
-<tr><td>BGM・歌もの</td><td>魔王魂</td><td>無料</td><td>可能な限り表記</td></tr>
-<tr><td>BGM・効果音</td><td>MusMus</td><td>無料</td><td>必要</td></tr>
-<tr><td>ドット絵・キャラ画像</td><td>ぴぽや</td><td>条件あり</td><td>規約確認</td></tr>
-<tr><td>画像・音楽全般</td><td>OpenGameArt</td><td>ライセンス別</td><td>ライセンス別</td></tr>
-<tr><td>フォント</td><td>Google Fonts</td><td>無料</td><td>不要</td></tr>
-</tbody></table>
-<p>条件は2026年12月時点の各サイト規約の要約です。規約は変わるため、使う直前に公式ページで再確認してください。</p>
-<h2>規約で必ず見る3点</h2>
-<h3>1. 商用利用と有料販売の可否</h3><p>無料公開と有料販売で条件が分かれる素材があります。Steamやitch.ioで売る予定があるなら、最初から有料販売可の素材だけを選ぶと差し替えの手間がありません。</p>
-<h3>2. クレジット表記の要否と書き方</h3><p>「音楽：魔王魂」のように書き方が指定される場合があります。ゲーム内のクレジット画面か、配布ページの説明欄にまとめて書く場所を最初に決めておきましょう。</p>
-<h3>3. 再配布・素材単体の販売の禁止</h3><p>ほとんどのサイトで、素材そのものの再配布や販売は禁止です。ゲームに組み込んで配るのは可でも、素材フォルダをそのまま同梱して配る形は避けてください。</p>
-<h2>素材管理のコツ</h2>
-<ul><li>ダウンロードした素材は、サイト名・URL・規約確認日を一覧表に残す</li><li>クレジットが必要な素材は、入れた時点でクレジット画面へ追記する</li><li>仮素材と本素材をフォルダで分け、公開前に仮素材が残っていないか確認する</li></ul>
-<p>素材がそろったら、次は遊んでもらう段階です。テストプレイの募集方法と公開先の選び方もあわせてどうぞ。</p>
-<h2>よくある質問</h2><h3>フリー素材を有料ゲームに使えますか？</h3><p>サイトと素材によります。効果音ラボや甘茶の音楽工房は商用無料ですが、条件は素材ごとに違うため公式規約の確認が必要です。</p><h3>クレジット表記はどこに書けばよいですか？</h3><p>ゲーム内のクレジット画面か配布ページの説明欄が一般的です。指定の書き方がある場合はそれに従ってください。</p>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-listing-sites-free.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-listing-sites-free.jpg" alt="インディーゲーム紹介サイトに無料で掲載してもらう方法｜投稿サイトとの違いと準備" width="1200" height="630" /></p>
+<p>作ったゲームを無料で紹介してもらう場所は、大きく<strong>「投稿サイト」と「紹介・掲載サイト」の2種類</strong>に分かれます。結論を先に書くと、投稿サイトは自分で置く場所、紹介サイトは運営が選んで棚に並べる場所です。両方を使うのが基本で、紹介サイトに載るには「プレイできるURL」「紹介文」「画像」「実況・配信の可否」をそろえて申請するのが近道です。このサイト「インディーズゲームの隠れ家」も掲載は無料で、現在139作品を日英で紹介しています。</p>
+<h2>投稿サイトと紹介サイトの違い</h2>
+<table class="rank-table"><tr><th>種類</th><th>例</th><th>特徴</th></tr>
+<tr><td>投稿サイト</td><td>itch.io、unityroom、PLiCy、夢現</td><td>自分で公開でき、審査は基本なし。置いただけでは見つけてもらいにくい</td></tr>
+<tr><td>紹介・掲載サイト</td><td>インディーズゲームの隠れ家など</td><td>運営が確認して紹介ページを作る。ジャンル別一覧やランキングから見つけてもらえる</td></tr>
+<tr><td>ストア</td><td>Steam、App Store、Google Play</td><td>販売の場。登録料や審査があり、宣伝は別に必要</td></tr></table>
+<p>投稿サイトに置くことは出発点で、その先に「誰かに見つけてもらう導線」を足す必要があります。公開先の選び方はインディーゲームの公開先の選び方もあわせて確認してください。</p>
+<h2>紹介サイトに掲載されるための準備</h2>
+<ol>
+<li><strong>プレイできるURLを先に公開する。</strong>紹介ページから遊びに行けることが前提です。URLが開けない、別作品のもの、という申請は掲載できません。</li>
+<li><strong>紹介文は「何をするゲームか」を1文目に。</strong>ジャンル、プレイ時間、対応機種（スマホ対応かどうか）まで書くと、読む人が判断しやすくなります。</li>
+<li><strong>画像を用意する。</strong>タイトル画面だけでなく、実際に遊んでいる画面が伝わるスクリーンショットが効きます。</li>
+<li><strong>実況・配信と収益化の可否を決める。</strong>「収益化も含めて可」と明記された作品は、配信者に紹介しやすくなります。条件がある場合は条件を具体的に書きます。</li>
+<li><strong>生成AIの使用有無を正直に申告する。</strong>画像・音声・文章などに使った場合は、申請時に書いておくと後のトラブルを避けられます。</li>
+</ol>
+<h2>隠れ家への掲載申請の流れ</h2>
+<p>このサイトでは、掲載申請ページから申請できます。掲載は無料で、申請内容と実際のゲーム内容が一致しているか、プレイURLが正しいかを確認してから、日英の紹介ページを作成します。申請にはXかBlueskyのどちらか一方のフォローが必要です。掲載対象はゲームのみで、AIツールやサービスの宣伝目的の申請は受け付けていません。</p>
+<p>掲載後はジャンル別一覧と週間ランキングに参加し、実況・収益化が可能な作品は実況・配信OK一覧にも載ります。紹介ページにゲーム画面の動画を載せたい場合は、紹介動画掲載オプションも用意しています。</p>
+<h2>掲載された後にやること</h2>
+<p>掲載はゴールではなく入口です。自分のSNSで紹介ページを共有し、アップデートやセールの情報が出たら掲載先へ知らせると、再訪の理由になります。告知文の書き方はアップデート告知文の書き方、無料でできる宣伝の全体像は無料でできるゲーム宣伝の方法にまとめています。</p>
+<h2>よくある質問</h2>
+<h3>紹介サイトへの掲載は本当に無料ですか？</h3>
+<p>サイトによります。このサイトの掲載自体は無料です。紹介動画の埋め込みなど、任意の有料オプションがある場合も、掲載そのものに料金はかかりません。</p>
+<h3>完成していないゲームでも申請できますか？</h3>
+<p>公開されていてプレイできる作品が対象です。体験版として公開されているものは、その旨を明記すれば申請できます。</p>
+<h3>申請したのに掲載されないのはなぜですか？</h3>
+<p>多い理由は、プレイURLが開けない、申請内容と実際のゲームが違う、フォローが確認できない、の3つです。申請前にURLと紹介文を見直してください。</p>
+    <h2>宣伝の手順をまとめて読みたい方へ</h2>
+    <p>掲載は入口の1つです。掲載後に検索からも来る状態を作りたい方へ、入口の作り方をnoteの<a href="https://note.com/fresh_okapi3816/n/n8e4955874a74" target="_blank" rel="noopener">noteのSEO攻略（¥1,980）</a>、宣伝全体は<a href="https://note.com/fresh_okapi3816/n/n3c4552860409" target="_blank" rel="noopener">個人開発ゲーム・アプリの宣伝方法（通常¥4,980）</a>にまとめています。掲載の可否やランキングとは関係ありません。</p>
     <h2>あわせて探す</h2>
     <ul>
-      <li>山崎部長ともう一枚の発注書 ― 『弁護士・真行寺律の事件簿』外伝第3弾</li>
-      <li>山崎部長と持ってきた名簿 ― 『弁護士・真行寺律の事件簿』外伝第2弾</li>
-      <li>山崎部長と押した覚えのないハンコ ― 『弁護士・真行寺律の事件簿』外伝第1弾</li>
       <li>週間ランキング</li>
       <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
     </ul>]]></content:encoded>
 <snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-dev-free-assets', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-listing-sites-free', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>インディーゲーム展示会 出展一覧｜デジゲー博・BitSummit・TGS・ゲームパビリオン比較</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-exhibitions-list</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-exhibitions-list</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-exhibitions-list.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-exhibitions-list.jpg" alt="インディーゲーム展示会 出展一覧｜デジゲー博・BitSummit・TGS・ゲームパビリオン比較" width="1200" height="630" /></p>
+<p>インディーゲームの展示会は、<strong>同人・インディー即売会型のデジゲー博、国内最大級の祭典BitSummit、大型展示会の中のインディー枠である東京ゲームショウ、地域コミュニティ型のゲームパビリオンjp</strong>のように性格が分かれます。費用や日程は回ごとに変わるため、この記事では断定せず、公式サイトで確認する前提で比較します。</p>
+<h2>主要展示会の比較表</h2>
+<table class="rank-table"><thead><tr><th>展示会</th><th>時期・会場の目安</th><th>性格・規模</th><th>費用の確認先</th></tr></thead><tbody>
+<tr><td>デジゲー博</td><td>例年11月ごろ、秋葉原UDX</td><td>同人・インディーゲームの展示・即売会。出展チーム数が多い</td><td>公式サイトの出展案内</td></tr>
+<tr><td>BitSummit</td><td>2027年は5月21日〜23日、京都市勧業館みやこめっせ（公式発表）</td><td>国内最大級のインディーゲーム祭典。ビジネスデーあり</td><td>公式の出展概要（エントリー料・出展料が明記される）</td></tr>
+<tr><td>東京ゲームショウ インディー枠</td><td>例年9月ごろ、幕張メッセ</td><td>国内最大のゲーム展示会内のインディーエリア。審査・選考がある</td><td>公式サイトの出展案内</td></tr>
+<tr><td>ゲームパビリオンjp</td><td>大阪で年1回ペース（回ごとに公式確認）</td><td>開発者コミュニティ型。交流の色が濃い</td><td>公式サイト・公式アカウント</td></tr>
+</tbody></table>
+<h2>それぞれの向き・不向き</h2>
+<ul><li><strong>デジゲー博</strong>：完成品の頒布や、来場者に直接試遊してもらう場に向きます。1日開催のため準備と撤収を軽くできます</li><li><strong>BitSummit</strong>：メディアやパブリッシャー、海外関係者の目に触れる機会が大きい反面、選考と複数日対応の準備が必要です。費用の詳細はBitSummit出展費用とエントリーもあわせてご覧ください</li><li><strong>東京ゲームショウ</strong>：来場者規模は最大級ですが、インディー枠は選考制で、申込時期を逃すと出られません。早めの情報収集が要ります</li><li><strong>ゲームパビリオンjp</strong>：大阪開催で、開発者同士の交流やフィードバック収集に向きます。関西圏の開発者は参加しやすい選択肢です</li></ul>
+<h2>出展前に確認すること</h2>
+<ul><li>申込締切と選考の有無（先着か審査か）</li><li>出展料に含まれるもの（机・椅子・電源・ネット回線）</li><li>試遊機材の持ち込み可否と、音出し・年齢制限のある表現の扱い</li><li>交通費・宿泊費を含めた総額。ブース代だけでは判断しない</li></ul>
+<p>出典（公式）：<a href="https://digigame-expo.org/">デジゲー博公式サイト</a>、<a href="https://bitsummit.org/">BitSummit公式サイト</a>、<a href="https://tgs.cesa.or.jp/">東京ゲームショウ公式サイト</a>。ゲームパビリオンjpは回ごとに案内が変わるため、公式アカウントで最新回を確認してください。日程・費用は発表時点のもので、変更されることがあります。</p>
+<p>展示会の前後で作品ページの入口も用意しておくと、試遊した人が後から辿れます。当サイトへの掲載は掲載申請からどうぞ。</p>
+<h2>年間スケジュールの組み立て方</h2>
+<p>展示会は申込締切が開催の数か月前に来るため、逆算で準備するのが基本です。BitSummitは例年、開催の数か月前にエントリーが締め切られ、選考結果の後にブース準備が始まります。デジゲー博は秋開催に対して夏ごろから申込案内が出ることが多く、東京ゲームショウのインディー枠も春から夏にかけて案内が進みます。つまり、春にBitSummit、秋にデジゲー博や東京ゲームショウという組み合わせでも、申込作業は冬から夏に集中します。</p>
+<p>複数出展する場合は、試遊ビルドを毎回作り直さず、展示会ごとに「見せたい場面」だけを切り替える運用が現実的です。あわせて、ウィッシュリスト登録やSNSフォローへの導線をブースに用意しておくと、試遊した人がその場で次の行動を取れます。展示会は当日の来場者数だけでなく、終わった後の検索や登録の増え方まで含めて評価すると、次の出展判断がしやすくなります。</p>
+<h2>よくある質問</h2>
+<h3>初めての出展はどれがよいですか？</h3><p>準備の軽さでは1日開催のデジゲー博や地域型イベント、露出の大きさではBitSummitが候補です。試遊できるビルドと説明員を確保できるかで選んでください。</p>
+<h3>出展費用はいくらかかりますか？</h3><p>回とブース種別で変わるため一概に言えません。各公式サイトの出展案内で、エントリー料・出展料と含まれる備品を確認し、交通・宿泊まで含めて見積もってください。</p>
+<h3>未完成のゲームでも出展できますか？</h3><p>試遊可能な状態であれば受け付ける展示会が多い一方、選考制の枠では完成度が見られます。申込要項で対象作品の条件を確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-exhibitions-list', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>インディーゲームのクラウドファンディング比較｜CAMPFIREとKickstarterの手数料・支援者層・英語対応</title>
+<link>https://indie-games-kakurega.pages.dev/articles/indie-game-crowdfunding-compare</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/indie-game-crowdfunding-compare</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-crowdfunding-compare.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-crowdfunding-compare.jpg" alt="インディーゲームのクラウドファンディング比較｜CAMPFIREとKickstarterの手数料・支援者層・英語対応" width="1200" height="630" /></p>
+<p>結論から言うと、国内の支援者に日本語で届けたいならCAMPFIRE、海外のゲームファンに英語で届けたいならKickstarterが基本の使い分けです。手数料はCAMPFIREが成立時に利用手数料12%＋決済手数料5%＝17%（別途消費税）、Kickstarterが5%＋決済手数料（日本から実施する場合は4.5%）で、数字だけ見るとKickstarterが安く見えます。ただし支援者層と言語がまったく違うため、手数料だけで選ぶと「集まるはずの相手に届かない」ことになります。この記事はプラットフォーム比較に絞り、宣伝の進め方自体は既存のクラウドファンディング宣伝記事に譲ります。</p>
+<h2>CAMPFIREとKickstarterの比較表</h2>
+<table class="rank-table"><thead><tr><th>項目</th><th>CAMPFIRE</th><th>Kickstarter</th></tr></thead><tbody>
+<tr><td>手数料（成立時）</td><td>利用12%＋決済5%＝17%（別途消費税）。支援者側にもシステム利用料がかかる場合あり</td><td>5%＋決済手数料（日本実施は4.5%）。不成立なら手数料なし</td></tr>
+<tr><td>支援者層</td><td>国内中心。ゲーム以外のジャンルも多く、一般層に届きやすい</td><td>海外中心。ゲームカテゴリの支援文化が厚く、英語圏のファンが多い</td></tr>
+<tr><td>言語</td><td>日本語で完結。英語ページの用意は自分次第</td><td>英語が前提。日本語だけのページは海外支援者に届きにくい</td></tr>
+<tr><td>方式</td><td>All-or-NothingとAll-inを選べる</td><td>All-or-Nothingのみ（目標未達なら請求なし）</td></tr>
+<tr><td>リターンの傾向</td><td>グッズ・体験・応援系など幅広い</td><td>ゲーム本体キー、限定版、クレジット掲載などの定番構成が強い</td></tr>
+</tbody></table>
+<p>手数料はどちらも公式ヘルプで確認した値ですが、プランやキャンペーンで変わる場合があります。CAMPFIREには支援者が負担するシステム利用料（1万円未満の支援は228円＋消費税、1万円以上は支援金額の2.27%＋消費税）もあり、支援者の支払総額に上乗せされます。Kickstarterの決済手数料は実施国で異なり、米国実施は3%＋1件あたり0.30ドルなど国ごとに定められています。申し込む前に必ず最新の公式ページで確認してください。</p>
+<h2>リターン設計の考え方</h2>
+<ul>
+<li><strong>本体価格を軸にする</strong>：ゲーム本体（キーやダウンロード版）を通常販売価格より少し安く置き、その上下に段階を作ります。</li>
+<li><strong>原価が読めるものを中心に</strong>：デジタルリターンは配送・在庫の心配が少なく、少人数でも履行しやすい構成です。</li>
+<li><strong>物理グッズは送料まで計算する</strong>：海外発送は送料と手続きが跳ね上がります。Kickstarterでは発送地域を絞るか、送料を別途徴収する設計が一般的です。</li>
+<li><strong>高額帯は「参加できる権利」に</strong>：クレジット掲載、NPC名、ベータ参加など、原価が低く体験価値の高いものが向いています。</li>
+<li><strong>目標金額は手数料込みで逆算する</strong>：手数料と税を引いた手取りで制作費がまかなえるか、先に計算してから目標を決めます。</li>
+</ul>
+<h2>どちらを選ぶか</h2>
+<p>既存ファンが国内にいて日本語で告知できるならCAMPFIRE、英語のストアページや海外向け発信を既に用意できるならKickstarterが候補になります。両方を同時に走らせるのは告知と履行の負担が二重になるため、初回はどちらか一方に絞るのが無難です。資金調達と並行して、完成後の掲載先も先に決めておくと告知の着地点が作れます。インディーズゲームの隠れ家への掲載申請は無料で、発売前後の紹介にも使えます。</p>
+<p>出典：<a href="https://help.camp-fire.jp/hc/ja/kb-search-results?groupId=197172963406&amp;q=%E6%89%8B%E6%95%B0%E6%96%99%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9&amp;type=KNOWLEDGE_ARTICLE">CAMPFIREヘルプ「CAMPFIRE掲載時の手数料」等</a>、<a href="https://www.kickstarter.com/help/fees?country=JP">Kickstarter公式 手数料（日本）</a>（いずれも2027年1月1日確認）。料率は変更される場合があるため、実施前に公式で再確認してください。</p>
+<h2>よくある質問</h2>
+<h3>手数料が安いKickstarterの方が得ですか？</h3>
+<p>料率だけならKickstarterが低めですが、英語ページの用意と海外向け告知が前提です。届く相手が違えば集まる金額も変わるため、支援者層と言語で選ぶのが基本です。</p>
+<h3>目標金額に届かなかったらどうなりますか？</h3>
+<p>KickstarterはAll-or-Nothingのみで、未達なら支援者への請求も手数料も発生しません。CAMPFIREはAll-in方式を選ぶと、目標未達でも集まった分を受け取れますが、リターンの履行義務は残ります。</p>
+<h3>日本語だけのページでKickstarterはできますか？</h3>
+<p>実施自体は可能でも、海外支援者の大半は英語で判断します。少なくとも概要・リターン・発送条件は英語で用意するのが現実的です。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/indie-game-crowdfunding-compare', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>ゲーム販売の特定商取引法表記｜BOOTH・Steam・自前販売で住所は必要？</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-tokushoho-legal-notice</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-tokushoho-legal-notice</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-tokushoho-legal-notice.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-tokushoho-legal-notice.jpg" alt="ゲーム販売の特定商取引法表記｜BOOTH・Steam・自前販売で住所は必要？" width="1200" height="630" /></p>
+<p>結論から言うと、特定商取引法に基づく表記（いわゆる特商法表記）が必要かどうかは「どこで、誰が売主として売るか」で決まります。消費者庁の特定商取引法ガイドでは、通信販売の広告には販売価格・支払時期と方法・引渡時期・返品に関する事項に加え、事業者の氏名（名称）・住所・電話番号などの表示が求められています。個人でも、営利の意思を持って反復継続して取引を行う場合は「販売業者」に当たると説明されており、趣味の延長でも有料販売を続けるなら対象になり得ます。</p>
+<h2>販売形態ごとの要否の目安</h2>
+<table class="rank-table"><thead><tr><th>販売形態</th><th>売主は誰か</th><th>表記の扱いの目安</th></tr></thead><tbody>
+<tr><td>自前サイト・自前決済</td><td>自分</td><td>自分の氏名・住所・電話番号等を表示するのが原則</td></tr>
+<tr><td>BOOTH等のマーケットプレイス</td><td>原則としてショップオーナー自身</td><td>ショップ側に表記欄が用意され、内容は自分で整える</td></tr>
+<tr><td>Steam等の海外プラットフォーム</td><td>プラットフォームとの契約形態による</td><td>ストア側の表示・返金制度が前面に出るが、契約条件の確認が必要</td></tr>
+<tr><td>無料配布のみ</td><td>—</td><td>有料販売がなければ通信販売の表示義務の対象外と考えられる</td></tr>
+</tbody></table>
+<p>BOOTHではショップ情報に「特定商取引法に基づく表記」の設定欄があり、売買契約は購入者とショップオーナーの間に成立する形が基本です。つまり「プラットフォームが全部やってくれる」わけではなく、表記の中身は自分で用意します。一方Steamのような海外ストアでは、購入手続き・返金・表示はストア側の仕組みが中心になりますが、だからといって日本の法令と無関係と断定はできません。契約形態や販売地域によって扱いが変わるため、公式の開発者向け案内を確認してください。</p>
+<h2>住所を出したくない場合の選択肢</h2>
+<ul>
+<li><strong>請求時開示で省略する</strong>：消費者庁のQ&amp;Aでは、請求があれば表示事項を書面や電子メール等で遅滞なく提供する旨を広告に表示し、実際に遅滞なく提供できる措置を講じている場合、住所・電話番号（場合により氏名）の表示を省略できるとされています。ただし請求されれば開示する前提なので、「絶対に知られない」方法ではありません。</li>
+<li><strong>バーチャルオフィスの住所を使う</strong>：運営会社と、住所・電話番号が取引の連絡先として機能することについて合意があり、運営会社が本人の現住所等を把握しているなどの条件を満たす場合に認められる考え方が示されています。月額費用がかかります。</li>
+<li><strong>プラットフォームの仕組みを使う</strong>：プラットフォーム事業者の住所・電話番号の表示で足りる場合があるとされていますが、事業者との合意が条件の一つです。利用できるかは各サービスのヘルプで確認してください。</li>
+<li><strong>法人化する</strong>：法人の名称・所在地を表示する形になりますが、設立・維持コストと手続きが増えます。</li>
+</ul>
+<p>なお氏名については、個人事業者は戸籍上の氏名または商業登記簿に記載された商号が必要とされ、ペンネームやサークル名だけの表示は公式解説に沿いません。住所も番地まで正確に、電話番号は確実に連絡が取れる番号が求められます。返品に関する事項など、省略できない項目もある点に注意してください。</p>
+<h2>価格設定とあわせて決める</h2>
+<p>表記は販売ページの一部です。価格・手数料・手取りの計算は価格・手数料かんたん計算で先に試算し、販売形態を決めてから表記を整えると二度手間になりません。完成したゲームの掲載先を探している場合は、インディーズゲームの隠れ家への掲載申請もあわせてご利用ください。</p>
+<p>本記事は消費者庁の公式案内をもとにした一般的な整理であり、法的判断を示すものではありません。自分の販売形態で何が必要かの最終確認は、公式情報と弁護士等の専門家へお願いします。出典：<a href="https://www.no-trouble.caa.go.jp/what/mailorder/">消費者庁 特定商取引法ガイド「通信販売」</a>、<a href="https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html">同「通信販売広告について」</a>（2027年1月1日確認）。</p>
+<h2>よくある質問</h2>
+<h3>無料ゲームだけ配布するなら特商法表記は不要ですか？</h3>
+<p>有料販売がなければ、通信販売の表示義務の対象にはならないと考えられます。ただし有料版・課金・グッズ販売を始めた時点で扱いが変わるため、その都度確認してください。</p>
+<h3>BOOTHで売れば住所は出さなくて済みますか？</h3>
+<p>BOOTHの表記欄には請求時開示の文面が用意されている場合がありますが、請求があれば遅滞なく開示できる体制が前提です。現在の設定画面とヘルプで最新の扱いを確認してください。</p>
+<h3>Steamで売る場合も日本の表記が必要ですか？</h3>
+<p>契約形態や販売地域で扱いが変わるため一概には言えません。Steamの開発者向け案内と、必要に応じて専門家に確認してください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-tokushoho-legal-notice', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+</item>
+<item>
+<title>ゲーム実況者への依頼文 例文集｜件名・冒頭・締めまでコピーして使える文面</title>
+<link>https://indie-games-kakurega.pages.dev/articles/game-streamer-request-template</link>
+<guid isPermaLink="true">https://indie-games-kakurega.pages.dev/articles/game-streamer-request-template</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+<dc:creator>オカピ研究所</dc:creator>
+<media:thumbnail url="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-streamer-request-template.jpg" />
+<content:encoded><![CDATA[<p><img src="https://indie-games-kakurega.pages.dev/assets/eyecatch/game-streamer-request-template.jpg" alt="ゲーム実況者への依頼文 例文集｜件名・冒頭・締めまでコピーして使える文面" width="1200" height="630" /></p>
+<p>ゲーム実況者への依頼文は、<strong>件名で用件が分かり、冒頭1行で「誰が・何を・なぜあなたに」が伝わり、プレイ時間と実況・収益化の可否が明記され、最後に断りやすい一文がある</strong>ものが読まれます。この記事は、依頼の進め方そのものではなく、そのままコピーして使える文面テンプレート集です。誰に声をかけるかや送るタイミングは実況者への声のかけ方、返信が来ないときの追い方は依頼後のフォローで分けて扱っています。</p>
+<h2>依頼文に入れる6つの要素</h2>
+<table class="rank-table"><thead><tr><th>要素</th><th>書くこと</th><th>例</th></tr></thead><tbody>
+<tr><td>件名</td><td>用件＋作品名＋所要時間</td><td>【実況のお願い】短編ホラー『○○』（約40分）</td></tr>
+<tr><td>冒頭1行</td><td>相手の配信に触れた理由</td><td>先日の○○実況、考察の切り口が面白く拝見しました</td></tr>
+<tr><td>作品概要</td><td>ジャンル・プレイ時間・対応機種</td><td>1周40分、Steam／ブラウザ対応</td></tr>
+<tr><td>条件</td><td>実況・収益化・切り抜きの可否</td><td>実況・収益化・切り抜きすべて可</td></tr>
+<tr><td>渡し方</td><td>キー／URL／期限</td><td>Steamキーを本メール末尾に記載</td></tr>
+<tr><td>締め</td><td>断りやすさ＋返信期限の目安</td><td>ご都合が合わなければ返信不要です</td></tr>
+</tbody></table>
+<h2>テンプレート1：メール・DM用の基本形</h2>
+<blockquote><p>件名：【実況のお願い】○○（約40分の短編ホラー）<br>○○様<br>はじめまして、個人開発者の△△と申します。先日の□□の実況を拝見し、ホラー作品の考察を楽しむ配信スタイルに合うと思いご連絡しました。<br>拙作『○○』は1周約40分で完結する短編ホラーです。実況・動画投稿・収益化・切り抜きはすべて可能です（ガイドライン：URL）。<br>よろしければSteamキーをお送りします：XXXXX-XXXXX-XXXXX（未使用です）。ブラウザ版はこちらです：URL<br>お忙しいところ恐れ入ります。ご都合が合わなければ、返信は不要です。ご検討いただければ幸いです。</p></blockquote>
+<h2>テンプレート2：短いDM用（X・Discordなど）</h2>
+<blockquote><p>はじめまして、個人開発の△△です。約40分で終わる短編ホラー『○○』を作りました。実況・収益化OKです。もしご興味があれば、キーと詳細をお送りします。合わなければスルーで大丈夫です！（作品ページ：URL）</p></blockquote>
+<h2>テンプレート3：発売前・体験版のお願い</h2>
+<blockquote><p>件名：【発売前体験のお願い】○○ 体験版（約20分）<br>○○様、発売前の体験版をご案内させてください。体験版は約20分、製品版は約3時間の想定です。発売日（○月○日）以降の実況・収益化は可能で、それ以前の配信はご遠慮ください。キー：XXXXX（○月○日まで有効）。ご都合が合わなければ返信不要です。</p></blockquote>
+<h2>キーやURLの渡し方で気をつけること</h2>
+<ul><li>キーは「未使用であること」と有効期限を添える。複数人に同じキーを送らない</li><li>URLは短縮せず、作品ページとガイドラインを分けて貼る</li><li>ダウンロード版は容量と対応OSを書く。ウイルス対策ソフトに止められる形式は避ける</li><li>有料依頼（PR案件）なら、最初にその旨と条件を明記する。無償のお願いと混ぜない</li></ul>
+<p>実況可否や収益化条件を作品ごとに一覧で示したい場合は、実況OK一覧への掲載が入口になります。実況者側とつながりたい開発者は、実況者橋渡し無料登録もあわせてご覧ください。</p>
+<h2>送る前に直す3か所</h2>
+<p>テンプレートはそのまま送るのではなく、相手ごとに3か所だけ書き換えると返信率が変わります。1つ目は冒頭1行で、相手の直近の配信や動画の具体的な場面に触れます。「いつも拝見しています」だけでは、誰にでも送れる文面に見えてしまいます。2つ目は作品概要で、相手の得意ジャンルに合わせて推す要素を変えます。考察が好きな実況者には伏線の数を、リアクションが魅力の実況者には驚かせ所の有無を前に出します。3つ目はプレイ時間で、1周の時間だけでなく、セーブの区切りや途中終了のしやすさまで書くと、配信枠に組み込みやすくなります。</p>
+<p>逆に、長文の作品紹介や開発経緯を最初から送るのは避けましょう。相手が判断に必要なのは「自分の配信で面白くなるか」「枠に収まるか」「条件に問題がないか」の3点です。詳しい資料は、興味を持ってもらえた後の返信で渡す方が読まれます。</p>
+<h2>よくある質問</h2>
+<h3>依頼文はどれくらいの長さがよいですか？</h3><p>メールなら本文300〜500字程度が目安です。件名と冒頭1行で用件が伝われば、詳細は作品ページへのリンクに任せられます。</p>
+<h3>返信が来ないときは催促してもよいですか？</h3><p>1回だけ、1〜2週間空けて短く確認するのは一般的です。何度も送ると印象が悪くなるため、締めに「返信不要」と書いた場合は催促しないのが無難です。</p>
+<h3>収益化OKと書けば十分ですか？</h3><p>実況・動画投稿・収益化・切り抜きの4点を分けて書くと誤解が減ります。条件がある場合はガイドラインのURLを添えてください。</p>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li>週間ランキング</li>
+      <li>ゲームメディア</li>
+      <li>実況・配信OK一覧</li>
+    </ul>]]></content:encoded>
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T', {'page_path': '/articles/game-streamer-request-template', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
 </item>
 </channel>

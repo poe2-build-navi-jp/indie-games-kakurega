@@ -1,0 +1,129 @@
+{
+ "slug": "squishy-quest",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://nerikeshi-quest.com/",
+ "shelves": [
+  "roguelike"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "Squishy Quest（ねりけしクエスト）",
+  "title_alt": "",
+  "author": "kanimayu",
+  "short": "ねりけしをこねて、自分だけのねりけしを作る無料ブラウザゲーム。こねて、育てて、たたかいます。",
+  "meta": "約5分 ・ ブラウザ ・ スマホ対応",
+  "tags": [
+   "ローグライク",
+   "育成",
+   "短編",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "ローグライク育成ゲーム",
+  "main_alt": "ねりけしクエスト タイトル画面",
+  "shot_alts": [
+   "ねりけしをひっぱって形を作る画面"
+  ],
+  "credit": "画像：作者の配信ページの画面より",
+  "notes": "無料のブラウザゲームです。音が出ます（開始時にオン／オフを選べます）。実況・配信の可否は申請で未回答のため、配信前に作者へ確認してください。",
+  "details": [
+   [
+    "ジャンル",
+    "ローグライク育成ゲーム"
+   ],
+   [
+    "作者",
+    "kanimayu"
+   ],
+   [
+    "プレイ時間",
+    "5分程度"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応（縦画面・タッチ操作）"
+   ],
+   [
+    "実況・配信",
+    "未回答（配信前に作者へ確認）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "ねりけしをこねて、自分だけのねりけしを作る無料のブラウザゲームです。タイトル画面の「ねりはじめる」から、ねりけしをひっぱって形を変えるところから始まります。まんまるバランサーなど、形によって個性が変わります。",
+   "こねて、育てて、たたかう流れで、ともだちたいせんやねりけしコロシアムも用意されています。ノートの方眼紙のような画面に、ピンクのねりけしが映える見た目です。1回5分程度で遊べます。"
+  ]
+ },
+ "en": {
+  "title": "Squishy Quest (Nerikeshi Quest)",
+  "title_alt": "",
+  "author": "kanimayu",
+  "short": "Knead a squishy eraser into your own creature, raise it, and battle — a free browser game.",
+  "meta": "About 5 min · Browser · Mobile OK",
+  "tags": [
+   "Roguelike",
+   "Raising",
+   "Short",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "Roguelike raising game",
+  "main_alt": "Squishy Quest title screen",
+  "shot_alts": [
+   "Stretching the squishy eraser to shape it"
+  ],
+  "credit": "Images: from the developer's game page",
+  "notes": "Free browser game. Sound can be turned on or off at the start. Streaming permission was not answered in the application, so please check with the developer before streaming. The game itself is in Japanese.",
+  "details": [
+   [
+    "Genre",
+    "Roguelike raising game"
+   ],
+   [
+    "Developer",
+    "kanimayu"
+   ],
+   [
+    "Play time",
+    "About 5 min"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported (portrait, touch)"
+   ],
+   [
+    "Streaming",
+    "Not answered (check with the developer)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Knead a squishy eraser and make it your own in this free browser game. Stretch and shape the pink eraser creature — its form changes its character, like the perfectly round Balancer.",
+   "Knead, raise, and battle, with friend battles and a squishy colosseum also available. The graph-paper notebook look makes the pink creature pop. A run takes about 5 minutes. The game is in Japanese."
+  ]
+ }
+}

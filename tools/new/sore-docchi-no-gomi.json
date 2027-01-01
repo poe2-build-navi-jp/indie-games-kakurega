@@ -1,0 +1,118 @@
+{
+ "slug": "sore-docchi-no-gomi",
+ "play_url": "https://garbage-sort-game-1.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "それ、どっちのゴミ？",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "表示されたゴミの正しい分別を3択で選ぶ全10問クイズ。新宿区の分別ルール参考、解説付き。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "分別",
+   "クイズ",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "ゴミ分別クイズ",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "それ、どっちのゴミ？ イメージ画",
+  "shot_alts": [
+   "それ、どっちのゴミ？ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "ゴミ分別クイズ"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "表示されたゴミを見て、燃やすごみ、金属・陶器・ガラス、資源の3つから正しい分別を選ぶクイズです。全10問で、後半ほど難しい問題が出ます。",
+   "正解すると分別の解説が表示され、連続正解でコンボが伸びます。新宿区の分別ルールを参考にしており、実際の分別は自治体の案内確認が案内されています。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Which Bin Does It Go In?",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Pick the correct bin for each item in a 10-question sorting quiz based on Shinjuku ward rules, with explanations.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Sorting",
+   "Quiz",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Recycling quiz",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Which Bin Does It Go In? key art",
+  "shot_alts": [
+   "Which Bin Does It Go In? key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Recycling quiz"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Sort each item into burnable, metal/ceramic/glass, or recyclables across ten questions that get harder as you go.",
+   "Correct answers show an explanation and build your combo. Based on Shinjuku ward rules; check your own municipality in real life."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

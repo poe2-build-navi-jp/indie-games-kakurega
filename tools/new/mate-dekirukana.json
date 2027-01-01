@@ -1,0 +1,118 @@
+{
+ "slug": "mate-dekirukana",
+ "play_url": "https://wait-dog-game-1.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "待て！できるかな？",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "「よし！」の合図でできるだけ早く押す反射神経ゲーム。全5ラウンド、フライングは減点。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "反射神経",
+   "犬",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "反射神経ゲーム",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "待て！できるかな？ イメージ画",
+  "shot_alts": [
+   "待て！できるかな？ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "反射神経ゲーム"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "わんこに「待て！」をして、合図が「よし！」に変わったらできるだけ早くボタンを押す反射神経ゲームです。全5ラウンドで競います。",
+   "早く押すほど高評価ですが、「よし！」より前に押すとフライングになります。平均タイムとフライング回数で飼い主ランクが決まります。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Wait! Can You Do It?",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Press as fast as you can on the 'go' signal across five rounds — false starts cost you.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Reaction",
+   "Dog",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Reaction game",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Wait! Can You Do It? key art",
+  "shot_alts": [
+   "Wait! Can You Do It? key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Reaction game"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Tell the dog to wait, then press the instant the signal changes to 'go' — five rounds of pure reaction time.",
+   "Faster is better, but pressing early is a false start. Average time and fouls decide your owner rank."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

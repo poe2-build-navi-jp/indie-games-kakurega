@@ -1,0 +1,128 @@
+{
+ "slug": "lantern-yako",
+ "play_url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3%E5%A4%9C%E8%A1%8C/id6829386542",
+ "platform": "App Store",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "iOS",
+ "stat_en": "iOS",
+ "ja": {
+  "title": "ランタン夜行 Lantern Yako",
+  "title_alt": "",
+  "author": "ランタン夜行 開発者",
+  "short": "操作は移動だけ。自動で発動する武器とスキルを強化し、迫る闇の中で20分生き延びるサバイバルアクション。",
+  "meta": "iOS ・ 無料（アプリ内購入あり） ・ 約20分",
+  "tags": [
+   "アクション",
+   "iOS",
+   "無料",
+   "サバイバル",
+   "スマホ対応"
+  ],
+  "genre": "サバイバルアクション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "ランタン夜行 Lantern Yako イメージ画",
+  "shot_alts": [
+   "ランタン夜行 Lantern Yako イメージ画（夜）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "サバイバルアクション"
+   ],
+   [
+    "作者",
+    "ランタン夜行 開発者"
+   ],
+   [
+    "対応機種",
+    "iPhone／iPad（iOS 16.0以降）"
+   ],
+   [
+    "対応言語",
+    "日本語・英語・韓国語"
+   ],
+   [
+    "プレイ時間",
+    "約20分"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も含む）"
+   ],
+   [
+    "配信",
+    "App Store"
+   ],
+   [
+    "価格",
+    "無料（アプリ内購入あり）"
+   ]
+  ],
+  "review": [
+   "灯りを頼りに夜の世界へ進み、迫りくる魔物の中で20分間の生存を目指します。操作は移動だけで、攻撃は自動で発動します。",
+   "経験値を集めてレベルアップし、武器やスキルを選んで組み合わせを育てます。App Storeでは無料で、アプリ内購入があります。"
+  ],
+  "notes": "実況・配信は収益化も含めて可です。紹介投稿でのメンションは不可と申請されています。価格はApp Store表示でご確認ください。"
+ },
+ "en": {
+  "title": "Lantern Yako",
+  "title_alt": "ランタン夜行",
+  "author": "Lantern Yako developer",
+  "short": "Move only, let weapons fire automatically, and survive 20 minutes against the closing dark.",
+  "meta": "iOS · Free (in-app purchases) · About 20 min",
+  "tags": [
+   "Action",
+   "iOS",
+   "Free",
+   "Survival",
+   "Mobile OK"
+  ],
+  "genre": "Survival action",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Lantern Yako key art",
+  "shot_alts": [
+   "Lantern Yako key art (night)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Survival action"
+   ],
+   [
+    "Developer",
+    "Lantern Yako developer"
+   ],
+   [
+    "Device",
+    "iPhone and iPad (iOS 16.0 or later)"
+   ],
+   [
+    "Languages",
+    "Japanese, English and Korean"
+   ],
+   [
+    "Play time",
+    "About 20 min"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "App Store"
+   ],
+   [
+    "Price",
+    "Free (in-app purchases)"
+   ]
+  ],
+  "review": [
+   "Carrying a small light into a night world, you aim to survive 20 minutes as monsters close in. Movement is the only control; attacks fire automatically.",
+   "Collect experience, level up, and choose weapons and skills to build your combination. Free on the App Store with in-app purchases."
+  ],
+  "notes": "Streaming is allowed including monetization. Mentions in introduction posts were declined in the submission. Check the App Store listing for current pricing."
+ }
+}

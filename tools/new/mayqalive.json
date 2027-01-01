@@ -1,0 +1,130 @@
+{
+ "slug": "mayqalive",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://unityroom.com/games/mayqalive",
+ "shelves": [
+  "rpg",
+  "roguelike"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "迷宮アライブ",
+  "title_alt": "",
+  "author": "らゔゲーム100%",
+  "short": "進む部屋を2択から選び、スキルと装備を集めて5階層最奥の闇の女帝姉妹を目指すローグライクRPG。速度のあるコマンド戦闘で自分だけのビルドを作ります。",
+  "meta": "ブラウザ ・ スマホ一部対応 ・ 無料",
+  "tags": [
+   "RPG",
+   "ローグライク",
+   "スマホ一部対応",
+   "日本語対応",
+   "無料"
+  ],
+  "genre": "ローグライクRPG",
+  "main_alt": "迷宮アライブ キービジュアル",
+  "shot_alts": [
+   "迷宮アライブ アイコン"
+  ],
+  "credit": "画像：unityroomの作品ページより",
+  "notes": "unityroomで無料で遊べます。対応言語は日本語です。スマホは一部対応のため、PCブラウザでのプレイがおすすめです。実況・配信は可で、収益化も可と申請で明記されています。プレイ時間の目安は約30分です。",
+  "details": [
+   [
+    "ジャンル",
+    "ローグライクRPG"
+   ],
+   [
+    "作者",
+    "らゔゲーム100%"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "一部対応"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ（unityroom）"
+   ],
+   [
+    "価格",
+    "無料"
+   ],
+   [
+    "プレイ時間",
+    "約30分"
+   ]
+  ],
+  "review": [
+   "5階層の最奥にいる闇の女帝姉妹の討伐を目指す、高難度ローグライクRPGです。進む部屋を2択から選んで進み、戦闘・強敵・契約・商人・休憩・地下街など、さまざまなマスで強くなっていきます。",
+   "戦闘は速度の概念があるコマンド型で、最大4つまで持てるスキルとパッシブ効果、ランダム生成の装備を組み合わせて自分だけのビルドを作るのが核です。クリア後もエンドレスモード「無限の牢獄」や周回要素があり、繰り返し挑める一作です。"
+  ]
+ },
+ "en": {
+  "title": "Mayq Alive",
+  "title_alt": "迷宮アライブ",
+  "author": "らゔゲーム100%",
+  "short": "Choose between two rooms, gather skills and gear, and fight toward the Dark Empress sisters on the fifth floor in this roguelike RPG. Build your own loadout in speed-based command battles.",
+  "meta": "Browser · Partial mobile support · Free",
+  "tags": [
+   "RPG",
+   "Roguelike",
+   "Partial Mobile Support",
+   "Japanese",
+   "Free"
+  ],
+  "genre": "Roguelike RPG",
+  "main_alt": "Mayq Alive key visual",
+  "shot_alts": [
+   "Mayq Alive icon"
+  ],
+  "credit": "Images: from the unityroom game page",
+  "notes": "Free to play on unityroom. Language: Japanese. Mobile support is partial, so a PC browser is recommended. Streaming is allowed, including monetization, per the developer's application. A run takes about 30 minutes.",
+  "details": [
+   [
+    "Genre",
+    "Roguelike RPG"
+   ],
+   [
+    "Developer",
+    "らゔゲーム100%"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Partially supported"
+   ],
+   [
+    "Streaming",
+    "Allowed (monetization OK)"
+   ],
+   [
+    "Platform",
+    "Browser (unityroom)"
+   ],
+   [
+    "Price",
+    "Free"
+   ],
+   [
+    "Play time",
+    "About 30 minutes"
+   ]
+  ],
+  "review": [
+   "A challenging roguelike RPG where you descend five floors to defeat the Dark Empress sisters. Each step offers a choice of two rooms — battles, elites, contracts, merchants, rest stops, even an underground district — and how you grow is up to you.",
+   "Combat is command-based with a speed system. Combine up to four skills, passive talents, and randomly generated equipment into your own build. After clearing, an endless mode and repeat runs keep the challenge going."
+  ]
+ }
+}

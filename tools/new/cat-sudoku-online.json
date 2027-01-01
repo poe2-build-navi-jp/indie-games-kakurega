@@ -1,0 +1,137 @@
+{
+ "slug": "cat-sudoku-online",
+ "platform": "Browser",
+ "play_url": "https://catsudokuonline.com/",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "Cat Sudoku Online",
+  "title_alt": "",
+  "author": "Cat Sudoku",
+  "short": "各行・各列・各色のエリアに猫を1匹ずつ、隣り合わないように置く無料ブラウザ論理パズル。日替わり問題と180レベル、ヒント付き。",
+  "meta": "英語のみ",
+  "tags": [
+   "パズル",
+   "ブラウザ",
+   "無料",
+   "英語のみ",
+   "日替わり"
+  ],
+  "genre": "論理パズル",
+  "main_alt": "Cat Sudoku Online 猫と色分け盤面のイメージ画",
+  "shot_alts": [
+   "Cat Sudoku Online 盤面のイメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "パズル（論理パズル）"
+   ],
+   [
+    "作者",
+    "Cat Sudoku"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "英語"
+   ],
+   [
+    "プレイ時間",
+    "未記入"
+   ],
+   [
+    "スマホ対応",
+    "未記入"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料（ダウンロード・登録不要）"
+   ]
+  ],
+  "review": [
+   "各行・各列・各色のエリアに猫を1匹ずつ置き、斜めも含めて猫同士が触れないようにする、無料のブラウザ論理パズルです。",
+   "新しい日替わり問題に加え、EasyからMasterまで180レベル、ヒント、タイマー、ブラウザ内に保存される進捗があります。",
+   "ゲーム内は英語です。運営はまだプレイしていません。"
+  ],
+  "notes": "日本語の画面は未対応で、英語で遊べます。スマホ対応と実況・配信の可否は申請に未記入のため、配信前に作者へ確認してください。画像は生成イメージ画で、実際のプレイ画面ではありません。",
+  "credit": "画像：生成イメージ画（実際のプレイ画面ではありません）"
+ },
+ "en": {
+  "title": "Cat Sudoku Online",
+  "title_alt": "",
+  "author": "Cat Sudoku",
+  "short": "A cozy free cat logic puzzle in the browser. Place one cat in every row, column and region so no two cats touch, with a daily puzzle and 180 levels.",
+  "meta": "English",
+  "tags": [
+   "Puzzle",
+   "Browser",
+   "Free",
+   "Daily"
+  ],
+  "genre": "Logic puzzle",
+  "main_alt": "Cat Sudoku Online cats on a colored board illustration",
+  "shot_alts": [
+   "Cat Sudoku Online board illustration"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Puzzle (logic puzzle)"
+   ],
+   [
+    "Developer",
+    "Cat Sudoku"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "English"
+   ],
+   [
+    "Play time",
+    "Not stated"
+   ],
+   [
+    "Smartphone",
+    "Not stated"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free (no download or sign-up)"
+   ]
+  ],
+  "review": [
+   "Place one cat in every row, column and colored region so no two cats touch, even diagonally, in this free browser logic puzzle.",
+   "Alongside a new daily puzzle there are 180 levels from Easy to Master, hints, a timer, and progress saved locally in your browser.",
+   "The editor has not played it yet."
+  ],
+  "notes": "Smartphone support and streaming permission were not stated in the submission, so please check with the developer before streaming. Images are generated illustrations, not actual gameplay screenshots.",
+  "credit": "Images: generated illustrations (not actual gameplay screenshots)"
+ }
+}

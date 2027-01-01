@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点｜インディーズゲームの隠れ家</title>
+<meta name="description" content="Steamの地域別価格の決め方を公式ドキュメントをもとに解説します。37通貨と4地域グループ、3つの換算方式、最低価格、値上げ後30日割引不可などの注意点を整理します。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/steam-regional-pricing-guide">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点">
+<meta property="og:description" content="Steamの地域別価格の決め方を公式ドキュメントをもとに解説します。37通貨と4地域グループ、3つの換算方式、最低価格、値上げ後30日割引不可などの注意点を整理します。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-regional-pricing-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点",
+     "item": "https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点",
+   "description": "Steamの地域別価格の決め方を公式ドキュメントをもとに解説します。37通貨と4地域グループ、3つの換算方式、最低価格、値上げ後30日割引不可などの注意点を整理します。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/steam-regional-pricing-guide",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/steam-regional-pricing-guide.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-02"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Steamの地域別価格は自動で決まりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "自動ではありません。価格を決めるのは開発者で、Steamworksの換算ツールが候補を提示します。候補をそのまま採用することも、通貨ごとに調整することもできます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "円価格だけ決めれば海外でも売れますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "売れません。価格が入っていない通貨では、その通貨を使うプレイヤーが購入できません。37通貨と4つの地域グループすべてに価格を入れてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "海外価格を安くしすぎると何が起きますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "安い地域で買って転売・贈与する動きや、国内価格との不公平感につながります。最低価格のしきい値もあり、割引の深さにも限界が出ます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "価格はいつ変更できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "変更はできますが、発売後30日間は変更しないよう公式が求めています。また値上げすると、その後30日間は割引ができないクールダウンが発生します。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/steam-regional-pricing-guide">日本語</a> / <a href="/en/articles/steam-regional-pricing-guide">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a> ＞ Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点</p>
+
+  <article class="prose">
+    <h1>Steam海外向け地域別価格の決め方｜37通貨と4地域グループの注意点</h1>
+    <p class="article-date"><time datetime="2027-01-02">2027年1月2日</time></p>
+
+<p>Steamの海外向け価格は、<strong>米ドル価格を決めて終わりではなく、37通貨と4つの地域グループすべてに価格を入れて初めて世界中で買える状態になります</strong>。価格が空の通貨では、その地域のプレイヤーは購入できません。この記事では公式ドキュメントをもとに、地域別価格の決め方と注意点を整理します。</p>
+<h2>早見表：地域別価格の仕組み</h2>
+<table class="rank-table"><tr><th>項目</th><th>内容</th></tr>
+<tr><td>対応通貨</td><td>37通貨。プレイヤーは自国通貨で価格を見て支払う</td></tr>
+<tr><td>地域グループ</td><td>現地通貨がない地域向けに、割引した米ドル価格を設定できる4グループ（CIS、ラテンアメリカ、中東・北アフリカ、南アジア）</td></tr>
+<tr><td>換算ツール</td><td>為替レートのみ／購買力のみ／多変数（購買力・娯楽商品の価格・為替）の3方式</td></tr>
+<tr><td>最低価格</td><td>最低ベース価格（多変数換算で0.99ドル相当以上）と、割引時の最低取引価格（およそ0.49ドル）</td></tr>
+<tr><td>審査</td><td>最初の価格設定と調整案はValveがレビューし、通常1〜2営業日</td></tr></table>
+<h2>決め方の手順</h2>
+<ol>
+<li><strong>まず米ドル価格を決める。</strong>同ジャンル・同規模の作品と比べ、内容量に見合う価格帯に置きます。価格全体の考え方は<a href="/articles/steam-pricing-guide">Steamインディーゲームの価格の決め方</a>を確認してください。</li>
+<li><strong>換算ツールの3方式を見比べる。</strong>為替のみは単純換算、購買力のみはその地域で払える額、多変数は購買力・同等の娯楽商品の価格・為替を合わせた方式です。方式で金額が大きく変わる通貨は、個別に検討してください。</li>
+<li><strong>全通貨・全地域グループを埋める。</strong>空欄があるとその地域で買えません。日本円など補助単位を使わない通貨は整数で入力します。</li>
+<li><strong>提出前に全価格を目視確認する。</strong>Valveのレビューは入力ミスをすべて見つける保証はないと公式が明記しています。桁の間違いは発売直後の混乱と返金につながります。</li>
+</ol>
+<h2>注意点</h2>
+<ul>
+<li><strong>安すぎる地域価格は転売・贈与の温床になります。</strong>購買力に合わせることと、極端に安くすることは別です。</li>
+<li><strong>発売後30日間は価格変更を控える</strong>よう公式が求めています。発売価格は慎重に決めてください。</li>
+<li><strong>値上げ後は30日間割引できません。</strong>セールの予定と合わせて価格変更の時期を決めてください。</li>
+<li><strong>税込み・税抜き表示は国で異なります。</strong>表示価格の扱いはSteam側が地域に合わせて処理しますが、受け取る額の計算では税の扱いを意識してください。</li>
+<li><strong>為替は動きます。</strong>円安・円高で実質価格がずれたら、換算ツールの候補を見直す機会にしてください。ただし頻繁な変更はクールダウンの制約を受けます。</li>
+</ul>
+<h2>よくある質問</h2>
+<h3>Steamの地域別価格は自動で決まりますか？</h3>
+<p>自動ではありません。価格を決めるのは開発者で、Steamworksの換算ツールが候補を提示します。候補をそのまま採用することも、通貨ごとに調整することもできます。</p>
+<h3>円価格だけ決めれば海外でも売れますか？</h3>
+<p>売れません。価格が入っていない通貨では、その通貨を使うプレイヤーが購入できません。37通貨と4つの地域グループすべてに価格を入れてください。</p>
+<h3>海外価格を安くしすぎると何が起きますか？</h3>
+<p>安い地域で買って転売・贈与する動きや、国内価格との不公平感につながります。最低価格のしきい値もあり、割引の深さにも限界が出ます。</p>
+<h3>価格はいつ変更できますか？</h3>
+<p>変更はできますが、発売後30日間は変更しないよう公式が求めています。また値上げすると、その後30日間は割引ができないクールダウンが発生します。</p>
+<h2>出典（公式ページ）</h2>
+<ul><li><a href="https://partner.steamgames.com/doc/store/pricing?language=japanese">Steamworks：価格設定（公式ドキュメント）</a></li></ul>
+<p>対応通貨や地域グループの内訳は変更されることがあります。最新の内容は公式ページで確認してください。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/steam-pricing-guide">Steamインディーゲームの価格の決め方｜値付けの観点・実例・ルール</a></li>
+      <li><a href="/articles/steam-store-page-guide">Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</a></li>
+      <li><a href="/articles/steam-direct-indie-dev">Steam Directで個人開発ゲームを出す方法｜登録料・審査・公開までの手順</a></li>
+      <li><a href="/articles/steam-wishlist-grow">Steamウィッシュリストを増やす方法｜Coming SoonからNext Festまでの手順</a></li>
+      <li><a href="/articles/why-indie-games-dont-sell">個人開発ゲームが売れない理由と直し方｜知られていない問題から見直す</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/steam-regional-pricing-guide">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

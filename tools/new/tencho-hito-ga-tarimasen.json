@@ -1,0 +1,118 @@
+{
+ "slug": "tencho-hito-ga-tarimasen",
+ "play_url": "https://cafe-manager-1-jmzj.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "店長、今日も人が足りません",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "限られたスタッフを配置して30日間のカフェ経営を成功させるシミュレーション。天気と能力と人件費の判断が鍵。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "経営",
+   "シミュレーション",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "カフェ経営シミュレーション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "店長、今日も人が足りません イメージ画",
+  "shot_alts": [
+   "店長、今日も人が足りません イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "カフェ経営シミュレーション"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "カフェの店長として、天気予報やスタッフの能力を見ながら毎日のシフトを決める経営シミュレーションです。8人のスタッフから2〜4人を選んで営業します。",
+   "能力の高いスタッフばかり使うと人件費がかさみ、後半に出勤できなくなることもあります。30日後の最高ランクを目指す判断のゲームです。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Manager, We're Short-Staffed Again",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Schedule a limited staff and run a cafe for 30 days, balancing weather, ability and labor costs.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Management",
+   "Simulation",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Cafe management sim",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Manager, We're Short-Staffed Again key art",
+  "shot_alts": [
+   "Manager, We're Short-Staffed Again key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Cafe management sim"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "As cafe manager, check the forecast and staff abilities, then pick 2–4 of 8 staff for each day's shift.",
+   "Overusing your best staff raises labor costs and can leave them unavailable later. Aim for the top rank after 30 days."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

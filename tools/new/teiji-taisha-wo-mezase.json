@@ -1,0 +1,118 @@
+{
+ "slug": "teiji-taisha-wo-mezase",
+ "play_url": "https://teiji-60sec-game.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "定時退社を目指せ！",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "終業直前に降ってくる仕事を60秒かわして定時退社を目指す回避アクション。1回でも当たると残業確定。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "回避",
+   "アクション",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "回避アクション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "定時退社を目指せ！ イメージ画",
+  "shot_alts": [
+   "定時退社を目指せ！ イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "回避アクション"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "終業直前に降ってくるメールや書類、電話や会議を避けながら60秒間逃げ切る回避アクションです。仕事に1回でも当たると残業確定になります。",
+   "操作はスマホのスライド、PCのドラッグや矢印キーに対応。時間が経つほど仕事が激しくなり、最後の5秒が山場です。実物のタイトルは「今日は絶対、残業しない。」です。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Aim to Leave on Time!",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Dodge the work raining down in the last 60 seconds before quitting time — one hit means overtime.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Dodging",
+   "Action",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Dodging action",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Aim to Leave on Time! key art",
+  "shot_alts": [
+   "Aim to Leave on Time! key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Dodging action"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Dodge falling emails, documents, calls and meetings for 60 seconds; a single hit means overtime.",
+   "Slide on phone, drag or use arrow keys on PC. The barrage intensifies, especially in the final five seconds. The game's own title is 'Today, Absolutely No Overtime.'"
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

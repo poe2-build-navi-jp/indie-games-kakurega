@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲーム価格・手数料かんたん計算｜インディーズゲームの隠れ家</title>
+<meta name="description" content="販売価格からストア手数料を引いた手取りの目安を計算する小さな道具。入力した数字はサーバーに送信・保存されません。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/search/">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/search/">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/search/">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/tools/price/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="ゲーム価格・手数料かんたん計算">
+<meta property="og:description" content="販売価格からストア手数料を引いた手取りの目安を計算する小さな道具。入力した数字はサーバーに送信・保存されません。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/tools/price/">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+</head><body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+<div class="wrap">
+<a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+<p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+<p class="lang-switch"><a href="/search/" aria-current="page">日本語</a> / <a href="/en/search/">English</a></p>
+</div>
+<nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main"><h1>ゲーム価格・手数料かんたん計算</h1>
+<p><strong>入力した数字はサーバーに送信・保存されません。</strong>計算はこのページの中だけで行われます。</p>
+<p><label>販売価格（円）<input id="price" type="number" inputmode="numeric" value="1000" min="0" style="display:block;width:100%;max-width:320px;padding:10px;margin:6px 0"></label></p>
+<p><label>手数料率（%）<input id="rate" type="number" inputmode="decimal" value="30" min="0" max="100" style="display:block;width:100%;max-width:320px;padding:10px;margin:6px 0"></label></p>
+<p>手取りの目安：<strong id="out">700円</strong></p>
+<ul>
+<li>Steam：30%（売上1,000万ドル超で25%、5,000万ドル超で20%）</li>
+<li>itch.io：0〜100%で自己設定（初期10%）＋決済手数料2.9%＋0.30ドル</li>
+<li>BOOTHダウンロード商品：価格×5.6%＋45円</li>
+<li>note：事務手数料5〜15%＋残りの10%＋振込270円</li>
+</ul>
+<p>税金・為替・振込手数料は含みません。詳しい比較は<a href="https://tedori-hikaku.pages.dev/" target="_blank" rel="noopener">手取り比較</a>へどうぞ。</p>
+<script>
+function calc(){var p=parseFloat(document.getElementById('price').value)||0;var r=parseFloat(document.getElementById('rate').value)||0;document.getElementById('out').textContent=Math.round(p*(1-r/100)).toLocaleString()+'円';}
+document.getElementById('price').addEventListener('input',calc);document.getElementById('rate').addEventListener('input',calc);calc();
+</script>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© オカピ研究所</span>
+<nav>
+<a href="/about-listing">掲載について</a> <a href="/submit">掲載申請</a>
+<a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+<a href="/articles/">ゲームメディア</a>
+<a href="/ranking/">週間ランキング</a>
+<a href="/sitemap">サイトマップ</a>
+      <a href="/en/search/">English</a>
+</nav>
+</div>
+</footer>
+
+</body>
+</html>

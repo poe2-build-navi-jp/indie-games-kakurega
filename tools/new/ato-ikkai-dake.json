@@ -1,0 +1,118 @@
+{
+ "slug": "ato-ikkai-dake",
+ "play_url": "https://one-more-game-szpu.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "あと1回だけ。",
+  "author": "だいき",
+  "short": "「あと1回だけ」を押すほど点は増えるが、BUSTすれば0点。どこでやめるかを決める短時間ブラウザゲーム。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "スコアアタック",
+   "ブラウザ",
+   "無料",
+   "短時間"
+  ],
+  "genre": "スコアアタック",
+  "details": [
+   [
+    "ジャンル",
+    "スコアアタック"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "「あと1回だけ」を押すたびにポイントが増えますが、BUSTすると今回のスコアは0点になります。ポイントが増えるほど危険も大きくなる、引き際の判断がすべてという作品です。",
+   "ルールは一目で分かり、1回は短時間で終わります。ベストスコアを更新できるか、欲張りすぎないかが勝負どころです。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "title_alt": "",
+  "main_alt": "あと1回だけ。 イメージ画",
+  "shot_alts": [
+   "あと1回だけ。 イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Ato Ikkai Dake. (Just One More)",
+  "author": "Daiki",
+  "short": "Each press scores more, but bust and the run is worth zero. A short browser game about knowing when to stop.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Score attack",
+   "Browser",
+   "Free",
+   "Short"
+  ],
+  "genre": "Score attack",
+  "details": [
+   [
+    "Genre",
+    "Score attack"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Press “just one more” to gain points, but bust and the whole run scores zero. The more you gain, the bigger the risk — deciding when to stop is the whole game.",
+   "Rules are instant to grasp and each run is short, making it easy to chase a best score."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Ato Ikkai Dake. (Just One More) key art",
+  "shot_alts": [
+   "Ato Ikkai Dake. (Just One More) key art (subtitle)"
+  ]
+ }
+}

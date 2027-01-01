@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例｜インディーズゲームの隠れ家</title>
+<meta name="description" content="ゲームのローカライズ費用は、原文の文字数×言語数×単価で見積もれます。翻訳会社の公開料金をもとに、5,000字・20,000字・50,000字の計算例と、見落としやすい追加費用をまとめました。">
+<link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost">
+<link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/indie-game-localization-cost">
+<link rel="alternate" hreflang="x-default" href="https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost">
+<link rel="canonical" href="https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="インディーズゲームの隠れ家">
+<meta property="og:title" content="インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例">
+<meta property="og:description" content="ゲームのローカライズ費用は、原文の文字数×言語数×単価で見積もれます。翻訳会社の公開料金をもとに、5,000字・20,000字・50,000字の計算例と、見落としやすい追加費用をまとめました。">
+<meta property="og:url" content="https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost">
+<meta property="og:image" content="https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization-cost.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "トップ",
+     "item": "https://indie-games-kakurega.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ゲームメディア",
+     "item": "https://indie-games-kakurega.pages.dev/articles/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例",
+     "item": "https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例",
+   "description": "ゲームのローカライズ費用は、原文の文字数×言語数×単価で見積もれます。翻訳会社の公開料金をもとに、5,000字・20,000字・50,000字の計算例と、見落としやすい追加費用をまとめました。",
+   "url": "https://indie-games-kakurega.pages.dev/articles/indie-game-localization-cost",
+   "image": "https://indie-games-kakurega.pages.dev/assets/eyecatch/indie-game-localization-cost.jpg",
+   "inLanguage": "ja",
+   "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所"
+   },
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ローカライズ費用は、まず何を数えれば見積もれますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "原文の総文字数です。UI・チュートリアル・アイテム説明・セリフ・ストアページまで含めて数え、文字数×言語数×単価で概算できます。重複する定型文が多い場合は、実際の請求が下がることもあります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ストアページだけ先に翻訳するのは有効ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "有効です。Steamではストアページの翻訳とゲーム内テキストの翻訳を別々に設定できます。まずストアページを翻訳して反応を見てから、ゲーム内テキストへ広げる順番も選べます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "機械翻訳やAI翻訳で費用はどこまで下がりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "下書きとしては使えますが、UIの文字数制限、変数（{name}など）の破壊、用語の統一は人が確認しないと崩れやすい部分です。費用を下げるなら、AI翻訳＋ネイティブチェックの組み合わせで見積もりを取る形が現実的です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "発売後のアップデート文も費用に入りますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "入ります。パッチノートや追加シナリオの翻訳は都度発生し、最低料金が設定されている会社もあります。発売後も更新する前提なら、1回あたりの最低料金を確認しておきましょう。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#171a21">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5C8PQZV7T"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L5C8PQZV7T');
+</script>
+<script defer src="/assets/ga-events.js"></script>
+<script defer src="/assets/site.js"></script>
+<link rel="alternate" type="application/rss+xml" title="インディーズゲームの隠れ家 新着記事" href="https://indie-games-kakurega.pages.dev/feed.xml">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="/"><span class="mark">⌂</span> インディーズゲームの隠れ家</a>
+    <p class="site-tagline">個人開発ゲームの、小さな隠れ家</p>
+    <p class="lang-switch"><a href="/articles/indie-game-localization-cost">日本語</a> / <a href="/en/articles/indie-game-localization-cost">English</a></p>
+  </div>
+  <nav class="site-nav" aria-label="メイン">
+<div class="wrap">
+<div class="nav-links">
+<a href="/">ストア</a>
+<a href="/horror/">ホラー</a>
+<a href="/escape/">脱出・謎解き</a>
+<a href="/simulation/">シミュレーション</a>
+<a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
+<a href="/ranking/">ランキング</a>
+<a href="/articles/" aria-current="page">ゲームメディア</a>
+<a href="/operator-works">運営の作品</a>
+<a href="/community">コミュニティ</a>
+<a href="/submit">作品を掲載する</a>
+</div>
+<form class="site-search" role="search" action="https://www.google.com/search" method="get">
+<input type="hidden" name="as_sitesearch" value="indie-games-kakurega.pages.dev">
+<input type="search" name="q" placeholder="作品・記事を検索" aria-label="サイト内検索" autocomplete="off">
+<button type="submit" aria-label="サイト内検索">⌕</button>
+</form>
+</div>
+</nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <p class="breadcrumb"><a href="/">トップ</a> ＞ <a href="/articles/">ゲームメディア</a>＞ インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例</p>
+
+  <article class="prose">
+    <h1>インディーゲームのローカライズ費用｜文字数×言語数で見積もる計算例</h1>
+    <p class="article-date"><time datetime="2027-01-02">2027年1月2日</time></p>
+
+
+<p>ローカライズ費用は、<strong>原文の文字数 × 言語数 × 単価</strong>でほぼ決まります。結論を先に書くと、翻訳会社の公開料金では日本語→英語が<strong>1文字10円（税別）</strong>の例があり、20,000字のゲームなら英語化だけで約20万円です。この記事では公開料金をもとにした計算例と、見積もりで見落としやすい追加費用をまとめます。手順そのものは<a href="/articles/indie-game-localization">個人開発ゲームのローカライズ方法</a>に分けています。</p>
+<h2>早見表：文字数別の費用目安（日本語→英語、1文字10円の例）</h2>
+<table class="rank-table"><tr><th>規模の目安</th><th>原文の文字数</th><th>英語1言語</th><th>3言語（英・中・韓の例）</th></tr>
+<tr><td>ストアページ</td><td>1,500字</td><td>15,000円</td><td>約48,000円</td></tr>
+<tr><td>パズル・カジュアル</td><td>5,000字</td><td>50,000円</td><td>約160,000円</td></tr>
+<tr><td>アクション・プラットフォーム</td><td>20,000字</td><td>200,000円</td><td>約640,000円</td></tr>
+<tr><td>アドベンチャー</td><td>50,000字</td><td>500,000円</td><td>約1,600,000円</td></tr></table>
+<p>上の表は、ゲーム翻訳を扱うArs Translationsの公開料金（日本語→英語10円／字、フランス語・スペイン語・イタリア語・ドイツ語・中国語・韓国語・ポルトガル語11円／字、税別）をもとにした計算です。3言語の列は「英語10円＋他2言語11円」で計算した概算で、複数言語同時発注の割引（同社では単価15%割引の記載あり）が適用されるかは見積もりで確認してください。最低料金は同社で9,000円（税別）と設定されています。これは1社の公開料金であり、相場の保証ではありません。</p>
+<h2>見積もりの手順</h2>
+<ol>
+<li><strong>原文を数える。</strong>UI、チュートリアル、アイテム・スキル説明、セリフ、実績、ストアページまで含めます。画像に埋め込んだ文字は別途書き起こしが必要です。</li>
+<li><strong>言語を絞る。</strong>費用は言語数に比例します。まず英語、次に反応のよい言語へ広げる順番が、個人開発では現実的です。</li>
+<li><strong>単価と最低料金を確認する。</strong>文字単価か単語単価か、最低料金、複数言語割引、納期による割増を聞きます。</li>
+<li><strong>追加費用を足す。</strong>下の項目を別枠で見積もります。</li>
+</ol>
+<h2>見落としやすい追加費用</h2>
+<ul>
+<li><strong>言語チェック（LQA）</strong>：翻訳文を実際の画面で確認する作業。ボタンからはみ出す、改行が崩れる、といった問題はここで見つかります。</li>
+<li><strong>フォント対応</strong>：中国語・韓国語などは対応フォントの組み込みとライセンス確認が必要です。</li>
+<li><strong>UIの作り直し</strong>：英語やドイツ語は日本語より長くなりやすく、表示枠の拡張作業が発生します。</li>
+<li><strong>ボイス</strong>：音声の再収録はテキスト翻訳とは別料金で、規模が大きく変わります。</li>
+<li><strong>発売後の更新</strong>：パッチノート1回1,000字なら約10,000円（上記の単価例）。更新頻度が高いゲームほど積み上がります。</li>
+</ul>
+<h2>Steamでの設定と優先順位</h2>
+<p>Steamでは、ストアページの翻訳とゲーム内テキストの対応言語を別々に設定でき、対応は「字幕」「インターフェース」「フルオーディオ」の区分で表示されます。予算が限られる場合は、まずストアページ（1,500字程度なら約15,000円／言語）から翻訳して海外の反応を見て、ウィッシュリストの伸びを見てからゲーム内テキストへ投資する順番も選べます。</p>
+<p>パブリッシャー契約では、ローカライズ費用が回収対象（売上から先に差し引かれる費用）に入ることがあります。その場合は自分で払わなくても、分配が始まる時期に影響します。詳しくは<a href="/articles/game-publisher-contract-revenue-split">パブリッシャー契約の分配率</a>にまとめています。</p>
+<h2>よくある質問</h2>
+<h3>ローカライズ費用は、まず何を数えれば見積もれますか？</h3>
+<p>原文の総文字数です。UI・チュートリアル・アイテム説明・セリフ・ストアページまで含めて数え、文字数×言語数×単価で概算できます。重複する定型文が多い場合は、実際の請求が下がることもあります。</p>
+<h3>ストアページだけ先に翻訳するのは有効ですか？</h3>
+<p>有効です。Steamではストアページの翻訳とゲーム内テキストの翻訳を別々に設定できます。まずストアページを翻訳して反応を見てから、ゲーム内テキストへ広げる順番も選べます。</p>
+<h3>機械翻訳やAI翻訳で費用はどこまで下がりますか？</h3>
+<p>下書きとしては使えますが、UIの文字数制限、変数（{name}など）の破壊、用語の統一は人が確認しないと崩れやすい部分です。費用を下げるなら、AI翻訳＋ネイティブチェックの組み合わせで見積もりを取る形が現実的です。</p>
+<h3>発売後のアップデート文も費用に入りますか？</h3>
+<p>入ります。パッチノートや追加シナリオの翻訳は都度発生し、最低料金が設定されている会社もあります。発売後も更新する前提なら、1回あたりの最低料金を確認しておきましょう。</p>
+<h2>出典（公式ページ）</h2>
+<ul>
+<li><a href="https://arstranslations.co.jp/en/price/game">Ars Translations：ゲーム翻訳・ローカライズ料金</a>（公開単価・最低料金・複数言語割引・ジャンル別見積もり例）</li>
+<li><a href="https://partner.steamgames.com/doc/store/localization">Steamworks：Localization and Languages</a>（ストアページとゲーム内テキストの別設定）</li>
+<li><a href="https://partner.steamgames.com/doc/store/localization/languages">Steamworks：Languages Supported on Steam</a></li>
+</ul>
+<p>料金は会社・言語・納期で変わります。発注前に必ず見積もりを取り、単価の対象範囲（校正込みか等）を確認してください。</p>
+
+    <!-- internal-links:start -->
+    <h2>関連記事</h2>
+    <ul>
+      <li><a href="/articles/indie-game-localization">個人開発ゲームのローカライズ方法｜英語化で海外プレイヤーに届ける手順</a></li>
+      <li><a href="/articles/indie-game-dev-costs">個人開発ゲームにかかる費用｜無料で始める範囲と公開に必要なお金</a></li>
+      <li><a href="/articles/steam-store-page-guide">Steamストアページの作り方｜Coming Soon公開までの手順と必須項目</a></li>
+      <li><a href="/articles/game-publisher-contract-revenue-split">ゲームパブリッシャー契約の分配率｜50/50でも手取りが変わる回収条項</a></li>
+      <li><a href="/articles/indie-game-publishers">インディーゲームのパブリッシャーとは？探し方・契約・一覧まとめ</a></li>
+    </ul>
+    <h2>あわせて探す</h2>
+    <ul>
+      <li><a href="/ranking/">週間ランキング</a></li>
+      <li><a href="/articles/">ゲームメディア</a></li>
+      <li><a href="/streaming/">実況・配信OK一覧</a></li>
+    </ul>
+    <!-- internal-links:end -->
+
+    <div class="article-cta">
+      <p><a href="/">ゲームを探す（トップページ）→</a></p>
+      <p><a href="/submit">ゲームを作った方へ：掲載申請はこちら →</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© オカピ研究所</span>
+    <nav>
+      <a href="/about-listing">掲載について</a>
+      <a href="/submit">掲載申請</a>
+      <a href="/about">運営について</a>
+      <a href="/operator-works">運営の作品</a>
+      <a href="/community">コミュニティ</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/contact">お問い合わせ</a>
+      <a href="/articles/">ゲームメディア</a>
+      <a href="/ranking/">週間ランキング</a>
+      <a href="/sitemap">サイトマップ</a>
+      <a href="/en/articles/indie-game-localization-cost">English</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

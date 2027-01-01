@@ -1,0 +1,118 @@
+{
+ "slug": "retto-50",
+ "play_url": "https://retto-50-trial.bbbbz-16030316.chatgpt.site/?src=kakurega",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "列島五十年記",
+  "title_alt": "",
+  "author": "列島五十年記",
+  "short": "応援県を選んで47都道府県の天下統一を観戦する無料シミュレーション。季節ごとに事件と合戦が進む。",
+  "meta": "ブラウザ ・ 無料 ・ シミュレーション",
+  "tags": [
+   "シミュレーション",
+   "無料",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "観戦シミュレーション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "列島五十年記 イメージ画",
+  "shot_alts": [
+   "列島五十年記 イメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "観戦シミュレーション"
+   ],
+   [
+    "作者",
+    "列島五十年記"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "OK（収益化可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "地図か一覧で応援県を選び、春の開戦理由、夏の事件、秋の予想勝率、冬の決着という季節の流れで、47都道府県の天下統一を観戦します。人口や領土、地形、産業、士気、固有能力が戦力に影響します。",
+   "同盟や連合、反乱や独立、領土争奪戦まで起こり、戦記から合戦を見返すこともできます。速度変更や応援優先の早送りもあり、無料でブラウザから観戦できます。"
+  ],
+  "notes": "無料シミュレーション（公式ページ、2026-12-23確認）。実況・配信は収益化も含めて可と申請されています。"
+ },
+ "en": {
+  "title": "Retto 50-Year Chronicle",
+  "title_alt": "列島五十年記",
+  "author": "Retto 50-Year Chronicle",
+  "short": "Pick a prefecture to support and watch all 47 battle for unification in this free browser simulation.",
+  "meta": "Browser · Free · Simulation",
+  "tags": [
+   "Simulation",
+   "Free",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "Spectator simulation",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Retto 50-Year Chronicle key art",
+  "shot_alts": [
+   "Retto 50-Year Chronicle key art"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Spectator simulation"
+   ],
+   [
+    "Developer",
+    "Retto 50-Year Chronicle"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "OK (monetization allowed)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Choose a prefecture to support and watch the unification of all 47 prefectures unfold by season: reasons for war in spring, incidents in summer, predicted win rates in autumn, and decisions in winter. Population, territory, terrain, industry, morale and unique abilities affect strength.",
+   "Alliances, coalitions, rebellions, independence and territory battles all occur, and past battles can be replayed from the chronicle. Speed controls and a support-first fast-forward are included. Free in a browser."
+  ],
+  "notes": "Free simulation (official page, checked 2026-12-23). Streaming, including monetization, is allowed per the application."
+ }
+}

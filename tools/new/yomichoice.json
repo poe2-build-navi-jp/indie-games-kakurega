@@ -1,0 +1,118 @@
+{
+ "slug": "yomichoice",
+ "play_url": "https://store.steampowered.com/app/5634890/",
+ "platform": "Steam",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "Steam",
+ "stat_en": "Steam",
+ "ja": {
+  "title": "ヨミチョイス",
+  "title_alt": "YomiChoice",
+  "author": "のーみソフト",
+  "short": "AかBを選んで、多数派か少数派かを当てる3〜8人オンライン対戦パーティーゲーム。配信者モード付き。",
+  "meta": "3〜8人 ・ Steam",
+  "tags": [
+   "パーティー",
+   "オンライン対戦",
+   "Steam",
+   "配信向け"
+  ],
+  "genre": "パーティーゲーム",
+  "details": [
+   [
+    "ジャンル",
+    "パーティーゲーム"
+   ],
+   [
+    "作者",
+    "のーみソフト"
+   ],
+   [
+    "プレイ人数",
+    "3〜8人（オンライン）"
+   ],
+   [
+    "対応言語",
+    "日本語・英語・簡体字中国語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可、Steamページに明記）"
+   ],
+   [
+    "配信",
+    "Steam"
+   ],
+   [
+    "価格",
+    "有料（無料体験版あり。価格はSteamページで確認）"
+   ]
+  ],
+  "review": [
+   "AかBの二択を選んだあと、自分が多数派か少数派かを予想して当てる、3〜8人で遊ぶオンラインのパーティーゲームです。5問の対戦から始められ、CPU相手の練習も用意されています。",
+   "本編には698問が収録され、食べ物や価値観などのカテゴリを選べます。配信者モードでは視聴者がスマホやTwitchチャットで投票でき、配信の場でも使いやすい作りです。無料体験版（40問）もあるので、まず試してから判断できます。"
+  ],
+  "notes": "実況・配信と収益化はSteamページで許可が明記されています。価格は変動するためSteamページでご確認ください。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "ヨミチョイス イメージ画",
+  "shot_alts": [
+   "ヨミチョイス イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "YomiChoice",
+  "author": "No-mi Soft",
+  "short": "Pick A or B, then guess majority or minority — a 3–8 player online party game with a streamer mode.",
+  "meta": "3–8 players · Steam",
+  "tags": [
+   "Party",
+   "Online multiplayer",
+   "Steam",
+   "Streaming"
+  ],
+  "genre": "Party game",
+  "details": [
+   [
+    "Genre",
+    "Party game"
+   ],
+   [
+    "Developer",
+    "No-mi Soft"
+   ],
+   [
+    "Players",
+    "3–8 (online)"
+   ],
+   [
+    "Languages",
+    "Japanese, English, Simplified Chinese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization (stated on Steam)"
+   ],
+   [
+    "Platform",
+    "Steam"
+   ],
+   [
+    "Price",
+    "Paid (free demo available; check Steam for price)"
+   ]
+  ],
+  "review": [
+   "An online party game for 3–8 players: pick A or B, then predict whether you are in the majority or the minority. Start with a five-question match or practice solo against CPU players.",
+   "The full game has 698 questions across categories, and Streamer Mode lets viewers vote by phone or Twitch chat. A free 40-question demo is available."
+  ],
+  "notes": "Streaming and monetization are explicitly welcomed on the Steam page.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "YomiChoice key art",
+  "shot_alts": [
+   "YomiChoice key art (subtitle)"
+  ]
+ }
+}

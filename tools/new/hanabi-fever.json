@@ -1,0 +1,126 @@
+{
+ "slug": "hanabi-fever",
+ "play_url": "https://pareasobi.com/hanabi-fever/game.html",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "花火フィーバー",
+  "author": "パレード（パレあそび）",
+  "short": "夜空をタップ・長押しで花火を連射し、フィーバーで盛り上げる放置系ブラウザゲーム。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "放置",
+   "ブラウザ",
+   "無料",
+   "花火"
+  ],
+  "genre": "放置ゲーム",
+  "details": [
+   [
+    "ジャンル",
+    "放置ゲーム"
+   ],
+   [
+    "作者",
+    "パレード（パレあそび）"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応（タップ操作）"
+   ],
+   [
+    "実況・配信",
+    "未記入"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "夜空をタップしたり長押ししたりして花火を連射し、フィーバーのゲージをためていく放置系のブラウザゲームです。",
+   "操作はシンプルで、眺めながら少しずつ夜空を育てていく楽しみ方ができます。ダウンロード不要でそのまま遊べます。"
+  ],
+  "notes": "実況・配信可否は申請で未記入です。",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "title_alt": "",
+  "main_alt": "花火フィーバー イメージ画",
+  "shot_alts": [
+   "花火フィーバー イメージ画（サブタイトル）"
+  ]
+ },
+ "en": {
+  "title": "Hanabi Fever",
+  "author": "Parade (Pareasobi)",
+  "short": "Tap and hold the night sky to launch fireworks and build up a fever in this idle browser game.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Idle",
+   "Browser",
+   "Free",
+   "Fireworks"
+  ],
+  "genre": "Idle game",
+  "details": [
+   [
+    "Genre",
+    "Idle game"
+   ],
+   [
+    "Developer",
+    "Parade (Pareasobi)"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported (tap controls)"
+   ],
+   [
+    "Streaming",
+    "Not stated"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Tap or hold the night sky to fire off fireworks and fill the fever gauge in this idle browser game.",
+   "Controls are simple, and the fun is in watching your night sky grow. No download needed."
+  ],
+  "notes": "Streaming permission was not stated in the submission.",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "title_alt": "",
+  "main_alt": "Hanabi Fever key art",
+  "shot_alts": [
+   "Hanabi Fever key art (subtitle)"
+  ]
+ }
+}

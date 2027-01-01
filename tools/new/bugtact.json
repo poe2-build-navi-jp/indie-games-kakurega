@@ -1,0 +1,128 @@
+{
+ "slug": "bugtact",
+ "platform": "Google Play",
+ "play_url": "https://play.google.com/store/apps/details?id=com.chisekianalytics.bugtact",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "Android",
+ "stat_en": "Android",
+ "ja": {
+  "title": "BUGTACT（バグタクト）",
+  "title_alt": "BUGTACT Logic Puzzle",
+  "author": "CHISEKI Analytics",
+  "short": "葉っぱの下に隠れたてんとう虫を、行・列・色の手がかりから推理して見つけるロジックパズル。",
+  "meta": "Android ・ スマホ対応",
+  "genre": "ロジックパズル",
+  "tags": [
+   "パズル",
+   "ロジック",
+   "Android",
+   "スマホ対応",
+   "短編"
+  ],
+  "main_alt": "BUGTACT（バグタクト）紹介画像",
+  "shot_alts": [
+   "BUGTACT（バグタクト）紹介画像"
+  ],
+  "credit": "画像：隠れ家作成の紹介画像",
+  "details": [
+   [
+    "ジャンル",
+    "ロジックパズル"
+   ],
+   [
+    "作者",
+    "CHISEKI Analytics"
+   ],
+   [
+    "プレイ時間",
+    "初見5〜10分目安、1問から自由にプレイ可能（申請）"
+   ],
+   [
+    "対応言語",
+    "日本語・英語（申請）"
+   ],
+   [
+    "スマホ対応",
+    "対応（Android）"
+   ],
+   [
+    "実況・配信",
+    "可・収益化も可（申請）"
+   ],
+   [
+    "配信",
+    "Google Play（Android）"
+   ],
+   [
+    "価格",
+    "Google Playのページでご確認ください"
+   ]
+  ],
+  "review": [
+   "葉っぱの下に隠れたてんとう虫を、行・列・色分けされたエリアの手がかりから推理して見つけるロジックパズルです。各行・各列・各エリアにてんとう虫は1匹ずつで、斜めも含めて隣り合わない、というルールで候補を絞り込みます。",
+   "見つけた葉っぱをダブルタップして捕まえると、次への手がかりが開けていきます。最後の1匹を捕まえると盤面全体が花開く演出も用意されています。"
+  ],
+  "notes": "Androidアプリです（Google Play、2026-12-25確認）。対応言語・実況配信条件・プレイ時間は申請時の申告に基づきます。公式サイトは https://chisekianalytics.com/ です。"
+ },
+ "en": {
+  "title": "BUGTACT Logic Puzzle",
+  "title_alt": "",
+  "author": "CHISEKI Analytics",
+  "short": "A logic puzzle where you deduce which leaves hide the ladybugs from row, column, and region clues.",
+  "meta": "Android · Mobile",
+  "genre": "Logic puzzle",
+  "tags": [
+   "Puzzle",
+   "Logic",
+   "Android",
+   "Mobile",
+   "Short"
+  ],
+  "main_alt": "BUGTACT Logic Puzzle artwork",
+  "shot_alts": [
+   "BUGTACT Logic Puzzle artwork"
+  ],
+  "credit": "Image: artwork created by Indie Games Kakurega",
+  "details": [
+   [
+    "Genre",
+    "Logic puzzle"
+   ],
+   [
+    "Developer",
+    "CHISEKI Analytics"
+   ],
+   [
+    "Play time",
+    "About 5-10 min at first; play from a single puzzle (application)"
+   ],
+   [
+    "Languages",
+    "Japanese / English (application)"
+   ],
+   [
+    "Smartphone",
+    "Supported (Android)"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization (application)"
+   ],
+   [
+    "Platform",
+    "Google Play (Android)"
+   ],
+   [
+    "Price",
+    "Please check the Google Play page"
+   ]
+  ],
+  "review": [
+   "A logic puzzle about finding ladybugs hiding under leaves. Each row, column, and colored region holds exactly one ladybug, and no two can touch, even diagonally — use those rules to narrow down the hiding spots.",
+   "Double-tap the right leaf to catch a ladybug, and each catch opens the way to the next. Catch the last one and the whole board blooms."
+  ],
+  "notes": "Android app on Google Play (checked 2026-12-25). Languages, streaming terms, and play time are as stated in the application. Official site: https://chisekianalytics.com/"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "littoral",
+ "play_url": "https://littoral.our-planet.org/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "Littoral·潛境（リトラル）",
+  "title_alt": "Littoral",
+  "author": "Littoral",
+  "short": "ログインなしで入れる3D水族館。魚に餌をやり、追って写真を撮り、水草や飾りで自分の水中世界を作る。",
+  "meta": "ブラウザ ・ 無料 ・ シミュレーション",
+  "tags": [
+   "シミュレーション",
+   "3D",
+   "無料",
+   "スマホ対応"
+  ],
+  "genre": "3D水族館シミュレーション",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "Littoral·潛境（リトラル） イメージ画",
+  "shot_alts": [
+   "Littoral·潛境（リトラル） イメージ画"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "3D水族館シミュレーション"
+   ],
+   [
+    "作者",
+    "Littoral"
+   ],
+   [
+    "対応言語",
+    "繁体字中国語・英語ほか"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "条件あり（詳細は公式確認）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "窓辺のガラス水槽を作る、穏やかな3D水族館シミュレーションです。魚に餌をやり、小さな魚を追って写真を撮り、水草や流木、飾りを配置して自分の水中世界を整えられます。",
+   "水温やpH、酸素、透明度といった水質のバランス、魚やエビ、貝、水草集め、日々のお世話や公開ギャラリーの見学まで用意されています。WebGL 2対応ブラウザが必要です。"
+  ],
+  "notes": "無料・ログインなしで入場可能（2026-12-23確認）。実況は条件ありと申請されているため、配信前に公式案内をご確認ください。"
+ },
+ "en": {
+  "title": "Littoral",
+  "title_alt": "Littoral·潛境",
+  "author": "Littoral",
+  "short": "A 3D aquarium you can visit without logging in. Feed fish, follow and photograph them, and arrange your own underwater world.",
+  "meta": "Browser · Free · Simulation",
+  "tags": [
+   "Simulation",
+   "3D",
+   "Free",
+   "Mobile OK"
+  ],
+  "genre": "3D aquarium simulation",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Littoral key art",
+  "shot_alts": [
+   "Littoral key art"
+  ],
+  "details": [
+   [
+    "Genre",
+    "3D aquarium simulation"
+   ],
+   [
+    "Developer",
+    "Littoral"
+   ],
+   [
+    "Languages",
+    "Traditional Chinese, English and more"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Conditions apply (check official guidance)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "A cozy 3D aquarium simulation about building your own glass tank by the window. Feed the fish, follow and photograph small fish, and arrange aquatic plants and decorations into your own underwater world.",
+   "Balance temperature, pH, oxygen and clarity, collect fish, shrimp, snails and plants, complete daily care tasks, and visit other keepers' tanks in a public gallery. Requires a WebGL 2 browser."
+  ],
+  "notes": "Free, no login required to enter (checked 2026-12-23). Streaming has conditions per the application; check the official guidance before streaming."
+ }
+}

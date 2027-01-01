@@ -1,0 +1,118 @@
+{
+ "slug": "shita-e-mairimasu",
+ "play_url": "https://elevator-game-s93n.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "下へまいります。",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "エレベーターガールとして10階から1階へお客様をご案内する全5便の判断ゲーム。最大積載量600kgを超えないよう乗せる。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "判断",
+   "シミュレーション",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "エレベーター案内ゲーム",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "下へまいります。 イメージ画",
+  "shot_alts": [
+   "下へまいります。 イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "エレベーター案内ゲーム"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "エレベーターガールとして、10階から1階までお客様をご案内するゲームです。全5便を運行し、最大積載量600kgを超えないよう乗せていきます。",
+   "お客様の体重は子ども40kgからスーツケース持ち100kgまでさまざまで、待たせすぎるとクレームになります。各階の判断時間は10秒です。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Going Down.",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "As an elevator attendant, carry guests from the 10th floor to the 1st over five trips without exceeding 600 kg.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Judgment",
+   "Simulation",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Elevator attendant game",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Going Down. key art",
+  "shot_alts": [
+   "Going Down. key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Elevator attendant game"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Work as an elevator attendant carrying guests from floor 10 to floor 1 over five trips, staying under the 600 kg limit.",
+   "Guests range from 40 kg children to 100 kg suitcase carriers, and long waits cause complaints. You have 10 seconds per floor."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

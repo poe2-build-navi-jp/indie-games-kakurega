@@ -1,0 +1,38 @@
+{
+ "slug":"snowman-maker",
+ "play_url":"https://yuru-seimitsu.itch.io/snowman-maker",
+ "platform":"itch.io",
+ "shelves":["puzzle"],
+ "stat_ja":"itch.io",
+ "stat_en":"itch.io",
+ "ja":{
+  "title":"雪だるま作り Snowman Maker",
+  "title_alt":"",
+  "author":"ゆる精密",
+  "short":"雪玉を転がして大きくし、2つぶつけて雪だるまを誕生させる飾りつけゲーム。120種のアイテムで色や帽子、マフラーを自由に組み合わせられます。",
+  "meta":"itch.io ・ 無料 ・ 1体1〜3分",
+  "tags":["飾りつけ","ブラウザ","無料","短編","スマホ対応"],
+  "genre":"雪だるま飾りつけゲーム",
+  "credit":"画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt":"雪だるま作り Snowman Maker イメージ画",
+  "shot_alts":["雪だるま作り Snowman Maker イメージ画（雪だるま）"],
+  "details":[["ジャンル","雪だるま飾りつけゲーム"],["作者","ゆる精密"],["対応機種","ブラウザ（itch.io）・スマホ／PC"],["対応言語","日本語・英語"],["実況・配信","未回答"],["配信","itch.io"],["価格","無料"],["生成AI利用","AI制作・人間レビュー（作者ページに明記）"]],
+  "review":["雪玉を転がして大きくし、もう1つをぶつけると雪だるまが誕生します。色を塗り、目・ニンジン鼻・帽子・マフラーなど120種のアイテムで飾りつけ、最後に名前をつけて完成です。","順位や優劣はなく、下が小さく上が大きい逆転雪だるまも個性として楽しめます。完成品はギャラリーに並び、カード画像として保存・シェアできます。無料・登録不要で1体1〜3分です。"],
+  "notes":"実況・配信可否は申請で未回答です。作者ページにはAI制作・人間レビューと明記されています。スマホ・PC両対応です。"
+ },
+ "en":{
+  "title":"Snowman Maker",
+  "title_alt":"雪だるま作り",
+  "author":"yuru-seimitsu",
+  "short":"Roll a snowball to grow it, bump a second one into it, then paint and decorate your snowman with 120 items.",
+  "meta":"itch.io · Free · 1-3 min each",
+  "tags":["Decorating","Browser","Free","Short","Mobile OK"],
+  "genre":"Snowman decorating game",
+  "credit":"Images: key art created for this listing (not official screenshots)",
+  "main_alt":"Snowman Maker key art",
+  "shot_alts":["Snowman Maker key art (snowman)"],
+  "details":[["Genre","Snowman decorating game"],["Developer","yuru-seimitsu"],["Device","Browser (itch.io), mobile and desktop"],["Languages","Japanese and English"],["Streaming","No answer given"],["Platform","itch.io"],["Price","Free"],["AI use","Made with AI, reviewed by a human (stated on the game page)"]],
+  "review":["Roll a snowball to grow it, then bump a second one into it and a snowman is born. Paint it and decorate with 120 items such as eyes, carrot noses, hats and scarves, then give it a name.","There are no points or rankings, and even an upside-down snowman counts as personality. Finished snowmen join your gallery and can be saved or shared as card images. Free, no sign-up, 1-3 minutes each."],
+  "notes":"Streaming permission: no answer given in the submission. The game page states it was made with AI and reviewed by a human."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "slug": "pazumon",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://pazumon.base44.app/",
+ "shelves": [
+  "puzzle",
+  "rpg"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "パズモン",
+  "title_alt": "Pazumon",
+  "author": "Manabu",
+  "short": "図柄を揃えて消すほど強くなる、1回約90秒のブラウザ向けパズルRPGです。",
+  "meta": "1回約90秒 ・ スマホ対応 ・ 日本語対応",
+  "tags": [
+   "パズル",
+   "RPG",
+   "パズルRPG",
+   "スマホ対応",
+   "ブラウザ",
+   "基本無料"
+  ],
+  "genre": "パズルRPG",
+  "main_alt": "パズモン 紹介画像",
+  "shot_alts": [
+   "パズモン タイトル画面"
+  ],
+  "credit": "画像：作者の配信ページより",
+  "notes": "ブラウザで遊べます。基本プレイ無料で、一部有料課金機能があります。実況・配信の可否は未回答のため、配信前に作者の条件をご確認ください。",
+  "details": [
+   [
+    "ジャンル",
+    "パズルRPG"
+   ],
+   [
+    "作者",
+    "Manabu"
+   ],
+   [
+    "プレイ時間",
+    "1回約90秒"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "未回答（配信前に作者の条件を確認）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "基本無料（一部有料課金機能あり）"
+   ]
+  ],
+  "review": [
+   "図柄をそろえて消しながら、森の魔物たちと一緒に冒険するパズルRPGです。揃えて消すほど強くなる仕組みで、1回約90秒と短い時間で遊べます。",
+   "ブラウザでそのまま始められ、スマートフォンでのプレイを想定しています。基本プレイは無料で、一部に有料課金機能があります。"
+  ]
+ },
+ "en": {
+  "title": "Pazumon",
+  "title_alt": "",
+  "author": "Manabu",
+  "short": "A browser puzzle RPG where matching and clearing symbols makes you stronger, about 90 seconds per run.",
+  "meta": "About 90 seconds per run · Mobile OK · Japanese",
+  "tags": [
+   "Puzzle",
+   "RPG",
+   "Puzzle RPG",
+   "Mobile OK",
+   "Browser",
+   "Free to play"
+  ],
+  "genre": "Puzzle RPG",
+  "main_alt": "Pazumon key visual",
+  "shot_alts": [
+   "Pazumon title screen"
+  ],
+  "credit": "Images: from the developer's page",
+  "notes": "Playable in your browser. Free to play with some paid features. Streaming permission was not stated, so please check the developer's conditions before streaming.",
+  "details": [
+   [
+    "Genre",
+    "Puzzle RPG"
+   ],
+   [
+    "Developer",
+    "Manabu"
+   ],
+   [
+    "Play time",
+    "About 90 seconds per run"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Not stated (check the developer's conditions first)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free to play (some paid features)"
+   ]
+  ],
+  "review": [
+   "A puzzle RPG where you match and clear symbols while adventuring with the creatures of the forest. Clearing more makes you stronger, and each run takes about 90 seconds.",
+   "It runs right in your browser and is designed for smartphones. The game is free to play, with some paid features."
+  ]
+ }
+}

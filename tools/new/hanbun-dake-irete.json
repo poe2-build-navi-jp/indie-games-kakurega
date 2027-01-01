@@ -1,0 +1,118 @@
+{
+ "slug": "hanbun-dake-irete",
+ "play_url": "https://half-fill-game-1.onrender.com",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "半分だけ、入れて。",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "目標の容量までグラスに注ぐ目分量チャレンジ。容器の形にだまされず本当の容量を見極める全5ラウンド。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "目分量",
+   "パズル",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "目分量チャレンジ",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "半分だけ、入れて。 イメージ画",
+  "shot_alts": [
+   "半分だけ、入れて。 イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "目分量チャレンジ"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "表示された目標を目指してグラスに液体を注ぎ、「ここだ」と思ったところでボタンを離す目分量チャレンジです。全5ラウンドで競います。",
+   "容器は5種類あり、形が違うため液面の高さと実際の容量は同じとは限りません。見た目にだまされず本当の容量を見極めるのが勝負どころです。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Just Fill It Halfway.",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Pour to the target volume by eye across five rounds, seeing through five differently shaped containers.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Eyeballing",
+   "Puzzle",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Eyeballing challenge",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Just Fill It Halfway. key art",
+  "shot_alts": [
+   "Just Fill It Halfway. key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Eyeballing challenge"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Hold to pour and release at what you judge to be the target volume, over five rounds.",
+   "Five container shapes mean liquid height and real volume differ — trust your judgment, not just your eyes."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}

@@ -73,130 +73,64 @@
    "k": "ノベル 恋愛 スマホ対応 日本語対応"
   },
   {
-   "t": "その一言、小春に通じる？",
-   "u": "/games/koharu-mini",
-   "i": "/assets/capsules/small/koharu-mini.jpg",
-   "k": "シミュレーション 会話 短編 スマホ対応 日本語対応"
+   "t": "ゲーム実況者への依頼文 例文集｜件名・冒頭・締めまでコピーして使える文面",
+   "u": "/articles/game-streamer-request-template",
+   "k": ""
   },
   {
-   "t": "ポケットロップ",
-   "u": "/games/pocket-lop",
-   "i": "/assets/capsules/small/pocket-lop.jpg",
-   "k": "シミュレーション 育成 癒し スマホ対応 iOS Android 短時間"
+   "t": "ゲームの年齢レーティング入門｜IARC・CERO・Steam・App Storeの使い分け【個人開発】",
+   "u": "/articles/game-age-rating-iarc-cero",
+   "k": ""
   },
   {
-   "t": "ユッキーのバス釣り No.1",
-   "u": "/games/yukki-bass-fishing",
-   "i": "/assets/capsules/small/yukki-bass-fishing.jpg",
-   "k": "シミュレーション 釣り スマホ対応 ブラウザ 無料"
+   "t": "インディーゲーム展示会 出展一覧｜デジゲー博・BitSummit・TGS・ゲームパビリオン比較",
+   "u": "/articles/indie-game-exhibitions-list",
+   "k": ""
   },
   {
-   "t": "地底からの信号",
-   "u": "/games/deep-seated-signal",
-   "i": "/assets/capsules/small/deep-seated-signal.jpg",
-   "k": "シミュレーション 協力プレイ 掘削 マルチプレイ ブラウザ 無料"
+   "t": "Steamキー配布の注意点｜実況者・レビュアーへの渡し方と偽レビュアー対策",
+   "u": "/articles/steam-key-distribution-guide",
+   "k": ""
   },
   {
-   "t": "こま回し、紐巻き名人",
-   "u": "/games/perfect-top-spin",
-   "i": "/assets/capsules/small/perfect-top-spin.jpg",
-   "k": "シミュレーション 採点 スマホ対応 ブラウザ 無料 短時間"
+   "t": "ゲームのバグ報告フォームの作り方｜Googleフォーム項目設計と優先度の付け方",
+   "u": "/articles/game-bug-report-form",
+   "k": ""
   },
   {
-   "t": "パズモン",
-   "u": "/games/pazumon",
-   "i": "/assets/capsules/small/pazumon.jpg",
-   "k": "パズル RPG パズルRPG スマホ対応 ブラウザ 基本無料"
+   "t": "インディーゲームのReddit宣伝ルール｜サブレディットごとの自己宣伝と投稿文の型",
+   "u": "/articles/indie-game-reddit-promotion",
+   "k": ""
   },
   {
-   "t": "Draw Alive: Fish - Photo to Aquarium",
-   "u": "/games/draw-alive-fish",
-   "i": "/assets/capsules/small/draw-alive-fish.jpg",
-   "k": "シミュレーション アクアリウム 癒し サンドボックス Steam シングルプレイヤー"
+   "t": "ゲーム販売の特定商取引法表記｜BOOTH・Steam・自前販売で住所は必要？",
+   "u": "/articles/game-tokushoho-legal-notice",
+   "k": ""
   },
   {
-   "t": "だんご家族",
-   "u": "/games/dango-family",
-   "i": "/assets/capsules/small/dango-family.jpg",
-   "k": "パズル 癒し タッチパズル スマホ対応 Android iOS"
+   "t": "インディーゲームのクラウドファンディング比較｜CAMPFIREとKickstarterの手数料・支援者層・英語対応",
+   "u": "/articles/indie-game-crowdfunding-compare",
+   "k": ""
   },
   {
-   "t": "誰が勇者を殺したのか",
-   "u": "/games/who-killed-the-hero",
-   "i": "/assets/capsules/small/who-killed-the-hero.jpg",
-   "k": "パズル 推理 論理パズル スマホ対応 Android iOS"
+   "t": "ゲームの開発中止・サービス終了の告知文｜タイミング、購入者・支援者への対応とテンプレート",
+   "u": "/articles/game-discontinuation-announcement",
+   "k": ""
   },
   {
-   "t": "ピピガルド",
-   "u": "/games/pipigard",
-   "i": "/assets/capsules/small/pipigard.jpg",
-   "k": "対戦 育成 3Dバトル スマホ対応 日本語対応 英語対応"
+   "t": "インディーゲーム紹介サイトに無料で掲載してもらう方法｜投稿サイトとの違いと準備",
+   "u": "/articles/indie-game-listing-sites-free",
+   "k": ""
   },
   {
-   "t": "餅つき返し名人",
-   "u": "/games/mochi-turner",
-   "i": "/assets/capsules/small/mochi-turner.jpg",
-   "k": "ミニゲーム 精密採点 スマホ対応 日本語対応 英語対応"
+   "t": "BitSummit出展の費用とエントリー手順｜2027年1月31日締切、総費用の見積もり方",
+   "u": "/articles/bitsummit-exhibit-cost-entry",
+   "k": ""
   },
   {
-   "t": "Screamburb（スクリームバーブ）",
-   "u": "/games/screamburb",
-   "i": "/assets/capsules/small/screamburb.jpg",
-   "k": "ホラー 協力プレイ 対戦 スマホ対応 英語のみ"
-  },
-  {
-   "t": "Loop Heist（ループ・ハイスト）「2人で開く扉」ブラウザ体験版",
-   "u": "/games/loop-heist",
-   "i": "/assets/capsules/small/loop-heist.jpg",
-   "k": "脱出 謎解き パズル タイムループ スマホ対応"
-  },
-  {
-   "t": "hexiom",
-   "u": "/games/hexiom",
-   "i": "/assets/capsules/small/hexiom.jpg",
-   "k": "パズル 論理パズル デイリー スマホ対応 日本語対応"
-  },
-  {
-   "t": "ねこ大富豪 ONLINE",
-   "u": "/games/neko-daifugo-online",
-   "i": "/assets/capsules/small/neko-daifugo-online.jpg",
-   "k": "カードゲーム 大富豪 オンライン対戦 スマホ対応 日本語対応"
-  },
-  {
-   "t": "バイトディフェンス（Part-Time Defense）",
-   "u": "/games/part-time-defense",
-   "i": "/assets/capsules/small/part-time-defense.jpg",
-   "k": "アクション サバイバル スマホ対応 Android itch.io"
-  },
-  {
-   "t": "煩悩、ひとつだけ残せます。",
-   "u": "/games/bonno-hitotsu",
-   "i": "/assets/capsules/small/bonno-hitotsu.jpg",
-   "k": "アクション ブラウザ 無料 スマホ対応 おみくじ"
-  },
-  {
-   "t": "GULP! - Jungle Predator",
-   "u": "/games/gulp-jungle-predator",
-   "i": "/assets/capsules/small/gulp-jungle-predator.jpg",
-   "k": "アクション サバイバル ローグライク 3D オープンワールド Windows"
-  },
-  {
-   "t": "DUNK ON THEM",
-   "u": "/games/dunk-on-them",
-   "i": "/assets/capsules/small/dunk-on-them.jpg",
-   "k": "シミュレーション スポーツ 育成 スロット スマホ対応 ブラウザ"
-  },
-  {
-   "t": "鏡餅ぴったり重ね",
-   "u": "/games/perfect-kagami-mochi",
-   "i": "/assets/capsules/small/perfect-kagami-mochi.jpg",
-   "k": "パズル ミニゲーム お正月 短編 スマホ対応 無料"
-  },
-  {
-   "t": "はこゆら",
-   "u": "/games/hakoyura",
-   "i": "/assets/capsules/small/hakoyura.jpg",
-   "k": "パズル 対戦 落ちもの ブラウザ スマホ対応 短編"
+   "t": "Steam生成AI開示の書き方｜申告が必要なもの・不要なものと記入例",
+   "u": "/articles/steam-ai-disclosure-guide",
+   "k": ""
   },
   {
    "t": "2026年Steamアワード決勝進出作一覧｜全14カテゴリ・61作品を全部紹介",
@@ -229,12 +163,12 @@
    "k": ""
   },
   {
-   "t": "2026年Steamアワード受賞結果はいつ発表？｜日本時間2027年1月3日午前3時・結果まとめ",
+   "t": "Steamアワード2026受賞結果はいつ発表？｜日本時間2027年1月3日午前3時・結果まとめ",
    "u": "/articles/steam-awards-2026-winners",
    "k": ""
   },
   {
-   "t": "個人開発者のSteamアワード攻略｜ノミネートされるカテゴリ設計と宣伝の順番",
+   "t": "Steamアワード個人開発攻略｜ノミネートされるカテゴリ設計と宣伝の順番",
    "u": "/articles/steam-awards-indie-dev-guide",
    "k": ""
   },
@@ -364,7 +298,7 @@
    "k": ""
   },
   {
-   "t": "Steamの価格はいくらにすべき？インディーゲームの値付けの決め方",
+   "t": "Steamインディーゲームの価格の決め方｜値付けの観点・実例・ルール",
    "u": "/articles/steam-pricing-guide",
    "k": ""
   },
@@ -1173,130 +1107,64 @@
    "k": "Visual novel Romance Mobile OK Japanese"
   },
   {
-   "t": "Will Koharu Understand That Line?",
-   "u": "/en/games/koharu-mini",
-   "i": "/assets/capsules/small/koharu-mini.jpg",
-   "k": "Simulation Conversation Short Mobile OK Japanese"
+   "t": "Streamer Outreach Email Templates for Indie Games: Subject, Opening and Closing Lines",
+   "u": "/en/articles/game-streamer-request-template",
+   "k": ""
   },
   {
-   "t": "Pocket Lop",
-   "u": "/en/games/pocket-lop",
-   "i": "/assets/capsules/small/pocket-lop.jpg",
-   "k": "Simulation Virtual pet Cozy Mobile OK iOS Android Short session"
+   "t": "Game Age Ratings for Indie Developers: IARC, CERO, Steam and the App Store Compared",
+   "u": "/en/articles/game-age-rating-iarc-cero",
+   "k": ""
   },
   {
-   "t": "Yukki's Bass Fishing No.1",
-   "u": "/en/games/yukki-bass-fishing",
-   "i": "/assets/capsules/small/yukki-bass-fishing.jpg",
-   "k": "Simulation Fishing Mobile OK Browser Free"
+   "t": "Indie Game Exhibitions in Japan: DigiGame Expo, BitSummit, Tokyo Game Show and Game Pavilion Compared",
+   "u": "/en/articles/indie-game-exhibitions-list",
+   "k": ""
   },
   {
-   "t": "Deep-seated Signal",
-   "u": "/en/games/deep-seated-signal",
-   "i": "/assets/capsules/small/deep-seated-signal.jpg",
-   "k": "Simulation Co-op Digging Multiplayer Browser Free"
+   "t": "Steam Key Distribution Guide: Limits, Records, and Fake Reviewer Checks",
+   "u": "/en/articles/steam-key-distribution-guide",
+   "k": ""
   },
   {
-   "t": "Perfect Top Spin",
-   "u": "/en/games/perfect-top-spin",
-   "i": "/assets/capsules/small/perfect-top-spin.jpg",
-   "k": "Simulation Scoring Mobile OK Browser Free Short session"
+   "t": "How to Build a Game Bug Report Form: Fields, Priority, and Patch Notes",
+   "u": "/en/articles/game-bug-report-form",
+   "k": ""
   },
   {
-   "t": "Pazumon",
-   "u": "/en/games/pazumon",
-   "i": "/assets/capsules/small/pazumon.jpg",
-   "k": "Puzzle RPG Puzzle RPG Mobile OK Browser Free to play"
+   "t": "Promoting Your Indie Game on Reddit: Rules and Post Format",
+   "u": "/en/articles/indie-game-reddit-promotion",
+   "k": ""
   },
   {
-   "t": "Draw Alive: Fish - Photo to Aquarium",
-   "u": "/en/games/draw-alive-fish",
-   "i": "/assets/capsules/small/draw-alive-fish.jpg",
-   "k": "Simulation Aquarium Relaxing Sandbox Steam Single-player"
+   "t": "Selling Games in Japan: Specified Commercial Transactions Act Notices on BOOTH, Steam and Your Own Site",
+   "u": "/en/articles/game-tokushoho-legal-notice",
+   "k": ""
   },
   {
-   "t": "Dango Family",
-   "u": "/en/games/dango-family",
-   "i": "/assets/capsules/small/dango-family.jpg",
-   "k": "Puzzle Relaxing Touch puzzle Mobile OK Android iOS"
+   "t": "Indie Game Crowdfunding Compared: CAMPFIRE vs Kickstarter Fees, Audiences and Language Support",
+   "u": "/en/articles/indie-game-crowdfunding-compare",
+   "k": ""
   },
   {
-   "t": "Who Killed the Hero?",
-   "u": "/en/games/who-killed-the-hero",
-   "i": "/assets/capsules/small/who-killed-the-hero.jpg",
-   "k": "Puzzle Mystery Logic puzzle Mobile OK Android iOS"
+   "t": "Announcing a Game Cancellation or Shutdown: Timing, Buyer and Backer Care, and a Template",
+   "u": "/en/articles/game-discontinuation-announcement",
+   "k": ""
   },
   {
-   "t": "PIPIGARD",
-   "u": "/en/games/pipigard",
-   "i": "/assets/capsules/small/pipigard.jpg",
-   "k": "Versus Raising 3D battle Mobile OK Japanese English"
+   "t": "How to Get Your Indie Game Listed on Game Sites for Free",
+   "u": "/en/articles/indie-game-listing-sites-free",
+   "k": ""
   },
   {
-   "t": "Mochi Turner",
-   "u": "/en/games/mochi-turner",
-   "i": "/assets/capsules/small/mochi-turner.jpg",
-   "k": "Mini game Precision scoring Mobile OK Japanese English"
+   "t": "BitSummit Exhibitor Costs and Entry Guide: Deadline, Fees, Total Budget",
+   "u": "/en/articles/bitsummit-exhibit-cost-entry",
+   "k": ""
   },
   {
-   "t": "Screamburb",
-   "u": "/en/games/screamburb",
-   "i": "/assets/capsules/small/screamburb.jpg",
-   "k": "Horror Co-op Versus Mobile OK English"
-  },
-  {
-   "t": "Loop Heist — “A Door for Two” Browser Demo",
-   "u": "/en/games/loop-heist",
-   "i": "/assets/capsules/small/loop-heist.jpg",
-   "k": "Escape Puzzle Time Loop Mobile OK English"
-  },
-  {
-   "t": "hexiom",
-   "u": "/en/games/hexiom",
-   "i": "/assets/capsules/small/hexiom.jpg",
-   "k": "Puzzle Logic Daily Puzzle Mobile OK English"
-  },
-  {
-   "t": "Neko Daifugo Online",
-   "u": "/en/games/neko-daifugo-online",
-   "i": "/assets/capsules/small/neko-daifugo-online.jpg",
-   "k": "Card Game Daifugo Online Mobile OK English"
-  },
-  {
-   "t": "Part-Time Defense",
-   "u": "/en/games/part-time-defense",
-   "i": "/assets/capsules/small/part-time-defense.jpg",
-   "k": "Action Survival Mobile OK Android itch.io"
-  },
-  {
-   "t": "Leave Just One Bonno",
-   "u": "/en/games/bonno-hitotsu",
-   "i": "/assets/capsules/small/bonno-hitotsu.jpg",
-   "k": "Action Browser Free Smartphone Fortune"
-  },
-  {
-   "t": "GULP! - Jungle Predator",
-   "u": "/en/games/gulp-jungle-predator",
-   "i": "/assets/capsules/small/gulp-jungle-predator.jpg",
-   "k": "Action Survival Roguelike 3D Open World Windows"
-  },
-  {
-   "t": "DUNK ON THEM",
-   "u": "/en/games/dunk-on-them",
-   "i": "/assets/capsules/small/dunk-on-them.jpg",
-   "k": "Simulation Sports Raising Slot Mobile OK Browser"
-  },
-  {
-   "t": "Perfect Kagami Mochi",
-   "u": "/en/games/perfect-kagami-mochi",
-   "i": "/assets/capsules/small/perfect-kagami-mochi.jpg",
-   "k": "Puzzle Mini game New Year Short Mobile OK Free"
-  },
-  {
-   "t": "Wobble Box",
-   "u": "/en/games/hakoyura",
-   "i": "/assets/capsules/small/hakoyura.jpg",
-   "k": "Puzzle Versus Falling blocks Browser Mobile OK Short"
+   "t": "Steam AI Disclosure Guide: What to Declare and How to Write It",
+   "u": "/en/articles/steam-ai-disclosure-guide",
+   "k": ""
   },
   {
    "t": "Steam Awards 2026 Nominees: All 14 Categories and 61 Finalists",

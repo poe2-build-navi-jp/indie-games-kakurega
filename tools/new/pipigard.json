@@ -1,0 +1,132 @@
+{
+ "en": {
+  "author": "Usagi-sensei (Feel Free to Best Studio)",
+  "credit": "Image: created by Kakurega (not a screenshot)",
+  "details": [
+   [
+    "Genre",
+    "Versus / raising (3D battle)"
+   ],
+   [
+    "Developer",
+    "Usagi-sensei (Feel Free to Best Studio)"
+   ],
+   [
+    "Play time",
+    "About 1 min per match"
+   ],
+   [
+    "Languages",
+    "Japanese and English"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Allowed (monetization OK)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "genre": "Versus / raising",
+  "main_alt": "PIPIGARD key visual",
+  "meta": "About 1 min per match · Mobile OK · Japanese & English",
+  "notes": "Listed as a separate work from the earlier ピピガード. The camera is used to read codes. Please scan items at home rather than products on store shelves, and only share battle codes and invite links with people you know.",
+  "review": [
+   "Scan QR codes and barcodes from books and snacks at home with your camera to summon 3D fighters and gear. Strength ranges from E to SSS, with over 3,000 kinds of robots, gear and items and more than 100 billion combinations.",
+   "Battles revolve around reading your opponent with attack, trick and guard, plus a once-per-match comeback move. There is a 100-floor tower with 20 bosses, over 300 titles, a collection book with color variants, friend battles via battle codes and same-screen 4-player tournaments. Free, with no account or install needed."
+  ],
+  "short": "Scan QR codes and barcodes to generate 3D fighters and gear, then battle the CPU or other players and raise your team in this free browser game.",
+  "shot_alts": [
+   "PIPIGARD key visual"
+  ],
+  "tags": [
+   "Versus",
+   "Raising",
+   "3D battle",
+   "Mobile OK",
+   "Japanese",
+   "English"
+  ],
+  "title": "PIPIGARD",
+  "title_alt": ""
+ },
+ "ja": {
+  "author": "うさぎ先生（Feel Free to Best Studio）",
+  "credit": "画像：隠れ家作成の紹介画像（実画面ではありません）",
+  "details": [
+   [
+    "ジャンル",
+    "対戦・育成（3Dバトル）"
+   ],
+   [
+    "作者",
+    "うさぎ先生（Feel Free to Best Studio）"
+   ],
+   [
+    "プレイ時間",
+    "1戦約1分"
+   ],
+   [
+    "対応言語",
+    "日本語・英語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "genre": "対戦・育成",
+  "main_alt": "ピピガルド 紹介画像",
+  "meta": "1戦約1分 ・ スマホ対応 ・ 日英対応",
+  "notes": "既存の「ピピガード」とは別作品として掲載しています。カメラはコードの読み取りに使います。お店の売り場の商品は読み取らず、おうちにある物でお楽しみください。対戦コードや招待リンクは、知っている人にだけ送るのがおすすめです。",
+  "review": [
+   "おうちの本やおかしのQRコード・バーコードをカメラで読み取ると、3Dの戦士や装備が生まれます。強さはEからSSSまでで、名前の違うロボ・装備・アイテムは3,000種類以上、組み合わせは1,000億通り以上と案内されています。",
+   "バトルは「せめる・だます・まもる」の読み合いが軸で、1試合に1回だけ「ここぞ！」で大逆転を狙えます。100階のタワー（ボス20体）、称号300以上、図鑑と色ちがい、対戦コードでの友だち対戦や同じ画面での4人トーナメントもあります。アカウント不要・インストール不要で、無料で遊べます。"
+  ],
+  "short": "QRコード・バーコードをスキャンして3Dの戦士や装備を生成し、CPU／オンライン対戦と育成ができる無料ブラウザゲームです。",
+  "shot_alts": [
+   "ピピガルド 紹介画像"
+  ],
+  "tags": [
+   "対戦",
+   "育成",
+   "3Dバトル",
+   "スマホ対応",
+   "日本語対応",
+   "英語対応"
+  ],
+  "title": "ピピガルド",
+  "title_alt": "PIPIGARD"
+ },
+ "platform": "ブラウザ",
+ "platform_en": "browser",
+ "play_url": "https://feelfreetobest.com/pipigard/",
+ "shelves": [
+  "action",
+  "rpg"
+ ],
+ "slug": "pipigard",
+ "stat_en": "Browser",
+ "stat_ja": "ブラウザ"
+}

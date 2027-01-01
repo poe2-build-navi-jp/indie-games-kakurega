@@ -1,0 +1,127 @@
+{
+ "slug": "amarcord-rin",
+ "platform": "PLiCy",
+ "platform_en": "PLiCy",
+ "play_url": "https://plicy.net/GamePlay/245982",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "PLiCy",
+ "stat_en": "PLiCy",
+ "ja": {
+  "title": "アマルコルド リン編",
+  "title_alt": "Amarcord",
+  "author": "Little Plus Lab",
+  "short": "雪の町で幼なじみリンと過ごす九日間。全5章予定の冬の恋愛ノベル、第1章は最後まで無料です。",
+  "meta": "約90〜120分 ・ ブラウザ ・ スマホ対応",
+  "tags": [
+   "ノベル",
+   "恋愛",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "冬の恋愛ノベルゲーム",
+  "main_alt": "アマルコルド リン編 紹介画像（隠れ家作成）",
+  "shot_alts": [
+   "紹介画像"
+  ],
+  "credit": "画像：隠れ家作成の紹介画像です（実画面ではありません）",
+  "notes": "実況・配信は条件あり：第1章はエンディングまで歓迎。動画の概要欄などに作品名と作品URLを記載し、タイトルやサムネイルでの重大なネタバレは控えてください。実況を伴わない本編の全編転載や素材単体の転載・配布は不可。シナリオ・イラスト・音楽・映像・プログラムの制作に生成AIを活用しています。",
+  "details": [
+   [
+    "ジャンル",
+    "冬の恋愛ノベルゲーム"
+   ],
+   [
+    "作者",
+    "Little Plus Lab"
+   ],
+   [
+    "プレイ時間",
+    "約90〜120分"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "条件あり（第1章はエンディングまで可・作品名とURL記載・重大なネタバレ不可）"
+   ],
+   [
+    "配信",
+    "ブラウザ（PLiCy）"
+   ],
+   [
+    "価格",
+    "無料（第1章）"
+   ]
+  ],
+  "review": [
+   "十二月二十四日から元日まで、雪の降る町を舞台にした恋愛ノベルゲームです。十年ぶりに帰ってきた主人公を、駅のホームで幼なじみのリンが待っていました。",
+   "全5章予定で、第1章「リン編」は最後まで無料で読めます。途中セーブと選択肢があり、どの選択肢でも最後まで読める作りです。第2章「ミル編」も制作中です。"
+  ]
+ },
+ "en": {
+  "title": "Amarcord: Rin Chapter",
+  "title_alt": "",
+  "author": "Little Plus Lab",
+  "short": "Nine winter days with your childhood friend Rin in a snowy town. Chapter 1 of this romance visual novel is free to the end.",
+  "meta": "About 90-120 min · Browser · Mobile OK",
+  "tags": [
+   "Visual novel",
+   "Romance",
+   "Mobile OK",
+   "Japanese"
+  ],
+  "genre": "Winter romance visual novel",
+  "main_alt": "Amarcord: Rin Chapter intro image (made by Kakurega)",
+  "shot_alts": [
+   "紹介画像"
+  ],
+  "credit": "Image: introduction image made by Kakurega (not a screenshot)",
+  "notes": "Streaming is allowed with conditions: Chapter 1 may be streamed to its ending; include the game title and URL in the video description and avoid major spoilers in titles and thumbnails. Re-uploading the full game without commentary, or redistributing assets alone, is not allowed. Generative AI was used for the scenario, art, music, video and programming.",
+  "details": [
+   [
+    "Genre",
+    "Winter romance visual novel"
+   ],
+   [
+    "Developer",
+    "Little Plus Lab"
+   ],
+   [
+    "Play time",
+    "About 90-120 min"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Allowed with conditions (Chapter 1 to the ending; credit title and URL; no major spoilers)"
+   ],
+   [
+    "Platform",
+    "Browser (PLiCy)"
+   ],
+   [
+    "Price",
+    "Free (Chapter 1)"
+   ]
+  ],
+  "review": [
+   "A romance visual novel set in a snowy town from December 24 to New Year's Day. Returning home after ten years, the protagonist finds childhood friend Rin waiting at the station platform.",
+   "Five chapters are planned, and Chapter 1, the Rin chapter, is free to read to the end, with mid-game saves and choices that never block completion. Chapter 2, the Miru chapter, is in production."
+  ]
+ }
+}

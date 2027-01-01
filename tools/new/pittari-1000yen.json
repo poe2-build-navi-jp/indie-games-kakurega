@@ -1,0 +1,118 @@
+{
+ "slug": "pittari-1000yen",
+ "play_url": "https://perfect-1000-game.onrender.com/",
+ "platform": "ブラウザ",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "ブラウザ",
+ "ja": {
+  "title": "ぴったり1000円。",
+  "title_alt": "",
+  "author": "だいき",
+  "short": "商品を選んで合計ぴったり1,000円を目指す全5問の計算パズル。誤差が小さいほど高評価。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "計算",
+   "パズル",
+   "ブラウザ",
+   "無料"
+  ],
+  "genre": "買い物計算パズル",
+  "credit": "画像：掲載用に作成したイメージ画です（公式のスクリーンショットではありません）",
+  "main_alt": "ぴったり1000円。 イメージ画",
+  "shot_alts": [
+   "ぴったり1000円。 イメージ画（ジャンル）"
+  ],
+  "details": [
+   [
+    "ジャンル",
+    "買い物計算パズル"
+   ],
+   [
+    "作者",
+    "だいき"
+   ],
+   [
+    "対応機種",
+    "ブラウザ"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "表示された商品の中から選んで、合計1,000円を目指す計算パズルです。全5問で、1,000円との差が小さいほど高評価になります。",
+   "制限時間の中で組み合わせを見つける速さも試されます。PERFECTを何回出せるかが勝負どころです。"
+  ],
+  "notes": "実況・配信と収益化は申請で可とされています。"
+ },
+ "en": {
+  "title": "Exactly 1,000 Yen.",
+  "title_alt": "",
+  "author": "Daiki",
+  "short": "Pick items to total exactly 1,000 yen across five rounds — smaller error, better rank.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Math",
+   "Puzzle",
+   "Browser",
+   "Free"
+  ],
+  "genre": "Shopping math puzzle",
+  "credit": "Images: key art created for this listing (not official screenshots)",
+  "main_alt": "Exactly 1,000 Yen. key art",
+  "shot_alts": [
+   "Exactly 1,000 Yen. key art (genre)"
+  ],
+  "details": [
+   [
+    "Genre",
+    "Shopping math puzzle"
+   ],
+   [
+    "Developer",
+    "Daiki"
+   ],
+   [
+    "Device",
+    "Browser"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Streaming",
+    "Allowed, including monetization"
+   ],
+   [
+    "Platform",
+    "ブラウザ"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "Choose items to hit a total of exactly 1,000 yen over five rounds; the closer you land, the better the rank.",
+   "Speed matters too, as you hunt for the right combination against the clock."
+  ],
+  "notes": "Streaming and monetization are allowed per the submission."
+ }
+}
