@@ -1241,3 +1241,21 @@ body.store-home .site-search button { padding: 0 14px; }
 .x-share-btn .x-mark{font-weight:900;margin-right:8px}
 .listing-proof .x-share-row{margin-top:14px}
 @media (max-width:720px){.x-share-row{flex-direction:column}.x-share-btn{width:100%}}
+
+/* daily pick + ranking share (2027-01-02) */
+.daily-pick{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px;align-items:center}
+.daily-pick-thumb img{width:100%;height:auto;border-radius:12px;display:block}
+.daily-pick-kicker{color:var(--accent,#f5c542);font-weight:700;margin:0 0 6px}
+.daily-pick-body h3{font-size:1.5rem;margin:0 0 8px}
+.daily-pick-desc{margin:0 0 4px}
+.ranking-share-canvas{width:100%;height:auto;border-radius:12px;display:block}
+.ranking-share-note{color:var(--muted,#9aa4b2);font-size:.9rem}
+@media (max-width:720px){.daily-pick{grid-template-columns:1fr}}
+
+.my-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.my-actions button{appearance:none;border:1px solid var(--line,#3a4356);background:var(--bg-panel,#1c212b);color:inherit;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.my-actions button[aria-pressed="true"]{background:#1a6db0;border-color:#1a6db0;color:#fff}
+.my-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:16px 0}
+.my-card img{width:100%;border-radius:10px}
+.discover-cats{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.discover-cats a{border:1px solid var(--line,#3a4356);border-radius:999px;padding:8px 14px;text-decoration:none}

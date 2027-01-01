@@ -75,7 +75,7 @@ gtag('config', 'G-L5C8PQZV7T');
 <a href="/escape/">脱出・謎解き</a>
 <a href="/simulation/">シミュレーション</a>
 <a href="/rpg/">RPG</a><a href="/action/">アクション</a><a href="/puzzle/">パズル</a><a href="/shooting/">シューティング</a><a href="/roguelike/">ローグライク</a><a href="/card/">カードゲーム</a>
-<a href="/ranking/">ランキング</a>
+<a href="/discover/">気分・時間で探す</a><a href="/my-list/">マイリスト</a><a href="/ranking/">ランキング</a>
 <a href="/articles/">ゲームメディア</a>
 <a href="/operator-works">運営の作品</a>
 <a href="/community">コミュニティ</a>
@@ -102,6 +102,12 @@ gtag('config', 'G-L5C8PQZV7T');
       <a class="sub-button" href="https://tedori-hikaku.pages.dev/" target="_blank" rel="noopener">個人開発者の手取り比較</a>
     </div>
   </div>
+
+  <section class="block" id="daily">
+    <h2>今日のおすすめ<span class="sub">毎日1作品、日替わりで紹介</span></h2>
+    <div class="daily-pick" id="daily-pick" data-lang="ja" hidden></div>
+    <noscript><p>今日のおすすめは、<a href="/sitemap">全作品一覧</a>からどうぞ。</p></noscript>
+  </section>
 
   <section class="block" id="new">
     <h2>新着作品<span class="sub">申請内容と実物を照合して掲載</span><a class="see-all" href="/sitemap">全141作品 →</a></h2>
@@ -281,5 +287,6 @@ gtag('config', 'G-L5C8PQZV7T');
   </div>
 </footer>
 
+<script defer src="/assets/daily-pick.js"></script>
 </body>
 </html>
