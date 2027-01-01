@@ -1,0 +1,135 @@
+{
+ "slug": "yuremen-sakanikki",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://games.techlinkage.tech/yuremen",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "ゆれ麺坂日誌",
+  "title_alt": "",
+  "author": "Techlinkage Games",
+  "short": "車輪のついたラーメン丼で坂道を下る無料ブラウザアクション。長押しで減速、離して加速し、着地で丼が割れる前にブレーキをかけてスープを守ります。",
+  "meta": "ブラウザ ・ スマホ対応 ・ 無料",
+  "tags": [
+   "アクション",
+   "スマホ対応",
+   "日本語対応",
+   "無料"
+  ],
+  "genre": "アクション",
+  "main_alt": "ゆれ麺坂日誌 タイトル画面",
+  "shot_alts": [
+   "ゆれ麺坂日誌 ラーメン丼のスクリーンショット"
+  ],
+  "credit": "画像：作品ページのスクリーンショット",
+  "notes": "ブラウザで無料で遊べます。対応言語は日本語で、スマホ対応です。実況・配信・収益化は条件ありで、事前にご相談くださいと申請で明記されています。コードと文章の制作に生成AIを利用したと明記されています。1回数十秒から遊べます。",
+  "details": [
+   [
+    "ジャンル",
+    "アクション"
+   ],
+   [
+    "作者",
+    "Techlinkage Games"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "条件あり（事前にご相談ください）"
+   ],
+   [
+    "生成AI",
+    "コードと文章の制作に利用"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ],
+   [
+    "プレイ時間",
+    "1回数十秒から"
+   ]
+  ],
+  "review": [
+   "スープを守って坂を下るラーメン配達アクションです。車輪のついたラーメン丼に乗り、長押しで減速、離して加速します。着地の衝撃で丼が割れる前にブレーキをかける、シンプルで分かりやすい操作です。",
+   "4つの坂で、残せるスープの量を競えます。速く下るほど配達は進みますが、スープはこぼれやすくなります。一滴でも多く届けるための加減が、そのままスコアになる一作です。"
+  ]
+ },
+ "en": {
+  "title": "Yuremen Sakanikki",
+  "title_alt": "ゆれ麺坂日誌",
+  "author": "Techlinkage Games",
+  "short": "Ride a wheeled ramen bowl down steep hills in this free browser action game. Hold to brake, release to speed up, and protect the soup before landing breaks the bowl.",
+  "meta": "Browser · Mobile supported · Free",
+  "tags": [
+   "Action",
+   "Mobile Supported",
+   "Japanese",
+   "Free"
+  ],
+  "genre": "Action",
+  "main_alt": "Yuremen Sakanikki title screen",
+  "shot_alts": [
+   "Yuremen Sakanikki ramen bowl screenshot"
+  ],
+  "credit": "Images: screenshots from the game page",
+  "notes": "Free to play in your browser. Language: Japanese. Mobile supported. Streaming and monetization are conditional — please consult the developer in advance, per the application. Generative AI was used for code and text, as stated by the developer. A run takes from a few dozen seconds.",
+  "details": [
+   [
+    "Genre",
+    "Action"
+   ],
+   [
+    "Developer",
+    "Techlinkage Games"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Conditional (consult in advance)"
+   ],
+   [
+    "Generative AI",
+    "Used for code and text"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ],
+   [
+    "Play time",
+    "From a few dozen seconds"
+   ]
+  ],
+  "review": [
+   "A ramen delivery action game where you protect the soup on the way down the hill. Ride a wheeled ramen bowl, hold to brake and release to speed up. Brake before landing breaks the bowl — simple, readable controls.",
+   "Across four hills, you compete on how much soup you can keep. Going faster delivers sooner but spills more, so judging the brake is exactly what your score measures."
+  ]
+ }
+}

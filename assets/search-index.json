@@ -1,6 +1,18 @@
 {
  "ja": [
   {
+   "t": "ゆれ麺坂日誌",
+   "u": "/games/yuremen-sakanikki",
+   "i": "/assets/capsules/small/yuremen-sakanikki.jpg",
+   "k": "アクション スマホ対応 日本語対応 無料"
+  },
+  {
+   "t": "かるた、そっと取る",
+   "u": "/games/gentle-karuta",
+   "i": "/assets/capsules/small/gentle-karuta.jpg",
+   "k": "パズル かるた スマホ対応 日本語・英語対応 無料"
+  },
+  {
    "t": "夜桜",
    "u": "/games/yozakura",
    "i": "/assets/capsules/small/yozakura.jpg",
@@ -1088,6 +1100,18 @@
   }
  ],
  "en": [
+  {
+   "t": "Yuremen Sakanikki",
+   "u": "/en/games/yuremen-sakanikki",
+   "i": "/assets/capsules/small/yuremen-sakanikki.jpg",
+   "k": "Action Mobile Supported Japanese Free"
+  },
+  {
+   "t": "Gentle Karuta",
+   "u": "/en/games/gentle-karuta",
+   "i": "/assets/capsules/small/gentle-karuta.jpg",
+   "k": "Puzzle Karuta Mobile Supported Japanese & English Free"
+  },
   {
    "t": "Yozakura",
    "u": "/en/games/yozakura",

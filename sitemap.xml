@@ -4382,4 +4382,28 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/articles/game-discontinuation-announcement"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/articles/game-discontinuation-announcement"/>
   </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/gentle-karuta</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/gentle-karuta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/gentle-karuta"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/gentle-karuta</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/gentle-karuta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/gentle-karuta"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/games/yuremen-sakanikki</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/yuremen-sakanikki"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/yuremen-sakanikki"/>
+  </url>
+  <url>
+    <loc>https://indie-games-kakurega.pages.dev/en/games/yuremen-sakanikki</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://indie-games-kakurega.pages.dev/games/yuremen-sakanikki"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://indie-games-kakurega.pages.dev/en/games/yuremen-sakanikki"/>
+  </url>
 </urlset>
