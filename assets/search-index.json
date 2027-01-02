@@ -1,6 +1,30 @@
 {
  "ja": [
   {
+   "t": "投資人生",
+   "u": "/games/toushi-jinsei",
+   "i": "/assets/capsules/small/toushi-jinsei.jpg",
+   "k": "シミュレーション 投資 無料"
+  },
+  {
+   "t": "NINECIPHER",
+   "u": "/games/ninecipher",
+   "i": "/assets/capsules/small/ninecipher.jpg",
+   "k": "パズル 推理 無料"
+  },
+  {
+   "t": "Jump to Hell: 地獄から這い上がれ",
+   "u": "/games/jump-to-hell",
+   "i": "/assets/capsules/small/jump-to-hell.jpg",
+   "k": "アクション パルクール スマホ対応 日本語・英語対応"
+  },
+  {
+   "t": "末吉",
+   "u": "/games/suekichi",
+   "i": "/assets/capsules/small/suekichi.jpg",
+   "k": "ボードゲーム 対戦 スマホ対応 日本語対応"
+  },
+  {
    "t": "ゆれ麺坂日誌",
    "u": "/games/yuremen-sakanikki",
    "i": "/assets/capsules/small/yuremen-sakanikki.jpg",
@@ -1034,6 +1058,30 @@
   }
  ],
  "en": [
+  {
+   "t": "Investment Life",
+   "u": "/en/games/toushi-jinsei",
+   "i": "/assets/capsules/small/toushi-jinsei.jpg",
+   "k": "Simulation Investing Free"
+  },
+  {
+   "t": "NINECIPHER",
+   "u": "/en/games/ninecipher",
+   "i": "/assets/capsules/small/ninecipher.jpg",
+   "k": "Puzzle Deduction Free"
+  },
+  {
+   "t": "Jump to Hell",
+   "u": "/en/games/jump-to-hell",
+   "i": "/assets/capsules/small/jump-to-hell.jpg",
+   "k": "Action Parkour Mobile Supported Japanese & English"
+  },
+  {
+   "t": "Suekichi",
+   "u": "/en/games/suekichi",
+   "i": "/assets/capsules/small/suekichi.jpg",
+   "k": "Board Game Versus Mobile Supported Japanese"
+  },
   {
    "t": "Yuremen Sakanikki",
    "u": "/en/games/yuremen-sakanikki",

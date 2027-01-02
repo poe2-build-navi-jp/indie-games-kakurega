@@ -1,0 +1,101 @@
+{
+ "slug": "ninecipher",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://ninecipher.com",
+ "shelves": [
+  "puzzle"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "NINECIPHER",
+  "title_alt": "ナインサイファー",
+  "author": "NINECIPHER",
+  "short": "無料の3×3ヒットアンドブロー。判定履歴を見ながら、隠された配置を推理して当てていくブラウザパズルです。",
+  "meta": "ブラウザ ・ 無料",
+  "tags": [
+   "パズル",
+   "推理",
+   "無料"
+  ],
+  "genre": "パズル",
+  "main_alt": "NINECIPHER 掲載用画像",
+  "shot_alts": [
+   "NINECIPHER 3×3盤面のイメージ"
+  ],
+  "credit": "画像：掲載用に作成したイメージ",
+  "notes": "ブラウザで無料で遊べます。判定した配置と結果は判定履歴に残るので、過去の手がかりと食い違わない配置を絞り込んでいけます。実況・配信の可否は申請で未回答のため、配信を考えている方は事前に作者へ確認してください。",
+  "details": [
+   [
+    "ジャンル",
+    "パズル"
+   ],
+   [
+    "作者",
+    "NINECIPHER"
+   ],
+   [
+    "実況・配信",
+    "未回答"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料"
+   ]
+  ],
+  "review": [
+   "3×3の盤面で隠された配置を当てる、無料のヒットアンドブローです。判定するたびに結果が判定履歴へ残るため、どの配置が手がかりと矛盾しないかを一つずつ絞り込んでいく推理が楽しめます。",
+   "ルールはシンプルでも、履歴が増えるほど読みの精度が問われます。ブラウザですぐ始められるので、短い時間に頭を使う一局を探している人に向いています。"
+  ]
+ },
+ "en": {
+  "title": "NINECIPHER",
+  "title_alt": "",
+  "author": "NINECIPHER",
+  "short": "A free 3x3 hit-and-blow puzzle in your browser. Use the judgement history to deduce the hidden arrangement.",
+  "meta": "Browser · Free",
+  "tags": [
+   "Puzzle",
+   "Deduction",
+   "Free"
+  ],
+  "genre": "Puzzle",
+  "main_alt": "NINECIPHER listing image",
+  "shot_alts": [
+   "NINECIPHER 3x3 board image"
+  ],
+  "credit": "Image: created for this listing",
+  "notes": "Free to play in your browser. Each judged arrangement and its result stay in the history, so you can narrow down arrangements that do not contradict past clues. Streaming permission was not answered in the application; please check with the developer before streaming.",
+  "details": [
+   [
+    "Genre",
+    "Puzzle"
+   ],
+   [
+    "Developer",
+    "NINECIPHER"
+   ],
+   [
+    "Streaming",
+    "Not answered"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free"
+   ]
+  ],
+  "review": [
+   "A free hit-and-blow game where you deduce a hidden arrangement on a 3x3 board. Every judgement stays in the history, so the fun is in narrowing down which arrangements still fit all the clues.",
+   "The rules are simple, but accuracy matters more as the history grows. It starts instantly in the browser, good for a short session of deduction."
+  ]
+ }
+}

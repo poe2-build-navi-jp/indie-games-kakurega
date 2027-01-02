@@ -1,0 +1,101 @@
+{
+ "slug": "toushi-jinsei",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://daisstudio.com/toushijinsei/",
+ "shelves": [
+  "simulation"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "投資人生",
+  "title_alt": "Investment Life",
+  "author": "Dai's studio",
+  "short": "自分の貯金と給料で、架空の50社に投資する10年を体験する投資シミュレーター。会社も相場もすべて架空で、入れた数字は端末の外に送られません。",
+  "meta": "ブラウザ ・ 無料開始",
+  "tags": [
+   "シミュレーション",
+   "投資",
+   "無料"
+  ],
+  "genre": "シミュレーション",
+  "main_alt": "投資人生 掲載用画像",
+  "shot_alts": [
+   "投資人生 相場グラフのイメージ"
+  ],
+  "credit": "画像：掲載用に作成したイメージ",
+  "notes": "ブラウザで無料で始められます。有料版980円の案内があります。会社も相場もすべて架空で、将来の予測でも投資の助言でもありません。元本割れがあります。入れた数字はこの端末の外に送られません。実況・配信は可で、収益化も可と申請で明記されています。",
+  "details": [
+   [
+    "ジャンル",
+    "シミュレーション"
+   ],
+   [
+    "作者",
+    "Dai's studio"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "無料開始（有料版980円）"
+   ]
+  ],
+  "review": [
+   "自分の貯金と給料を元手に、架空の50社へ投資する10年を体験するシミュレーターです。最初の1社を選ぶのは自分で、時間は再生ボタンを押すまで動きません。相場の上下に振り回されながら、自分の判断の結果を見届ける遊びです。",
+   "会社も相場もすべて架空なので、実在の銘柄の知識は要りません。入れた数字は端末の外に送られないため、自分の家計に近い数字でも試しやすくなっています。投資の助言ではない点と元本割れがある点は、作品ページでも明記されています。"
+  ]
+ },
+ "en": {
+  "title": "Investment Life",
+  "title_alt": "投資人生",
+  "author": "Dai's studio",
+  "short": "An investment simulator: ten years investing your own savings and salary into 50 fictional companies. Everything is fictional, and your numbers never leave your device.",
+  "meta": "Browser · Free to start",
+  "tags": [
+   "Simulation",
+   "Investing",
+   "Free"
+  ],
+  "genre": "Simulation",
+  "main_alt": "Investment Life listing image",
+  "shot_alts": [
+   "Investment Life chart image"
+  ],
+  "credit": "Image: created for this listing",
+  "notes": "Free to start in your browser, with a paid version available. All companies and markets are fictional; this is not a forecast or investment advice, and losses are possible. Numbers you enter are not sent outside your device. Streaming is allowed, including monetization, per the application.",
+  "details": [
+   [
+    "Genre",
+    "Simulation"
+   ],
+   [
+    "Developer",
+    "Dai's studio"
+   ],
+   [
+    "Streaming",
+    "Allowed (monetization OK)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Free to start (paid version available)"
+   ]
+  ],
+  "review": [
+   "Experience ten years of investing your own savings and salary into 50 fictional companies. You choose the first company yourself, and time does not move until you press play. The game is watching the results of your own decisions through market swings.",
+   "Since every company and market is fictional, no real stock knowledge is needed. Your numbers stay on your device, so you can try figures close to your own household. The page clearly states it is not investment advice and that losses are possible."
+  ]
+ }
+}

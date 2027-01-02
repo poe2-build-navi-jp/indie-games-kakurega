@@ -1,0 +1,127 @@
+{
+ "slug": "suekichi",
+ "platform": "ブラウザ",
+ "platform_en": "Browser",
+ "play_url": "https://suekichi.jp",
+ "shelves": [
+  "card"
+ ],
+ "stat_ja": "ブラウザ",
+ "stat_en": "Browser",
+ "ja": {
+  "title": "末吉",
+  "title_alt": "Suekichi",
+  "author": "末吉（Suekichi）",
+  "short": "5×5の盤でサイコロの出目が置ける場所を決めるボードゲーム。相手のチップはバトルに勝てば裏返せ、4つ並んでもまだ勝ちではありません。",
+  "meta": "ブラウザ ・ スマホ対応 ・ 約10分",
+  "tags": [
+   "ボードゲーム",
+   "対戦",
+   "スマホ対応",
+   "日本語対応"
+  ],
+  "genre": "ボードゲーム",
+  "main_alt": "末吉 掲載用画像",
+  "shot_alts": [
+   "末吉 盤面のイメージ"
+  ],
+  "credit": "画像：掲載用に作成したイメージ",
+  "notes": "公式サイトでAI対戦・2人対戦がその場で遊べます。対応言語は日本語で、スマホ対応です。実況・配信・動画投稿は自由ですが、収益化を伴う場合は事前にメールで連絡してほしいと申請で明記されています。プレイ時間は約10分です。実物のボードゲーム版は公式ショップで準備中です。",
+  "details": [
+   [
+    "ジャンル",
+    "ボードゲーム"
+   ],
+   [
+    "作者",
+    "末吉（Suekichi）"
+   ],
+   [
+    "対応言語",
+    "日本語"
+   ],
+   [
+    "スマホ対応",
+    "対応"
+   ],
+   [
+    "実況・配信",
+    "条件あり（収益化時は事前にメール連絡）"
+   ],
+   [
+    "配信",
+    "ブラウザ"
+   ],
+   [
+    "価格",
+    "ブラウザ版は無料で遊べます"
+   ],
+   [
+    "プレイ時間",
+    "約10分"
+   ]
+  ],
+  "review": [
+   "5×5の盤の上で、2個のサイコロの出目がチップを置ける場所を決めます。先に自分のマークを5つ直線に並べた方が勝ちですが、相手のチップはバトルに勝てば裏返して自分のものにできるため、4つ並んだリーチほど危ない盤面になります。",
+   "ゾロ目や「末＋吉」が出ればもう一度振れる連続攻撃もあり、運と読み合いが交わる短くて熱い一局です。公式サイトではAI対戦と2人対戦をその場で試せるので、実物のボードゲーム版の前にルールを覚える入口にもなります。"
+  ]
+ },
+ "en": {
+  "title": "Suekichi",
+  "title_alt": "末吉",
+  "author": "Suekichi",
+  "short": "A board game on a 5x5 grid where two dice decide where you can place. Win a battle to flip your opponent's chips — four in a row is not a win yet.",
+  "meta": "Browser · Mobile supported · About 10 min",
+  "tags": [
+   "Board Game",
+   "Versus",
+   "Mobile Supported",
+   "Japanese"
+  ],
+  "genre": "Board game",
+  "main_alt": "Suekichi listing image",
+  "shot_alts": [
+   "Suekichi board image"
+  ],
+  "credit": "Image: created for this listing",
+  "notes": "Play against the AI or a second player right on the official site. Language: Japanese. Mobile supported. Streaming and video posts are free; if monetization is involved, please contact the developer by email in advance, per the application. A game takes about 10 minutes. The physical board game is in preparation at the official shop.",
+  "details": [
+   [
+    "Genre",
+    "Board game"
+   ],
+   [
+    "Developer",
+    "Suekichi"
+   ],
+   [
+    "Languages",
+    "Japanese"
+   ],
+   [
+    "Smartphone",
+    "Supported"
+   ],
+   [
+    "Streaming",
+    "Conditional (email first if monetized)"
+   ],
+   [
+    "Platform",
+    "Browser"
+   ],
+   [
+    "Price",
+    "Browser version free to play"
+   ],
+   [
+    "Play time",
+    "About 10 minutes"
+   ]
+  ],
+  "review": [
+   "On a 5x5 board, two dice decide where your chip can go. The first to line up five of their marks wins — but an opponent's chip can be flipped by winning a battle, so a four-in-a-row threat is exactly when the board is most dangerous.",
+   "Doubles and the special Sue+Kichi roll grant another throw, making for short, heated games of luck and reading your opponent. The official site lets you try AI and two-player matches on the spot, a good way to learn the rules before the physical edition."
+  ]
+ }
+}

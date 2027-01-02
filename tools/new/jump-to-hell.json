@@ -1,0 +1,119 @@
+{
+ "slug": "jump-to-hell",
+ "platform": "App Store",
+ "platform_en": "App Store",
+ "play_url": "https://apps.apple.com/jp/app/jump-to-hell-%E5%9C%B0%E7%8D%84%E3%81%8B%E3%82%89%E9%80%99%E3%81%84%E4%B8%8C%E3%81%8C%E3%82%8C/id6843021134",
+ "shelves": [
+  "action"
+ ],
+ "stat_ja": "iOS",
+ "stat_en": "iOS",
+ "ja": {
+  "title": "Jump to Hell: 地獄から這い上がれ",
+  "title_alt": "",
+  "author": "HOSHI STUDIO",
+  "short": "傘一本で十の地獄を登る激ムズ3Dパルクール。長押しで高く跳び、空中でもう一度押すと傘が開きます。広告なし、オフライン対応です。",
+  "meta": "iOS ・ 無料（アプリ内購入あり）",
+  "tags": [
+   "アクション",
+   "パルクール",
+   "スマホ対応",
+   "日本語・英語対応"
+  ],
+  "genre": "アクション",
+  "main_alt": "Jump to Hell 掲載用画像",
+  "shot_alts": [
+   "Jump to Hell 地獄のイメージ"
+  ],
+  "credit": "画像：掲載用に作成したイメージ",
+  "notes": "App Storeで無料ダウンロードできます。第1と第2の地獄は無料で、第3の地獄から先は一度の購入（完全版¥600）で最後まで遊べます。サブスクも追加課金もありません。広告なし、オフラインでも遊べます。対応言語は日本語・英語など6言語です。実況・配信は可で、収益化も可と申請で明記されています。",
+  "details": [
+   [
+    "ジャンル",
+    "アクション"
+   ],
+   [
+    "作者",
+    "HOSHI STUDIO"
+   ],
+   [
+    "対応言語",
+    "日本語・英語など6言語"
+   ],
+   [
+    "スマホ対応",
+    "対応（iPhone・iPad）"
+   ],
+   [
+    "実況・配信",
+    "可（収益化も可）"
+   ],
+   [
+    "配信",
+    "App Store（iOS）"
+   ],
+   [
+    "価格",
+    "無料（完全版¥600のアプリ内購入）"
+   ]
+  ],
+  "review": [
+   "地獄から這い上がる、傘一本だけの激ムズ3Dパルクールです。長押しで高くジャンプし、空中でもう一度押すと傘が開きます。崩れる石畳、傾く天秤、つるつるの氷、リズムよく振れる刃と、十の地獄ごとに落とし方が違います。",
+   "足をすべらせると登った分が水の泡になることもある、やさしくない一作です。死んだ回数は記録されるので、シャバに戻れたら次はもっと少ない回数で挑めます。広告なしでオフラインでも遊べるのも続けやすい点です。"
+  ]
+ },
+ "en": {
+  "title": "Jump to Hell",
+  "title_alt": "地獄から這い上がれ",
+  "author": "HOSHI STUDIO",
+  "short": "A brutally hard 3D parkour climb through ten hells with a single umbrella. Hold to jump higher, press again mid-air to open the umbrella. No ads, works offline.",
+  "meta": "iOS · Free (in-app purchase)",
+  "tags": [
+   "Action",
+   "Parkour",
+   "Mobile Supported",
+   "Japanese & English"
+  ],
+  "genre": "Action",
+  "main_alt": "Jump to Hell listing image",
+  "shot_alts": [
+   "Jump to Hell hell image"
+  ],
+  "credit": "Image: created for this listing",
+  "notes": "Free to download on the App Store. The first and second hells are free; from the third hell onward, a single purchase (full version) unlocks the rest, with no subscription or extra charges. No ads, playable offline. Six languages including Japanese and English. Streaming is allowed, including monetization, per the application.",
+  "details": [
+   [
+    "Genre",
+    "Action"
+   ],
+   [
+    "Developer",
+    "HOSHI STUDIO"
+   ],
+   [
+    "Languages",
+    "Japanese, English and 4 more"
+   ],
+   [
+    "Smartphone",
+    "Supported (iPhone / iPad)"
+   ],
+   [
+    "Streaming",
+    "Allowed (monetization OK)"
+   ],
+   [
+    "Platform",
+    "App Store (iOS)"
+   ],
+   [
+    "Price",
+    "Free (full-version in-app purchase)"
+   ]
+  ],
+  "review": [
+   "Climb out of hell with nothing but an umbrella in this brutally hard 3D parkour game. Hold to jump higher, press again in mid-air to open the umbrella. Crumbling stone, tilting scales, slippery ice and rhythmic blades — each of the ten hells drops you differently.",
+   "One slip can undo a long climb; this is not a gentle game. Deaths are counted, so once you reach the surface you can try again with fewer. No ads and offline play make it easy to keep retrying."
+  ]
+ }
+}
